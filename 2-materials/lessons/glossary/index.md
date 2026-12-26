@@ -555,6 +555,11 @@
 | ☆生きた状況のメモ | 今の状況・決めたこと・次にすることを、常に新しく保つメモ | [インシデントの指揮](../advanced/12-ops/06-incident.md) |
 | ☆引継ぎ | 指揮などの役割を、言葉ではっきり渡し、返事をもらうこと | [インシデントの指揮](../advanced/12-ops/06-incident.md) |
 | ☆やること（アクションアイテム） | 振り返りで決める、担当と期限のある改善の作業 | [インシデントの指揮](../advanced/12-ops/06-incident.md) |
+| <span class="term-star">★</span>保持期間 | ログを残しておく期間。過ぎたら消すか、安い置き場所に移す | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
+| <span class="term-star">★</span>リクエストごとのサンプリング | リクエストの ID で残すかを決め、1 つのリクエストの行を、まとめて残すか捨てる | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
+| <span class="term-star">★</span>重み（sample_rate） | 残した割合。数えるときは 1 / sample_rate 倍して、全体を見積もる | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
+| ☆取り込みの量 | ログのサービスに送った量。多くのサービスで、料金のもとになる | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
+| ☆監査のログ | だれが・いつ・何をしたかの記録。決まった期間は消さない | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
 
 ## 14 AI・機械学習
 

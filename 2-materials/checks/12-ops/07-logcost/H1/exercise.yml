@@ -1,0 +1,7 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-OPS-007-H1
+lesson: A01-OPS-007
+target: 12-ops/07-logcost    # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/ops/A01-OPS-007
+files:                       # 学習者が作るファイル
+  - logcost.py

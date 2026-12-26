@@ -544,6 +544,75 @@ def l006():
     f.save(OUT / "ic-compare.svg", "チームAは止まるまで68分、失敗7350件で予算の56.5%。チームBは19分、1815件で14.0%")
 
 
+# ---------------------------------------------------------------- 007 ログの保持と費用
+def l007():
+    exp = ANS / "A01-OPS-007/experiment"
+    C_ = _mod(ANS / "A01-OPS-007/logcost.py", "logcost_sol")
+    P_ = _mod(ANS / "A01-OPS-007/logpolicy.py", "logpolicy_sol")
+    rows = C_.load(exp / "app_1h.jsonl.gz")
+    total = sum(r["_bytes"] for r in rows)
+
+    # 1. どこが多いか
+    top = C_.volume_by(rows)
+    f = Fig(1000, 400, f"1 台・1 時間のログ {total / 1e6:.1f} MB の内訳（どの重さの、どこから）")
+    names = {"cache_warmer": "裏の仕事 cache_warmer"}
+    for i, ((lv, src), b, share) in enumerate(top):
+        y = 70 + i * 38
+        col = {"DEBUG": C.GRAY, "INFO": C.TEAL, "WARN": C.MUSTARD, "ERROR": C.CORAL}[lv]
+        f.text(250, y + 20, f"{lv}  {names.get(src, src)}", size=12, anchor="end")
+        w = max(2, share * 1400)
+        f.rect(265, y + 4, w, 24, fill=col, stroke=col, rx=3)
+        f.text(272 + w, y + 21, (f"{b / 1e6:.2f} MB" if b > 1e5 else f"{b / 1e3:.1f} KB") + f"（{share:.2%}）", size=11, anchor="start")
+    f.note(560, 300, 400, 60, "DEBUG が 62%、ヘルスチェックが 13%。\n大事な ERROR と WARN は、合わせて 0.5% しかない", size=11)
+    f.save(OUT / "log-volume.svg", "内訳はDEBUGの/items 31%、裏の仕事 23%、INFOの/items 18%、ヘルスチェック 13%。ERRORとWARNは合わせて0.5%")
+
+    # 2. 行で抜くか、リクエストで抜くか
+    f = Fig(1000, 380, "行ごとにでたらめに抜くと、リクエストがばらばらになる")
+    reqs = [("200", False), ("200", False), ("500", True), ("200 遅い", True), ("200", False), ("200", False)]
+    import random as _r
+    rng = _r.Random(3)
+    for col, (title, mode) in enumerate((("行で 10%", "line"), ("リクエストで 10%（大事なものは全部）", "req"))):
+        x0 = 60 + col * 480
+        f.text(x0, 70, title, size=13, anchor="start", weight="bold")
+        for i, (st, imp) in enumerate(reqs):
+            y = 92 + i * 40
+            f.text(x0 + 60, y + 19, st, size=10.5, anchor="end", color=C.CORAL if imp else C.GRAY_D)
+            keep_req = imp or (i == 4)
+            for j in range(6):
+                x = x0 + 72 + j * 52
+                kept = rng.random() < 0.25 if mode == "line" else (keep_req and (imp or j in (0, 5)))
+                f.rect(x, y + 4, 44, 22, fill=(C.TEAL_L if kept else C.WHITE), stroke=(C.TEAL if kept else C.GRAY), rx=3)
+            if mode == "req" and keep_req:
+                f.text(x0 + 400, y + 19, "×1" if imp else "×10", size=11, anchor="start", color=C.TEAL, weight="bold")
+    f.text(60 + 72, 350, "色の付いた四角が残った行。1 行が 1 つの四角", size=10.5, anchor="start", color=C.GRAY_D)
+    f.note(540, 332, 420, 40, "×10：10 件に 1 件だけ残し（DEBUG は捨てる）、数えるときは 10 倍する。\nそのために sample_rate を行に書いておく", size=10)
+    f.save(OUT / "log-sampling.svg", "行で抜くと失敗のリクエストの行が欠ける。リクエストで抜くと、失敗と遅いものは全部、ほかは10件に1件を丸ごと残し、10倍で数える")
+
+    # 3. 方針の比べ
+    plans = [("全部", rows), ("WARN 以上", P_.drop_below(rows)), ("INFO 以上", P_.drop_below(rows, "INFO")),
+             ("行で 10%", P_.random_lines(rows, 0.1)), ("リクエストで", P_.smart(rows))]
+    f = Fig(1000, 380, "5 つの方針を比べる（200 台・90 日残すときの、1 か月の費用）")
+    heads = ["方針", "残る量", "失敗の行が全部", "遅い要求", "メールのまま", "注文の失敗の割合", "1 か月"]
+    xs = [90, 220, 350, 480, 600, 740, 890]
+    for x, h in zip(xs, heads):
+        f.text(x, 72, h, size=11, weight="bold")
+    for i, (name, kept) in enumerate(plans):
+        ev = P_.evaluate(rows, kept)
+        er = P_.error_rate(kept, "/orders")
+        cost = C_.monthly_cost(C_.gib_per_day(sum(r["_bytes"] for r in kept), 200), retention_days=90)
+        y = 88 + i * 46
+        good = name == "リクエストで"
+        f.rect(30, y, 940, 38, fill=C.TEAL_L if good else C.WHITE, stroke=C.GRAY, rx=4)
+        vals = [name, f"{ev['bytes_pct']}%", f"{ev['errors_complete']:.0%}", f"{ev['slow_kept']:.0%}", f"{ev['pii_lines']:,} 行",
+                "求められない" if er is None else f"{er:.2f}%", f"${cost['total']:,.0f}"]
+        for x, v in zip(xs, vals):
+            bad = (v in ("0%", "13%", "求められない", "1.14%")) or (v.endswith(" 行") and v != "0 行")
+            f.text(x, y + 24, v, size=12, color=C.CORAL if bad else C.INK, weight="bold" if x == 90 else "normal")
+    f.note(30, 322, 940, 44, "本当の失敗の割合は 1.97%。リクエストで抜いた方針は、重みで数え直すと 2.21%（10% だけ残したぶんのぶれ）。\n"
+           "重みを使わずに数えると 17.16% になる。費用は Cloud Logging の単価（1 GiB 0.50 ドル、毎月 50 GiB まで無料）で計算", size=10)
+    f.save(OUT / "log-policies.svg", "リクエストで抜く方針は、量が3.9%で、失敗と遅い要求を全部残し、メールは0行、1か月5ドル。WARN以上は失敗の割合を求められず、行で10%は失敗の行が欠ける")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

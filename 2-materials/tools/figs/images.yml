@@ -761,3 +761,10 @@
   prompt: Flat illustration, wordless picture. A busy cafe kitchen during a sudden problem with the payment counter. In the center, a calm leader wearing a headset stands at a small table with a large whiteboard showing only simple drawn shapes and arrows, pointing and assigning tasks with hand gestures. One staff member works on the cash register machine, another holds a phone and speaks politely to a group of waiting guests, and a third writes steadily in a notebook with a clock beside them. In a corner, two staff members who are not following the leader frantically poke at unrelated equipment, drawn faded and small. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: ops-logcost
+  file: 2-materials/lessons/advanced/12-ops/img/logcost.webp
+  aspect: '16:9'
+  alt: 左は天井までレシートの紙が積もった部屋で、困った店員が長い紙と財布を持つ。右は整った棚から虫めがねで1枚を探す店員と、シュレッダー
+  prompt: Flat illustration, wordless picture. Split scene of two storage rooms behind a small shop. On the left, a cramped room overflowing with endless paper receipt rolls piled to the ceiling, a worried shop worker squeezed in the corner holding a long bill, coins spilling from a small purse. On the right, a tidy room with a few neat shelves of binders, one binder glowing softly as important, a worker calmly finding a single page with a magnifying glass, and a small shredder next to a box of blacked-out strips. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'
