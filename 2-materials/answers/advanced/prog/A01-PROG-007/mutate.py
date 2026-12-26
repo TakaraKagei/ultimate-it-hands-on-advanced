@@ -1,6 +1,7 @@
 """小さなミューテーションテスト（A01-PROG-007-H2 の模範解答）。"""
 
 import ast
+import os
 import shutil
 import subprocess
 import tempfile
@@ -101,7 +102,10 @@ def run(folder, target, test_cmd, timeout=20):
         for m in ms:
             (work / target).write_text(m.source, encoding="utf-8")
             try:
-                r = subprocess.run(test_cmd, cwd=work, capture_output=True, timeout=timeout)
+                # 古い .pyc を使わないように、毎回消して、書き出させない
+                shutil.rmtree(work / "__pycache__", ignore_errors=True)
+                env = {**os.environ, "PYTHONDONTWRITEBYTECODE": "1"}
+                r = subprocess.run(test_cmd, cwd=work, capture_output=True, timeout=timeout, env=env)
                 killed = r.returncode != 0
             except subprocess.TimeoutExpired:
                 killed = True

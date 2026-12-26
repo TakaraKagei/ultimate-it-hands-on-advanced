@@ -22,5 +22,9 @@ jobs:
           python-version: "3.14"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Git の名前を設定する（演習で、コミットを作るため）
+        run: |
+          git config --global user.name "uitho-ci"
+          git config --global user.email "uitho-ci@example.com"
       - name: 変更した演習の動作確認
         run: python 2-materials/tools/check_exercises.py --changed "origin/${{ github.base_ref || 'main' }}"

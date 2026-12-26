@@ -6,6 +6,7 @@ UITHO_NOISE=0.3 のようにすると、測るたびに 30% の割合で、ほ�
 """
 
 import importlib.util
+import types
 import os
 import random
 import sys
@@ -16,9 +17,12 @@ ITEMS = [f"メニュー{i % 2500}" for i in range(3000)] + [f"coffee {i}" for i 
 
 
 def load_search(folder="."):
-    spec = importlib.util.spec_from_file_location("menu_search", Path(folder) / "menu_search.py")
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)            # 書き方の誤りがあれば、ここで例外
+    # __pycache__ の古い中身を使わないように、毎回ファイルを読んで実行する
+    # （同じ秒のうちに、同じ大きさのファイルへ書きかわると、古い .pyc が使われることがある）
+    path = Path(folder) / "menu_search.py"
+    mod = types.ModuleType("menu_search")
+    mod.__file__ = str(path)
+    exec(compile(path.read_text(encoding="utf-8"), str(path), "exec"), mod.__dict__)   # 書き方の誤りがあれば、ここで例外
     return mod.search
 
 
