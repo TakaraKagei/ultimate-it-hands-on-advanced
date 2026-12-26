@@ -810,3 +810,10 @@
   prompt: Flat illustration, wordless picture. A long wavy ribbon representing daily sales flows across a cafe wall from left to right, rising slowly overall. A barista uses three transparent colored sheets, holding them up in front of the ribbon; one sheet shows only a smooth gently rising line, another shows only small repeating weekly bumps, and the third shows only scattered little dots with one deep dip. On a calendar shelf, a small festive tree marks one tall spike on the ribbon. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: data-stream
+  file: 2-materials/lessons/advanced/13-data/img/stream.webp
+  aspect: '16:9'
+  alt: ベルトで運ばれる注文の札が、時間の区切りの箱に入る。旗の棒を動かす人が通った箱のふたを閉め、線をつなぎ直した店から遅れた札が届き、別の人が閉じた箱を少し開ける
+  prompt: Flat illustration, wordless picture. A conveyor belt carries small order tickets from left to right into a row of open boxes, each box standing for a short slot of time. A worker at the boxes holds a long pole with a flag that slowly moves along the boxes, and closes the lids of the boxes the flag has passed. Most tickets drop into the right box, but a small bundle of tickets arrives late from a little shop whose cable was unplugged and is now plugged back in, and one ticket falls toward an already closed box while a second worker reopens its lid a little. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

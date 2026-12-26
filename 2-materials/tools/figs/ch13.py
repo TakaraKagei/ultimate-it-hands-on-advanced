@@ -376,6 +376,72 @@ def l005():
     f.save(OUT / "ts-backtest.svg", "起点をずらして19回確かめると、誤差は最後の値のまま9.7%、364日前8.2%、1週前2.8%、曜日の波と直線2.4%")
 
 
+# ---------------------------------------------------------------- 006 ストリーム処理
+def l006():
+    Wn = _mod(ANS / "A01-DATA-006/windows.py", "windows")
+    S = _mod(ANS / "A01-DATA-006/stream.py", "stream")
+    ev = Wn.load(ANS / "A01-DATA-006/experiment/orders_stream.jsonl")
+    u = Wn.dedup(ev)
+
+    # 1. 注文した時刻と届いた時刻
+    f = Fig(1000, 460, "注文した時刻（横）と、届いた時刻（縦）。12:15〜12:40")
+    t0, t1 = 900, 2400
+    X = lambda t: 90 + (t - t0) / (t1 - t0) * 860
+    Y = lambda t: 400 - (t - t0) / (t1 - t0) * 340
+    f.rect(90, 60, 860, 340, fill=C.WHITE, stroke=C.GRAY)
+    for m in range(15, 41, 5):
+        t = m * 60
+        f.text(X(t), 420, f"12:{m:02d}", size=10, color=C.GRAY_D)
+        f.text(80, Y(t) + 4, f"12:{m:02d}", size=10, anchor="end", color=C.GRAY_D)
+    f.line(X(t0), Y(t0), X(t1), Y(t1), color=C.GRAY_D, dash="4,4")
+    for e in u:
+        if t0 <= e["event_time"] < t1 and e["arrival_time"] < t1:
+            late = e["arrival_time"] - e["event_time"] > 20
+            col = C.CORAL if e["store"] == 17 and late else (C.MUSTARD if late else C.TEAL)
+            f.circle(X(e["event_time"]), Y(e["arrival_time"]), 2.4 if not late else 3.2, fill=col, stroke=col)
+    f.note(560, 256, 370, 58, "点線の上のすぐ近く：ふつうは数秒で届く。\n黄色：たまに 30〜120 秒遅れる", size=10.5)
+    f.note(560, 326, 370, 58, "赤：店 17 は回線が切れ、12:20〜12:35 の注文を\n12:35:30 ごろにまとめて送った（横に並ぶ）", size=10.5)
+    f.save(OUT / "stream-time.svg", "ほとんどの注文は数秒で届き、一部は30〜120秒遅れる。店17の12時20分から35分の注文は12時35分30秒ごろにまとめて届いた")
+
+    # 2. 届いた時刻で数えると
+    truth = Wn.batch_totals(ev, 60)
+    proc = Wn.batch_totals(ev, 60, "arrival_time")
+    f = Fig(1000, 400, "1 分ごとの件数：注文した時刻で数える（正しい）と、届いた時刻で数える")
+    ws = list(range(1140, 2220, 60))
+    for i, w in enumerate(ws):
+        x = 80 + i * 49
+        for j, (v, col) in enumerate(((truth[w][0], C.TEAL), (proc.get(w, (0, 0))[0], C.CORAL))):
+            h = v * 1.5
+            f.rect(x + j * 18, 340 - h, 16, h, fill=col, stroke=col, rx=2)
+        f.text(x + 17, 358, f"{w // 60}", size=9.5, color=C.GRAY_D)
+    f.text(80, 378, "12 時 何分", size=9.5, anchor="start", color=C.GRAY_D)
+    f.rect(700, 52, 14, 14, fill=C.TEAL, stroke=C.TEAL)
+    f.text(720, 64, "注文した時刻", size=10.5, anchor="start")
+    f.rect(820, 52, 14, 14, fill=C.CORAL, stroke=C.CORAL)
+    f.text(840, 64, "届いた時刻", size=10.5, anchor="start")
+    f.note(110, 52, 420, 44, "届いた時刻で数えると、12:20〜12:34 は少なく、12:35 が 102 件 → 137 件。\n店 17 の注文が、注文していない分にまとめて入る", size=10)
+    f.save(OUT / "stream-proc.svg", "届いた時刻で数えると12時20分から34分が少なく、12時35分が102件から137件に増える")
+
+    # 3. 待ち時間と正しさ
+    f = Fig(1000, 340, "ウォーターマークの待ち時間：速さと正しさの引きかえ（1 分の窓 60 個）")
+    rows = [(0, 0), (10, 0), (30, 0), (120, 0), (900, 0), (30, 900)]
+    heads = ["待ち", "遅れの受けつけ", "捨てた注文", "正しい窓", "結果までの平均", "出し直し", "持つ窓の最大"]
+    xs = [80, 200, 340, 470, 610, 760, 890]
+    for x, h in zip(xs, heads):
+        f.text(x, 64, h, size=11, weight="bold")
+    for i, (d, lt) in enumerate(rows):
+        p = S.run(ev, 60, d, lt)
+        ok = S.accuracy(p.results(), truth)[0]
+        y = 78 + i * 40
+        fill = C.TEAL_L if ok == 60 else (C.CORAL_L if ok < 10 else C.MUSTARD_L)
+        f.rect(30, y, 940, 32, fill=fill, stroke=C.GRAY, rx=3)
+        vals = [f"{d} 秒", f"{lt} 秒", f"{len(p.late)} 件", f"{ok}/60", f"{S.first_emit_delay(p, 60):.0f} 秒",
+                f"{sum(1 for x in p.emitted if x[4] == 'update')} 回", f"{p.max_state}"]
+        for x, v in zip(xs, vals):
+            f.text(x, y + 21, v, size=11.5, weight="bold" if i == 5 else "normal")
+    f.save(OUT / "stream-tradeoff.svg", "待ち0秒は捨てる注文293件で正しい窓1個、900秒待つと全部正しいが結果まで約15分。30秒待ち900秒受けつけなら34秒で出し、135回出し直して全部正しい")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

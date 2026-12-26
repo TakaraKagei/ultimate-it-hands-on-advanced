@@ -1,0 +1,7 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-DATA-006-H1
+lesson: A01-DATA-006
+target: 13-data/06-stream    # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/data/A01-DATA-006
+files:                       # 学習者が作るファイル
+  - windows.py
