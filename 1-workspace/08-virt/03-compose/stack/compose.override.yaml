@@ -1,0 +1,12 @@
+# 開発用：docker compose up で自動で重なる
+services:
+  api:
+    environment:
+      LOG_LEVEL: debug
+    volumes:
+      - ./app:/app
+    ports:
+      - "5678:5678"
+  mail:
+    image: komorebi/fake-mail:1
+    profiles: [debug]

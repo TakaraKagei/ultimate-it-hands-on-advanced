@@ -1,0 +1,17 @@
+[build-system]
+requires = []                     # 組み立てに使う道具（ここでは何も要らない）
+build-backend = "minibuild"       # 組み立てる係（自分で作る minibuild.py）
+backend-path = ["."]              # 係はこのフォルダにある
+
+[project]
+name = "uitho-points"
+version = "2.1.0"
+description = "カフェのポイントの計算（社内で共通の部品）"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+uitho-points = "uitho_points.cli:main"
+
+[tool.minibuild]
+packages = ["uitho_points"]       # wheel に入れるパッケージ

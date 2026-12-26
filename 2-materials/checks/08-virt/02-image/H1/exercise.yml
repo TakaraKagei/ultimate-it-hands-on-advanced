@@ -1,0 +1,7 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-VIRT-002-H1
+lesson: A01-VIRT-002
+target: 08-virt/02-image         # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/virt/A01-VIRT-002
+files:                           # 学習者が作るファイル
+  - layers.py

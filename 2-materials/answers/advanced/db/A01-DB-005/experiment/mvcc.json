@@ -1,0 +1,197 @@
+{
+ "postgres": {
+  "version": "18.7 (Debian 18.7-1.pgdg13+5)",
+  "versions": {
+   "after_insert": [
+    "2925",
+    "0",
+    "(0,1)",
+    "1000"
+   ],
+   "a_snapshot": "2926:2926:",
+   "a_reads": "1000",
+   "b_xid": "2926",
+   "c_xid_committed": "2927",
+   "snapshot_while_b_active": "2926:2928:2926",
+   "a_sees_rows": [
+    [
+     "1",
+     "1000"
+    ]
+   ],
+   "a_reads_after_b_commit": "1000",
+   "new_session_reads": "1200",
+   "page": [
+    {
+     "lp": 1,
+     "xmin": 2925,
+     "xmax": 2926,
+     "ctid": "(0,2)"
+    },
+    {
+     "lp": 2,
+     "xmin": 2926,
+     "xmax": 0,
+     "ctid": "(0,2)"
+    },
+    {
+     "lp": 3,
+     "xmin": 2927,
+     "xmax": 0,
+     "ctid": "(0,3)"
+    }
+   ]
+  },
+  "conflict_rr": {
+   "sqlstate": "40001",
+   "error": "could not serialize access due to concurrent update",
+   "final": "1200"
+  },
+  "conflict_rc": {
+   "sqlstate": null,
+   "error": null,
+   "final": "1100"
+  },
+  "horizon": {
+   "start": {
+    "mb": 6.9,
+    "live": 200000,
+    "dead": 0
+   },
+   "a_xmin_held": "2941",
+   "after_update": {
+    "mb": 13.8,
+    "live": 200000,
+    "dead": 200000
+   },
+   "vacuum_while_a_open": {
+    "mb": 13.8,
+    "live": 200000,
+    "dead": 200000
+   },
+   "a_still_sees": "0",
+   "vacuum_after_a_commit": {
+    "mb": 13.8,
+    "live": 200000,
+    "dead": 0
+   },
+   "update_reuses_space": {
+    "mb": 13.8,
+    "live": 200000,
+    "dead": 200000
+   }
+  },
+  "growth": {
+   "no_vacuum": [
+    17.8,
+    35.5,
+    53.3,
+    71.0,
+    88.8,
+    106.5
+   ],
+   "vacuum_each": [
+    17.8,
+    35.5,
+    35.5,
+    35.5,
+    35.5,
+    35.5
+   ],
+   "vacuum_full_sec": 0.06,
+   "vacuum_full_end": [
+    17.8,
+    35.5,
+    53.3,
+    71.0,
+    88.8,
+    106.5,
+    17.8
+   ]
+  },
+  "vacuum_full": {
+   "vacuum_full_waits_for_reader": true,
+   "locks": "AccessShareLock:true,AccessExclusiveLock:false"
+  },
+  "hot": {
+   "ff100_memo": {
+    "updated": 100000,
+    "hot": 0,
+    "table_kb": [
+     4328,
+     8656
+    ],
+    "index_code_kb": [
+     2208,
+     4408
+    ]
+   },
+   "ff50_memo": {
+    "updated": 100000,
+    "hot": 100000,
+    "table_kb": [
+     8696,
+     8696
+    ],
+    "index_code_kb": [
+     2208,
+     2208
+    ]
+   },
+   "ff50_code": {
+    "updated": 100000,
+    "hot": 0,
+    "table_kb": [
+     8696,
+     8696
+    ],
+    "index_code_kb": [
+     2208,
+     4408
+    ]
+   }
+  }
+ },
+ "sim": {
+  "no_reader": {
+   "versions_after_each_round": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "reader_saw": null,
+   "after_reader_ends": {
+    "removed": 0,
+    "kept_dead": 0,
+    "live": 1000
+   }
+  },
+  "long_reader": {
+   "versions_after_each_round": [
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000,
+    11000
+   ],
+   "reader_saw": 0,
+   "after_reader_ends": {
+    "removed": 10000,
+    "kept_dead": 0,
+    "live": 1000
+   }
+  }
+ }
+}

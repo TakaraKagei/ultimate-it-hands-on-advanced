@@ -1,0 +1,9 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-CLOUD-002-H2
+lesson: A01-CLOUD-002
+target: 09-cloud/02-iam          # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/cloud/A01-CLOUD-002
+files:                           # 学習者が作るファイル
+  - iam_eval.py
+needs:
+  - {file: iam_match.py, from: A01-CLOUD-002-H1}

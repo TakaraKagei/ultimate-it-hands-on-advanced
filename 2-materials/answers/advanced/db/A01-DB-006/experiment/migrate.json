@@ -1,0 +1,311 @@
+{
+ "ddl": {
+  "version": "18.7 (Debian 18.7-1.pgdg13+5)",
+  "rows": 1280000,
+  "ddl": [
+   {
+    "sql": "alter table orders_m add column note text",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add column points int default 0",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add column flag boolean not null default false",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add column created timestamptz default now()",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add column token uuid default gen_random_uuid()",
+    "sec": 0.898,
+    "lock": "AccessExclusiveLock",
+    "rewrite": true
+   },
+   {
+    "sql": "alter table orders_m add column double_total int generated always as (total * 2) stored",
+    "sec": 0.38,
+    "lock": "AccessExclusiveLock",
+    "rewrite": true
+   },
+   {
+    "sql": "alter table orders_m alter column code type varchar(50)",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m alter column code type text",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m alter column status type varchar(10)",
+    "sec": 0.378,
+    "lock": "AccessExclusiveLock",
+    "rewrite": true
+   },
+   {
+    "sql": "alter table orders_m alter column member_id type bigint",
+    "sec": 0.385,
+    "lock": "AccessExclusiveLock",
+    "rewrite": true
+   },
+   {
+    "sql": "alter table orders_m alter column total set not null",
+    "sec": 0.029,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add constraint total_nn check (total is not null)",
+    "sec": 0.03,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add constraint total_nn check (total is not null) not valid",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m validate constraint total_ok",
+    "sec": 0.03,
+    "lock": "ShareUpdateExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m rename column member_id to customer_id",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m rename to orders_x",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m drop column status",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m alter column total set default 0",
+    "sec": 0.0,
+    "lock": "AccessExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add constraint orders_m_store_fk foreign key (store_id) references stores",
+    "sec": 0.05,
+    "lock": "ShareRowExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "alter table orders_m add constraint orders_m_store_fk foreign key (store_id) references stores not valid",
+    "sec": 0.0,
+    "lock": "ShareRowExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "create index orders_m_member on orders_m (member_id)",
+    "sec": 0.147,
+    "lock": "ShareLock",
+    "rewrite": false
+   },
+   {
+    "sql": "update orders_m set total = total",
+    "sec": 2.157,
+    "lock": "RowExclusiveLock",
+    "rewrite": false
+   },
+   {
+    "sql": "create index concurrently orders_m_member_c on orders_m (member_id)",
+    "sec": 0.273,
+    "lock": "ShareUpdateExclusiveLock",
+    "rewrite": false
+   }
+  ],
+  "set_not_null_with_check": {
+   "sql": "alter table orders_m alter column total set not null",
+   "sec": 0.0,
+   "lock": "AccessExclusiveLock",
+   "rewrite": false,
+   "note": "先に total_nn_ok check (total is not null) を確かめ済み"
+  },
+  "queue": {
+   "lock_timeout": null,
+   "c_blocked_over_1_5s": true,
+   "c_sec": 1.53,
+   "b_error": null,
+   "b_sec": 1.74
+  },
+  "queue_timeout": {
+   "lock_timeout": "200ms",
+   "c_blocked_over_1_5s": false,
+   "c_sec": 0.0,
+   "b_error": "55P03",
+   "b_sec": 0.21
+  }
+ },
+ "backfill": {
+  "rows": 1280000,
+  "max_id": 2080000,
+  "single": {
+   "sec": 1.6,
+   "writer": {
+    "updates": 30,
+    "max_sec": 1.368,
+    "p99_sec": 0.007
+   },
+   "wal_mb": 310.9
+  },
+  "batched_20000": {
+   "size": 20000,
+   "target": null,
+   "batches": 104,
+   "rows": 720181,
+   "sec": 1.38,
+   "slowest_sec": 0.065,
+   "todo_rows": 720181,
+   "estimate_by_ids_sec": 2.66,
+   "estimate_by_rows_sec": 1.54,
+   "writer": {
+    "updates": 75,
+    "max_sec": 0.005,
+    "p99_sec": 0.004
+   },
+   "wal_mb": 217.1,
+   "left": 0,
+   "sizes_head": [
+    20000,
+    20000,
+    20000,
+    20000,
+    20000,
+    20000
+   ]
+  },
+  "batched_2000_adaptive": {
+   "size": 2000,
+   "target": 0.05,
+   "batches": 34,
+   "rows": 720181,
+   "sec": 1.15,
+   "slowest_sec": 0.083,
+   "todo_rows": 720181,
+   "estimate_by_ids_sec": 3.97,
+   "estimate_by_rows_sec": 2.3,
+   "writer": {
+    "updates": 65,
+    "max_sec": 0.005,
+    "p99_sec": 0.004
+   },
+   "wal_mb": 144.8,
+   "left": 0,
+   "sizes_head": [
+    2000,
+    4000,
+    8000,
+    16000,
+    31000,
+    44492
+   ]
+  },
+  "dual_write_new_row": "42"
+ },
+ "review_lint": [
+  [
+   1,
+   "alter table orders rename column member_id to customer_id",
+   "breaking"
+  ],
+  [
+   1,
+   "alter table orders rename column member_id to customer_id",
+   "no-lock-timeout"
+  ],
+  [
+   2,
+   "alter table orders alter column customer_id type bigint",
+   "rewrite"
+  ],
+  [
+   2,
+   "alter table orders alter column customer_id type bigint",
+   "no-lock-timeout"
+  ],
+  [
+   4,
+   "alter table orders alter column customer_id set not null",
+   "scan-blocks-writes"
+  ],
+  [
+   4,
+   "alter table orders alter column customer_id set not null",
+   "no-lock-timeout"
+  ],
+  [
+   5,
+   "create index concurrently orders_customer on orders (custome",
+   "concurrently-in-transaction"
+  ]
+ ],
+ "review_run": {
+  "null_members": 559819,
+  "steps": [
+   {
+    "sql": "begin",
+    "sec": 0.0,
+    "error": null
+   },
+   {
+    "sql": "alter table orders_m rename column member_id to customer_id",
+    "sec": 0.0,
+    "error": null
+   },
+   {
+    "sql": "alter table orders_m alter column customer_id type bigint",
+    "sec": 0.404,
+    "error": null
+   },
+   {
+    "sql": "update orders_m set customer_id = 0 where customer_id is null",
+    "sec": 1.157,
+    "error": null
+   },
+   {
+    "sql": "alter table orders_m alter column customer_id set not null",
+    "sec": 0.037,
+    "error": null
+   },
+   {
+    "sql": "create index concurrently orders_m_customer on orders_m (customer_id)",
+    "sec": 0.009,
+    "error": "CREATE INDEX CONCURRENTLY cannot run inside a transaction block"
+   },
+   {
+    "sql": "commit",
+    "sec": 0.0,
+    "error": null
+   }
+  ],
+  "columns_after": "id,store_id,member_id,ordered_at,total,status"
+ }
+}

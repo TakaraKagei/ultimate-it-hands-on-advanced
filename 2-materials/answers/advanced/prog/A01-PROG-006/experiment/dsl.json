@@ -1,0 +1,42 @@
+{
+ "python": "3.14.11",
+ "mine_s": 0.091,
+ "eval_s": 0.267,
+ "eval_compiled_s": 0.009,
+ "parse_ms": 0.186,
+ "orders": 20000,
+ "yamada_attacks": {
+  "import": {
+   "out": "NameError: name '__import__' is not defined",
+   "s": 0.07
+  },
+  "subclasses": {
+   "out": "['root', 'bin', 'boot', 'run', 'home']",
+   "s": 0.01
+  },
+  "big_power": {
+   "out": "10秒で止めた",
+   "s": 10.02
+  },
+  "big_list": {
+   "out": "終了コード -9",
+   "s": 0.13
+  }
+ },
+ "mine_attacks": {
+  "import": "RuleError: 知らない関数 __import__",
+  "subclasses": "RuleSyntaxError: 1行3列：使えない文字 '.'",
+  "big_power": "RuleSyntaxError: 1行4列：式が必要（'*' がある）",
+  "loop": "RuleSyntaxError: 1行1列：式が長すぎる（深さは 100 まで）"
+ },
+ "mine_broken": "3行26列：= は使えない（等しいかは ==）",
+ "mine_broken2": "5行1列：) が必要",
+ "eval_broken": {
+  "rank = \"gold\"": "SyntaxError: invalid syntax",
+  "min(300, total * 0.05": "SyntaxError: '(' was never closed",
+  "11 <= hour < 14 and weekday": "エラーなし"
+ },
+ "mine_deep": "1行101列：入れ子が深すぎる",
+ "eval_deep": "SyntaxError: too many nested parentheses (rule, line 1)",
+ "same_without_rain": 18684
+}

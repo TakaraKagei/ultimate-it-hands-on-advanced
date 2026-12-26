@@ -1,0 +1,594 @@
+{
+ "n": 20000,
+ "variants": [
+  {
+   "name": "山田さんのまま",
+   "time": 0.45263162700575776,
+   "syscalls": 380573,
+   "rows": {
+    "lseek": {
+     "calls": 100034,
+     "errors": 2
+    },
+    "read": {
+     "calls": 80055,
+     "errors": 0
+    },
+    "openat": {
+     "calls": 60051,
+     "errors": 10
+    },
+    "fstat": {
+     "calls": 60046,
+     "errors": 0
+    },
+    "close": {
+     "calls": 60041,
+     "errors": 0
+    },
+    "write": {
+     "calls": 20001,
+     "errors": 0
+    },
+    "getdents64": {
+     "calls": 37,
+     "errors": 0
+    },
+    "newfstatat": {
+     "calls": 130,
+     "errors": 29
+    },
+    "mmap": {
+     "calls": 32,
+     "errors": 0
+    },
+    "brk": {
+     "calls": 16,
+     "errors": 0
+    },
+    "getcwd": {
+     "calls": 2,
+     "errors": 0
+    },
+    "fcntl": {
+     "calls": 4,
+     "errors": 0
+    },
+    "ioctl": {
+     "calls": 6,
+     "errors": 5
+    },
+    "faccessat": {
+     "calls": 1,
+     "errors": 1
+    },
+    "readlinkat": {
+     "calls": 6,
+     "errors": 4
+    },
+    "set_tid_address": {
+     "calls": 1,
+     "errors": 0
+    },
+    "futex": {
+     "calls": 1,
+     "errors": 0
+    },
+    "set_robust_list": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sched_getaffinity": {
+     "calls": 1,
+     "errors": 0
+    },
+    "rt_sigaction": {
+     "calls": 66,
+     "errors": 0
+    },
+    "rt_sigprocmask": {
+     "calls": 2,
+     "errors": 0
+    },
+    "getuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "geteuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getgid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getegid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "gettid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sysinfo": {
+     "calls": 1,
+     "errors": 0
+    },
+    "munmap": {
+     "calls": 15,
+     "errors": 0
+    },
+    "execve": {
+     "calls": 1,
+     "errors": 0
+    },
+    "mprotect": {
+     "calls": 11,
+     "errors": 0
+    },
+    "prlimit64": {
+     "calls": 2,
+     "errors": 0
+    },
+    "getrandom": {
+     "calls": 3,
+     "errors": 0
+    },
+    "rseq": {
+     "calls": 1,
+     "errors": 0
+    }
+   }
+  },
+  {
+   "name": "設定を1回だけ読む",
+   "time": 0.3536461670009885,
+   "syscalls": 260575,
+   "rows": {
+    "lseek": {
+     "calls": 80035,
+     "errors": 2
+    },
+    "openat": {
+     "calls": 40052,
+     "errors": 10
+    },
+    "fstat": {
+     "calls": 40047,
+     "errors": 0
+    },
+    "close": {
+     "calls": 40042,
+     "errors": 0
+    },
+    "read": {
+     "calls": 40057,
+     "errors": 0
+    },
+    "write": {
+     "calls": 20001,
+     "errors": 0
+    },
+    "getdents64": {
+     "calls": 37,
+     "errors": 0
+    },
+    "newfstatat": {
+     "calls": 130,
+     "errors": 29
+    },
+    "munmap": {
+     "calls": 14,
+     "errors": 0
+    },
+    "brk": {
+     "calls": 14,
+     "errors": 0
+    },
+    "mmap": {
+     "calls": 32,
+     "errors": 0
+    },
+    "readlinkat": {
+     "calls": 5,
+     "errors": 3
+    },
+    "ioctl": {
+     "calls": 6,
+     "errors": 5
+    },
+    "getcwd": {
+     "calls": 2,
+     "errors": 0
+    },
+    "getuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "geteuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getgid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getegid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "rt_sigaction": {
+     "calls": 66,
+     "errors": 0
+    },
+    "fcntl": {
+     "calls": 4,
+     "errors": 0
+    },
+    "faccessat": {
+     "calls": 1,
+     "errors": 1
+    },
+    "set_tid_address": {
+     "calls": 1,
+     "errors": 0
+    },
+    "futex": {
+     "calls": 1,
+     "errors": 0
+    },
+    "set_robust_list": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sched_getaffinity": {
+     "calls": 1,
+     "errors": 0
+    },
+    "rt_sigprocmask": {
+     "calls": 2,
+     "errors": 0
+    },
+    "gettid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sysinfo": {
+     "calls": 1,
+     "errors": 0
+    },
+    "execve": {
+     "calls": 1,
+     "errors": 0
+    },
+    "mprotect": {
+     "calls": 11,
+     "errors": 0
+    },
+    "prlimit64": {
+     "calls": 2,
+     "errors": 0
+    },
+    "getrandom": {
+     "calls": 3,
+     "errors": 0
+    },
+    "rseq": {
+     "calls": 1,
+     "errors": 0
+    }
+   }
+  },
+  {
+   "name": "＋ ログを最後にまとめて書く",
+   "time": 0.2674243029905483,
+   "syscalls": 120587,
+   "rows": {
+    "read": {
+     "calls": 40057,
+     "errors": 0
+    },
+    "openat": {
+     "calls": 20053,
+     "errors": 10
+    },
+    "fstat": {
+     "calls": 20048,
+     "errors": 0
+    },
+    "close": {
+     "calls": 20043,
+     "errors": 0
+    },
+    "lseek": {
+     "calls": 20038,
+     "errors": 2
+    },
+    "getdents64": {
+     "calls": 37,
+     "errors": 0
+    },
+    "newfstatat": {
+     "calls": 130,
+     "errors": 29
+    },
+    "mmap": {
+     "calls": 33,
+     "errors": 0
+    },
+    "munmap": {
+     "calls": 16,
+     "errors": 0
+    },
+    "mprotect": {
+     "calls": 11,
+     "errors": 0
+    },
+    "brk": {
+     "calls": 14,
+     "errors": 0
+    },
+    "readlinkat": {
+     "calls": 5,
+     "errors": 3
+    },
+    "ioctl": {
+     "calls": 6,
+     "errors": 5
+    },
+    "getcwd": {
+     "calls": 2,
+     "errors": 0
+    },
+    "fcntl": {
+     "calls": 4,
+     "errors": 0
+    },
+    "faccessat": {
+     "calls": 1,
+     "errors": 1
+    },
+    "write": {
+     "calls": 4,
+     "errors": 0
+    },
+    "set_tid_address": {
+     "calls": 1,
+     "errors": 0
+    },
+    "futex": {
+     "calls": 1,
+     "errors": 0
+    },
+    "set_robust_list": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sched_getaffinity": {
+     "calls": 1,
+     "errors": 0
+    },
+    "rt_sigaction": {
+     "calls": 66,
+     "errors": 0
+    },
+    "rt_sigprocmask": {
+     "calls": 2,
+     "errors": 0
+    },
+    "getuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "geteuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getgid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getegid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "gettid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sysinfo": {
+     "calls": 1,
+     "errors": 0
+    },
+    "execve": {
+     "calls": 1,
+     "errors": 0
+    },
+    "prlimit64": {
+     "calls": 2,
+     "errors": 0
+    },
+    "getrandom": {
+     "calls": 3,
+     "errors": 0
+    },
+    "rseq": {
+     "calls": 1,
+     "errors": 0
+    }
+   }
+  },
+  {
+   "name": "＋ ファイルを json.load で読む（直したもの）",
+   "time": 0.1472498629882466,
+   "syscalls": 120585,
+   "rows": {
+    "read": {
+     "calls": 40055,
+     "errors": 0
+    },
+    "openat": {
+     "calls": 20052,
+     "errors": 10
+    },
+    "fstat": {
+     "calls": 20047,
+     "errors": 0
+    },
+    "close": {
+     "calls": 20042,
+     "errors": 0
+    },
+    "lseek": {
+     "calls": 20037,
+     "errors": 2
+    },
+    "getdents64": {
+     "calls": 37,
+     "errors": 0
+    },
+    "rt_sigaction": {
+     "calls": 66,
+     "errors": 0
+    },
+    "newfstatat": {
+     "calls": 130,
+     "errors": 29
+    },
+    "mmap": {
+     "calls": 33,
+     "errors": 0
+    },
+    "write": {
+     "calls": 4,
+     "errors": 0
+    },
+    "munmap": {
+     "calls": 16,
+     "errors": 0
+    },
+    "mprotect": {
+     "calls": 11,
+     "errors": 0
+    },
+    "brk": {
+     "calls": 18,
+     "errors": 0
+    },
+    "getrandom": {
+     "calls": 3,
+     "errors": 0
+    },
+    "ioctl": {
+     "calls": 6,
+     "errors": 5
+    },
+    "readlinkat": {
+     "calls": 5,
+     "errors": 3
+    },
+    "getcwd": {
+     "calls": 2,
+     "errors": 0
+    },
+    "rt_sigprocmask": {
+     "calls": 2,
+     "errors": 0
+    },
+    "prlimit64": {
+     "calls": 2,
+     "errors": 0
+    },
+    "faccessat": {
+     "calls": 1,
+     "errors": 1
+    },
+    "sysinfo": {
+     "calls": 1,
+     "errors": 0
+    },
+    "sched_getaffinity": {
+     "calls": 1,
+     "errors": 0
+    },
+    "fcntl": {
+     "calls": 4,
+     "errors": 0
+    },
+    "futex": {
+     "calls": 1,
+     "errors": 0
+    },
+    "gettid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "rseq": {
+     "calls": 1,
+     "errors": 0
+    },
+    "set_tid_address": {
+     "calls": 1,
+     "errors": 0
+    },
+    "set_robust_list": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "geteuid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getgid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "getegid": {
+     "calls": 1,
+     "errors": 0
+    },
+    "execve": {
+     "calls": 1,
+     "errors": 0
+    }
+   }
+  }
+ ],
+ "strace_time_buggy": 15.642398559022695,
+ "writes": [
+  {
+   "mode": "buffered",
+   "time": 0.008169640990672633,
+   "syscalls": 370,
+   "write": 42
+  },
+  {
+   "mode": "flush",
+   "time": 0.054639235022477806,
+   "syscalls": 100329,
+   "write": 100001
+  },
+  {
+   "mode": "reopen",
+   "time": 0.3899519820115529,
+   "syscalls": 700324,
+   "write": 100001
+  }
+ ],
+ "c_syscall_ns": 128.09,
+ "c_call_ns": 0.45,
+ "startup": {
+  "syscalls": 327,
+  "errors": 39,
+  "openat": {
+   "calls": 31,
+   "errors": 11
+  }
+ },
+ "kernel": "6.8.0-117-generic",
+ "ncpu": 2
+}

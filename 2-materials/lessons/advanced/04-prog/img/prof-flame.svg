@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="710.64pt" height="220.66375pt" viewBox="0 0 710.64 220.66375" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 220.66375 
+L 710.64 220.66375 
+L 710.64 0 
+L 0 0 
+z
+" style="fill: #fbf8f1"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 198.46375 
+L 703.44 198.46375 
+L 703.44 22 
+L 7.2 22 
+z
+" style="fill: #fbf8f1"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.2 198.46375 
+L 703.44 198.46375 
+L 703.44 178.170419 
+L 7.2 178.170419 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #f9e0d8; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 7.2 176.405781 
+L 463.685747 176.405781 
+L 463.685747 156.11245 
+L 7.2 156.11245 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #e07a5f; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 463.685747 176.405781 
+L 649.852543 176.405781 
+L 649.852543 156.11245 
+L 463.685747 156.11245 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #fcefd2; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 463.685747 154.347812 
+L 635.562554 154.347812 
+L 635.562554 134.054481 
+L 463.685747 134.054481 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #d6ebec; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 463.685747 132.289844 
+L 599.837583 132.289844 
+L 599.837583 111.996512 
+L 463.685747 111.996512 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #f9e0d8; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 463.685747 110.231875 
+L 483.136009 110.231875 
+L 483.136009 89.938544 
+L 463.685747 89.938544 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #fcefd2; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 463.685747 88.173906 
+L 481.548233 88.173906 
+L 481.548233 67.880575 
+L 463.685747 67.880575 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #d6ebec; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 463.685747 66.115937 
+L 475.991015 66.115937 
+L 475.991015 45.822606 
+L 463.685747 45.822606 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #f9e0d8; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 463.685747 44.057969 
+L 474.403238 44.057969 
+L 474.403238 23.764637 
+L 463.685747 23.764637 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #fcefd2; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 649.852543 176.405781 
+L 689.546956 176.405781 
+L 689.546956 156.11245 
+L 649.852543 156.11245 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #fcefd2; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 649.852543 154.347812 
+L 686.768347 154.347812 
+L 686.768347 134.054481 
+L 649.852543 134.054481 
+z
+" clip-path="url(#p6efb876f92)" style="fill: #d6ebec; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="text_1">
+     <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="355.32" y="212.14375" transform="rotate(-0 355.32 212.14375)">横幅＝サンプルの数の割合（左右の並びは名前の順で、時間の流れではない）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="9.98496" y="191.547084" transform="rotate(-0 9.98496 191.547084)">build 100%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="9.98496" y="169.400131" transform="rotate(-0 9.98496 169.400131)">find_item 66%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="466.470707" y="169.106616" transform="rotate(-0 466.470707 169.106616)">parse_day 27%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="466.470707" y="147.069897" transform="rotate(-0 466.470707 147.069897)">_strptime_datetime_datetime 25%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="466.470707" y="125.011928" transform="rotate(-0 466.470707 125.011928)">_strptime 20%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="7.2" y="16" transform="rotate(-0 7.2 16)">自作のプロファイラで取ったフレームグラフ（下が外側の関数）</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6efb876f92">
+   <rect x="7.2" y="22" width="696.24" height="176.46375"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,81 @@
+{
+ "mypy": "mypy 2.5.0 (compiled: yes)",
+ "steps": {
+  "step0（型なし）": {
+   "default": [],
+   "untyped_defs": [],
+   "strict": [
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Call to untyped function \"find_member\" in typed context  [no-untyped-call]",
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Call to untyped function \"find_member\" in typed context  [no-untyped-call]",
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Function is missing a type annotation  [no-untyped-def]"
+   ]
+  },
+  "step1（find_member だけ）": {
+   "default": [],
+   "untyped_defs": [
+    "Value of type \"dict[str, object] | None\" is not indexable  [index]",
+    "Unsupported target for indexed assignment (\"dict[str, object] | None\")  [index]",
+    "Value of type \"dict[str, object] | None\" is not indexable  [index]",
+    "Value of type \"dict[str, object] | None\" is not indexable  [index]"
+   ],
+   "strict": [
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Value of type \"dict[str, object] | None\" is not indexable  [index]",
+    "Unsupported target for indexed assignment (\"dict[str, object] | None\")  [index]",
+    "Value of type \"dict[str, object] | None\" is not indexable  [index]",
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Value of type \"dict[str, object] | None\" is not indexable  [index]",
+    "Function is missing a type annotation  [no-untyped-def]",
+    "Function is missing a type annotation  [no-untyped-def]"
+   ]
+  },
+  "step2（型だけ付けた）": {
+   "default": [
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Unsupported target for indexed assignment (\"Member | None\")  [index]",
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Unsupported operand types for + (\"str\" and \"int\")  [operator]",
+    "TypedDict \"Order\" has no key \"totl\"  [typeddict-unknown-key]"
+   ],
+   "untyped_defs": [
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Unsupported target for indexed assignment (\"Member | None\")  [index]",
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Unsupported operand types for + (\"str\" and \"int\")  [operator]",
+    "TypedDict \"Order\" has no key \"totl\"  [typeddict-unknown-key]"
+   ],
+   "strict": [
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Unsupported target for indexed assignment (\"Member | None\")  [index]",
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Value of type \"Member | None\" is not indexable  [index]",
+    "Returning Any from function declared to return \"str\"  [no-any-return]",
+    "Unsupported operand types for + (\"str\" and \"int\")  [operator]",
+    "TypedDict \"Order\" has no key \"totl\"  [typeddict-unknown-key]"
+   ]
+  }
+ },
+ "yamada": {
+  "default": [],
+  "untyped_defs": [],
+  "strict": []
+ },
+ "runtime": {
+  "isinstance_line_is_notifier": true,
+  "notify_line": "TypeError: LineNotifier.send() takes 2 positional arguments but 3 were given",
+  "cast_result": [
+   "'120'",
+   "str"
+  ],
+  "price_of_str": "'120'",
+  "total_str_price": "TypeError: unsupported operand type(s) for +: 'int' and 'str'",
+  "receipt_missing_key": "KeyError: 'total'",
+  "annotations_not_enforced": "30.5"
+ }
+}

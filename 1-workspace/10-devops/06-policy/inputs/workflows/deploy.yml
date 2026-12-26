@@ -1,0 +1,13 @@
+# 本番へのデプロイ（教材用）
+name: deploy
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - uses: actions/checkout@1111111111111111111111111111111111111111
+      - run: ./deploy.sh

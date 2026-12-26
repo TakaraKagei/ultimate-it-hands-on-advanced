@@ -1,0 +1,31 @@
+id	type	question	doc	answer
+q01	same	ポイントの有効期限はいつまでですか？	03-points	1年間
+q02	same	本店の定休日は何曜日ですか？	01-hours	水曜日
+q03	same	配達の最低注文金額はいくらですか？	08-delivery	1,500円
+q04	same	オンラインショップの送料はいくらですか？	09-online-shop	680円
+q05	same	ラテアート教室の参加費はいくらですか？	17-events	2,500円
+q06	same	忘れ物はどのくらい保管しますか？	16-lost	1か月
+q07	same	マイボトルを持っていくと、いくら引きになりますか？	07-takeout	30円引き
+q08	same	ギフトの包装は有料ですか？	18-gift	包装は無料
+q09	same	アルバイトの時給はいくらですか？	21-jobs	1,200円
+q10	same	Wi-Fiのパスワードはどこに書いてありますか？	12-wifi	レシート
+q11	para	わんちゃんと一緒に入れますか？	13-pets	テラス席
+q12	para	車で行っても大丈夫ですか？	14-parking	3台
+q13	para	サブスクをやめたいときは、どうすればいいですか？	10-subscription	7日前
+q14	para	赤ちゃん用の椅子はありますか？	15-kids	ベビーチェア
+q15	para	ネットで買った豆を返したいです。	09-online-shop	8日以内
+q16	para	カフェインが入っていない豆はありますか？	19-beans	KB-301
+q17	para	パソコンを充電できる席はありますか？	12-wifi	コンセント
+q18	para	大人数で集まれる部屋はありますか？	02-reservation	16名
+q19	para	牛乳が飲めない人向けの飲み物はありますか？	04-allergy|05-drinks	豆乳
+q20	para	店で使っている豆は新しいですか？	23-quality	14日以内
+q21	para	アプリをやめるとポイントはどうなりますか？	20-privacy	ポイントも消えます
+q22	para	朝ごはんのセットは何時までですか？	06-food	10時30分
+q23	para	お正月は開いていますか？	01-hours	1月3日
+q24	para	クレカは使えますか？	11-payment	クレジットカード
+q25	code	KB-204 はどんな味ですか？	19-beans	苦味
+q26	code	KB-102 の値段はいくらですか？	19-beans	1,300円
+q27	code	KB-301 はカフェインをどのくらい取り除いていますか？	19-beans	97%
+q28	none	株主優待はありますか？	-	-
+q29	none	宅配便の追跡番号はどこで見られますか？	-	-
+q30	none	お酒は置いていますか？	-	-

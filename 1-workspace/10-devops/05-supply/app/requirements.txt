@@ -1,0 +1,4 @@
+# 教材用の依存の一覧（名前はすべて架空。実際には入れない）
+komorebi-utils==1.4.0
+tinyhttp==2.3.1
+fastjson-lite==0.9.2

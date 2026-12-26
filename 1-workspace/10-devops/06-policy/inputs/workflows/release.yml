@@ -1,0 +1,16 @@
+# 直したリリース（教材用）
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: release
+    steps:
+      - uses: actions/checkout@1111111111111111111111111111111111111111   # v4
+      - run: python -m build
+      - uses: pypa/gh-action-pypi-publish@2222222222222222222222222222222222222222   # OIDC で公開する

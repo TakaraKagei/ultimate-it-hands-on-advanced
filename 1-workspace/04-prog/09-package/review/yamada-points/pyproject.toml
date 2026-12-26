@@ -1,0 +1,17 @@
+[build-system]
+requires = []
+build-backend = "minibuild"
+backend-path = ["."]
+
+[project]
+name = "uitho-points"
+version = "2.1.1"
+description = "カフェのポイントの計算（社内で共通の部品）"
+requires-python = ">=3.8"
+dependencies = ["packaging==24.0"]
+
+[project.scripts]
+uitho-points = "uitho_points.cli:main"
+
+[tool.minibuild]
+packages = ["uitho_points", "tests"]

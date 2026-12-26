@@ -1,0 +1,10 @@
+# こもれびの注文の仕組み（山田さんの案）。availability は1台（1つ）あたりの1か月の値の見込み。
+zone_availability: 0.9995          # 1つのゾーン（データセンターの建物のまとまり）が使える割合の見込み
+path: [cdn, lb, app, cache, db, payment]
+components:
+  cdn:     {availability: 0.9999, replicas: 1, zones: [global]}
+  lb:      {availability: 0.9999, replicas: 1, zones: [global]}
+  app:     {availability: 0.995, replicas: 2, zones: [a, a]}
+  cache:   {availability: 0.999, replicas: 1, zones: [a]}
+  db:      {availability: 0.999, replicas: 1, zones: [a]}
+  payment: {availability: 0.999, replicas: 1, zones: [external]}

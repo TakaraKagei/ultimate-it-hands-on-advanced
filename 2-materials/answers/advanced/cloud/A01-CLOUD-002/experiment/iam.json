@@ -1,0 +1,453 @@
+{
+ "match": 49,
+ "total": 49,
+ "rows": [
+  {
+   "id": "c01",
+   "note": "読むだけの方針で読む",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c02",
+   "note": "読むだけの方針で書く",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c03",
+   "note": "操作の名前は大文字小文字を区別しない",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c04",
+   "note": "1つの文に操作とARNを並べると、全部の組み合わせを許す",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c05",
+   "note": "何も書かれていない操作は暗黙の拒否",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c06",
+   "note": "MFAありで消す",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c07",
+   "note": "MFAなし（キーなし）で消す：Allow側のBool",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c08",
+   "note": "MFAなし（キーなし）：Deny側のBoolIfExists",
+   "mine": "explicitDeny",
+   "by": "identity",
+   "aws": "explicitDeny",
+   "same": true
+  },
+  {
+   "id": "c09",
+   "note": "MFAなし（キーなし）：Deny側のBool",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c10",
+   "note": "MFAあり：Deny側のBoolIfExists",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c11",
+   "note": "事務所のIPから",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c12",
+   "note": "家のIPから",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c13",
+   "note": "値が複数ならOR（2つめのIP）",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c14",
+   "note": "NotAction：IAM以外は全部できてしまう",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c15",
+   "note": "NotAction：IAMはできない",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c16",
+   "note": "東京なら管理者",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c17",
+   "note": "大阪では明示的な拒否",
+   "mine": "explicitDeny",
+   "by": "identity",
+   "aws": "explicitDeny",
+   "same": true
+  },
+  {
+   "id": "c18",
+   "note": "チームのタグがopsなら消せる",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c19",
+   "note": "チームのタグがない：否定の演算子はキーなしで真",
+   "mine": "explicitDeny",
+   "by": "identity",
+   "aws": "explicitDeny",
+   "same": true
+  },
+  {
+   "id": "c20",
+   "note": "ForAllValues：許されたキーだけ",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c21",
+   "note": "ForAllValues：知らないキーが混ざる",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c22",
+   "note": "ForAllValues：キーが1つもない",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c23",
+   "note": "ForAnyValue：キーが1つもない",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c24",
+   "note": "Null：teamタグなしで起動",
+   "mine": "explicitDeny",
+   "by": "identity",
+   "aws": "explicitDeny",
+   "same": true
+  },
+  {
+   "id": "c25",
+   "note": "Null：teamタグありで起動",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c26",
+   "note": "期限の前",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c27",
+   "note": "期限のあと",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c28",
+   "note": "数の比較：100件まで",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c29",
+   "note": "数の比較：1000件",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c30",
+   "note": "?は1文字",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c31",
+   "note": "?は1文字（2文字ある）",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c32",
+   "note": "キーが2つならAND（HTTP）",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c33",
+   "note": "キーが2つならAND（両方満たす）",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c34",
+   "note": "方針の変数：自分のフォルダ",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c35",
+   "note": "方針の変数：人のフォルダ",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c36",
+   "note": "タグの変数：自分のチームのバケット",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c37",
+   "note": "タグの変数：タグがない",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c38",
+   "note": "同じアカウント：リソースポリシーだけで許可（ユーザーのARN）",
+   "mine": "allowed",
+   "by": "resource",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c39",
+   "note": "HTTPはリソースポリシーの明示的な拒否",
+   "mine": "explicitDeny",
+   "by": "resource",
+   "aws": "explicitDeny",
+   "same": true
+  },
+  {
+   "id": "c40",
+   "note": "別のアカウント：両方が許可",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c41",
+   "note": "別のアカウント：相手の方針がない",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c42",
+   "note": "別のアカウント：バケット側が許可していない",
+   "mine": "implicitDeny",
+   "by": "resource",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c43",
+   "note": "境界：方針はPut・境界は読むだけ",
+   "mine": "implicitDeny",
+   "by": "boundary",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c44",
+   "note": "境界：方針も境界も読める",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c45",
+   "note": "境界：リソースポリシーがユーザーを名指しで許可",
+   "mine": "allowed",
+   "by": "resource",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c46",
+   "note": "SCP：全部許可の下で",
+   "mine": "allowed",
+   "by": "identity",
+   "aws": "allowed",
+   "same": true
+  },
+  {
+   "id": "c47",
+   "note": "SCP：リージョンの制限",
+   "mine": "explicitDeny",
+   "by": "scp",
+   "aws": "explicitDeny",
+   "same": true
+  },
+  {
+   "id": "c48",
+   "note": "SCP：途中の段に許可がない",
+   "mine": "implicitDeny",
+   "by": "scp",
+   "aws": "implicitDeny",
+   "same": true
+  },
+  {
+   "id": "c49",
+   "note": "SCPは権限を与えない",
+   "mine": "implicitDeny",
+   "by": "identity",
+   "aws": "implicitDeny",
+   "same": true
+  }
+ ],
+ "radius": {
+  "app_role": [
+   "s3:GetObject",
+   "s3:PutObject",
+   "s3:DeleteObject",
+   "s3:ListBucket",
+   "s3:DeleteBucket",
+   "s3:PutBucketPolicy",
+   "ec2:DescribeInstances",
+   "ec2:RunInstances",
+   "ec2:TerminateInstances",
+   "ec2:CreateTags",
+   "dynamodb:GetItem",
+   "dynamodb:PutItem",
+   "dynamodb:DeleteTable",
+   "rds:DeleteDBInstance",
+   "lambda:InvokeFunction",
+   "lambda:UpdateFunctionCode",
+   "secretsmanager:GetSecretValue",
+   "kms:Decrypt",
+   "kms:ScheduleKeyDeletion",
+   "logs:PutLogEvents",
+   "logs:DeleteLogGroup",
+   "cloudtrail:StopLogging",
+   "cloudtrail:DeleteTrail",
+   "guardduty:DeleteDetector",
+   "sts:AssumeRole",
+   "organizations:LeaveOrganization"
+  ],
+  "app_role_fixed": [
+   "s3:GetObject",
+   "s3:PutObject",
+   "dynamodb:GetItem",
+   "dynamodb:PutItem",
+   "logs:PutLogEvents"
+  ]
+ },
+ "actions": 30,
+ "external": [
+  [
+   "ForCdn",
+   "*",
+   false
+  ],
+  [
+   "Partner",
+   "*",
+   true
+  ],
+  [
+   "Backup",
+   "777788889999",
+   false
+  ]
+ ]
+}

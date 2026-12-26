@@ -1,0 +1,11 @@
+{
+ "note": "こもれびの開発の、1か月の見込み（練習用）",
+ "pushes_per_month": 600,
+ "pr_pushes_share": 0.8,
+ "docs_only_share": 0.3,
+ "superseded_share": 0.25,
+ "step_seconds": {"checkout": 5, "lint": 10, "build_image": 60, "changes": 5, "ok": 3},
+ "prices_usd_per_min": {"note": "GitHub の文書の、標準のランナーの 1 分あたりの値段（2026-12-26 に確認）。公開リポジトリでは無料", "ubuntu-latest": 0.006, "windows-latest": 0.010, "macos-latest": 0.062},
+ "required_checks_yamada": ["ci / all (ubuntu-latest, 3.14)", "docs-lint"],
+ "required_checks_fixed": ["ci / ok"]
+}

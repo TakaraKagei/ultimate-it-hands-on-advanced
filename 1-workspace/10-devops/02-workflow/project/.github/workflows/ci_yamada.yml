@@ -1,0 +1,18 @@
+# 山田さんの CI（教材用。GitHub には置かない）
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  all:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.12", "3.13", "3.14"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/fake_build.py requirements.lock /tmp/cache   # 毎回キャッシュなし
+      - run: python -m ruff check .
+      - run: python tools/run_tests.py tests/test_*.py                 # 全部を順に
+      - run: docker build -t shop .

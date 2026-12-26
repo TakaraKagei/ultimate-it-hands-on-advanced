@@ -1,0 +1,115 @@
+{
+ "icmp_off": [
+  {
+   "size": 1300,
+   "ok": true,
+   "s": 0.027
+  },
+  {
+   "size": 1400,
+   "ok": false,
+   "s": 60.154
+  },
+  {
+   "size": 6000,
+   "ok": false,
+   "s": 60.105
+  },
+  {
+   "size": 80000,
+   "ok": false,
+   "s": 60.122
+  },
+  {
+   "size": 80000,
+   "ok": false,
+   "s": 60.126,
+   "second": true
+  }
+ ],
+ "icmp_on": [
+  {
+   "size": 1300,
+   "ok": true,
+   "s": 0.018
+  },
+  {
+   "size": 1400,
+   "ok": true,
+   "s": 0.013
+  },
+  {
+   "size": 6000,
+   "ok": true,
+   "s": 0.011
+  },
+  {
+   "size": 80000,
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "size": 80000,
+   "ok": true,
+   "s": 0.009,
+   "second": true
+  }
+ ],
+ "mss1340": [
+  {
+   "size": 1300,
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "size": 1400,
+   "ok": true,
+   "s": 0.01
+  },
+  {
+   "size": 6000,
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "size": 80000,
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "size": 80000,
+   "ok": true,
+   "s": 0.009,
+   "second": true
+  }
+ ],
+ "probe": [
+  {
+   "size": 1300,
+   "ok": true,
+   "s": 0.009
+  },
+  {
+   "size": 1400,
+   "ok": true,
+   "s": 3.185
+  },
+  {
+   "size": 6000,
+   "ok": true,
+   "s": 3.188
+  },
+  {
+   "size": 80000,
+   "ok": true,
+   "s": 6.466
+  },
+  {
+   "size": 80000,
+   "ok": true,
+   "s": 6.462,
+   "second": true
+  }
+ ],
+ "pmtu_cache": "10.7.0.2 via 10.0.1.1 dev a0 src 10.0.1.10 uid 0 \n    cache expires 599sec mtu 1380"
+}

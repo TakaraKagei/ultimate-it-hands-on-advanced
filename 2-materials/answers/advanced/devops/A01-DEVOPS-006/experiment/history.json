@@ -1,0 +1,4645 @@
+[
+ {
+  "pr": 1000,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1001,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1002,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env"
+  ]
+ },
+ {
+  "pr": 1003,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1004,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1005,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1006,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1007,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1008,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1009,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1010,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "echo ${{ secrets.TOKEN }} > token.txt && ./upload.sh"
+      }
+     ],
+     "environment": "prod"
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "secret-in-run",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1011,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1012,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1013,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1014,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1015,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1016,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1017,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1018,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1019,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1020,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1021,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1022,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1023,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1024,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1025,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1026,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1027,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1028,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1029,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1030,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1031,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1032,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1033,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1034,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1035,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "someone/tool@a1b2c3d"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1036,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.ref }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1037,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1038,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "echo ${{ secrets.TOKEN }} > token.txt && ./upload.sh"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "secret-in-run"
+  ]
+ },
+ {
+  "pr": 1039,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1040,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1041,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@a1b2c3d"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1042,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1043,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1044,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1045,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1046,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1047,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.ref }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout"
+  ]
+ },
+ {
+  "pr": 1048,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1049,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.sha }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout"
+  ]
+ },
+ {
+  "pr": 1050,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1051,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1052,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1053,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1054,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@a1b2c3d"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1055,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1056,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1057,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1058,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1059,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.ref }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1060,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1061,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1062,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party",
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1063,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env"
+  ]
+ },
+ {
+  "pr": 1064,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1065,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1066,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "echo ${{ secrets.TOKEN }} > token.txt && ./upload.sh"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "secret-in-run",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1067,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1068,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1069,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1070,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1071,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1072,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1073,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1074,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.sha }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env",
+   "prt-head-checkout",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1075,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1076,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1077,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1078,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1079,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1080,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1081,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1082,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1083,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1084,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.sha }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "prt-head-checkout"
+  ]
+ },
+ {
+  "pr": 1085,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1086,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1087,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1088,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1089,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1090,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "refs/pull/${{ github.event.number }}/merge"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1091,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1092,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1093,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1094,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env"
+  ]
+ },
+ {
+  "pr": 1095,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1096,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1097,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "idtoken-no-env",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1098,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1099,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1100,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1101,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1102,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@a1b2c3d"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1103,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1104,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party",
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1105,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1106,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "echo ${{ secrets.TOKEN }} > token.txt && ./upload.sh"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "secret-in-run",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1107,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1108,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "echo ${{ secrets.TOKEN }} > token.txt && ./upload.sh"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "secret-in-run",
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1109,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party",
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1110,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1111,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1112,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1113,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1114,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1115,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "refs/pull/${{ github.event.number }}/merge"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout"
+  ]
+ },
+ {
+  "pr": 1116,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "permissions": {
+      "contents": "read"
+     }
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1117,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.ref }}"
+       }
+      },
+      {
+       "run": "echo ${{ secrets.TOKEN }} > token.txt && ./upload.sh"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout",
+   "secret-in-run",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1118,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1119,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1120,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1121,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1122,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1123,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1124,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1125,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1126,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1127,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1128,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1129,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1130,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1131,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1132,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1133,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1134,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1135,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "permissions-missing"
+  ]
+ },
+ {
+  "pr": 1136,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1137,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1138,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1139,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "${{ github.event.pull_request.head.ref }}"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout",
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1140,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111",
+       "with": {
+        "ref": "refs/pull/${{ github.event.number }}/merge"
+       }
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "prt-head-checkout"
+  ]
+ },
+ {
+  "pr": 1141,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    },
+    "shared": {
+     "uses": "komorebi/workflows/.github/workflows/lint.yml@v1"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1142,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1143,
+  "kind": "workflow",
+  "doc": {
+   "on": "pull_request_target",
+   "permissions": "write-all",
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party",
+   "write-all"
+  ]
+ },
+ {
+  "pr": 1144,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "someone/tool@v1"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1145,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read",
+    "id-token": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "docker://alpine:3.20"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ],
+     "environment": "prod"
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1146,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "push"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "uses": "someone/tool@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1147,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ },
+ {
+  "pr": 1148,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "pull_request"
+   ],
+   "permissions": {
+    "contents": "read"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "uses": "actions/checkout@v4"
+      },
+      {
+       "uses": "./.github/actions/setup"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": [
+   "unpinned-third-party"
+  ]
+ },
+ {
+  "pr": 1149,
+  "kind": "workflow",
+  "doc": {
+   "on": [
+    "workflow_dispatch"
+   ],
+   "permissions": {
+    "contents": "read",
+    "pull-requests": "write"
+   },
+   "jobs": {
+    "build": {
+     "runs-on": "ubuntu-latest",
+     "steps": [
+      {
+       "uses": "actions/checkout@1111111111111111111111111111111111111111"
+      },
+      {
+       "run": "pytest"
+      }
+     ]
+    }
+   }
+  },
+  "problems": []
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "plan_requests": {
+  "supernet": "10.16.0.0/12",
+  "requests": [["orders-prod", 16], ["orders-stg", 17], ["orders-dev", 17], ["shared-services", 20], ["network", 22]]
+ },
+ "tgw": {
+  "attachments": {
+   "prod": {"cidr": "10.16.0.0/16", "type": "vpc"},
+   "stg": {"cidr": "10.17.0.0/17", "type": "vpc"},
+   "dev": {"cidr": "10.17.128.0/17", "type": "vpc"},
+   "shared": {"cidr": "10.18.0.0/20", "type": "vpc"},
+   "onprem": {"cidr": "192.168.0.0/16", "type": "vpn"},
+   "peer-virginia": {"cidr": "10.32.0.0/12", "type": "peering"}
+  },
+  "tables": {
+   "rt-prod": {"associations": ["prod"], "propagations": ["shared", "onprem"],
+               "static": [{"cidr": "10.32.0.0/12", "target": "peer-virginia"}, {"cidr": "10.17.0.0/16", "target": "blackhole"}]},
+   "rt-nonprod": {"associations": ["stg", "dev"], "propagations": ["stg", "dev", "shared"], "static": []},
+   "rt-shared": {"associations": ["shared", "onprem", "peer-virginia"], "propagations": ["prod", "stg", "dev", "shared", "onprem"],
+                 "static": [{"cidr": "10.32.0.0/12", "target": "peer-virginia"}]}
+  }
+ },
+ "tgw_yamada": {
+  "attachments": {
+   "prod": {"cidr": "10.16.0.0/16", "type": "vpc"},
+   "stg": {"cidr": "10.17.0.0/17", "type": "vpc"},
+   "dev": {"cidr": "10.17.128.0/17", "type": "vpc"},
+   "shared": {"cidr": "10.18.0.0/20", "type": "vpc"},
+   "onprem": {"cidr": "192.168.0.0/16", "type": "vpn"},
+   "peer-virginia": {"cidr": "10.32.0.0/12", "type": "peering"}
+  },
+  "tables": {
+   "rt-all": {"associations": ["prod", "stg", "dev", "shared", "onprem", "peer-virginia"],
+              "propagations": ["prod", "stg", "dev", "shared", "onprem", "peer-virginia"], "static": []}
+  }
+ },
+ "yamada_cidrs": {
+  "tokyo/orders-prod": "10.16.0.0/16",
+  "tokyo/orders-dev": "10.16.0.0/16",
+  "tokyo/shared": "10.18.0.0/20",
+  "virginia/orders-dr": "10.16.0.0/16",
+  "office": "192.168.0.0/16",
+  "tokyo/analytics": "10.18.8.0/21"
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "ns": {
+  "outside": {
+   "hostname": "b1a557fb39d3",
+   "ns": {
+    "pid": "pid:[4026532381]",
+    "uts": "uts:[4026532379]",
+    "net": "net:[4026532384]",
+    "mnt": "mnt:[4026532378]",
+    "ipc": "ipc:[4026532380]",
+    "cgroup": "cgroup:[4026532383]",
+    "user": "user:[4026531837]"
+   },
+   "kernel": "6.8.0-117-generic",
+   "procs": 4
+  },
+  "inside": {
+   "hostname": "komorebi-box",
+   "pid": "1",
+   "ps": " 1 sh; 4 sh; 5 ps; 6 tr; 7 paste",
+   "links": "lo",
+   "ns_pid": "pid:[4026532451]",
+   "ns_uts": "uts:[4026532449]",
+   "ns_net": "net:[4026532452]",
+   "ns_mnt": "mnt:[4026532448]",
+   "ns_ipc": "ipc:[4026532450]",
+   "ns_cgroup": "cgroup:[4026532383]",
+   "ns_user": "user:[4026531837]",
+   "kernel": "6.8.0-117-generic"
+  },
+  "hostname_after": "b1a557fb39d3",
+  "ns_changed": [
+   "ipc",
+   "mnt",
+   "net",
+   "pid",
+   "uts"
+  ],
+  "start_ms": {
+   "plain": 0.14,
+   "unshare_all": 0.48
+  },
+  "veth": {
+   "links_in_ns": 2,
+   "ping": "rtt min/avg/max/mdev = 0.025/0.036/0.055/0.011 ms",
+   "routes_in_ns": "10.200.0.0/24 dev uitho-v1 proto kernel scope link src 10.200.0.2"
+  }
+ },
+ "overlay": {
+  "menu_seen": "blend 480",
+  "copy_up_ms": {
+   "first_write_64mb": 8.7,
+   "second_write": 0.018
+  },
+  "merged_c1": {
+   "app.py": "file print('hello')",
+   "data": "dir",
+   "data/photos.bin": "file 67108864 bytes",
+   "etc": "dir",
+   "etc/hours.txt": "file 8:00-20:00\nsun closed",
+   "logs": "dir",
+   "logs/today.log": "file new",
+   "notes.txt": "file c1 only"
+  },
+  "upper_c1": {
+   "data": "dir",
+   "data/photos.bin": "file 67108864 bytes",
+   "etc": "dir",
+   "etc/hours.txt": "file 8:00-20:00\nsun closed",
+   "etc/menu.txt": "char 0,0",
+   "logs": "dir opaque",
+   "logs/today.log": "file new",
+   "notes.txt": "file c1 only"
+  },
+  "merged_c2": {
+   "app.py": "file print('hello')",
+   "data": "dir",
+   "data/photos.bin": "file 67108864 bytes",
+   "etc": "dir",
+   "etc/hours.txt": "file 8:00-20:00",
+   "etc/menu.txt": "file blend 480",
+   "logs": "dir",
+   "logs/old1.log": "file old",
+   "logs/old2.log": "file old"
+  },
+  "lower_untouched": true,
+  "sizes_mb": {
+   "base": 65,
+   "app": 1,
+   "up1": 65,
+   "up2": 0
+  }
+ },
+ "cgroup": {
+  "controllers": [
+   "cpuset",
+   "cpu",
+   "io",
+   "memory",
+   "hugetlb",
+   "pids",
+   "rdma",
+   "misc"
+  ],
+  "enable_at_root": "OSError: Device or resource busy",
+  "enable_after_moving": [
+   "cpu",
+   "memory",
+   "pids"
+  ],
+  "memory": {
+   "limit_mb": 64,
+   "last_printed_mb": 48,
+   "returncode": -9,
+   "events": {
+    "low": 0,
+    "high": 0,
+    "max": 35,
+    "oom": 1,
+    "oom_kill": 1,
+    "oom_group_kill": 0
+   },
+   "peak_mb": 64.0,
+   "meminfo_total_mb_inside": 3905
+  },
+  "cpu": {
+   "max": {
+    "cpu_max": "max 100000",
+    "wall_sec": 2.01,
+    "cpu_sec": 2.0
+   },
+   "20pct": {
+    "cpu_max": "20000 100000",
+    "wall_sec": 2.02,
+    "cpu_sec": 0.41
+   },
+   "50pct_2procs": {
+    "cpu_max": "50000 100000",
+    "wall_sec": 2.09,
+    "cpu_sec": 1.06
+   }
+  },
+  "pids": {
+   "max": 16,
+   "out": [
+    "fail 15 11",
+    "forked 15"
+   ],
+   "events": {
+    "max": 1
+   }
+  }
+ },
+ "docker_flags": {
+  "flags": "--memory 64m --cpus 0.2 --pids-limit 16",
+  "inside": {
+   "memory.max": "67108864",
+   "memory.swap.max": "67108864",
+   "cpu.max": "20000 100000",
+   "pids.max": "16",
+   "nproc": "2",
+   "memtotal_kb": "3998492"
+  }
+ },
+ "pid1": [
+  "sh の中で sleep（PID 1 は sh）: 3秒たっても終わらない → SIGKILL",
+  "python（シグナルの処理なし）: 3秒たっても終わらない → SIGKILL",
+  "python（SIGTERM を処理する）: 100 ミリ秒以内に終わった"
+ ],
+ "mini_container": [
+  "--- コンテナを始めます（メモリ 64MB・CPU 0.2・プロセス 32）",
+  "komorebi-box",
+  "pid=1",
+  "0::/",
+  "0",
+  "rc=137",
+  "--- コンテナが終わりました。上の層に残ったもの：",
+  "./usr",
+  "./usr/local",
+  "./made-in-box",
+  "Killed"
+ ]
+}

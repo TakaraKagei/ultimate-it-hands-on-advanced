@@ -1,0 +1,12 @@
+# 直した CI（教材用。SHA は教材のための値で、本物のコミットではない）
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@1111111111111111111111111111111111111111   # v4
+      - uses: ./.github/actions/setup-python-cached
+      - run: python -m pytest

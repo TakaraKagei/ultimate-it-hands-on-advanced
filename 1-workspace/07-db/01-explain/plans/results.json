@@ -1,0 +1,16 @@
+{
+ "store_week_before": 27.134,
+ "store_week_time_index": 12.826,
+ "day_func": 107.433,
+ "day_range": 1.607,
+ "store_week_after": 0.908,
+ "campaign_stale": 16215.665,
+ "campaign_analyzed": 30.286,
+ "sort_4mb": 371.046,
+ "sort_256mb": 378.583,
+ "write_sec": {
+  "0": 0.21,
+  "2": 0.35,
+  "6": 0.79
+ }
+}

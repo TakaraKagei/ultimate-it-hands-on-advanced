@@ -1,0 +1,100 @@
+{
+ "store_week_before": 26.529,
+ "store_week_time_index": 10.559,
+ "day_func": 108.163,
+ "day_range": 1.543,
+ "store_week_after": 0.928,
+ "campaign_stale": 16240.173,
+ "campaign_analyzed": 28.25,
+ "sort_4mb": 369.54,
+ "sort_256mb": 377.562,
+ "write_sec": {
+  "0": 0.2,
+  "2": 0.35,
+  "6": 0.78
+ },
+ "version": "18.7 (Debian 18.7-1.pgdg13+5)",
+ "sizes": {
+  "table": "156 MB",
+  "indexes": "121 MB"
+ },
+ "status_counts": {
+  "cancelled": "17820",
+  "paid": "1164203",
+  "pending": "80000",
+  "refunded": "17977"
+ },
+ "diagnose": {
+  "campaign_analyzed": [
+   [
+    "misestimate",
+    4
+   ]
+  ],
+  "campaign_stale": [
+   [
+    "join-filter",
+    1
+   ],
+   [
+    "seq-scan",
+    5
+   ],
+   [
+    "misestimate",
+    5
+   ]
+  ],
+  "day_func": [
+   [
+    "seq-scan",
+    3
+   ],
+   [
+    "function-on-column",
+    3
+   ]
+  ],
+  "day_range": [],
+  "sort_256mb": [],
+  "sort_4mb": [
+   [
+    "sort-disk",
+    0
+   ]
+  ],
+  "store_week_after": [],
+  "store_week_before": [
+   [
+    "seq-scan",
+    3
+   ]
+  ],
+  "store_week_time_index": []
+ },
+ "campaign_stale_removed_by_join_filter": 319920000,
+ "campaign_stale_self_ms": {
+  "0:Aggregate": 4.2,
+  "1:Nested Loop": 9718.9,
+  "2:Index Scan": 1.0,
+  "3:Materialize": 6482.2,
+  "4:Gather": 1.2,
+  "5:Seq Scan": 32.6
+ },
+ "expr_index": "ERROR:  functions in index expression must be marked IMMUTABLE",
+ "expr_index_tokyo": "ok",
+ "day_func_with_expr_index_ms": 3.42,
+ "column_order": {
+  "store_id, ordered_at": {
+   "index_blocks": 4,
+   "ms": 1.62
+  },
+  "ordered_at, store_id": {
+   "index_blocks": 59,
+   "ms": 0.92
+  }
+ },
+ "insert_during_create_index": "ERROR:  canceling statement due to lock timeout",
+ "insert_wait_sec": 1.11,
+ "create_index_concurrently_sec": 0.34
+}

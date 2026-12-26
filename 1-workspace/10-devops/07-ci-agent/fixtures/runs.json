@@ -1,0 +1,325 @@
+{
+ "note": "CI で claude -p --output-format json を 40 回動かしたときの結果の形（練習用の値。本物の実行ではない）",
+ "runs": [
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.147,
+   "session_id": "practice-000",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.095,
+   "session_id": "practice-001",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.245,
+   "session_id": "practice-002",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.072,
+   "session_id": "practice-003",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.211,
+   "session_id": "practice-004",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.16,
+   "session_id": "practice-005",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": true,
+   "total_cost_usd": 0.012,
+   "session_id": "practice-006",
+   "result": "API エラーで止まりました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.202,
+   "session_id": "practice-007",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.061,
+   "session_id": "practice-008",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.18,
+   "session_id": "practice-009",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.071,
+   "session_id": "practice-010",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.077,
+   "session_id": "practice-011",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.177,
+   "session_id": "practice-012",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.298,
+   "session_id": "practice-013",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.087,
+   "session_id": "practice-014",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.117,
+   "session_id": "practice-015",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.238,
+   "session_id": "practice-016",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.334,
+   "session_id": "practice-017",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.223,
+   "session_id": "practice-018",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": true,
+   "total_cost_usd": 0.022,
+   "session_id": "practice-019",
+   "result": "API エラーで止まりました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.343,
+   "session_id": "practice-020",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.064,
+   "session_id": "practice-021",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.308,
+   "session_id": "practice-022",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.137,
+   "session_id": "practice-023",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.093,
+   "session_id": "practice-024",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.085,
+   "session_id": "practice-025",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.143,
+   "session_id": "practice-026",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 2.41,
+   "session_id": "practice-027",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.104,
+   "session_id": "practice-028",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.224,
+   "session_id": "practice-029",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.242,
+   "session_id": "practice-030",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.162,
+   "session_id": "practice-031",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.214,
+   "session_id": "practice-032",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": true,
+   "total_cost_usd": 0.012,
+   "session_id": "practice-033",
+   "result": "API エラーで止まりました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.068,
+   "session_id": "practice-034",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.112,
+   "session_id": "practice-035",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.254,
+   "session_id": "practice-036",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.178,
+   "session_id": "practice-037",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.144,
+   "session_id": "practice-038",
+   "result": "レビューのコメントを書きました"
+  },
+  {
+   "type": "result",
+   "subtype": "success",
+   "is_error": false,
+   "total_cost_usd": 0.226,
+   "session_id": "practice-039",
+   "result": "レビューのコメントを書きました"
+  }
+ ]
+}

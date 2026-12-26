@@ -1,0 +1,29 @@
+{
+ "max": {
+  "cpu_max": "max 100000",
+  "wall_sec": 2.01,
+  "cpu_sec": 2.0,
+  "before": "usage_usec 0\nuser_usec 0\nsystem_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0\n",
+  "after": "usage_usec 2002887\nuser_usec 2002887\nsystem_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0\n",
+  "returncode": 0,
+  "stderr": ""
+ },
+ "20pct": {
+  "cpu_max": "20000 100000",
+  "wall_sec": 2.02,
+  "cpu_sec": 0.41,
+  "before": "usage_usec 2002887\nuser_usec 2002887\nsystem_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0\n",
+  "after": "usage_usec 2415964\nuser_usec 2414968\nsystem_usec 995\ncore_sched.force_idle_usec 0\nnr_periods 20\nnr_throttled 20\nthrottled_usec 1594576\nnr_bursts 0\nburst_usec 0\n",
+  "returncode": 0,
+  "stderr": ""
+ },
+ "50pct_2procs": {
+  "cpu_max": "50000 100000",
+  "wall_sec": 2.09,
+  "cpu_sec": 1.06,
+  "before": "usage_usec 2415964\nuser_usec 2414968\nsystem_usec 995\ncore_sched.force_idle_usec 0\nnr_periods 20\nnr_throttled 20\nthrottled_usec 1594576\nnr_bursts 0\nburst_usec 0\n",
+  "after": "usage_usec 3475877\nuser_usec 3467943\nsystem_usec 7933\ncore_sched.force_idle_usec 0\nnr_periods 41\nnr_throttled 41\nthrottled_usec 4669269\nnr_bursts 0\nburst_usec 0\n",
+  "returncode": 0,
+  "stderr": ""
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "git": "git version 2.54.0",
+ "match": {
+  "tree_same": true,
+  "commit_same": true,
+  "tree": "30276f315cd4b62c12ae3658b2b1989b135fa672",
+  "commit": "404d20467576402093633b2c7d3f2ec439759446",
+  "fsck": "OK",
+  "log": "404d20467576402093633b2c7d3f2ec439759446 最初のメニュー",
+  "files": 7,
+  "objects": 11,
+  "blob_header": "blob 30\\0"
+ },
+ "same_tree": {
+  "one_second_later_differs": true,
+  "same_everything_same": true,
+  "with_parent_differs": true
+ },
+ "sha256": {
+  "git": "016475b2e11a63be4df7e56a71afa385016f34ebc44a1c5a7b46393b922b90b9",
+  "mine": "016475b2e11a63be4df7e56a71afa385016f34ebc44a1c5a7b46393b922b90b9",
+  "len": 64,
+  "same": true
+ },
+ "dump": {
+  "csv_kib": 1503,
+  "days": 10,
+  "before_gc": {
+   "loose_kib": 4840,
+   "pack_kib": 0,
+   "count": 30
+  },
+  "after_gc": {
+   "loose_kib": 0,
+   "pack_kib": 470,
+   "count": 0
+  }
+ },
+ "branch_delete": {
+  "after_delete": "commit",
+  "in_reflog": true,
+  "after_gc_prune_now": "commit",
+  "after_reflog_expire_and_gc": "ERROR: fatal: git cat-file: could not get object info"
+ },
+ "history": {
+  "log_same": true,
+  "merge_base_same": true,
+  "diff_mine": [
+   [
+    "A",
+    "cake.txt"
+   ],
+   [
+    "M",
+    "menu.txt"
+   ]
+  ],
+  "diff_git": [
+   [
+    "A",
+    "cake.txt"
+   ],
+   [
+    "M",
+    "menu.txt"
+   ]
+  ],
+  "diff_same": true
+ }
+}

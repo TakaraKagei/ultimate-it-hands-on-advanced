@@ -1,0 +1,21 @@
+# 例外の届け（soft のルールだけに効く。hard には効かない）
+- rule: wf-pin-sha
+  target: release_yamada.yml
+  reason: someone/release-action の SHA と中身を確認中
+  approver: kitamura
+  expires: "2027-01-15"
+- rule: wf-no-write-all
+  target: release_yamada.yml
+  reason: 急ぎのリリースのため
+  approver: yamada
+  expires: "2027-03-01"
+- rule: tf-db-no-replace
+  target: plan:fixed/stg
+  reason: stg の DB の大きさを変える。バックアップを取り、戻す手順を確かめた
+  approver: kitamura
+  expires: "2026-12-31"
+- rule: wf-permissions-set
+  target: ci_yamada.yml
+  reason: あとで直す
+  approver: yamada
+  expires: "2026-11-30"

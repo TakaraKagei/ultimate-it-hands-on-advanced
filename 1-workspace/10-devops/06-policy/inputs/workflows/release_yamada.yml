@@ -1,0 +1,15 @@
+# 山田さんのリリース（教材用）
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions: write-all
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m build
+      - run: echo "password = ${{ secrets.PYPI_TOKEN }}" >> ~/.pypirc
+      - run: twine upload dist/*
+      - uses: someone/release-action@v2

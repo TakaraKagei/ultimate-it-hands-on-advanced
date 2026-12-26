@@ -1,0 +1,9 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-DB-001-H2
+lesson: A01-DB-001
+target: 07-db/01-explain         # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/db/A01-DB-001
+files:                           # 学習者が作るファイル
+  - diagnose.py
+needs:                           # 前の演習で作るファイル
+  - {file: plan.py, from: A01-DB-001-H1}

@@ -1,0 +1,260 @@
+{
+ "python": "3.14.11",
+ "default_recursionlimit": 1000,
+ "comparisons": {
+  "quicksort/random": [
+   16990,
+   36901,
+   88026,
+   186927,
+   411728
+  ],
+  "quicksort/sorted": [
+   18385,
+   38489,
+   86434,
+   200097,
+   424285
+  ],
+  "quicksort/reversed": [
+   17890,
+   37088,
+   85915,
+   194530,
+   396786
+  ],
+  "quicksort/few": [
+   6251,
+   10647,
+   27260,
+   43318,
+   110455
+  ],
+  "quicksort/nearly": [
+   17221,
+   41414,
+   83280,
+   202318,
+   460285
+  ],
+  "heapsort/random": [
+   16829,
+   37614,
+   83357,
+   182810,
+   397705
+  ],
+  "heapsort/sorted": [
+   17583,
+   39159,
+   86576,
+   189377,
+   410921
+  ],
+  "heapsort/reversed": [
+   15965,
+   35964,
+   80151,
+   176057,
+   384387
+  ],
+  "heapsort/few": [
+   15683,
+   34861,
+   77297,
+   168492,
+   366075
+  ],
+  "heapsort/nearly": [
+   17560,
+   39199,
+   86556,
+   189230,
+   410623
+  ],
+  "mergesort/random": [
+   8696,
+   19399,
+   42817,
+   93654,
+   203268
+  ],
+  "mergesort/sorted": [
+   4932,
+   10864,
+   23728,
+   51456,
+   110912
+  ],
+  "mergesort/reversed": [
+   5044,
+   11088,
+   24176,
+   52352,
+   112704
+  ],
+  "mergesort/few": [
+   8540,
+   18995,
+   41733,
+   90691,
+   196444
+  ],
+  "mergesort/nearly": [
+   6641,
+   15192,
+   34569,
+   76666,
+   167912
+  ],
+  "sorted/random": [
+   8646,
+   19299,
+   42620,
+   93259,
+   202505
+  ],
+  "sorted/sorted": [
+   999,
+   1999,
+   3999,
+   7999,
+   15999
+  ],
+  "sorted/reversed": [
+   999,
+   1999,
+   3999,
+   7999,
+   15999
+  ],
+  "sorted/few": [
+   6783,
+   13808,
+   27999,
+   56264,
+   112794
+  ],
+  "sorted/nearly": [
+   3143,
+   5435,
+   11622,
+   23471,
+   48064
+  ]
+ },
+ "guess": {
+  "quicksort/random": "n log n",
+  "quicksort/sorted": "n log n",
+  "quicksort/reversed": "n log n",
+  "quicksort/few": "n",
+  "quicksort/nearly": "n log n",
+  "heapsort/random": "n log n",
+  "heapsort/sorted": "n log n",
+  "heapsort/reversed": "n log n",
+  "heapsort/few": "n log n",
+  "heapsort/nearly": "n log n",
+  "mergesort/random": "n log n",
+  "mergesort/sorted": "n log n",
+  "mergesort/reversed": "n log n",
+  "mergesort/few": "n log n",
+  "mergesort/nearly": "n log n",
+  "sorted/random": "n log n",
+  "sorted/sorted": "n",
+  "sorted/reversed": "n",
+  "sorted/few": "n",
+  "sorted/nearly": "n"
+ },
+ "yamada": {
+  "random": [
+   {
+    "n": 1000,
+    "s": 0.0016,
+    "peak_mib": 0.0
+   },
+   {
+    "n": 2000,
+    "s": 0.0033,
+    "peak_mib": 0.1
+   },
+   {
+    "n": 4000,
+    "s": 0.0068,
+    "peak_mib": 0.2
+   },
+   {
+    "n": 8000,
+    "s": 0.0143,
+    "peak_mib": 0.3
+   }
+  ],
+  "sorted": [
+   {
+    "n": 1000,
+    "s": 0.0528,
+    "peak_mib": 4.2
+   },
+   {
+    "n": 2000,
+    "s": 0.2378,
+    "peak_mib": 16.5
+   },
+   {
+    "n": 4000,
+    "s": 1.1312,
+    "peak_mib": 65.5
+   },
+   {
+    "n": 8000,
+    "s": 4.8478,
+    "peak_mib": 260.8
+   }
+  ]
+ },
+ "yamada_guess_sorted": "n^2",
+ "yamada_slope_sorted": 2.18,
+ "yamada_limit1000": "RecursionError: maximum recursion depth exceeded",
+ "yamada_month": {
+  "20000": "10.05 1637400",
+  "40000": "exit -9 "
+ },
+ "fixed_40000_s": {
+  "random": 0.0038,
+  "sorted": 0.0005
+ },
+ "stable": {
+  "yamada": true
+ },
+ "time_200k": {
+  "quicksort/random": 0.157,
+  "heapsort/random": 0.263,
+  "mergesort/random": 0.189,
+  "sorted/random": 0.018,
+  "quicksort/sorted": 0.144,
+  "heapsort/sorted": 0.252,
+  "mergesort/sorted": 0.118,
+  "sorted/sorted": 0.0,
+  "quicksort/few": 0.019,
+  "heapsort/few": 0.223,
+  "mergesort/few": 0.164,
+  "sorted/few": 0.007
+ },
+ "mem_200k_mib": {
+  "quicksort": 0.0,
+  "heapsort": 0.0,
+  "mergesort": 3.17,
+  "sorted": 2.29
+ },
+ "naive_first_pivot": {
+  "random": [
+   11433,
+   26648,
+   55246
+  ],
+  "sorted": [
+   499500,
+   1999000,
+   7998000
+  ]
+ }
+}

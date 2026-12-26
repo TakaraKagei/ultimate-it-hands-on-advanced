@@ -1,0 +1,518 @@
+# 用語辞典
+
+上級編の各レッスンの「覚えておく言葉」をまとめたページです。詳しい説明は、「学ぶページ」のレッスンで確認しましょう。
+
+- <span class="term-star">★</span> 説明できる：自分の言葉で説明できるようにする用語
+- ☆ 聞いたことがある：名前と大まかな位置づけが分かればよい用語
+
+このページは `tools/build_glossary.py` で自動で作っています。直接編集せず、各レッスンの表を直してください。
+
+## 00 上級の始め方
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>Dev Container（開発用コンテナ） | 開発するための環境を、設定ファイルでコンテナとして決める仕組み | [上級の道具をそろえる](../advanced/00-start/02-tools.md) |
+| <span class="term-star">★</span>再現性（さいげんせい） | だれが・いつ・どこでやっても、同じ結果になること | [上級の道具をそろえる](../advanced/00-start/02-tools.md) |
+| ☆docker-outside-of-docker | コンテナの中から、外（パソコン）のDockerを使う方法 | [上級の道具をそろえる](../advanced/00-start/02-tools.md) |
+| <span class="term-star">★</span>分布（ぶんぷ） | 何度も測った値が、どのあたりに何回出たかの広がり | [測ってから考える](../advanced/00-start/03-measure.md) |
+| <span class="term-star">★</span>中央値（median、p50） | 小さい順に並べて、真ん中の値 | [測ってから考える](../advanced/00-start/03-measure.md) |
+| <span class="term-star">★</span>パーセンタイル（p95・p99） | 小さい順に並べて、その割合の位置にある値 | [測ってから考える](../advanced/00-start/03-measure.md) |
+| <span class="term-star">★</span>ウォームアップ | 測る前に何回か空回しして、温まる前の遅い回を捨てること | [測ってから考える](../advanced/00-start/03-measure.md) |
+| ☆外れ値（はずれち） | ほかとかけ離れた値。雑音で出ることが多い | [測ってから考える](../advanced/00-start/03-measure.md) |
+| ☆ブートストラップ | 手元の結果から選び直しをくり返し、結果のばらつきを見積もる方法 | [測ってから考える](../advanced/00-start/03-measure.md) |
+| ☆信頼区間（しんらいくかん） | 測り直したら値がこのくらいの範囲に入りそう、という区間（このページでは95%の区間） | [測ってから考える](../advanced/00-start/03-measure.md) |
+
+## 01 コンピュータ
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>パイプライン | 命令の処理を段に分け、前の命令が終わる前に次の命令を始めて、重ねて進める仕組み | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| <span class="term-star">★</span>分岐予測 | 分岐の結果が出る前に、過去の記録から結果を予想して、先の命令を進める仕組み | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| <span class="term-star">★</span>分岐予測ミス | 予想が外れて、進めた命令を捨ててやり直すこと。その分の時間を損する | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| <span class="term-star">★</span>最適化の段階 | コンパイラにどこまで書き換えを許すかの指定（`-O0`・`-O1`・`-O2` など） | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| ☆ベクトル化（SIMD） | 1つの命令で、複数の値をまとめて計算する形に書き換えること | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| ☆依存の鎖 | 前の計算の答えを次の計算が使う並び。鎖の長さだけ、待ちが積み重なる | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| ☆アセンブリ | CPUの命令を、人が読める文字で書いたもの。コンパイラの出力を確かめるのに使う | [CPUの中で起きていること（分岐予測とパイプライン）](../advanced/01-comp/01-cpu.md) |
+| <span class="term-star">★</span>キャッシュ | CPUとメモリの間にある、小さくて速い記憶。最近使ったデータを置いておく | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| <span class="term-star">★</span>キャッシュライン | キャッシュがメモリとやりとりする単位。この教材のMacでは128バイト | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| <span class="term-star">★</span>ヒット・ミス | 読みたいデータがキャッシュにあること・ないこと | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| <span class="term-star">★</span>セット・アソシアティブ | 住所の一部で入るセットを決め、各セットに決まった数（ways）まで入れるキャッシュの作り方 | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| ☆LRU | いちばん長く使っていないものから追い出す決め方 | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| ☆レイテンシ | 頼んでから届くまでの時間。ここでは、メモリを1回読むのにかかる時間 | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| ☆ポインタをたどる測り方 | 次に読む住所を、読んだ値で決める測り方。読みを重ねられないので、1回の時間が分かる | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| <span class="term-star">★</span>エンディアン | 2バイト以上の数を、大きい桁と小さい桁のどちらから並べるかの決まり | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
+| <span class="term-star">★</span>2の補数 | 負の数の表し方。1バイトなら `ff` が −1、`80` が −128 | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
+| <span class="term-star">★</span>ビット演算 | ビットをずらす（`>>`・`<<`）、残す（`&`）、立てる（OR）、反転する（`^`）計算 | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
+| <span class="term-star">★</span>CRC | データから計算する確かめの数。途中で壊れたことに気づくために使う | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
+| ☆フレーム | 通信やログで、1つのまとまりとして送るバイト列 | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
+| ☆パディング | 数の位置をそろえるために入る、意味のないすき間のバイト | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
+| <span class="term-star">★</span>浮動小数点数 | 符号・指数部・仮数部で、大きな数も小さな数も同じ割合の細かさで表す方法 | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| <span class="term-star">★</span>丸め誤差 | 計算の結果を、表せるいちばん近い値に寄せたときのずれ | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| <span class="term-star">★</span>桁落ち | ほとんど同じ大きさの数を引いて、正しい桁が消えてしまうこと | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| <span class="term-star">★</span>Decimal | 10進数のまま計算する Python の数。お金の計算に使う | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| ☆ulp | 隣の float との間隔 | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| ☆Kahan の総和 | 丸めで落ちた分を覚えておき、次の足し算で戻す総和の方法 | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| ☆偶数丸め | ちょうど半分のとき、偶数のほうへ寄せる丸め方。`round()` の丸め方 | [浮動小数点と丸め（ポイントの合計がずれる）](../advanced/01-comp/05-float.md) |
+| <span class="term-star">★</span>コードポイント | Unicode で、1つの文字に付けた番号。`U+30AC` のように書く | [Unicodeの正規化（同じ名前の会員が2人いる）](../advanced/01-comp/06-unicode.md) |
+| <span class="term-star">★</span>UTF-8 | コードポイントを、1〜4バイトの並びにする決まり | [Unicodeの正規化（同じ名前の会員が2人いる）](../advanced/01-comp/06-unicode.md) |
+| <span class="term-star">★</span>正規化 | 同じ見た目・意味の文字列を、決まった1つの並べ方にそろえること | [Unicodeの正規化（同じ名前の会員が2人いる）](../advanced/01-comp/06-unicode.md) |
+| <span class="term-star">★</span>NFC・NFKC | NFC は並べ方だけをそろえる形。NFKC は互換の文字（半角カナ・全角英数字・丸数字など）までそろえる形 | [Unicodeの正規化（同じ名前の会員が2人いる）](../advanced/01-comp/06-unicode.md) |
+| ☆結合文字 | 前の文字にくっついて1つに見える文字。濁点（`U+3099`）など | [Unicodeの正規化（同じ名前の会員が2人いる）](../advanced/01-comp/06-unicode.md) |
+| ☆ゼロ幅スペース | 画面には何も出ない、見えない文字（`U+200B`） | [Unicodeの正規化（同じ名前の会員が2人いる）](../advanced/01-comp/06-unicode.md) |
+| <span class="term-star">★</span>バイトコード | Python のソースを翻訳した、仮想マシン用の命令の並び。`dis` で見られる | [Pythonの中身（バイトコードと小さな仮想マシン）](../advanced/01-comp/07-pyvm.md) |
+| <span class="term-star">★</span>仮想マシン（インタープリター） | バイトコードを1命令ずつ取り出し、見分けて、実行するプログラム | [Pythonの中身（バイトコードと小さな仮想マシン）](../advanced/01-comp/07-pyvm.md) |
+| <span class="term-star">★</span>スタックマシン | 値を積み重ねた山（スタック）を使って計算するしくみ | [Pythonの中身（バイトコードと小さな仮想マシン）](../advanced/01-comp/07-pyvm.md) |
+| <span class="term-star">★</span>構文木（AST） | ソースを、文や式の木の形にしたもの。`ast` で扱える | [Pythonの中身（バイトコードと小さな仮想マシン）](../advanced/01-comp/07-pyvm.md) |
+| ☆特化 | 実行中に見た型に合わせて、速い版の命令に取りかえること | [Pythonの中身（バイトコードと小さな仮想マシン）](../advanced/01-comp/07-pyvm.md) |
+| ☆定数のたたみこみ | 定数だけの式を、翻訳のときに計算しておくこと | [Pythonの中身（バイトコードと小さな仮想マシン）](../advanced/01-comp/07-pyvm.md) |
+
+## 02 OSとLinux
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>システムコール | プログラムが OS（カーネル）に頼みごとをするときの入口 | [システムコールを観察する（ファイルを開くだけで遅い）](../advanced/02-os/01-syscall.md) |
+| <span class="term-star">★</span>カーネル | OS の中心。ファイル・メモリ・プロセス・ネットワークを管理する | [システムコールを観察する（ファイルを開くだけで遅い）](../advanced/02-os/01-syscall.md) |
+| <span class="term-star">★</span>ファイル記述子 | 開いたファイルを指す、小さな0以上の整数 | [システムコールを観察する（ファイルを開くだけで遅い）](../advanced/02-os/01-syscall.md) |
+| <span class="term-star">★</span>バッファ | 読み書きするデータを、まとめて渡すためにためておく場所 | [システムコールを観察する（ファイルを開くだけで遅い）](../advanced/02-os/01-syscall.md) |
+| ☆strace | プログラムが出したシステムコールを記録する道具 | [システムコールを観察する（ファイルを開くだけで遅い）](../advanced/02-os/01-syscall.md) |
+| ☆ユーザー空間 | ふつうのプログラムが動く場所。カーネルの外側 | [システムコールを観察する（ファイルを開くだけで遅い）](../advanced/02-os/01-syscall.md) |
+| <span class="term-star">★</span>仮想メモリ | プロセスごとに用意された番地を、ページの単位で本物のメモリに結びつけるしくみ | [仮想メモリとページ（メモリが足りずに落ちる）](../advanced/02-os/02-memory.md) |
+| <span class="term-star">★</span>ページ | 仮想メモリの単位。この実験室では4096バイト | [仮想メモリとページ（メモリが足りずに落ちる）](../advanced/02-os/02-memory.md) |
+| <span class="term-star">★</span>ページフォールト | まだ本物の枠がないページにさわったとき、OS に知らせること | [仮想メモリとページ（メモリが足りずに落ちる）](../advanced/02-os/02-memory.md) |
+| <span class="term-star">★</span>RSS | 本物のメモリに載っている量 | [仮想メモリとページ（メモリが足りずに落ちる）](../advanced/02-os/02-memory.md) |
+| ☆OOM killer | メモリが足りなくなったとき、プロセスを止めて取り戻す OS のしくみ | [仮想メモリとページ（メモリが足りずに落ちる）](../advanced/02-os/02-memory.md) |
+| ☆cgroup | プロセスの集まりに、メモリや CPU の上限を付ける Linux のしくみ | [仮想メモリとページ（メモリが足りずに落ちる）](../advanced/02-os/02-memory.md) |
+| <span class="term-star">★</span>ページキャッシュ | OS が、ファイルの中身をメモリに置いておく場所。書いたデータも、まずここに入る | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+| <span class="term-star">★</span>fsync | ファイルの中身を、ディスクまで書いてもらうシステムコール | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+| <span class="term-star">★</span>atomic（不可分） | 途中の状態が外から見えないこと。「前」か「後」のどちらか | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+| ☆Dirty | ページキャッシュにあって、まだディスクに書いていないデータ | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+| ☆JSON Lines | 1行に1つの JSON を書く形式。足すだけで保存できる | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+| ☆グループコミット | いくつかの記録をまとめて、1回の fsync で残すこと | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+
+## 03 ネットワーク
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>パケット | ネットワークで送る、小さく区切ったデータのかたまり | [パケットを読む（ときどき遅い）](../advanced/03-net/01-packets.md) |
+| <span class="term-star">★</span>seq・ack | TCP の、バイトの番号と、「ここまで受け取った」の返事 | [パケットを読む（ときどき遅い）](../advanced/03-net/01-packets.md) |
+| <span class="term-star">★</span>再送 | 届かなかったパケットを、もう一度送ること | [パケットを読む（ときどき遅い）](../advanced/03-net/01-packets.md) |
+| <span class="term-star">★</span>RTO | 返事を待つ時間の上限。切れたら送り直す | [パケットを読む（ときどき遅い）](../advanced/03-net/01-packets.md) |
+| ☆pcap | パケットの記録の、ファイルの形式 | [パケットを読む（ときどき遅い）](../advanced/03-net/01-packets.md) |
+| ☆p99 | 遅いほうから1%の位置の値。「ときどき」の遅さを表す | [パケットを読む（ときどき遅い）](../advanced/03-net/01-packets.md) |
+| <span class="term-star">★</span>BDP | 帯域 × 往復の時間。回線を満たすのに必要な、送ったまま待てる量 | [TCPの流量と輻輳（遠い店だけ遅い）](../advanced/03-net/02-tcp.md) |
+| <span class="term-star">★</span>ウィンドウ | 返事を待たずに送ってよい量。rwnd と cwnd の小さいほう | [TCPの流量と輻輳（遠い店だけ遅い）](../advanced/03-net/02-tcp.md) |
+| <span class="term-star">★</span>スロースタート | cwnd を、往復ごとにおよそ2倍にして、回線の太さを探るしくみ | [TCPの流量と輻輳（遠い店だけ遅い）](../advanced/03-net/02-tcp.md) |
+| <span class="term-star">★</span>輻輳制御 | 損失や遅延の増え方から、送る量を調べて減らすしくみ | [TCPの流量と輻輳（遠い店だけ遅い）](../advanced/03-net/02-tcp.md) |
+| ☆CUBIC | Linux などで標準の輻輳制御。三次関数で cwnd を増やす | [TCPの流量と輻輳（遠い店だけ遅い）](../advanced/03-net/02-tcp.md) |
+| ☆TIME_WAIT | 閉じたあと、しばらく接続の情報を残しておく状態 | [TCPの流量と輻輳（遠い店だけ遅い）](../advanced/03-net/02-tcp.md) |
+| <span class="term-star">★</span>TLS の握手 | 暗号の方式・共通の鍵・相手が本物かを、最初に決めるやりとり | [TLSの握手と証明書（店の端末だけを通す）](../advanced/03-net/03-tls.md) |
+| <span class="term-star">★</span>証明書 | 名前と公開鍵の組を、CA が署名したもの。期限がある | [TLSの握手と証明書（店の端末だけを通す）](../advanced/03-net/03-tls.md) |
+| <span class="term-star">★</span>CA | 証明書に署名する役。どの CA を信じるかは、端末やサーバーが決める | [TLSの握手と証明書（店の端末だけを通す）](../advanced/03-net/03-tls.md) |
+| <span class="term-star">★</span>mTLS | サーバーだけでなく、端末も証明書を出して、お互いを確かめる TLS | [TLSの握手と証明書（店の端末だけを通す）](../advanced/03-net/03-tls.md) |
+| ☆SNI | ClientHello に入れる、つなぎたいサーバーの名前。暗号にされない | [TLSの握手と証明書（店の端末だけを通す）](../advanced/03-net/03-tls.md) |
+| ☆セッションの再開 | 前の接続で受け取った券（チケット）を使い、握手を短くするしくみ | [TLSの握手と証明書（店の端末だけを通す）](../advanced/03-net/03-tls.md) |
+| <span class="term-star">★</span>多重化 | 1本の接続で、たくさんのリクエストを同時に扱うこと | [HTTP/2とHTTP/3（アプリの読み込みが遅い）](../advanced/03-net/04-http2.md) |
+| <span class="term-star">★</span>ストリーム | HTTP/2・HTTP/3 で、1つのリクエストと返事の組。番号で区別する | [HTTP/2とHTTP/3（アプリの読み込みが遅い）](../advanced/03-net/04-http2.md) |
+| <span class="term-star">★</span>先頭の詰まり（HOL） | 前のデータがそろうまで、後ろのデータが届いていても渡せないこと | [HTTP/2とHTTP/3（アプリの読み込みが遅い）](../advanced/03-net/04-http2.md) |
+| <span class="term-star">★</span>QUIC | UDP の上で、暗号・再送・ストリームを扱うプロトコル。HTTP/3 が使う | [HTTP/2とHTTP/3（アプリの読み込みが遅い）](../advanced/03-net/04-http2.md) |
+| ☆HPACK | HTTP/2 のヘッダーを縮めるしくみ。静的表・動的表・ハフマン符号 | [HTTP/2とHTTP/3（アプリの読み込みが遅い）](../advanced/03-net/04-http2.md) |
+| <span class="term-star">★</span>ロードバランサ | リクエストや接続を、複数の振り分け先に分けるしくみ | [ロードバランサを作る（1台では足りない）](../advanced/03-net/05-lb.md) |
+| <span class="term-star">★</span>L4・L7 | 接続ごとに振り分けるか（L4）、HTTP のリクエストごとに振り分けるか（L7） | [ロードバランサを作る（1台では足りない）](../advanced/03-net/05-lb.md) |
+| <span class="term-star">★</span>ヘルスチェック | 振り分け先が元気かを確かめて、壊れた台を外すしくみ | [ロードバランサを作る（1台では足りない）](../advanced/03-net/05-lb.md) |
+| <span class="term-star">★</span>冪等 | 同じリクエストを何回やっても、結果が1回と同じになる性質 | [ロードバランサを作る（1台では足りない）](../advanced/03-net/05-lb.md) |
+| ☆冪等キー | 注文ごとの番号。2回届いても、2回目を受け付けないために使う | [ロードバランサを作る（1台では足りない）](../advanced/03-net/05-lb.md) |
+| <span class="term-star">★</span>権威 DNS・キャッシュ DNS | 答えの持ち主 / 代わりに調べて、答えを覚えておく DNS | [DNSを深く知る（引っ越しの日に古い店へ行く）](../advanced/03-net/06-dns.md) |
+| <span class="term-star">★</span>TTL | 答えをキャッシュしてよい時間（秒） | [DNSを深く知る（引っ越しの日に古い店へ行く）](../advanced/03-net/06-dns.md) |
+| <span class="term-star">★</span>NXDOMAIN | その名前はない、という答え。これもキャッシュされる | [DNSを深く知る（引っ越しの日に古い店へ行く）](../advanced/03-net/06-dns.md) |
+| <span class="term-star">★</span>DNSSEC | 答えに署名を付け、途中で書きかえられていないかを確かめるしくみ | [DNSを深く知る（引っ越しの日に古い店へ行く）](../advanced/03-net/06-dns.md) |
+| <span class="term-star">★</span>SPF・DKIM・DMARC | 送ってきた IP / メールの署名 / From とそろっているかと、だめなときの扱い | [DNSを深く知る（引っ越しの日に古い店へ行く）](../advanced/03-net/06-dns.md) |
+| ☆組織のドメイン | `mail.shop.example` の `shop.example` のような、登録された単位のドメイン | [DNSを深く知る（引っ越しの日に古い店へ行く）](../advanced/03-net/06-dns.md) |
+| <span class="term-star">★</span>接頭辞（プレフィックス） | `2001:db8:4b00::/48` のような、アドレスのまとまり。`/48` は上の48ビットが同じ、という意味 | [IPv6と経路の交換（お店の回線を2本にする）](../advanced/03-net/07-ipv6-bgp.md) |
+| <span class="term-star">★</span>AS | ISP や大きな会社など、1つの決まりで管理されるネットワーク。番号（AS 番号）を持つ | [IPv6と経路の交換（お店の回線を2本にする）](../advanced/03-net/07-ipv6-bgp.md) |
+| <span class="term-star">★</span>BGP | AS どうしが、接頭辞への経路（AS の道）を伝え合うしくみ | [IPv6と経路の交換（お店の回線を2本にする）](../advanced/03-net/07-ipv6-bgp.md) |
+| <span class="term-star">★</span>いちばん長い一致 | 宛先に合う経路が複数あるとき、いちばん細かい（長い）接頭辞を使う決まり | [IPv6と経路の交換（お店の回線を2本にする）](../advanced/03-net/07-ipv6-bgp.md) |
+| ☆マルチホーム | 2つ以上の ISP につなぐこと | [IPv6と経路の交換（お店の回線を2本にする）](../advanced/03-net/07-ipv6-bgp.md) |
+| ☆RPKI | 接頭辞を出してよい AS を、署名つきの証明（ROA）で示すしくみ | [IPv6と経路の交換（お店の回線を2本にする）](../advanced/03-net/07-ipv6-bgp.md) |
+| <span class="term-star">★</span>MTU | 1つのリンクで送れる IP パケットの最大の大きさ | [レビュー：通信の障害（1店だけメニューが届かない）](../advanced/03-net/08-incident.md) |
+| <span class="term-star">★</span>MSS | TCP の1つのパケットに入れる中身の最大の大きさ。SYN で相手に伝える | [レビュー：通信の障害（1店だけメニューが届かない）](../advanced/03-net/08-incident.md) |
+| <span class="term-star">★</span>経路 MTU 探索（PMTUD） | ICMP の知らせを受けて、経路を通れる大きさに合わせるしくみ | [レビュー：通信の障害（1店だけメニューが届かない）](../advanced/03-net/08-incident.md) |
+| <span class="term-star">★</span>ブラックホール | ICMP が届かず、大きいパケットだけが黙って消える状態 | [レビュー：通信の障害（1店だけメニューが届かない）](../advanced/03-net/08-incident.md) |
+| ☆MSS の書きかえ（MSS クランプ） | ルーターが SYN の MSS を小さく書きかえ、最初から小さいパケットで送らせること | [レビュー：通信の障害（1店だけメニューが届かない）](../advanced/03-net/08-incident.md) |
+| ☆ポストモーテム | 障害のあとに書く報告。誰かを責めず、事実・原因・再発の防止をまとめる | [レビュー：通信の障害（1店だけメニューが届かない）](../advanced/03-net/08-incident.md) |
+
+## 04 プログラミング
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>プロファイラ | プログラムのどこで時間を使っているかを測る道具 | [プロファイリング（どこが遅いか分からない）](../advanced/04-prog/01-profile.md) |
+| <span class="term-star">★</span>決定的なプロファイリング | 関数の出入りを全部記録して測ること（cProfile） | [プロファイリング（どこが遅いか分からない）](../advanced/04-prog/01-profile.md) |
+| <span class="term-star">★</span>サンプリング | 決まった間隔で、今どこを動いているかをのぞいて数えること | [プロファイリング（どこが遅いか分からない）](../advanced/04-prog/01-profile.md) |
+| <span class="term-star">★</span>フレームグラフ | 呼び出しの積み重ねを、四角の幅で回数の多さを表して並べた図 | [プロファイリング（どこが遅いか分からない）](../advanced/04-prog/01-profile.md) |
+| ☆tottime・cumtime | その関数だけの時間 / 中の関数も含めた時間 | [プロファイリング（どこが遅いか分からない）](../advanced/04-prog/01-profile.md) |
+| ☆ホットスポット | 時間の多くを使っている、限られた場所 | [プロファイリング（どこが遅いか分からない）](../advanced/04-prog/01-profile.md) |
+| <span class="term-star">★</span>参照の数え方 | ものを指している参照の数を数え、0になったら片づけるしくみ | [メモリの使われ方（集計でメモリがあふれる）](../advanced/04-prog/02-memory.md) |
+| <span class="term-star">★</span>GC（ガベージコレクション） | 輪になった参照など、どこからもたどれないものを見つけて片づけるしくみ | [メモリの使われ方（集計でメモリがあふれる）](../advanced/04-prog/02-memory.md) |
+| <span class="term-star">★</span>ジェネレータ | `yield` で値を1つずつ渡し、次を頼まれるまで止まっている関数 | [メモリの使われ方（集計でメモリがあふれる）](../advanced/04-prog/02-memory.md) |
+| <span class="term-star">★</span>`__slots__` | クラスの属性を前もって決め、`__dict__` を作らせない書き方 | [メモリの使われ方（集計でメモリがあふれる）](../advanced/04-prog/02-memory.md) |
+| ☆弱い参照（weakref） | 参照の数に入らない参照。輪を作らずに、相手を指せる | [メモリの使われ方（集計でメモリがあふれる）](../advanced/04-prog/02-memory.md) |
+| ☆OOM（Out Of Memory） | メモリが足りなくなること。コンテナの上限を超えると、カーネルがプロセスを止める | [メモリの使われ方（集計でメモリがあふれる）](../advanced/04-prog/02-memory.md) |
+| <span class="term-star">★</span>ハッシュの衝突 | 違うキーが、同じ場所（同じハッシュ値）になること | [データ構造を選ぶ（検索が遅い）](../advanced/04-prog/03-structures.md) |
+| <span class="term-star">★</span>ヒープ | 親が子以下になるように並べた木。いちばん小さいものが根にある | [データ構造を選ぶ（検索が遅い）](../advanced/04-prog/03-structures.md) |
+| <span class="term-star">★</span>二分探索木 | 左に小さいもの、右に大きいものを置く木。つり合いが崩れると遅くなる | [データ構造を選ぶ（検索が遅い）](../advanced/04-prog/03-structures.md) |
+| ☆負荷率 | ハッシュ表の場所のうち、使っている割合。大きいとぶつかりやすい | [データ構造を選ぶ（検索が遅い）](../advanced/04-prog/03-structures.md) |
+| ☆墓石（トゥームストーン） | 開番地法で消したところに置く印。探すときは通りすぎ、入れるときは使い直す | [データ構造を選ぶ（検索が遅い）](../advanced/04-prog/03-structures.md) |
+| ☆トリープ | キーでは二分探索木、乱数の優先度ではヒープになる木。平均して低い木になる | [データ構造を選ぶ（検索が遅い）](../advanced/04-prog/03-structures.md) |
+| <span class="term-star">★</span>クイックソート | ピボットより小さい組と大きい組に分けて、それぞれを並べる方法 | [アルゴリズムと計算量（並べ替えが急に遅い）](../advanced/04-prog/04-algo.md) |
+| <span class="term-star">★</span>空間計算量 | 入力の大きさに対して、余分に使うメモリがどう増えるか | [アルゴリズムと計算量（並べ替えが急に遅い）](../advanced/04-prog/04-algo.md) |
+| <span class="term-star">★</span>最悪計算量 | いちばん運の悪い入力のときの、手間の増え方 | [アルゴリズムと計算量（並べ替えが急に遅い）](../advanced/04-prog/04-algo.md) |
+| ☆安定な並べ替え | 同じ値どうしの、元の順を保つ並べ替え | [アルゴリズムと計算量（並べ替えが急に遅い）](../advanced/04-prog/04-algo.md) |
+| ☆ピボット | クイックソートで、分ける基準にする要素 | [アルゴリズムと計算量（並べ替えが急に遅い）](../advanced/04-prog/04-algo.md) |
+| ☆3つに分ける | ピボットより小さい・等しい・大きいに分ける。同じ値が多いときに速い | [アルゴリズムと計算量（並べ替えが急に遅い）](../advanced/04-prog/04-algo.md) |
+| <span class="term-star">★</span>ジェネリクス | 型を引数のように受け取り、中身の型を伝える関数やクラス | [型を使いこなす（大きなコードに型を入れる）](../advanced/04-prog/05-types.md) |
+| <span class="term-star">★</span>Protocol | 形（持っているメソッドと型）で決まる型。継承しなくてよい | [型を使いこなす（大きなコードに型を入れる）](../advanced/04-prog/05-types.md) |
+| ☆段階的な型付け | 型のあるところだけを調べ、少しずつ型を広げていく考え方 | [型を使いこなす（大きなコードに型を入れる）](../advanced/04-prog/05-types.md) |
+| ☆Any | どんな型とも行き来できる型。そこでは何も調べられない | [型を使いこなす（大きなコードに型を入れる）](../advanced/04-prog/05-types.md) |
+| ☆TypedDict | キーごとに値の型を決めた辞書の型 | [型を使いこなす（大きなコードに型を入れる）](../advanced/04-prog/05-types.md) |
+| ☆型の絞り込み | `if m is None` などのあとで、mypy が型を狭くすること | [型を使いこなす（大きなコードに型を入れる）](../advanced/04-prog/05-types.md) |
+| ☆字句解析 | 文字の並びを、名前・数・記号などの字句に分けること | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
+| ☆構文解析 | 字句の並びを、文法にしたがって構文の木にすること | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
+| ☆構文の木（AST） | 式の組み立てを木の形で表したもの。計算の順番が形で決まる | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
+| ☆再帰下降の構文解析 | 文法の1行を1つの関数にして、呼び合いながら読む方法 | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
+| ☆DSL | ある仕事のためだけに作る、小さな言語 | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
+| ☆サンドボックス | 動かすものが、決めた範囲の外に触れられないようにするしくみ | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
+| <span class="term-star">★</span>モック | 本物の代わりに置き、呼ばれ方を記録・確認するもの | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
+| <span class="term-star">★</span>プロパティベーステスト | でたらめに作った多くの入力で、成り立つべき性質を確かめるテスト | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
+| <span class="term-star">★</span>ミューテーションテスト | コードをわざと少し変えて、テストが失敗するか（気づくか）を確かめる方法 | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
+| ☆フェイク | 本物と同じように動く、軽い代わり（メモリのデータベースなど） | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
+| ☆縮小（シュリンク） | 崩れた入力を、崩れたまま小さくしていくこと | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
+| ☆ミューテーションスコア | 変えたもののうち、テストが失敗した（倒した）割合 | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
+| <span class="term-star">★</span>依存の向き | どの部品がどの部品を使う（import する）か。変わりにくいものへ向ける | [設計の原則と層（変更のたびに全部壊れる）](../advanced/04-prog/08-design.md) |
+| <span class="term-star">★</span>層 | 部品を役目ごとにまとめ、上から下へだけ使ってよいとする決まり | [設計の原則と層（変更のたびに全部壊れる）](../advanced/04-prog/08-design.md) |
+| <span class="term-star">★</span>依存性の逆転 | 手順が本物を直接使わず、口（抽象）を使い、本物が口に合わせること | [設計の原則と層（変更のたびに全部壊れる）](../advanced/04-prog/08-design.md) |
+| ☆循環 import | モジュールどうしがお互いを import していること | [設計の原則と層（変更のたびに全部壊れる）](../advanced/04-prog/08-design.md) |
+| ☆組み立てる場所 | 本物の部品をつないで、使える形にする1か所（ここでは `main`） | [設計の原則と層（変更のたびに全部壊れる）](../advanced/04-prog/08-design.md) |
+| ☆境界を守るテスト | 層や依存の決まりが守られているかを、毎回のテストで確かめること | [設計の原則と層（変更のたびに全部壊れる）](../advanced/04-prog/08-design.md) |
+| <span class="term-star">★</span>wheel | 入れるだけで使える形に組み立てたパッケージ（中身は zip） | [配布できるパッケージ（社内で共通の部品を配る）](../advanced/04-prog/09-package.md) |
+| <span class="term-star">★</span>pyproject.toml | 名前・版・依存・組み立て係などを書く、プロジェクトの設定ファイル | [配布できるパッケージ（社内で共通の部品を配る）](../advanced/04-prog/09-package.md) |
+| <span class="term-star">★</span>依存の解決 | 頼まれた条件をすべて満たす、パッケージの版の組み合わせを探すこと | [配布できるパッケージ（社内で共通の部品を配る）](../advanced/04-prog/09-package.md) |
+| ☆ビルドバックエンド | pyproject.toml の指定で pip が呼ぶ、wheel を組み立てる係 | [配布できるパッケージ（社内で共通の部品を配る）](../advanced/04-prog/09-package.md) |
+| ☆メタデータ | パッケージの名前・版・要る Python・依存などの情報 | [配布できるパッケージ（社内で共通の部品を配る）](../advanced/04-prog/09-package.md) |
+| ☆Semantic Versioning | 版の番号の変え方で、互換があるかを伝える約束 | [配布できるパッケージ（社内で共通の部品を配る）](../advanced/04-prog/09-package.md) |
+| <span class="term-star">★</span>レガシーコード | テストがなく、変えるのが怖い古いコード | [レガシーコードを安全に変える（誰も触れない古いコード）](../advanced/04-prog/10-legacy.md) |
+| <span class="term-star">★</span>ゴールデンマスター | 今の動き（出力・例外・書き出し）をたくさんの入力で記録し、変更のあとに見比べるテスト | [レガシーコードを安全に変える（誰も触れない古いコード）](../advanced/04-prog/10-legacy.md) |
+| <span class="term-star">★</span>継ぎ目 | コードを書きかえずに、動きを外から差しかえられる場所 | [レガシーコードを安全に変える（誰も触れない古いコード）](../advanced/04-prog/10-legacy.md) |
+| ☆特性テスト | 「正しい動き」ではなく「今の動き」を確かめるテスト。ゴールデンマスターもその1つ | [レガシーコードを安全に変える（誰も触れない古いコード）](../advanced/04-prog/10-legacy.md) |
+| ☆リファクタリング | 外から見た動きを変えずに、中の形を良くすること | [レガシーコードを安全に変える（誰も触れない古いコード）](../advanced/04-prog/10-legacy.md) |
+
+## 05 Git
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>オブジェクト | Git が中身を保存する単位。ブロブ・ツリー・コミット・タグ。中身のハッシュが ID になる | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| <span class="term-star">★</span>コミット | ツリー（その時点の全体）・親・作者・時刻・メッセージを書いたオブジェクト | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| <span class="term-star">★</span>参照 | コミットの ID を書いた名札。ブランチ・タグ・HEAD | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| ☆ブロブ | ファイルの中身だけのオブジェクト | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| ☆ツリー | フォルダ1つ分の、名前・mode・ID の並び | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| ☆パックファイル | たくさんのオブジェクトを1つにまとめ、似たものを差分で持つファイル。`git gc` などで作る | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| ☆reflog | 参照がどこを指してきたかの記録。消したブランチの先も、しばらくここから戻せる | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| ☆マージベース | 2つのコミットのいちばん近い共通の祖先。3方向のマージの基準になる | [Gitの中身（コミットとは何か）](../advanced/05-git/01-internals.md) |
+| <span class="term-star">★</span>鍵の無効化・取りかえ | 漏れた鍵を使えなくし、新しい鍵を出すこと（ローテーション） | [事故への対応（秘密の鍵をpushした）](../advanced/05-git/02-leak.md) |
+| <span class="term-star">★</span>履歴の書きかえ | 過去のコミットを作り直すこと。ID が変わるので、ほかの人のクローンと合わなくなる | [事故への対応（秘密の鍵をpushした）](../advanced/05-git/02-leak.md) |
+| <span class="term-star">★</span>force push | 共有のリポジトリのブランチを、つながっていない履歴で上書きすること。`--force-with-lease` は、相手のブランチが自分の知っている位置のときだけ上書きする | [事故への対応（秘密の鍵をpushした）](../advanced/05-git/02-leak.md) |
+| ☆プッシュ保護 | push の中に秘密があると、受け取る前に止めるしくみ（GitHub などにある） | [事故への対応（秘密の鍵をpushした）](../advanced/05-git/02-leak.md) |
+| ☆git filter-repo | 履歴を書きかえる道具。git の説明でも filter-branch の代わりにすすめられている（この教材では入れずに、自分で作る） | [事故への対応（秘密の鍵をpushした）](../advanced/05-git/02-leak.md) |
+| ☆エントロピー | 文字列のでたらめさ。秘密らしい文字列を見分ける手がかり | [事故への対応（秘密の鍵をpushした）](../advanced/05-git/02-leak.md) |
+| <span class="term-star">★</span>bisect | 良いコミットと悪いコミットのあいだを半分ずつ調べ、最初の悪いコミットを探すこと | [bisectとブランチ戦略（いつから遅くなった？）](../advanced/05-git/03-bisect.md) |
+| <span class="term-star">★</span>トランクベース開発 | みんなが1本のブランチ（trunk）で協力し、長く生きるブランチを作らない進め方。ブランチを作るなら短く | [bisectとブランチ戦略（いつから遅くなった？）](../advanced/05-git/03-bisect.md) |
+| <span class="term-star">★</span>squash マージ | ブランチの変更を、1つのコミットにまとめて入れること | [bisectとブランチ戦略（いつから遅くなった？）](../advanced/05-git/03-bisect.md) |
+| ☆機能フラグ | 入れたコードの機能を、設定で入れたり切ったりするしくみ。未完成の機能を main に入れたまま隠せる | [bisectとブランチ戦略（いつから遅くなった？）](../advanced/05-git/03-bisect.md) |
+| ☆退行 | 前はできていたことが、変更でできなくなる（遅くなる）こと | [bisectとブランチ戦略（いつから遅くなった？）](../advanced/05-git/03-bisect.md) |
+| <span class="term-star">★</span>Rulesets | ブランチやタグへの決まり（消せない・force push できない・署名が要るなど）を、名前を付けてまとめたもの（GitHub） | [Rulesets・署名・リリース（リリースの事故）](../advanced/05-git/04-release.md) |
+| <span class="term-star">★</span>コミットの署名 | コミットを秘密鍵で署名し、誰が書いたかを公開鍵で確かめられるようにすること。Git は GPG のほか SSH の鍵も使える | [Rulesets・署名・リリース（リリースの事故）](../advanced/05-git/04-release.md) |
+| <span class="term-star">★</span>セマンティック バージョニング | 版を MAJOR.MINOR.PATCH で表し、互換性のない変更で MAJOR、機能の追加で MINOR、直しで PATCH を上げる決まり | [Rulesets・署名・リリース（リリースの事故）](../advanced/05-git/04-release.md) |
+| ☆pre-receive | push を受けたとき、参照を更新する前に動くフック。0 以外で終わると push 全体を断る | [Rulesets・署名・リリース（リリースの事故）](../advanced/05-git/04-release.md) |
+| ☆Conventional Commits | `feat(範囲): 説明` のような、決まった形のコミットメッセージ。`!` や `BREAKING CHANGE:` で互換性のない変更を表す | [Rulesets・署名・リリース（リリースの事故）](../advanced/05-git/04-release.md) |
+| ☆allowed_signers | 署名を確かめるときに使う、許した人の名前と公開鍵の一覧のファイル | [Rulesets・署名・リリース（リリースの事故）](../advanced/05-git/04-release.md) |
+| <span class="term-star">★</span>積み重ねたプルリクエスト（stacked PR） | 大きな変更を、前のプルリクエストのブランチの上に次を作る形で、小さく順に出すこと | [設計レビューと大きなPR（3,000行のプルリクエスト）](../advanced/05-git/05-review.md) |
+| <span class="term-star">★</span>影響の範囲 | 変更で動きが変わりうる場所。呼んでいる側・データの形・設定・利用者まで含めて考える | [設計レビューと大きなPR（3,000行のプルリクエスト）](../advanced/05-git/05-review.md) |
+| ☆linguist-generated | `.gitattributes` に書く印。自動で作ったファイルを表し、GitHub は差分で最初は畳む | [設計レビューと大きなPR（3,000行のプルリクエスト）](../advanced/05-git/05-review.md) |
+| ☆名前の変更の検出 | `git diff -M`。中身がよく似た「消したファイル」と「足したファイル」の組を、名前の変更とみなす | [設計レビューと大きなPR（3,000行のプルリクエスト）](../advanced/05-git/05-review.md) |
+| ☆抽象構文木（AST） | プログラムの文の組み立てを木の形で表したもの。空白や書き方の違いは消え、意味の違いが残る | [設計レビューと大きなPR（3,000行のプルリクエスト）](../advanced/05-git/05-review.md) |
+
+## 06 Web
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>LCP（Largest Contentful Paint） | いちばん大きい画像や文字のかたまりが描かれた時刻 | [ブラウザの中で起きること（表示の速さとCore Web Vitals）](../advanced/06-web/01-browser.md) |
+| <span class="term-star">★</span>INP（Interaction to Next Paint） | 操作のあと、次に画面が描かれるまでの時間 | [ブラウザの中で起きること（表示の速さとCore Web Vitals）](../advanced/06-web/01-browser.md) |
+| <span class="term-star">★</span>CLS（Cumulative Layout Shift） | 思いがけないレイアウトのずれの、いちばん大きいまとまりの合計 | [ブラウザの中で起きること（表示の速さとCore Web Vitals）](../advanced/06-web/01-browser.md) |
+| <span class="term-star">★</span>描画を止める（render-blocking） | それがそろうまで、ブラウザが画面を描かないこと | [ブラウザの中で起きること（表示の速さとCore Web Vitals）](../advanced/06-web/01-browser.md) |
+| ☆75パーセンタイル | 小さい順に並べて、4分の3のところの値 | [ブラウザの中で起きること（表示の速さとCore Web Vitals）](../advanced/06-web/01-browser.md) |
+| ☆ラボのデータ・フィールドのデータ | 決まった環境で測った値 / 利用者のブラウザで集めた値 | [ブラウザの中で起きること（表示の速さとCore Web Vitals）](../advanced/06-web/01-browser.md) |
+| <span class="term-star">★</span>共有キャッシュ・自分だけのキャッシュ | CDN や途中の中継のように、たくさんの人に返すキャッシュ / ブラウザやアプリの中のキャッシュ | [HTTPキャッシュとCDN（メニューの画像が重い）](../advanced/06-web/02-cache.md) |
+| <span class="term-star">★</span>Cache-Control | 返事をしまってよいか、何秒使ってよいかを書くヘッダー | [HTTPキャッシュとCDN（メニューの画像が重い）](../advanced/06-web/02-cache.md) |
+| <span class="term-star">★</span>ETag・304 | 中身の目印 / 「中身は変わっていない」という、中身なしの返事 | [HTTPキャッシュとCDN（メニューの画像が重い）](../advanced/06-web/02-cache.md) |
+| <span class="term-star">★</span>CDN・エッジ | 世界中に置いた共有キャッシュ / 使う人に近い入口 | [HTTPキャッシュとCDN（メニューの画像が重い）](../advanced/06-web/02-cache.md) |
+| <span class="term-star">★</span>Vary | どのリクエストのヘッダーごとに、別々にしまうか | [HTTPキャッシュとCDN（メニューの画像が重い）](../advanced/06-web/02-cache.md) |
+| ☆パージ | CDN にしまった返事を消すこと | [HTTPキャッシュとCDN（メニューの画像が重い）](../advanced/06-web/02-cache.md) |
+| <span class="term-star">★</span>カーソル（ページ分け） | 「どの続きから」を表す文字列。offset の代わりに使う | [APIの設計（古いアプリが壊れた）](../advanced/06-web/03-api.md) |
+| <span class="term-star">★</span>Problem Details | エラーを `type`・`title`・`status` などの決まった JSON で返す形 | [APIの設計（古いアプリが壊れた）](../advanced/06-web/03-api.md) |
+| <span class="term-star">★</span>後方互換 | 新しい版にしても、古い使い方がそのまま動くこと | [APIの設計（古いアプリが壊れた）](../advanced/06-web/03-api.md) |
+| ☆Deprecation・Sunset | もう使わないでほしい / いつ止めるか、を伝えるヘッダー | [APIの設計（古いアプリが壊れた）](../advanced/06-web/03-api.md) |
+| <span class="term-star">★</span>OAuth 2.0・OpenID Connect | 「何をしてよいか」をトークンで渡すしくみ / その上で「誰か」を ID トークンで伝えるしくみ | [OAuth 2.0とOpenID Connect（会員のログインを外に任せる）](../advanced/06-web/04-oauth.md) |
+| <span class="term-star">★</span>認可コードフロー・PKCE | code をブラウザで受け取り、裏の通信でトークンに換える流れ / code を盗まれても換えられないようにする仕組み | [OAuth 2.0とOpenID Connect（会員のログインを外に任せる）](../advanced/06-web/04-oauth.md) |
+| <span class="term-star">★</span>アクセストークン・リフレッシュトークン | API を使うための短い期限のトークン / アクセストークンを取り直すためのトークン | [OAuth 2.0とOpenID Connect（会員のログインを外に任せる）](../advanced/06-web/04-oauth.md) |
+| <span class="term-star">★</span>ID トークン・JWT | 「誰がログインしたか」を伝える、署名つきの JSON / その形式 | [OAuth 2.0とOpenID Connect（会員のログインを外に任せる）](../advanced/06-web/04-oauth.md) |
+| <span class="term-star">★</span>state・nonce | 自分が始めたログインかを確かめる値 / ID トークンの使い回しを見つける値 | [OAuth 2.0とOpenID Connect（会員のログインを外に任せる）](../advanced/06-web/04-oauth.md) |
+| ☆リフレッシュトークンの入れかえ | 使うたびに新しいものに換え、古いものが使われたら盗まれたとみなす | [OAuth 2.0とOpenID Connect（会員のログインを外に任せる）](../advanced/06-web/04-oauth.md) |
+| <span class="term-star">★</span>多要素認証 | 知っているもの・持っているもの・本人の体など、種類の違う確かめを組み合わせること | [パスキーと多要素認証（パスワードの使い回し）](../advanced/06-web/05-passkey.md) |
+| <span class="term-star">★</span>TOTP | 時刻から作る、30秒ごとに変わるワンタイムパスワード | [パスキーと多要素認証（パスワードの使い回し）](../advanced/06-web/05-passkey.md) |
+| <span class="term-star">★</span>パスキー・WebAuthn | サイトごとの鍵の組でログインするしくみ / そのためのブラウザの決まり | [パスキーと多要素認証（パスワードの使い回し）](../advanced/06-web/05-passkey.md) |
+| <span class="term-star">★</span>フィッシング | にせのサイトに誘い、パスワードやコードを入れさせる攻撃 | [パスキーと多要素認証（パスワードの使い回し）](../advanced/06-web/05-passkey.md) |
+| <span class="term-star">★</span>パスワードリスト攻撃 | ほかのサイトからもれたパスワードで、まとめてログインを試す攻撃 | [パスキーと多要素認証（パスワードの使い回し）](../advanced/06-web/05-passkey.md) |
+| ☆signCount | 署名のたびに増える数。写された鍵に気づく手がかり | [パスキーと多要素認証（パスワードの使い回し）](../advanced/06-web/05-passkey.md) |
+| <span class="term-star">★</span>ポーリング・ロングポーリング | 決まった間隔で聞くこと / 知らせが出るまで返事を待たせること | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+| <span class="term-star">★</span>SSE（Server-Sent Events） | 1本の HTTP の返事で、サーバーからイベントを流し続けるしくみ | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+| <span class="term-star">★</span>WebSocket | HTTP で握手したあと、両方向にフレームを送り合うしくみ | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+| <span class="term-star">★</span>Last-Event-ID | SSE でつなぎ直すとき、最後に受け取った番号を伝えるヘッダー | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+| ☆ハートビート | 接続が生きているかを、決まった間隔で確かめること（ping・コメントの行） | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+| ☆マスク | WebSocket で、クライアントが中身を4バイトの鍵で XOR すること | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+
+## 07 データベース
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>実行計画 | データベースが問い合わせをどんな手順（読む方法・つなぐ方法・並べ方）で実行するかを、節の木で表したもの | [実行計画を読む（売上の画面が遅い）](../advanced/07-db/01-explain.md) |
+| <span class="term-star">★</span>統計（プランナーの統計） | 列の値の分かれ方の見本。行の数の見積もりに使う。`ANALYZE` で取る | [実行計画を読む（売上の画面が遅い）](../advanced/07-db/01-explain.md) |
+| <span class="term-star">★</span>複合索引 | 2つ以上の列を順に並べた索引。等しいで比べる列を先に置くと、読む範囲が狭くなる | [実行計画を読む（売上の画面が遅い）](../advanced/07-db/01-explain.md) |
+| ☆Seq Scan・Index Scan・Bitmap Heap Scan | 表を全部読む・索引で1行ずつ引く・索引で場所を集めてからまとめて読む | [実行計画を読む（売上の画面が遅い）](../advanced/07-db/01-explain.md) |
+| ☆Nested Loop・Hash Join | 外側の1行ごとに内側を探すつなぎ方・片方を表（ハッシュ）にしてつなぐ方法 | [実行計画を読む（売上の画面が遅い）](../advanced/07-db/01-explain.md) |
+| ☆work_mem | 並べ替えやハッシュが1つの操作で使えるメモリの上限（既定 4MB）。超えるとディスクを使う | [実行計画を読む（売上の画面が遅い）](../advanced/07-db/01-explain.md) |
+| <span class="term-star">★</span>B+木 | 1つの節に多くの鍵を持ち、値は葉だけに置き、葉どうしを横につないだ木。データベースの索引の基本の形 | [B木を作る（索引とは何か）](../advanced/07-db/02-btree.md) |
+| <span class="term-star">★</span>分割（ページの分割） | 節があふれたとき2つに分け、親に道しるべの鍵を足すこと | [B木を作る（索引とは何か）](../advanced/07-db/02-btree.md) |
+| <span class="term-star">★</span>詰まり具合（フィルファクタ） | ページの中で、鍵が使っている割合。低いと、同じ件数でもページが増え、索引が大きくなる | [B木を作る（索引とは何か）](../advanced/07-db/02-btree.md) |
+| ☆高さ | 根から葉までの段の数。1回の検索で読む節の数 | [B木を作る（索引とは何か）](../advanced/07-db/02-btree.md) |
+| ☆UUID v7 | 先頭に時刻を入れた UUID。作った順にほぼ並ぶ。PostgreSQL 18 には `uuidv7()` がある | [B木を作る（索引とは何か）](../advanced/07-db/02-btree.md) |
+| ☆REINDEX | 索引を作り直すこと。すき間の増えた索引を小さくできる | [B木を作る（索引とは何か）](../advanced/07-db/02-btree.md) |
+| <span class="term-star">★</span>ウィンドウ関数 | 行を減らさずに、ある行のまわりの行（窓）を使って計算する関数。`over (…)` を付けて書く | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
+| <span class="term-star">★</span>枠（フレーム） | 窓の中で、今の行の計算に使う行の範囲。`rows between …` は行の数で、既定の `range` は並びの値で決める | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
+| <span class="term-star">★</span>WITH（共通テーブル式） | 問い合わせに名前を付けて、次の問い合わせから表のように使う書き方。`with recursive` で木をたどれる | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
+| ☆ピア | 並び（order by）の値が同じ行どうし。既定の枠では、ピアは同じ値になる | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
+| ☆PARTITION BY | 窓を区切る列。店ごと・会員ごとに、別々に計算する | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
+| ☆カレンダーの表 | 日付を1日1行で並べた表。記録のない日を埋めるのに使う | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
+| <span class="term-star">★</span>行のロック | 書いている行に、確定か取り消しまでかかる鍵。同じ行を書く別のトランザクションは待つ | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
+| <span class="term-star">★</span>デッドロック | お互いが相手の持つロックを待って、どちらも進めない状態。データベースが1つを中止する | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
+| <span class="term-star">★</span>なくなる更新 | 2人が同じ値を読んで計算し、あとから書いたほうが先の書きこみを上書きしてしまうこと | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
+| ☆SELECT … FOR UPDATE | 読むときから、その行にロックをかける書き方 | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
+| ☆書きこみのゆがみ | 2人が同じ前提を読み、別々の行を書いた結果、前提が崩れること | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
+| ☆直列化可能 | 同時に動いた結果が、どれかの順に1つずつ実行した結果と同じであること | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
+| <span class="term-star">★</span>MVCC | 行の版をいくつも持ち、トランザクションごとに見える版を変える仕組み。読む人と書く人がお互いを待たない | [MVCCを作る（読む人が書く人を待たない）](../advanced/07-db/05-mvcc.md) |
+| <span class="term-star">★</span>スナップショット | ある時点で、どのトランザクションが終わっていたかの記録。見える版を決める | [MVCCを作る（読む人が書く人を待たない）](../advanced/07-db/05-mvcc.md) |
+| <span class="term-star">★</span>VACUUM | もう誰にも見えない版の場所を、使い回せるようにする処理 | [MVCCを作る（読む人が書く人を待たない）](../advanced/07-db/05-mvcc.md) |
+| ☆xmin・xmax | 版を作った・消したトランザクションの番号。PostgreSQL の見えない列 | [MVCCを作る（読む人が書く人を待たない）](../advanced/07-db/05-mvcc.md) |
+| ☆HOT 更新 | 索引の列を変えず、同じページに空きがあるときの更新。索引に新しい項目を足さない | [MVCCを作る（読む人が書く人を待たない）](../advanced/07-db/05-mvcc.md) |
+| ☆fillfactor | 表のページを、最初にどこまで詰めるかの割合。表の既定は 100 | [MVCCを作る（読む人が書く人を待たない）](../advanced/07-db/05-mvcc.md) |
+| <span class="term-star">★</span>表のロックの強さ | ACCESS EXCLUSIVE は読みも書きも止める。SHARE は書きだけを止める。SHARE UPDATE EXCLUSIVE はどちらも止めない | [止めずに表を変える（列の名前を変えたい）](../advanced/07-db/06-migrate.md) |
+| <span class="term-star">★</span>段階的な変更（expand / contract） | 新しい形を足し、両方を使える期間をはさんでから、古い形を消す手順 | [止めずに表を変える（列の名前を変えたい）](../advanced/07-db/06-migrate.md) |
+| <span class="term-star">★</span>lock_timeout | ロックを待つ時間の上限。超えると文を取り消す（SQLSTATE `55P03`） | [止めずに表を変える（列の名前を変えたい）](../advanced/07-db/06-migrate.md) |
+| ☆表の書き直し | 表の全部の行を新しいファイルに書き直すこと。そのあいだ ACCESS EXCLUSIVE を持つ | [止めずに表を変える（列の名前を変えたい）](../advanced/07-db/06-migrate.md) |
+| ☆NOT VALID | 制約を、今ある行を確かめずに足す。あとで VALIDATE CONSTRAINT で確かめる | [止めずに表を変える（列の名前を変えたい）](../advanced/07-db/06-migrate.md) |
+| ☆書き移し（バックフィル） | 新しい列に、今ある行の値を入れること。小さく分けて、1回のトランザクションを短くする | [止めずに表を変える（列の名前を変えたい）](../advanced/07-db/06-migrate.md) |
+| <span class="term-star">★</span>PITR | ベースバックアップに、保管した WAL を目標まで流して、ある時点の状態に戻すこと | [PITRとレプリカ（誤って消した10分前に戻す）](../advanced/07-db/07-pitr.md) |
+| <span class="term-star">★</span>ベースバックアップ | ある時点のデータベースの全体のコピー。PITR の出発点 | [PITRとレプリカ（誤って消した10分前に戻す）](../advanced/07-db/07-pitr.md) |
+| <span class="term-star">★</span>レプリカ | 主から WAL を受け取って、同じ変更を流し続けるデータベース。バックアップの代わりにはならない | [PITRとレプリカ（誤って消した10分前に戻す）](../advanced/07-db/07-pitr.md) |
+| ☆LSN | WAL の中の位置。`0/7E022DC0` のように書く。差を取るとバイト数になる | [PITRとレプリカ（誤って消した10分前に戻す）](../advanced/07-db/07-pitr.md) |
+| ☆RPO・RTO | 失ってもよいデータの時間（RPO）と、戻すまでにかかってよい時間（RTO）の目標 | [PITRとレプリカ（誤って消した10分前に戻す）](../advanced/07-db/07-pitr.md) |
+| ☆archive_timeout | 書きこみが少なくても、この秒数ごとに WAL を区切って保管させる設定 | [PITRとレプリカ（誤って消した10分前に戻す）](../advanced/07-db/07-pitr.md) |
+| <span class="term-star">★</span>関数従属 | 列 A の値が決まると、列 B の値が1つに決まること。A → B と書く | [正規形と、わざと崩す判断（集計が遅いので表を1つにしたい）](../advanced/07-db/08-normal.md) |
+| <span class="term-star">★</span>第3正規形 | キーでない列が、キーの全体だけに従属する形。部分従属も推移従属もない | [正規形と、わざと崩す判断（集計が遅いので表を1つにしたい）](../advanced/07-db/08-normal.md) |
+| <span class="term-star">★</span>非正規化 | 読む速さのために、わざと同じ事実を2か所以上に持つこと | [正規形と、わざと崩す判断（集計が遅いので表を1つにしたい）](../advanced/07-db/08-normal.md) |
+| ☆候補キー | それで全部の列が決まる、いちばん小さい列の組 | [正規形と、わざと崩す判断（集計が遅いので表を1つにしたい）](../advanced/07-db/08-normal.md) |
+| ☆無損失分解 | 分けた表をつなぎ直すと、元の行の集合に戻る分け方 | [正規形と、わざと崩す判断（集計が遅いので表を1つにしたい）](../advanced/07-db/08-normal.md) |
+| ☆マテリアライズドビュー | 問い合わせの結果を表として保存したもの。作り直すまで古いまま | [正規形と、わざと崩す判断（集計が遅いので表を1つにしたい）](../advanced/07-db/08-normal.md) |
+| <span class="term-star">★</span>WAL | 変更をデータに書く前に、変更の記録を先に追記するログ | [ストレージエンジンを作る（電源が落ちても消えないKVストア）](../advanced/07-db/09-storage.md) |
+| <span class="term-star">★</span>LSM 木 | メモリの表にためて、キー順の不変なファイル（SSTable）として書き出し、あとでまとめ直す作り | [ストレージエンジンを作る（電源が落ちても消えないKVストア）](../advanced/07-db/09-storage.md) |
+| ☆CRC32 | データから計算する 32 ビットの値。少しでも化けると値が変わり、壊れを見つけられる | [ストレージエンジンを作る（電源が落ちても消えないKVストア）](../advanced/07-db/09-storage.md) |
+| ☆ブルームフィルタ | 「絶対にない」か「あるかも」かを、少しのビットで答える仕組み | [ストレージエンジンを作る（電源が落ちても消えないKVストア）](../advanced/07-db/09-storage.md) |
+| ☆コンパクション | 複数の SSTable を1つにまとめ、古い値と消した印を捨てること | [ストレージエンジンを作る（電源が落ちても消えないKVストア）](../advanced/07-db/09-storage.md) |
+| ☆書きこみの増幅 | 実際に書いたバイト数 ÷ 書きたかったデータの量 | [ストレージエンジンを作る（電源が落ちても消えないKVストア）](../advanced/07-db/09-storage.md) |
+
+## 08 コンテナ
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>名前空間 | プロセスから見える範囲（PID・ホスト名・ネットワーク・マウントなど）を分ける仕組み | [コンテナを自分で作る（コンテナは軽いVM？）](../advanced/08-virt/01-build.md) |
+| <span class="term-star">★</span>overlayfs | 読むだけの層の上に書きこみの層を重ね、1つのファイルシステムに見せる仕組み | [コンテナを自分で作る（コンテナは軽いVM？）](../advanced/08-virt/01-build.md) |
+| ☆copy up | 下の層のファイルを書くとき、まず上の層へ写すこと。overlayfs では、ふつうファイルの全体を写す | [コンテナを自分で作る（コンテナは軽いVM？）](../advanced/08-virt/01-build.md) |
+| ☆whiteout | 下の層のファイルを消したことを、上の層で表す印 | [コンテナを自分で作る（コンテナは軽いVM？）](../advanced/08-virt/01-build.md) |
+| ☆スロットリング | cgroup の CPU の割り当てを使い切って、区切りの残りのあいだ止められること | [コンテナを自分で作る（コンテナは軽いVM？）](../advanced/08-virt/01-build.md) |
+| <span class="term-star">★</span>層（レイヤー） | イメージを作る、ファイルの変更のまとまり。足すことしかできない | [イメージを守る（消したはずの秘密と、脆弱性の件数）](../advanced/08-virt/02-image.md) |
+| <span class="term-star">★</span>マルチステージビルド | 複数の段（FROM）で作り、最後の段に必要なものだけを写すビルド | [イメージを守る（消したはずの秘密と、脆弱性の件数）](../advanced/08-virt/02-image.md) |
+| <span class="term-star">★</span>SBOM | ソフトウェアの部品表。イメージに入っているパッケージと、そのバージョンの一覧 | [イメージを守る（消したはずの秘密と、脆弱性の件数）](../advanced/08-virt/02-image.md) |
+| ☆digest | イメージの中身から計算した値（sha256）。中身が1バイト変われば変わる。タグと違い、付けかえられない | [イメージを守る（消したはずの秘密と、脆弱性の件数）](../advanced/08-virt/02-image.md) |
+| ☆ソースパッケージ | 1つのソースから作るパッケージのまとまり。脆弱性の情報は、ふつうこの単位 | [イメージを守る（消したはずの秘密と、脆弱性の件数）](../advanced/08-virt/02-image.md) |
+| ☆distroless | アプリと、それが動くのに要るものだけを入れたイメージ。パッケージの管理の道具やシェルを入れない | [イメージを守る（消したはずの秘密と、脆弱性の件数）](../advanced/08-virt/02-image.md) |
+| <span class="term-star">★</span>Compose のファイルの重ね合わせ | 複数のファイルを前から順に重ね、1つの設定にすること | [Composeの環境分けと台数（本番と開発で設定が違う）](../advanced/08-virt/03-compose.md) |
+| ☆プロファイル | 指定したときだけ使うサービスの印 | [Composeの環境分けと台数（本番と開発で設定が違う）](../advanced/08-virt/03-compose.md) |
+| ☆変数の展開（interpolation） | Compose のファイルの `${…}` を、値で埋めること | [Composeの環境分けと台数（本番と開発で設定が違う）](../advanced/08-virt/03-compose.md) |
+| ☆ネットワークの別名（alias） | ネットワークの中で、コンテナを呼べる名前。同じ別名を複数のコンテナに付けられる | [Composeの環境分けと台数（本番と開発で設定が違う）](../advanced/08-virt/03-compose.md) |
+| <span class="term-star">★</span>コントローラ | 望む状態と今の状態を比べ、差を埋める動きをくり返すプログラム | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| <span class="term-star">★</span>宣言的 | 手順ではなく、望む状態を書くやり方。手順はコントローラが決める | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| <span class="term-star">★</span>ローリングアップデート | 古い版を少しずつ新しい版に入れかえ、止めずに版を上げるやり方 | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| ☆レベルトリガー | 出来事ではなく、今の状態を見て動くこと | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| ☆楽観的な排他 | 読んだときの版を付けて更新し、そのあいだに変わっていたら失敗にするやり方 | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| ☆CrashLoopBackOff | コンテナが落ち続け、再起動の前に待たされている状態 | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| <span class="term-star">★</span>ハイパーバイザ | VM を作り、CPU・メモリ・装置を VM ごとに分けて渡すソフトウェア | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
+| <span class="term-star">★</span>trap-and-emulate | 特権命令でトラップさせ、ハイパーバイザがゲストのぶんの状態でまねるやり方 | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
+| <span class="term-star">★</span>準仮想化 | ゲストが VM の中にいると知ったうえで、ハイパーバイザと協力するやり方（virtio など） | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
+| ☆VM exit | ゲストの実行が止まり、ハイパーバイザに戻ること。多いほど遅い | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
+| ☆入れ子のページング | ゲストの表とホストの表の2つを、CPU がたどってアドレスを変えること | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
+| ☆オーバーコミット | 物理の資源より多くを、VM に割り当てること | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
+
+## 09 クラウド
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>可用性 | 使えた時間の割合。直列はかけ算、並列は 1 −（止まる割合のかけ算） | [設計をレビューする（6つの柱と可用性の計算）](../advanced/09-cloud/01-review.md) |
+| <span class="term-star">★</span>単一障害点（SPOF） | そこが止まると、全体が止まる部品や場所 | [設計をレビューする（6つの柱と可用性の計算）](../advanced/09-cloud/01-review.md) |
+| <span class="term-star">★</span>アベイラビリティゾーン | リージョンの中の、電源やネットワークが分かれたデータセンターのまとまり | [設計をレビューする（6つの柱と可用性の計算）](../advanced/09-cloud/01-review.md) |
+| ☆Well-Architected フレームワーク | 設計を6つの柱で見直すための、AWS の考え方と質問の集まり | [設計をレビューする（6つの柱と可用性の計算）](../advanced/09-cloud/01-review.md) |
+| ☆MTBF・MTTR | 壊れるまでの平均の時間・直すまでの平均の時間 | [設計をレビューする（6つの柱と可用性の計算）](../advanced/09-cloud/01-review.md) |
+| ☆カオスエンジニアリング | わざと障害を起こして、設計どおりに耐えるかを確かめること（12章でくわしく） | [設計をレビューする（6つの柱と可用性の計算）](../advanced/09-cloud/01-review.md) |
+| <span class="term-star">★</span>明示的な拒否 | 当てはまる Deny があること。どこに Allow があっても拒否になる | [IAMの判定を作る（Condition・リソースポリシー・SCP）](../advanced/09-cloud/02-iam.md) |
+| <span class="term-star">★</span>リソースベースのポリシー | 対象（バケットなど）に付けるポリシー。Principal で、許す相手を書く | [IAMの判定を作る（Condition・リソースポリシー・SCP）](../advanced/09-cloud/02-iam.md) |
+| <span class="term-star">★</span>SCP（サービスコントロールポリシー） | 組織のアカウントで使える範囲の上限。権限を与えるものではない | [IAMの判定を作る（Condition・リソースポリシー・SCP）](../advanced/09-cloud/02-iam.md) |
+| ☆権限の境界 | ユーザーやロールの権限の上限。ID の方針との重なりだけが残る | [IAMの判定を作る（Condition・リソースポリシー・SCP）](../advanced/09-cloud/02-iam.md) |
+| ☆条件キー | 要求についての情報（接続元の IP・MFA・タグ・時刻など）。Condition で比べる | [IAMの判定を作る（Condition・リソースポリシー・SCP）](../advanced/09-cloud/02-iam.md) |
+| ☆ポリシーシミュレーター | ポリシーを、本当には操作せずに判定する AWS の道具 | [IAMの判定を作る（Condition・リソースポリシー・SCP）](../advanced/09-cloud/02-iam.md) |
+| <span class="term-star">★</span>ステートフル・ステートレス | 通信の状態（許した流れ）を覚えて返事を通すか、毎回ルールだけで決めるか | [守りを重ねる（ネットワークACL・WAF・フローログ）](../advanced/09-cloud/03-layers.md) |
+| <span class="term-star">★</span>ネットワーク ACL | サブネットの境のルール。番号の順に見て、最初に当たったものを使う | [守りを重ねる（ネットワークACL・WAF・フローログ）](../advanced/09-cloud/03-layers.md) |
+| <span class="term-star">★</span>フローログ | 通信の流れ（5つ組・数・結果）の記録。中身は記録しない | [守りを重ねる（ネットワークACL・WAF・フローログ）](../advanced/09-cloud/03-layers.md) |
+| ☆WAF | HTTP の要求の中身や数を見て、止めたり数えたりする仕組み | [守りを重ねる（ネットワークACL・WAF・フローログ）](../advanced/09-cloud/03-layers.md) |
+| ☆一時的なポート | 接続する側が、その接続のために使うポート。返事の宛先になる | [守りを重ねる（ネットワークACL・WAF・フローログ）](../advanced/09-cloud/03-layers.md) |
+| ☆レートベースのルール | 同じ相手からの要求が、窓の中で上限を超えたら当てはまるルール | [守りを重ねる（ネットワークACL・WAF・フローログ）](../advanced/09-cloud/03-layers.md) |
+| <span class="term-star">★</span>OU（組織単位） | 組織の中で、アカウントをまとめる箱。SCP を箱ごとにかける | [複数のアカウントとリージョン](../advanced/09-cloud/04-regions.md) |
+| <span class="term-star">★</span>Transit Gateway | たくさんの VPC や VPN をつなぐ中継。経路の表で、どこからどこへ行けるかを決める | [複数のアカウントとリージョン](../advanced/09-cloud/04-regions.md) |
+| <span class="term-star">★</span>同期・非同期の複製 | 確定の前に複製の確認を待つか、待たずに送るか | [複数のアカウントとリージョン](../advanced/09-cloud/04-regions.md) |
+| ☆ブラックホールの経路 | 当てはまる通信を捨てる経路。行かせたくない宛先に使う | [複数のアカウントとリージョン](../advanced/09-cloud/04-regions.md) |
+| ☆パイロットライト・ウォームスタンバイ | 災害に備える案。DB だけ複製しておく／小さく動かしておく | [複数のアカウントとリージョン](../advanced/09-cloud/04-regions.md) |
+| ☆フェイルオーバー | 主が止まったとき、複製を主に昇格させて切りかえること | [複数のアカウントとリージョン](../advanced/09-cloud/04-regions.md) |
+| <span class="term-star">★</span>費用の見積もり | 使う量 × 単価を項目ごとに足して、使う前に費用を出すこと | [費用の設計（見積もりと見張りの自動化）](../advanced/09-cloud/05-cost.md) |
+| <span class="term-star">★</span>予算の知らせ | 実績や月末の予想が、決めた割合を超えたら知らせる仕組み | [費用の設計（見積もりと見張りの自動化）](../advanced/09-cloud/05-cost.md) |
+| <span class="term-star">★</span>コスト配分タグ | 費用を env・team などで分けるための、資源の名札 | [費用の設計（見積もりと見張りの自動化）](../advanced/09-cloud/05-cost.md) |
+| ☆NAT ゲートウェイ | 内側のサーバーが外へつなぐための中継。時間と処理した量で料金がかかる | [費用の設計（見積もりと見張りの自動化）](../advanced/09-cloud/05-cost.md) |
+| ☆ゲートウェイエンドポイント | S3・DynamoDB へ、NAT を通らずに VPC からつなぐ道 | [費用の設計（見積もりと見張りの自動化）](../advanced/09-cloud/05-cost.md) |
+| ☆FinOps | 費用を、技術・財務・事業の人が一緒に見て、使い方を決めていく考え方 | [費用の設計（見積もりと見張りの自動化）](../advanced/09-cloud/05-cost.md) |
+
+## 10 DevOps
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>カナリアリリース | 一部のお客さんだけに新しい版を出し、残りと比べながら増やす出し方 | [デプロイの戦略（ブルーグリーンとカナリア）](../advanced/10-devops/01-deploy.md) |
+| <span class="term-star">★</span>ブルーグリーンデプロイ | 同じ環境を2つ用意し、通信の行き先を切りかえる出し方。戻すときは切りかえを戻す | [デプロイの戦略（ブルーグリーンとカナリア）](../advanced/10-devops/01-deploy.md) |
+| <span class="term-star">★</span>ロールバック | 新しい版をやめて、前の版に戻すこと | [デプロイの戦略（ブルーグリーンとカナリア）](../advanced/10-devops/01-deploy.md) |
+| ☆比べる相手（コントロール） | カナリアと同じ時間に、古い版を使っているグループ | [デプロイの戦略（ブルーグリーンとカナリア）](../advanced/10-devops/01-deploy.md) |
+| ☆スティッキー | 同じお客さんを、いつも同じ版に送ること | [デプロイの戦略（ブルーグリーンとカナリア）](../advanced/10-devops/01-deploy.md) |
+| ☆広げてから縮める | データの形の変更を、足す → 両方使う → 消す、に分けて進めること | [デプロイの戦略（ブルーグリーンとカナリア）](../advanced/10-devops/01-deploy.md) |
+| <span class="term-star">★</span>再利用するワークフロー | `workflow_call` で、ほかのワークフローから呼べるようにしたワークフロー | [ワークフローを育てる（速く・安く・必ず通る CI）](../advanced/10-devops/02-workflow.md) |
+| <span class="term-star">★</span>必須のチェック | ブランチの保護で、通らないとマージできないようにしたチェック | [ワークフローを育てる（速く・安く・必ず通る CI）](../advanced/10-devops/02-workflow.md) |
+| <span class="term-star">★</span>テストの分割（シャーディング） | テストをいくつかの組に分け、別々のランナーで同時に動かすこと | [ワークフローを育てる（速く・安く・必ず通る CI）](../advanced/10-devops/02-workflow.md) |
+| ☆クリティカルパス | 順番につながった中で、いちばん長い道。全体の待つ時間を決める | [ワークフローを育てる（速く・安く・必ず通る CI）](../advanced/10-devops/02-workflow.md) |
+| ☆キャッシュのキー | 中身（依存の一覧など）のハッシュから作る名前。中身が変われば、別のキーになる | [ワークフローを育てる（速く・安く・必ず通る CI）](../advanced/10-devops/02-workflow.md) |
+| <span class="term-star">★</span>OIDC（OpenID Connect） | 発行者が署名したトークンで、身元を伝える仕組み。CI からクラウドへ、鍵を持たずにつなぐのに使う | [鍵を持たずにつなぐ（OIDC と短い資格情報）](../advanced/10-devops/03-oidc.md) |
+| <span class="term-star">★</span>JWT | `ヘッダー.中身.署名` の形のトークン | [鍵を持たずにつなぐ（OIDC と短い資格情報）](../advanced/10-devops/03-oidc.md) |
+| <span class="term-star">★</span>信頼ポリシー | ロールを使える相手と条件を決める IAM のポリシー | [鍵を持たずにつなぐ（OIDC と短い資格情報）](../advanced/10-devops/03-oidc.md) |
+| ☆JWKS | 発行者の公開鍵の一覧。`kid` で鍵を選ぶ | [鍵を持たずにつなぐ（OIDC と短い資格情報）](../advanced/10-devops/03-oidc.md) |
+| ☆短い資格情報 | 期限の短い鍵。漏れても、すぐ使えなくなる | [鍵を持たずにつなぐ（OIDC と短い資格情報）](../advanced/10-devops/03-oidc.md) |
+| ☆鍵のローテーション | 鍵を定期的に作り直し、古いものを使えなくすること | [鍵を持たずにつなぐ（OIDC と短い資格情報）](../advanced/10-devops/03-oidc.md) |
+| <span class="term-star">★</span>モジュール | 何度も使う資源のまとまり。値を変数で受け取る | [Terraformを育てる（モジュール・引っ越し・CI での計画）](../advanced/10-devops/04-terraform.md) |
+| <span class="term-star">★</span>moved ブロック | 資源の住所が変わったことを Terraform に伝え、作り直しを避ける書き方 | [Terraformを育てる（モジュール・引っ越し・CI での計画）](../advanced/10-devops/04-terraform.md) |
+| <span class="term-star">★</span>状態ファイル（tfstate） | Terraform が管理している資源の記録 | [Terraformを育てる（モジュール・引っ越し・CI での計画）](../advanced/10-devops/04-terraform.md) |
+| ☆import ブロック | 外で作った資源を、Terraform の管理に取りこむ書き方 | [Terraformを育てる（モジュール・引っ越し・CI での計画）](../advanced/10-devops/04-terraform.md) |
+| ☆ドリフト | 設定と実際（または環境どうし）が、知らないうちにずれること | [Terraformを育てる（モジュール・引っ越し・CI での計画）](../advanced/10-devops/04-terraform.md) |
+| <span class="term-star">★</span>来歴（provenance） | 成果物を、どこで・何から・どう作ったかの記録 | [ソフトウェアのサプライチェーン（部品の一覧・署名・来歴）](../advanced/10-devops/05-supply.md) |
+| <span class="term-star">★</span>依存の取り違え | 社内の部品と同じ名前の部品を公開の置き場に出し、入れさせる攻撃 | [ソフトウェアのサプライチェーン（部品の一覧・署名・来歴）](../advanced/10-devops/05-supply.md) |
+| ☆purl | 部品を表す URL の形（例：`pkg:pypi/django@1.11.1`） | [ソフトウェアのサプライチェーン（部品の一覧・署名・来歴）](../advanced/10-devops/05-supply.md) |
+| ☆SLSA | ビルドの守りの段階を決めた枠組み | [ソフトウェアのサプライチェーン（部品の一覧・署名・来歴）](../advanced/10-devops/05-supply.md) |
+| <span class="term-star">★</span>ポリシーをコードで（Policy as Code） | 決まりを、機械が読めるルールとして書き、テストし、自動で確かめること | [ポリシーをコードで（ルールをデータにし、テストし、少しずつ強める）](../advanced/10-devops/06-policy.md) |
+| <span class="term-star">★</span>強さの段階 | 警告だけ・上書きできる・必ず止める、の違い | [ポリシーをコードで（ルールをデータにし、テストし、少しずつ強める）](../advanced/10-devops/06-policy.md) |
+| <span class="term-star">★</span>影の運用 | 新しいルールを、止めずに動かして、出た数と当たり外れを記録すること | [ポリシーをコードで（ルールをデータにし、テストし、少しずつ強める）](../advanced/10-devops/06-policy.md) |
+| ☆precision と recall | 出たもののうち当たりの割合と、本当の問題のうち見つけた割合 | [ポリシーをコードで（ルールをデータにし、テストし、少しずつ強める）](../advanced/10-devops/06-policy.md) |
+| ☆例外の届け | ルールに合わないものを、理由・承認・期限つきで通す記録 | [ポリシーをコードで（ルールをデータにし、テストし、少しずつ強める）](../advanced/10-devops/06-policy.md) |
+| <span class="term-star">★</span>allow の一覧（許可リスト） | 許すものだけを並べ、それ以外は止める書き方 | [CIでClaude Codeを動かす（任せる範囲・権限・隔離）](../advanced/10-devops/07-ci-agent.md) |
+| <span class="term-star">★</span>多重の守り | 入口・プロンプト・権限・隔離・出口のように、何重にも守ること | [CIでClaude Codeを動かす（任せる範囲・権限・隔離）](../advanced/10-devops/07-ci-agent.md) |
+| <span class="term-star">★</span>headless の実行 | `claude -p` のように、対話なしで動かすこと | [CIでClaude Codeを動かす（任せる範囲・権限・隔離）](../advanced/10-devops/07-ci-agent.md) |
+| ☆持ち出し（exfiltration） | 秘密を、外の受け取り手に送ること | [CIでClaude Codeを動かす（任せる範囲・権限・隔離）](../advanced/10-devops/07-ci-agent.md) |
+| ☆is_error | 結果の JSON の、エラーで止まったかの印 | [CIでClaude Codeを動かす（任せる範囲・権限・隔離）](../advanced/10-devops/07-ci-agent.md) |
+
+## 14 AI・機械学習
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>勾配ブースティング | 前の木たちの外れを、次の小さな木が当てることをくり返し、足し合わせて予測する方法 | [強いモデルと、正直な評価（勾配ブースティング・ハイパーパラメータ）](../advanced/14-aiml/01-boosting.md) |
+| <span class="term-star">★</span>ハイパーパラメータ | 学習で決まる値とは別に、人が先に決める値（木の数・学習率・深さなど） | [強いモデルと、正直な評価（勾配ブースティング・ハイパーパラメータ）](../advanced/14-aiml/01-boosting.md) |
+| <span class="term-star">★</span>入れ子の交差検証 | 内側で設定を選び、外側の、選ぶのに使っていないデータで測る検証の方法 | [強いモデルと、正直な評価（勾配ブースティング・ハイパーパラメータ）](../advanced/14-aiml/01-boosting.md) |
+| <span class="term-star">★</span>時間の順の検証 | 過去のデータで学習し、そのあとの期間で検証する方法。未来の情報が学習に入らない | [強いモデルと、正直な評価（勾配ブースティング・ハイパーパラメータ）](../advanced/14-aiml/01-boosting.md) |
+| ☆ランダム探索 | 設定を、決めた範囲から乱数で選んで試す方法。格子（全部の組み合わせ）と比べられる | [強いモデルと、正直な評価（勾配ブースティング・ハイパーパラメータ）](../advanced/14-aiml/01-boosting.md) |
+| <span class="term-star">★</span>シャッフルしたときの重要度 | 1つの列だけをシャッフルしたとき、外れがどれだけ増えるか。学習に使っていないデータで測る | [なぜその予測？（重要度・部分依存・シャープレイ値）](../advanced/14-aiml/02-explain.md) |
+| <span class="term-star">★</span>部分依存 | 全部の行で1つの列だけをある値にしたときの、予測の平均。値を変えて線にする | [なぜその予測？（重要度・部分依存・シャープレイ値）](../advanced/14-aiml/02-explain.md) |
+| ☆ICE | 部分依存を平均する前の、1行ごとの線 | [なぜその予測？（重要度・部分依存・シャープレイ値）](../advanced/14-aiml/02-explain.md) |
+| <span class="term-star">★</span>シャープレイ値 | 1つの予測を、列ごとの寄与に分けた値。列を入れる順番すべてで、入れる前後の差を平均する | [なぜその予測？（重要度・部分依存・シャープレイ値）](../advanced/14-aiml/02-explain.md) |
+| <span class="term-star">★</span>ニューロン | 入力に重みをかけて足し、活性化関数で曲げて出す、計算の単位 | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| <span class="term-star">★</span>活性化関数 | tanh・シグモイド・ReLUなど、値を曲げる関数。これがないと直線しか表せない | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| <span class="term-star">★</span>損失関数 | 予測と正解のずれを、1つの数で表す関数（このページでは交差エントロピー） | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| <span class="term-star">★</span>勾配降下法 | 勾配の逆向きへ、学習率の大きさだけ重みを動かすことをくり返す学習の方法 | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| <span class="term-star">★</span>誤差逆伝播（バックプロパゲーション） | 連鎖律を使い、出力側から入力側へ順に勾配を計算する方法 | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| ☆学習率 | 1回の更新で、重みをどれだけ動かすか | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| ☆勾配チェック | 逆伝播の勾配を、数値微分と比べて確かめること | [ニューラルネットを作る](../advanced/14-aiml/03-neural-net.md) |
+| <span class="term-star">★</span>自動微分 | 計算を記録し、連鎖律で正確な勾配を自動で求める方法。数値微分（近似）とも、式を変形する微分とも違う | [自動微分を作る](../advanced/14-aiml/04-autodiff.md) |
+| <span class="term-star">★</span>計算グラフ | 1つ1つの計算を節にし、材料と結果を矢印でつないだ図 | [自動微分を作る](../advanced/14-aiml/04-autodiff.md) |
+| <span class="term-star">★</span>連鎖律 | 合成関数の微分は、それぞれの微分のかけ算。道が合流したら足す | [自動微分を作る](../advanced/14-aiml/04-autodiff.md) |
+| <span class="term-star">★</span>トポロジカル順 | 矢印の元（材料）が、必ず先に来る並べ方 | [自動微分を作る](../advanced/14-aiml/04-autodiff.md) |
+| ☆前向きモード・後ろ向きモード | 自動微分の2つのやり方。後ろ向き（リバース）モードが逆伝播 | [自動微分を作る](../advanced/14-aiml/04-autodiff.md) |
+| ☆ガベージコレクション（GC） | 使われなくなったメモリを片付けるしくみ。Pythonでは、循環参照を探して片付ける | [自動微分を作る](../advanced/14-aiml/04-autodiff.md) |
+| <span class="term-star">★</span>トークン | 言語モデルが読み書きする部品。番号で表す | [トークナイザを作る](../advanced/14-aiml/05-tokenizer.md) |
+| <span class="term-star">★</span>トークナイザ | 文章をトークンの列にし、トークンの列を文章に戻す道具 | [トークナイザを作る](../advanced/14-aiml/05-tokenizer.md) |
+| <span class="term-star">★</span>BPE（バイト対符号化） | よく隣り合う組を1つにまとめることをくり返して、語彙を作る方法 | [トークナイザを作る](../advanced/14-aiml/05-tokenizer.md) |
+| <span class="term-star">★</span>語彙（ボキャブラリ） | トークナイザが知っているトークンの一覧。その数を語彙の大きさと呼ぶ | [トークナイザを作る](../advanced/14-aiml/05-tokenizer.md) |
+| ☆事前分割 | まとめてはいけない切れ目で、先に文章を切っておくこと | [トークナイザを作る](../advanced/14-aiml/05-tokenizer.md) |
+| <span class="term-star">★</span>埋め込み（エンベディング） | 番号（トークン・商品）ごとに持つ、数の並び。学習で決まる | [埋め込みと意味の距離](../advanced/14-aiml/06-embedding.md) |
+| <span class="term-star">★</span>コサイン類似度 | 2つのベクトルの向きの近さ。−1〜1 | [埋め込みと意味の距離](../advanced/14-aiml/06-embedding.md) |
+| <span class="term-star">★</span>分布仮説 | 周りに来るものが似ていれば、それ自体の意味も似ている、という考え方 | [埋め込みと意味の距離](../advanced/14-aiml/06-embedding.md) |
+| ☆ネガティブサンプリング | 本物の組と、でたらめに選んだ組を見分けるように学ぶ方法 | [埋め込みと意味の距離](../advanced/14-aiml/06-embedding.md) |
+| ☆主成分分析（PCA） | たくさんの次元のデータを、ばらつきの大きい向きに写して、少ない次元で眺める方法 | [埋め込みと意味の距離](../advanced/14-aiml/06-embedding.md) |
+| <span class="term-star">★</span>Attention（注意） | Q と K の合い具合で重みを決め、V を混ぜるしくみ | [Attentionを作る](../advanced/14-aiml/07-attention.md) |
+| <span class="term-star">★</span>Q・K・V | クエリ（探しているもの）・キー（見出し）・バリュー（中身） | [Attentionを作る](../advanced/14-aiml/07-attention.md) |
+| <span class="term-star">★</span>softmax | 数の並びを、0〜1で合計1の重みにする関数 | [Attentionを作る](../advanced/14-aiml/07-attention.md) |
+| <span class="term-star">★</span>因果マスク | 未来の位置を見ないように、重みを0にするしくみ | [Attentionを作る](../advanced/14-aiml/07-attention.md) |
+| ☆マルチヘッド | いくつもの Attention を並べて、違う見方を同時に持つしくみ | [Attentionを作る](../advanced/14-aiml/07-attention.md) |
+| ☆コンテキストウィンドウ | モデルが1回に読めるトークンの長さ | [Attentionを作る](../advanced/14-aiml/07-attention.md) |
+| <span class="term-star">★</span>次トークン予測 | それまでのトークンから、次のトークンの確率を当てる問題。GPTの学習のすべて | [小さなGPTを学習させる](../advanced/14-aiml/08-tiny-gpt.md) |
+| <span class="term-star">★</span>過学習（覚えすぎ） | 学習データでは成績が上がるのに、学習に使っていないデータでは下がること | [小さなGPTを学習させる](../advanced/14-aiml/08-tiny-gpt.md) |
+| <span class="term-star">★</span>評価データ | 学習に使わず、成績を測るためだけに取っておくデータ | [小さなGPTを学習させる](../advanced/14-aiml/08-tiny-gpt.md) |
+| ☆残差の接続 | 層の入力を、層の出力にそのまま足すこと | [小さなGPTを学習させる](../advanced/14-aiml/08-tiny-gpt.md) |
+| ☆LayerNorm | ベクトルを平均0・分散1にそろえ、学習する倍率とずれを掛け足すこと | [小さなGPTを学習させる](../advanced/14-aiml/08-tiny-gpt.md) |
+| ☆Adam | 勾配の平均と大きさの平均を使って、パラメータごとに歩幅を変える更新方法 | [小さなGPTを学習させる](../advanced/14-aiml/08-tiny-gpt.md) |
+| <span class="term-star">★</span>温度 | logits を割る数。低いほど決まった答え、高いほどばらばらな答えになる | [文の作り方を選ぶ（温度・top-k・top-p）](../advanced/14-aiml/09-sampling.md) |
+| <span class="term-star">★</span>貪欲法 | いつも、いちばん確率の高いトークンを選ぶ方法。温度0にあたる | [文の作り方を選ぶ（温度・top-k・top-p）](../advanced/14-aiml/09-sampling.md) |
+| ☆top-k | 確率の高い k 個だけから選ぶ方法 | [文の作り方を選ぶ（温度・top-k・top-p）](../advanced/14-aiml/09-sampling.md) |
+| ☆top-p（nucleus） | 確率の高い順に足して p 以上になるまでのトークンだけから選ぶ方法 | [文の作り方を選ぶ（温度・top-k・top-p）](../advanced/14-aiml/09-sampling.md) |
+| <span class="term-star">★</span>RAG | 質問に関係する資料を探して、AIへの指示に入れてから答えさせる方法 | [資料を探して答える（RAG）](../advanced/14-aiml/10-rag.md) |
+| <span class="term-star">★</span>チャンク（切れ端） | 探しやすいように、資料を分けたひとかたまり | [資料を探して答える（RAG）](../advanced/14-aiml/10-rag.md) |
+| <span class="term-star">★</span>recall@k | 探した結果の上位 `k` 件に、正解が入っていた質問の割合 | [資料を探して答える（RAG）](../advanced/14-aiml/10-rag.md) |
+| ☆BM25 | 共通する言葉の数・めずらしさ・文の長さから点数を付ける、キーワード検索の方法 | [資料を探して答える（RAG）](../advanced/14-aiml/10-rag.md) |
+| ☆ハイブリッド検索 | キーワード検索とベクトル検索を組み合わせる方法 | [資料を探して答える（RAG）](../advanced/14-aiml/10-rag.md) |
+| <span class="term-star">★</span>評価セット | 質問と正解の組を集めたもの。版を変えるたびに、同じものでAIを測る | [AIの答えを評価する（評価セット・キャッシュ・バッチ）](../advanced/14-aiml/11-eval.md) |
+| <span class="term-star">★</span>開発用と確かめ用 | 調整に使う質問（dev）と、最後に確かめる質問（test）。分けないと、良くなったように見えるだけのことがある | [AIの答えを評価する（評価セット・キャッシュ・バッチ）](../advanced/14-aiml/11-eval.md) |
+| <span class="term-star">★</span>対応のある比較 | 同じ質問どうしで組にして、2つの版の結果を比べること | [AIの答えを評価する（評価セット・キャッシュ・バッチ）](../advanced/14-aiml/11-eval.md) |
+| ☆LLMによる採点 | 決めた基準にしたがって、LLMに答えを採点させること。人の採点と合うか確かめてから使う | [AIの答えを評価する（評価セット・キャッシュ・バッチ）](../advanced/14-aiml/11-eval.md) |
+| ☆プロンプトキャッシュ | 同じ書き出しの指示をくり返し送るとき、前の処理を使い回して、速く安くするしくみ | [AIの答えを評価する（評価セット・キャッシュ・バッチ）](../advanced/14-aiml/11-eval.md) |
+| ☆バッチ処理 | たくさんの問い合わせをまとめて送り、あとで結果を受け取る方法 | [AIの答えを評価する（評価セット・キャッシュ・バッチ）](../advanced/14-aiml/11-eval.md) |
+| <span class="term-star">★</span>拡散モデル | 雑音を当てる練習をして、雑音から少しずつ形を作る生成のモデル | [雑音から形を作る（拡散モデル）](../advanced/14-aiml/12-diffusion.md) |
+| <span class="term-star">★</span>雑音の予定（スケジュール） | 時刻ごとに、どれだけ雑音を足すかの決まり | [雑音から形を作る（拡散モデル）](../advanced/14-aiml/12-diffusion.md) |
+| ☆ガイダンス | ラベルありとなしの予測を混ぜて、ラベルの方へ強く押す方法 | [雑音から形を作る（拡散モデル）](../advanced/14-aiml/12-diffusion.md) |
+| ☆潜在拡散 | 画像を小さな表現（潜在空間）に縮めてから、そこで拡散モデルを使う方法 | [雑音から形を作る（拡散モデル）](../advanced/14-aiml/12-diffusion.md) |
+| <span class="term-star">★</span>微調整（ファインチューニング） | 学習ずみのモデルを出発点に、新しいデータで学習を続けて、目的に合わせること | [学習ずみのモデルを、お店に合わせる（微調整とLoRA）](../advanced/14-aiml/13-lora.md) |
+| <span class="term-star">★</span>LoRA | 重みを固定し、細長い2枚の行列の積（低いランクの差分）だけを学ぶ微調整の方法 | [学習ずみのモデルを、お店に合わせる（微調整とLoRA）](../advanced/14-aiml/13-lora.md) |
+| ☆破滅的忘却 | 新しいデータで学習すると、前に学んだことの成績が下がること | [学習ずみのモデルを、お店に合わせる（微調整とLoRA）](../advanced/14-aiml/13-lora.md) |
+| ☆ランク | 行列が、いくつの独立した方向を持つか。LoRA の差分のランクは `r` 以下 | [学習ずみのモデルを、お店に合わせる（微調整とLoRA）](../advanced/14-aiml/13-lora.md) |

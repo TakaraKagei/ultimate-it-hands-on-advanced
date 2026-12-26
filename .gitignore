@@ -1,0 +1,62 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# サイトのビルド結果・キャッシュ
+/site/
+.cache/
+
+# Node（textlint / markdownlint）
+node_modules/
+
+# 秘密情報（絶対にコミットしない）
+.env
+.env.*
+!.env.example
+
+# 学習者の個人メモ・進捗（Forkにpushしない）
+1-workspace/progress/*
+!1-workspace/progress/README.md
+!1-workspace/progress/TEMPLATE.md
+
+# Claude Code の個人設定
+.claude/settings.local.json
+CLAUDE.local.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 演習で作るデータベース・出力
+*.db
+.mypy_cache/
+
+# Terraform を試したときにできるもの（state は秘密を含む）
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+tfplan
+1-workspace/10-devops/03-terraform-state/infra/out/
+1-workspace/10-devops/03-terraform-state/infra/.terraform.lock.hcl
+
+# 11章で練習のために作る鍵と署名（秘密鍵をコミットしない）
+1-workspace/11-sec/02-ssh/practice_key*
+1-workspace/11-sec/02-ssh/prices.txt*
+1-workspace/11-sec/02-ssh/allowed_signers
+
+# 01章の measure.py が作るファイル
+1-workspace/01-comp/01-cache/menu.json
+1-workspace/01-comp/03-encoding/merged.csv
+
+# 03章04 の make_certs.sh が作る練習用の鍵と証明書（秘密鍵を含むので入れない）
+1-workspace/03-net/04-https/certs/
+
+# 13章02 の show_trend.py が作るグラフ
+1-workspace/13-data/02-sql-chart/chart.png
+
+# 13章03 の naive_job.py・pipeline.py が作るもの
+1-workspace/13-data/03-pipeline/summary.csv
+1-workspace/13-data/03-pipeline/out/

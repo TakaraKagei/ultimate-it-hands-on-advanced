@@ -1,0 +1,71 @@
+# こもれびのポリシー（ルールはデータ。判定は engine.py、止めるのは CI）
+# tags：そのルールが見つけたい問題の種類（影の運用で、当たり・外れを数えるのに使う）
+# level：advisory（警告だけ）・soft（例外の届けがあれば通す）・hard（必ず止める）
+- id: wf-permissions-set
+  tags: [permissions-missing]
+  kind: workflow
+  level: soft
+  select: permissions
+  required: true
+  message: permissions を書いて、GITHUB_TOKEN の権限を必要なだけにする
+
+- id: wf-no-write-all
+  tags: [write-all]
+  kind: workflow
+  level: hard
+  select: permissions
+  assert: [{ne: write-all}]
+  message: write-all は使わない
+
+- id: wf-pin-sha
+  tags: [unpinned-third-party]
+  kind: workflow
+  level: soft
+  select: jobs.*.steps.*.uses
+  where: [{not_match: '^\./'}]
+  assert: [{match: '^[^@]+@[0-9a-f]{40}$'}]
+  message: 外の action は、完全なコミット SHA に固定する（タグは動かせる）
+
+- id: wf-prt-no-head-checkout
+  tags: [prt-head-checkout]
+  kind: workflow
+  level: hard
+  when: [{path: "on", has: pull_request_target}]
+  select: jobs.*.steps.*.with.ref
+  assert: [{not_match: 'github\.event\.pull_request\.head'}]
+  message: pull_request_target で、PR のコードを取り出して動かさない
+
+- id: wf-no-secret-in-run
+  tags: [secret-in-run]
+  kind: workflow
+  level: hard
+  select: jobs.*.steps.*.run
+  assert: [{not_match: '\$\{\{\s*secrets\.'}]
+  message: run の中に secrets を直接書かない（ログやファイルに残る）
+
+- id: wf-prod-environment
+  tags: [idtoken-no-env]
+  kind: workflow
+  level: advisory
+  when: [{path: permissions.id-token, eq: write}]
+  select: jobs.*
+  assert: [{path: environment, exists: true}]
+  message: id-token を使う job は、environment で守る
+
+- id: tf-prod-no-destroy
+  tags: [prod-destroy]
+  kind: plan
+  level: hard
+  when: [{path: $meta.env, eq: prod}]
+  select: resource_changes.*
+  assert: [{path: actions, not_contains: delete}]
+  message: prod で資源を消さない（作り直しも含む）
+
+- id: tf-db-no-replace
+  tags: [db-replace]
+  kind: plan
+  level: soft
+  select: resource_changes.*
+  where: [{path: name, eq: db}]
+  assert: [{path: actions, not_contains: delete}]
+  message: DB を消す・作り直す計画は、手順と承認が要る

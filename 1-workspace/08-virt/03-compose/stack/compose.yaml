@@ -1,0 +1,49 @@
+# こもれびの予約API：みんなで使う土台の設定
+name: komorebi
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?DB_PASSWORD を決めてください}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+    volumes:
+      - dbdata:/var/lib/postgresql
+  api:
+    image: komorebi/api:${API_TAG:-dev}
+    command: ["python", "/app/server.py"]
+    environment:
+      APP_MODE: ${APP_MODE:-dev}
+      DB_HOST: db
+      LOG_LEVEL: info
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+  worker:
+    image: komorebi/api:${API_TAG:-dev}
+    command: ["python", "-m", "worker"]
+    environment:
+      - APP_MODE=${APP_MODE:-dev}
+      - QUEUE_URL=redis://cache:6379/0
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+        required: false
+      cache:
+        condition: service_started
+  cache:
+    image: redis:8
+  migrate:
+    image: komorebi/api:${API_TAG:-dev}
+    command: ["python", "-m", "migrate"]
+    profiles: [tools]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  dbdata: {}

@@ -1,0 +1,41 @@
+{
+ "requests_each": 50,
+ "plain": {
+  "menu.json/first": {
+   "body": 181696,
+   "header": 246,
+   "status": 200
+  },
+  "photo.bin/first": {
+   "body": 300000,
+   "header": 246,
+   "status": 200
+  }
+ },
+ "tuned": {
+  "menu.json/first": {
+   "body": 40551,
+   "header": 287,
+   "status": 200
+  },
+  "menu.json/revalidate": {
+   "body": 0,
+   "header": 211,
+   "status": 304
+  },
+  "photo.bin/first": {
+   "body": 300000,
+   "header": 287,
+   "status": 200
+  },
+  "photo.bin/revalidate": {
+   "body": 0,
+   "header": 211,
+   "status": 304
+  }
+ },
+ "log_bytes_per_request": {
+  "INFO": 53.9,
+  "DEBUG": 453.9
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "shape_1m": {
+  "4": {
+   "height": 11,
+   "reads_per_get": 11.0,
+   "leaves": 342876,
+   "build_sec": 3.4,
+   "log2": 19.9
+  },
+  "16": {
+   "height": 6,
+   "reads_per_get": 6.0,
+   "leaves": 88801,
+   "build_sec": 0.9,
+   "log2": 19.9
+  },
+  "64": {
+   "height": 4,
+   "reads_per_get": 4.0,
+   "leaves": 22489,
+   "build_sec": 0.6,
+   "log2": 19.9
+  },
+  "256": {
+   "height": 3,
+   "reads_per_get": 3.0,
+   "leaves": 5648,
+   "build_sec": 0.5,
+   "log2": 19.9
+  }
+ },
+ "range_1000": {
+  "rows": 1000,
+  "reads": 25,
+  "height": 4,
+  "reads_if_each_from_root": 4000
+ },
+ "fill_100k": {
+  "sequential/BPlusTree": {
+   "utilization": 0.5,
+   "leaves": 3124
+  },
+  "sequential/RightHeavyTree": {
+   "utilization": 1.0,
+   "leaves": 1563
+  },
+  "random/BPlusTree": {
+   "utilization": 0.699,
+   "leaves": 2234
+  },
+  "random/RightHeavyTree": {
+   "utilization": 0.699,
+   "leaves": 2234
+  },
+  "reverse/BPlusTree": {
+   "utilization": 0.516,
+   "leaves": 3030
+  },
+  "reverse/RightHeavyTree": {
+   "utilization": 0.516,
+   "leaves": 3030
+  }
+ },
+ "lru_200k_cache100": {
+  "sequential": {
+   "misses": 6249,
+   "leaves": 6249,
+   "per_insert": 0.031
+  },
+  "random": {
+   "misses": 177902,
+   "leaves": 4487,
+   "per_insert": 0.89
+  }
+ },
+ "postgres": {
+  "keys": {
+   "連番 bigint": {
+    "insert_sec": 0.51,
+    "levels": 3,
+    "mb": 21.4,
+    "leaf_pages": 2733,
+    "leaf_density": 90.01
+   },
+   "UUID v4": {
+    "insert_sec": 1.34,
+    "levels": 3,
+    "mb": 38.4,
+    "leaf_pages": 4892,
+    "leaf_density": 70.55
+   },
+   "UUID v7": {
+    "insert_sec": 0.96,
+    "levels": 3,
+    "mb": 30.1,
+    "leaf_pages": 3832,
+    "leaf_density": 89.98
+   }
+  },
+  "orders_pkey_one_leaf": {
+   "items": 186,
+   "page_size": 8192
+  },
+  "update": {
+   "入れた直後": {
+    "levels": 3,
+    "mb": 10.7,
+    "leaf_pages": 1367,
+    "leaf_density": 89.98
+   },
+   "全部を更新": {
+    "levels": 3,
+    "mb": 21.4,
+    "leaf_pages": 2733,
+    "leaf_density": 83.83
+   },
+   "VACUUM": {
+    "levels": 3,
+    "mb": 21.4,
+    "leaf_pages": 2733,
+    "leaf_density": 45.13
+   },
+   "REINDEX": {
+    "levels": 3,
+    "mb": 10.7,
+    "leaf_pages": 1367,
+    "leaf_density": 89.98
+   }
+  },
+  "version": "18.7 (Debian 18.7-1.pgdg13+5)"
+ }
+}

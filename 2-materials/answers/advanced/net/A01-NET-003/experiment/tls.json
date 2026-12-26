@@ -1,0 +1,473 @@
+{
+ "server_cert": "notBefore=Dec 25 10:48:14 2026 GMT\nnotAfter=Mar 25 10:48:14 2027 GMT\nsubject=O=Cafe Shop, CN=orders.shop.test\nX509v3 Subject Alternative Name: \n    DNS:orders.shop.test, IP Address:127.0.0.1\n",
+ "captures": {
+  "tls13": {
+   "c2s": "1603010606010006020303daa7379d8f1bf61ce09223abc97a6365a9c64adc9b14b46561c2b1a3605ca30320210f119032f40e7c4315b0f33d77ab37f6f00468e9aad3c52754bf20fbd2d0690022130213031301c02cc030c02bc02fcca9cca8c024c028c023c027009f009e006b006701000597ff010001000000001500130000106f72646572732e73686f702e74657374000b000403000102000a0012001011ec001d0017001e0018001901000101002300000010000b000908687474702f312e310016000000170000000d0036003409050906090404030503060308070808081a081b081c0809080a080b080408050806040105010601030303010302040205020602002b00050403040303002d00020101003304ea04e811ec04c06eb2ca037414a1818d1f567a6dba2cbf479acad9494b474201c02a7ebc46c6d9485744b18f151d73110fc2d88846822c36126f30f70298880002bc52b9a96051da31a4c79a265949d1f788d0f77ba41a42b8f3cab480243be3074db0c21bb8a1c18619cfa9016eaa6acc9a43d12279eb22c35a4139cec4cff493a45c223c104b0e1654c1178665b9977848d0356b5c5af0152e8801291bdc3f3d672a9e9c0aaf7ccb46c51e36a1a7c2c22c2ca046a1e48e1787496c42778b892a27a26927402545720087b5abfa913b216b6b4c81cf2c6329b2a1c07f9299847a68b399ad192852b06669da226875c684c8367c16b5bfe7135375766d062541dd5cb3622b814e539405742cd4ec1a580bcde47544c9206d2a732a07b4101eda3b737c8c6cac67b8724c2b4203972bc30c19c986738b04d993eae58e6eda0357088fa2da4434806957040f85f229b5a4b16ce857cc564854a6bddfe7114a35be842257ea6186c3140c00f47c0d4c31a900a458716bea84a633d5ca3d227e3bc4cc88ec01be7937e95c9c5db8173746bbc0773640b672d5d76ac92b1e5b1876647cb080532cfcc78cc8879c417c05e49ab4b4179db06087c8003ba8d0546253b7081004b819cbac0c35e4783252978f7d5c76b62bc5533c1c49dc4f46dcaba5b61f8745568d277c370c62017299db54a68e818eae506636d8ad75941ba5344f6fe42d77148550f00b6c146e8a5229d11812529257cb667b2c94341159439ed23eb4f0cea4470539937b12ac460aaba4cdbac78f6a735599364385424d3410c6b9c6b1fa1894c2599c39214a3a36b3e96228a1651da099db198dce7264e6c5068b250e05960449546d2f8018f99c7069510f34c91da1127654173333f3722677b9690ab1e3324b45a6541141b6487c7fa08147b46148d958ca2f303853061f26226e5537929f17584debb9d156366e1b5c50a6b9ecf5c0395c6b1efb277d564d80c0aa8e67aac1011d84749bc91228d347518bb41d7c695dac957d0f5b12c2c92bb786aa50f01d54eb086c300251dc0a4e234a95761ff4702929d41f270cd0e111636beb013c690768b61dd1e978f7f7a560360bb235cf95c590bf7765f2bc3b7d1959c0e8951324c95f734b2a1399ecc1b82fb8030e76c9430b23068c53b3913c5af3c2fab595bf95028fab596da24c97770f469c3353b4b9f1018a7062575c524f717abddb4451c08405c59670b5416554971f03c6a3a67081a5b6666293c6cea2a40db98188fa73ae684859eb2769075cb014b6c0f377bbf5beba687c553cccfe99086af867fc465bbb893e0c677f34b8ccbbf3936cb6bf9a1504c08373cc590181e3bc1aab3588046cd7c7c76854262f406dbde37ed2a8b599c39f3ad0568368b73b0332ec3268c6081888d51f6fd427e4c8601194ca7e761e543b5c4179bff4f4355c9b3785293c7a53c9d496110b4850501c66df05bde8474211e5602d8a657da34b07331702195e9bf7092a816d89d869b6a14259b4cedd78c9270a04b89520bebca2bc19383f89aa0601052ee621aec50be4ba30ce277651a1c812996cd53829bdf56627378a2742021ab8aaaf3a9bea481ea9c98c11d5679af3c7a0174de84c7e100769682334dcb96a407121924ccfebee72bd1ff1dedd5753f75d3bbad57d4530f469e281798c41a91d7e9b9e1df1f4cf80b41f2d9a0962004ce986e72b6d8f488a34001d002016dfbe1feaf1f02ae897b18a592cadf495f0b6ba8ef65d404f16e167881ad128001b000504000100031403030001011703030045470215e3aad20686dd767994e155a916070f0b4241ba9d49fdd1c4cc821750ef50d42ba60123f8d43644ffeb7a5e2e91dbf315b4e0430280fe4fc5d3d404658a4fd2f5b45917030300205e211d1a63f553146eef7f6e8dc55f8065fbe0f2d67755718b0f625248856d98",
+   "s2c": "16030304ba020004b603037c0e0b0808a51941d65f78913f277d175ddb5eb97b35289f7a56de79d80a52c820210f119032f40e7c4315b0f33d77ab37f6f00468e9aad3c52754bf20fbd2d069130200046e002b000203040033046411ec04600a39da4037b4de93053440c8c8074629fb604b636f7526c24110ab1f0f058060b546bbd84fcb34d48a3ce6adf46d63a337b078e4ef058391d077eaaec11a62e8ee466df18aa7cb3d3eba8f1d11ae623ce564dfaa53b0b037cb87c72445e21c38d1e2489ecb1e666b3ee98ec2eda04d5d2d1b1eda07cf13c51ef9a5ba72401ad67149992983e2baf269d397fcb394ba2dc262c415c6c57d2404d0210cb1a1b627489136cdb10a61af04aaabae294845b16bd06a6207dd2fe87a64f6e77d0b98016a948ee01318cb5cb7224003062c0e2ffa14f9cd7e6c36b1276d505e744e6ce02fdcd803a05fa2cf6987cf486a6f78d19810e623cdfd1b790b701b09a7bdaed18dbdccc31df7f5b3e4a8a37cd60059cbea8250083fcbd09572bed00899a0efa4ba8d5e61d5b07c65cbe635ee68daaa78cc62ed76e0d778b0357fe9eab469060c5f675cd2ab4bdec82213102333d59cd4de904e36a553c9bc45f07fbaa2a28850b0fdd4cd02a5424a3b8de4b6af74536bd6a6ef7e528bff04a4a8675052fa01a9278b14910e3ac70cbceec52d6d7d483564fb05207d05a73c6c0ed9c0370667926114afed33d48af2eaf1a00c278a53a79f5f72ffeab3fcc8377df245c8a6f7a641851e735febb43e6a342785f644fd1e3845492f3e594b755ca1a9d472c69e1a9a260c9d7cbda16940d65be2a47b5a146c3d50dcdcd3490e6ec91f7217b8b099124ffc50a371a8a9993561f2c98e47d1f2b90e6854970a0e3466e9c12bcfad339a2e2d610215cec2f6c4ffadd04739c1557d198c30630e53f9becf4e573acc657fe2c940de06aa83735aaabd9208a67c60a3f2c425ef8417ec0605f36b129e78c5d8962e61be4760457b7c64d28a9e961c4f1bc204e9fac14ce69c2d71e8cc842ba3d8c90abeec72ec2d7431fd461f275301901377e4efb81eebc4277d00d48f74950700f228a914e3c988b85d631e848fa2f2a4c196bd89a24ae6f66b81d5506f0900281338463e5176efe3a0616f3eea8199ced9696556777eefcfe26e4b3c09d3871fb75af85b136dac41474db678e5be030f49a2769a1b92b6467faca3cc21879ac1b297211aa61255a3e8713eb19926e68558216ffa9b8f3f91f0d8cbc0c6cb595d4fc294b9784d30faba9113d76b0e93d958d425010575c1a925bc89ca05e6a105193b14f4da3344e230c1ceb9faa0901a81587ef76f2bd0a83cf3f7bc75c33cfc7ca16c53f4108fd66b2fdc2bfd86256ed42424b5b6b1741aff728ae3f686bb06613cdf983cb686de92b77fddd1182773d72e62a76b4b512e2fd751e7db2555815e93fec510fdb9a9ed6d8f675b8ccb9ba5fdff60aad325ea6793587902171f06cd0540f1c7611a960820267b1ae39a6baf8d43a5e3ebc994bffcd976b0a8000989ea476145ff30e53123081f1b2cb5d968f56ac6cea47fd0e74b5e3d7fdb89866b4a64d7d02d63439a0f24c5a9db16bf036ecc8e1759450395b4388b709b30dbc22beed01701da0aa274e0084413d1b6e18ab70380a583c99f9f7d022c58b6b21a8cbd1395ce794671e765957f1fccd233576b4fe987960e02cd3e481403030001011703030017bf7dc6c68f2f85f9163f5a49bb845b08a485b69e2f2c5417030302100c93910d8500d09dc6faa030df2dde1586356783460c786a840d5363806c90283e974e2b5c32e7883bd68497473bd701430b4df68f35b827e62a8336668988b7314db85e76a16c4d7931b331499467b3267811b92883e05e4f14d6e1901e8d7246f92934dfcdb357727fb725299b193e32b6558ba5d304db9823528d9aca5bfb391a070ae3311ed3387da2c3fd3be722c0d468d6031a9a064f0b961ca67c8472542644a869c814c1f15e8379f549378d7322edf3190c32498dc2d6d848848760cdb48384c0a919b898b5dc5df5659dc5aeccb7973c9e96ed178a1b9af579aedc31d4fed0e9dfcf307194dd06320d4be056564dbb86e3f4669837c8ac243310d0e41e8298146771e17f8061b8279da7cb71f77bc7d00d068e3a2f7de17d0f7222dbc5d7d8732d52fbc3244fdc4c26ce689b9f6cdb6d663f0e5b6e763428a8188d445a0e273932246a835387e75dec49136b0ede64c2a77bc07c020dbfdf45fe37ec97c75321fca33b84ad4b4346c917be9e7f2057b141c9cc6dbd56c580a2988080b414ef31af0c0d870f0ff587406b8d455fdd07bc2996982285fa5fa93afa390f7ae96d076982f585bb9dddb3f6a747d985f333ff5a0d0c031bc5a01bf1aa54cd039342b8d2c9281ec7fa0bb57926208920ce0af7093d121b0364346da0f7de3f9a32f224039e67e83a23a70353d28f38dddb196e645626e0b225ed92db48730bbf0bc1b1976ab576a23cf1bc5d5611170303005eec4b986f994440158cb7a5adeb5d3a2eeec5f36078ccfd11b37542b9c287d26b9f78b0ffb37181b39deb81fc6082f52924b23e797e9499d57a04dcf669e7482c033900a22ae7de0a15a4761ee97d4c82cad811a8bf0e79c618aa8cb326031703030045a0ab0f07d272cb9aa8218692f2e27f4896b3dd0dbaaa64d234669fcb0b37b3c56fe9c18aa6dacbb8e462e4ff98e2c264b9d2f3eb14109e548dfd0ea009a992e8dd335bfe3817030300fadfb621265c9d154c015fa5f747509117d4a638b4cd95ba898d1c12c72f115b595e570537fba375ef1c10fc03d683b75cea8ea75a66fd1a639f6639f5262d4af28eca1f81553f54a23160702acd46d312111eff4b6c7a5c8ac81d01e9a2ad1e4e06ae99a0477d426d414de3ed27387aaccf07af275c08d530a13da1dbd2ed811a19c879792ada528a27c083902cdd4fa50f1d6ecc55239781b0834013ff96299a1483ae7836cf011b4e5e1dcf903a2bf0fdcc56bc93cc3072cb0c6f60aeb5274b7e57651ca7fe534a6621ecc15da77b674254ccaa3f447e11a08cd4a5c926dd3c4a41be329a483523651e48696d9a286d37a445e1bd7aff52238517030300fab9ea29f9b0f88cfb8468d14be879fcc55e530ea9a47f6935df1a3237d20f4446bde0f8d7604cf4ae9f689c59e33e283ec3ddd53df9814b2102c5dc7b79262d6b29fdd55d7b5f661fd905166c043df1eee89471cf45222be1c3e5de49038d6caf674ff93cf6f80dd78e1ba79d7a4528e19aac79471d8bd4b1741c244fb7125733484c87a26b8e07a801be94f98335069e0abea6935bdc495a0b420b595aeca03a379415c722e638abf77f46960f7fc55dacf1873235d8d673203cc5afd03c660e2fff8f2159d5f2cf7e148c9cca9a4e029f3d29d8f96fe0256941b6b4f36fa26c2bc8a0c995464388a5256fc91c4c99286140e0ce3c6851230cad1703030024c4a054c10d99cb9b8f748a990e880ce91e320069f037c952ccecf32a54ec052eeec9d7bc",
+   "summary": {
+    "client_hello": {
+     "legacy_version": 771,
+     "ciphers": [
+      4866,
+      4867,
+      4865,
+      49196,
+      49200,
+      49195,
+      49199,
+      52393,
+      52392,
+      49188,
+      49192,
+      49187,
+      49191,
+      159,
+      158,
+      107,
+      103
+     ],
+     "versions": [
+      772,
+      771
+     ],
+     "groups": [
+      4588,
+      29,
+      23,
+      30,
+      24,
+      25,
+      256,
+      257
+     ],
+     "key_shares": [
+      4588,
+      29
+     ],
+     "sni": "orders.shop.test",
+     "alpn": [
+      "http/1.1"
+     ]
+    },
+    "server_hello": {
+     "version": 772,
+     "cipher": 4866,
+     "group": 4588
+    },
+    "c2s": [
+     [
+      "handshake",
+      1542,
+      [
+       "client_hello"
+      ]
+     ],
+     [
+      "change_cipher_spec",
+      1,
+      []
+     ],
+     [
+      "application_data",
+      69,
+      []
+     ],
+     [
+      "application_data",
+      32,
+      []
+     ]
+    ],
+    "s2c": [
+     [
+      "handshake",
+      1210,
+      [
+       "server_hello"
+      ]
+     ],
+     [
+      "change_cipher_spec",
+      1,
+      []
+     ],
+     [
+      "application_data",
+      23,
+      []
+     ],
+     [
+      "application_data",
+      528,
+      []
+     ],
+     [
+      "application_data",
+      94,
+      []
+     ],
+     [
+      "application_data",
+      69,
+      []
+     ],
+     [
+      "application_data",
+      250,
+      []
+     ],
+     [
+      "application_data",
+      250,
+      []
+     ],
+     [
+      "application_data",
+      36,
+      []
+     ]
+    ]
+   }
+  },
+  "curl": {
+   "summary": {
+    "client_hello": {
+     "legacy_version": 771,
+     "ciphers": [
+      4866,
+      4867,
+      4865,
+      49196,
+      49200,
+      159,
+      52393,
+      52392,
+      52394,
+      49195,
+      49199,
+      158,
+      49188,
+      49192,
+      107,
+      49187,
+      49191,
+      103,
+      49162,
+      49172,
+      57,
+      49161,
+      49171,
+      51,
+      157,
+      156,
+      61,
+      60,
+      53,
+      47
+     ],
+     "versions": [
+      772,
+      771
+     ],
+     "groups": [
+      4588,
+      29,
+      23,
+      30,
+      24,
+      25,
+      256,
+      257
+     ],
+     "key_shares": [
+      4588,
+      29
+     ],
+     "sni": "orders.shop.test",
+     "alpn": [
+      "h2",
+      "http/1.1"
+     ]
+    },
+    "server_hello": {
+     "version": 772,
+     "cipher": 4866,
+     "group": 4588
+    },
+    "c2s": [
+     [
+      "handshake",
+      1571,
+      [
+       "client_hello"
+      ]
+     ],
+     [
+      "change_cipher_spec",
+      1,
+      []
+     ],
+     [
+      "application_data",
+      69,
+      []
+     ],
+     [
+      "application_data",
+      102,
+      []
+     ]
+    ],
+    "s2c": [
+     [
+      "handshake",
+      1210,
+      [
+       "server_hello"
+      ]
+     ],
+     [
+      "change_cipher_spec",
+      1,
+      []
+     ],
+     [
+      "application_data",
+      23,
+      []
+     ],
+     [
+      "application_data",
+      528,
+      []
+     ],
+     [
+      "application_data",
+      96,
+      []
+     ],
+     [
+      "application_data",
+      69,
+      []
+     ],
+     [
+      "application_data",
+      250,
+      []
+     ],
+     [
+      "application_data",
+      250,
+      []
+     ],
+     [
+      "application_data",
+      61,
+      []
+     ]
+    ]
+   }
+  },
+  "tls12": {
+   "c2s": "16030100c8010000c4030379aae2b37b98819f49a8459f273aee53bec159e86b33af600308352f2a5ee30c00001cc02cc030c02bc02fcca9cca8c024c028c023c027009f009e006b00670100007fff010001000000001500130000106f72646572732e73686f702e74657374000b000403000102000a000c000a001d0017001e00180019002300000010000b000908687474702f312e310016000000170000000d002a0028040305030603080708080809080a080b08040805080604010501060103030301030204020502060216030300251000002120c9f695272ebf595d9a92288d61aa9f998847ba767356c24bdc9d4b52ce899c491403030001011603030028f9c1bc90bea75fe9eafd1913cfacbd08a5a4aeaa0225aa7b8246da66f7bdbf3ad3c07c097efc94f91703030027f9c1bc90bea75feae596e1bdbcefa69106f9c30707bb20a773a309543a118c3fd07b626396fac6",
+   "s2c": "16030300410200003d030374fb64ac24ea083eb0d7ba00cdb5dc5fa25f757226bab3e6b21ab1b72e19055600c02c000015ff01000100000b000403000102002300000017000016030301fc0b0001f80001f50001f2308201ee30820194a0030201020214317490894f30e3a9d75890cd69c3c98936d6c505300a06082a8648ce3d040302303031123010060355040a0c09436166652053686f70311a301806035504030c11436166652053686f7020526f6f74204341301e170d3236313232353130343831345a170d3237303332353130343831345a302f31123010060355040a0c09436166652053686f703119301706035504030c106f72646572732e73686f702e746573743059301306072a8648ce3d020106082a8648ce3d030107034200042559aad9645614aec3be4edf51f47406b36bd49808e3e26b7317d70bac202891190eaff2ea88874ce51a793a6e048c620aaf0ef4aa618a86cb8eb54e5bb3f8d0a3818c308189301d0603551d0e041604141a256cec7360303e7498241de9e0cd10a70319a3301f0603551d23041830168014823f471821d23326746b07255e1dd6d9dce9179f300f0603551d130101ff040530030101ff30210603551d11041a301882106f72646572732e73686f702e7465737487047f00000130130603551d25040c300a06082b06010505070301300a06082a8648ce3d040302034800304502207e8e3cca3b6bed76fa13c645f35d77e7d801387e05eee514fc44749cc3a593c002210090b1a15426d85084f16d5df7364ef65fc8231184cc56e24ebea1df70eeebf4f616030300730c00006f03001d20ab14c0d829e6ce6dff4d11d8afa8b3c68dd8f713b40122b298ec8af1fe9bef3a040300473045022036731daddfa3697988189fe6014be3bd5db67e8251e56c769747cbe238d7c02e022100f4c0e0609d0559d7ed4ff1f3974906a7b70b6fdfe6faa48013cfe311ddab976716030300040e00000016030300ba040000b600001c2000b00a005a533eb220ec20a936875690401777fb78d8050fe5ed7a730f8c73dabddd0be41e72ed93b4f863763f0288ae72cbe590d0dc5dbe72a8aac28d69a5994e8218d6d01169b3bb69432f5d6a5aae1b7ea09db7c46da8212d7908d498c9c38847bf4744d890c2282503dd6210d7a852d58c516b2a7f2a8b6049e216d7ecfead35e3a4462e0fcecf59cbec7b43f3ffd65130f80ed7207bdf7f92a9bee01dbe096a826b1e263ae5eca8a4264caf81818681140303000101160303002881e34d84b8ea099437fda5b829857282678f7014c813c61533c7c6cedb9d55fcc5c152ddc35c09b0170303002b81e34d84b8ea0995281820cbb77c41b24e3ef294c3780ea6890d92009990ff52014ffc6d6ef99f6783718e",
+   "summary": {
+    "client_hello": {
+     "legacy_version": 771,
+     "ciphers": [
+      49196,
+      49200,
+      49195,
+      49199,
+      52393,
+      52392,
+      49188,
+      49192,
+      49187,
+      49191,
+      159,
+      158,
+      107,
+      103
+     ],
+     "versions": [],
+     "groups": [
+      29,
+      23,
+      30,
+      24,
+      25
+     ],
+     "key_shares": [],
+     "sni": "orders.shop.test",
+     "alpn": [
+      "http/1.1"
+     ]
+    },
+    "server_hello": {
+     "version": 771,
+     "cipher": 49196,
+     "group": null
+    },
+    "c2s": [
+     [
+      "handshake",
+      200,
+      [
+       "client_hello"
+      ]
+     ],
+     [
+      "handshake",
+      37,
+      [
+       "client_key_exchange"
+      ]
+     ],
+     [
+      "change_cipher_spec",
+      1,
+      []
+     ],
+     [
+      "handshake",
+      40,
+      [
+       "249"
+      ]
+     ],
+     [
+      "application_data",
+      39,
+      []
+     ]
+    ],
+    "s2c": [
+     [
+      "handshake",
+      65,
+      [
+       "server_hello"
+      ]
+     ],
+     [
+      "handshake",
+      508,
+      [
+       "certificate"
+      ]
+     ],
+     [
+      "handshake",
+      115,
+      [
+       "server_key_exchange"
+      ]
+     ],
+     [
+      "handshake",
+      4,
+      [
+       "server_hello_done"
+      ]
+     ],
+     [
+      "handshake",
+      186,
+      [
+       "new_session_ticket"
+      ]
+     ],
+     [
+      "change_cipher_spec",
+      1,
+      []
+     ],
+     [
+      "handshake",
+      40,
+      [
+       "129"
+      ]
+     ],
+     [
+      "application_data",
+      43,
+      []
+     ]
+    ]
+   }
+  }
+ },
+ "timing": {
+  "tls12": {
+   "full": {
+    "tcp": 106.3887549971696,
+    "tls": 214.21976201236248,
+    "total": 423.86377599905245,
+    "reused": false
+   },
+   "resumed": {
+    "tcp": 106.0962869960349,
+    "tls": 108.43521100468934,
+    "total": 318.3962819748558,
+    "reused": true
+   }
+  },
+  "tls13": {
+   "full": {
+    "tcp": 103.66743500344455,
+    "tls": 105.58424700866453,
+    "total": 317.0939669944346,
+    "reused": false
+   },
+   "resumed": {
+    "tcp": 104.9327990040183,
+    "tls": 105.24360599811189,
+    "total": 313.33981998614036,
+    "reused": true
+   }
+  }
+ },
+ "mtls": {
+  "results": {
+   "None": {
+    "client": "SSLError: TLSV13_ALERT_CERTIFICATE_REQUIRED"
+   },
+   "store-001": {
+    "client": "OK order item=101"
+   },
+   "store-002": {
+    "client": "SSLError: SSLV3_ALERT_CERTIFICATE_EXPIRED"
+   },
+   "store-009": {
+    "client": "拒否：unknown_store"
+   },
+   "rogue": {
+    "client": "SSLError: TLSV1_ALERT_UNKNOWN_CA"
+   }
+  },
+  "server_log": [
+   "待ち受け中 :8443 --mtls",
+   "握手の失敗 SSLError PEER_DID_NOT_RETURN_A_CERTIFICATE",
+   "受け取り TLSv1.3 store-001 b'order item=101\\n'",
+   "握手の失敗 SSLCertVerificationError certificate has expired",
+   "拒否 unknown_store",
+   "握手の失敗 SSLCertVerificationError unable to get local issuer certificate"
+  ]
+ },
+ "fake": {
+  "yamada": "返事： OK （TLSv1.3）",
+  "fixed": "do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/usr/local/lib/python3.14/ssl.py\", line 1383, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1087)",
+  "fake_log": [
+   "にせのサーバー :8443",
+   "盗み見：b'order store=store-001 item=101 qty=2 card=4111-xxxx-xxxx-1111\\n'",
+   "相手が握手をやめた：TLSV1_ALERT_UNKNOWN_CA"
+  ]
+ },
+ "real": {
+  "yamada": "返事： OK order store=store-001 item=101 qty=2 car （TLSv1.3）",
+  "fixed": "返事： OK order store=store-001 item=101 qty=2 （TLSv1.3）"
+ }
+}

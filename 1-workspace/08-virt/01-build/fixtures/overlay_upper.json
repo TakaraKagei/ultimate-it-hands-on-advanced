@@ -1,0 +1,33 @@
+{
+ "merged_c1": {
+  "app.py": "file print('hello')",
+  "data": "dir",
+  "data/photos.bin": "file 67108864 bytes",
+  "etc": "dir",
+  "etc/hours.txt": "file 8:00-20:00\nsun closed",
+  "logs": "dir",
+  "logs/today.log": "file new",
+  "notes.txt": "file c1 only"
+ },
+ "upper_c1": {
+  "data": "dir",
+  "data/photos.bin": "file 67108864 bytes",
+  "etc": "dir",
+  "etc/hours.txt": "file 8:00-20:00\nsun closed",
+  "etc/menu.txt": "char 0,0",
+  "logs": "dir opaque",
+  "logs/today.log": "file new",
+  "notes.txt": "file c1 only"
+ },
+ "merged_c2": {
+  "app.py": "file print('hello')",
+  "data": "dir",
+  "data/photos.bin": "file 67108864 bytes",
+  "etc": "dir",
+  "etc/hours.txt": "file 8:00-20:00",
+  "etc/menu.txt": "file blend 480",
+  "logs": "dir",
+  "logs/old1.log": "file old",
+  "logs/old2.log": "file old"
+ }
+}

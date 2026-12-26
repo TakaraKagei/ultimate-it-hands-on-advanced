@@ -1,0 +1,6 @@
+{
+ "note": "直したい値（練習用）。モジュールにしたあと、別の変更として出す",
+ "prod": {"backup_days": 14, "log_days": 30},
+ "stg": {"db_size": "medium", "extra_tags": "{ owner = \"web\" }"},
+ "dev": {"extra_tags": "{ owner = \"web\" }"}
+}

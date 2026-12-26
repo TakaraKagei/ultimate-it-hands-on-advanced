@@ -1,0 +1,76 @@
+{
+ "fsync": {
+  "always": {
+   "writes_per_sec": 48668,
+   "us_per_write": 20.5
+  },
+  "fullfsync": {
+   "writes_per_sec": 263,
+   "us_per_write": 3807.1
+  },
+  "batch100": {
+   "writes_per_sec": 725719,
+   "us_per_write": 1.4
+  },
+  "never": {
+   "writes_per_sec": 1159869,
+   "us_per_write": 0.9
+  }
+ },
+ "kill": {
+  "always": {
+   "rounds": 15,
+   "acked_but_lost": 0,
+   "kept_beyond_ack_max": 1
+  },
+  "batch": {
+   "rounds": 15,
+   "acked_but_lost": 0,
+   "kept_beyond_ack_max": 50
+  }
+ },
+ "torn": {
+  "trials": 500,
+  "prefix_ok": 500,
+  "bitflip_stopped_before_or_at": 500
+ },
+ "lsm": {
+  "compact_none": {
+   "sec": 0.3,
+   "puts_per_sec": 337169,
+   "sstables": 50,
+   "write_amp": 2.85,
+   "disk_mb": 6.8,
+   "miss_reads_per_get": 0.419,
+   "miss_us": 49.7,
+   "hit_reads_per_get": 1.2,
+   "hit_us": 48.6
+  },
+  "compact_every_10": {
+   "sec": 0.99,
+   "puts_per_sec": 100708,
+   "sstables": 1,
+   "write_amp": 7.3,
+   "disk_mb": 6.8,
+   "miss_reads_per_get": 0.007,
+   "miss_us": 1.2,
+   "hit_reads_per_get": 1.0,
+   "hit_us": 21.4
+  },
+  "bloom_1bit_miss_reads_per_get": 31.69,
+  "sstables_weak": 50,
+  "sqlite": {
+   "sec": 0.19,
+   "puts_per_sec": 527955,
+   "disk_mb": 5.9
+  }
+ },
+ "pg": {
+  "on": {
+   "commits_per_sec": 10333
+  },
+  "off": {
+   "commits_per_sec": 35590
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "note": "練習用の架空の脆弱性情報。ID・内容は本物ではない。パッケージ名とバージョンの形だけ、Debian 13 に合わせてある。",
+ "advisories": [
+  {"id": "UITHO-2026-0001", "source": "openssl", "fixed": "3.5.10-1~deb13u2", "severity": "high", "summary": "（練習用）証明書の確かめの不具合"},
+  {"id": "UITHO-2026-0002", "source": "glibc", "fixed": "2.41-12+deb13u5", "severity": "medium", "summary": "（練習用）文字列の関数の不具合"},
+  {"id": "UITHO-2026-0003", "source": "zlib", "fixed": "1:1.3.dfsg+really1.3.1-1+deb13u2", "severity": "critical", "summary": "（練習用）展開のときのはみ出し"},
+  {"id": "UITHO-2026-0004", "source": "sqlite3", "fixed": "3.46.1-7+deb13u2", "severity": "high", "summary": "（練習用）問い合わせの不具合"},
+  {"id": "UITHO-2026-0005", "source": "bash", "fixed": "5.2.37-2+deb13u1", "severity": "low", "summary": "（練習用）補完の不具合"},
+  {"id": "UITHO-2026-0006", "source": "perl", "fixed": null, "severity": "medium", "summary": "（練習用）まだ直っていない不具合"},
+  {"id": "UITHO-2026-0007", "source": "tzdata", "fixed": "2026a-1", "severity": "low", "summary": "（練習用）古い時差の情報"},
+  {"id": "UITHO-2026-0008", "source": "curl", "fixed": "8.14.1-2+deb13u1", "severity": "high", "summary": "（練習用）入っていないパッケージ"},
+  {"id": "UITHO-2026-0009", "source": "ncurses", "fixed": "6.5+20250216-2~deb13u1", "severity": "medium", "summary": "（練習用）~ の付いた修正版"}
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "note": "こもれびの決まり（練習用）",
+ "rules": [
+  {"key": "db.backup_days", "env": "prod", "min": 7},
+  {"key": "logs.retention_days", "env": "prod", "min": 30},
+  {"key": "*.tags.owner", "env": "*", "required": true},
+  {"key": "alarm.threshold", "env": "prod", "required": true}
+ ]
+}

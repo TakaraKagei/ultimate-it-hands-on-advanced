@@ -1,0 +1,1 @@
+{"説明": "メニューは5秒、画像は1日", "cache_control": {"/menu.json": "public, max-age=5", "/img/": "public, max-age=86400", "/api/": "private, no-store"}}

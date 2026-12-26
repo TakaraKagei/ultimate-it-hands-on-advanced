@@ -1,0 +1,24 @@
+{
+ "note": "tools/site.py を実験室のコンテナで動かし、Claude デスクトップアプリに組みこまれたブラウザ（Chrome 156 系、表示の大きさ 1024×768）で、2026-12-25 に測った。このブラウザでは、遅い画像やスクリプトが届くまで最初の描画（FCP）が出なかったので、FCP・LCP の時刻は参考の値。",
+ "user_agent": "Chrome/156.0.8078.159（組みこみのブラウザ）",
+ "viewport": [1024, 768],
+ "render_blocking": {
+  "css=1500": {"style.css": ["blocking", 1528], "app.js(defer)": ["non-blocking", 18], "hero.png": ["non-blocking", 21], "domInteractive": 1529, "DOMContentLoaded": 1529},
+  "js=blocking&js_delay=2000": {"app.js": ["blocking", 2021], "domInteractive": 2023, "DOMContentLoaded": 2023},
+  "js=defer&js_delay=2000": {"app.js": ["non-blocking", 2024], "domInteractive": 14, "DOMContentLoaded": 2025},
+  "js=async&js_delay=2000": {"app.js": ["non-blocking", 2021], "domInteractive": 20, "DOMContentLoaded": 20}
+ },
+ "paint_ms": {
+  "base": {"fcp": 228, "lcp": 228, "lcp_el": "img"},
+  "css=1500": {"fcp": 1784, "lcp": 1784},
+  "img=2000": {"fcp": 2208, "lcp": 2208, "lcp_el": "img"},
+  "js=none&img=2000": {"fcp": 2160, "lcp": 2160, "note": "スクリプトがなくても、画像が届くまで描画が出なかった（このブラウザのふるまい）"}
+ },
+ "cls": {
+  "img=800&size=no": {"cls": 0.1058, "shifts": [[834, 0.1053], [835, 0.0003], [990, 0.0002]], "img_box": {"top": 101, "width": 900, "height": 506}},
+  "banner=1200": {"cls": 0.1441, "shifts": [[230, 0.0004], [1216, 0.1437]], "banner_px": 180},
+  "banner=1200&reserve=yes": {"cls": 0.0004, "shifts": [[273, 0.0004]]},
+  "banner=1200&img=800&size=no": {"cls": 0.2496, "shifts": [[822, 0.1053], [823, 0.0003], [1000, 0.0002], [1218, 0.1437]]}
+ },
+ "interaction_ms": {"click=0": 48, "click=300": 336}
+}

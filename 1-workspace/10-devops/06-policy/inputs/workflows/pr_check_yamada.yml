@@ -1,0 +1,11 @@
+# 山田さんの、外からの PR も試すワークフロー（教材用）
+name: pr-check
+on: pull_request_target
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@1111111111111111111111111111111111111111
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - run: make test

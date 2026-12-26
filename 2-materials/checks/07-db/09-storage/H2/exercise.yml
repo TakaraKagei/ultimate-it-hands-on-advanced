@@ -1,0 +1,9 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-DB-009-H2
+lesson: A01-DB-009
+target: 07-db/09-storage         # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/db/A01-DB-009
+files:                           # 学習者が作るファイル
+  - lsm.py
+needs:
+  - {file: wal.py, from: A01-DB-009-H1}

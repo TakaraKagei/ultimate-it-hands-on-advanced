@@ -1,0 +1,9 @@
+{
+  "説明": "お店のルーターの BGP の設定（山田）。ISP-A と ISP-B の両方から全部の経路をもらい、もらった経路は全部、両方に伝える",
+  "asn": 64510,
+  "neighbors": [
+    {"asn": 64499, "name": "ISP-A", "receive": "all", "send": "all"},
+    {"asn": 64500, "name": "ISP-B", "receive": "all", "send": "all"}
+  ],
+  "export": "all"
+}

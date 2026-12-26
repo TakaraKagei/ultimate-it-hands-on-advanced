@@ -1,0 +1,13 @@
+ja	en
+朝のピークは、1秒に8件の注文が来ます。	At the morning peak, eight orders arrive every second.
+注文が成功した割合を、月に99.9%以上に保ちます。	We keep the order success rate above 99.9% each month.
+新しいメニューの画面が効いたかを、A/Bテストで確かめます。	We check with an A/B test whether the new menu screen worked.
+在庫が少なくなったら、店長に通知を送ります。	When stock runs low, we send a notice to the store manager.
+会員の予約は、前日の夜までに確定します。	Member reservations are confirmed by the night before.
+決済が失敗したときは、もう一度だけ自動でやり直します。	When a payment fails, we retry it automatically only once.
+データベースのバックアップは、毎晩3時に取ります。	We back up the database every night at three.
+こもれびの日は、ふだんの10倍の注文が来ます。	On Komorebi Day, ten times the usual orders come in.
+エラーが増えたら、すぐに前の版に戻します。	If errors increase, we roll back to the previous version at once.
+アプリの通知は、夜10時から朝8時までは送りません。	The app sends no notifications from 10 p.m. to 8 a.m.
+店ごとの売上を、毎朝ダッシュボードに表示します。	We show the sales of each store on the dashboard every morning.
+問い合わせの答えは、必ず人が確かめてから送ります。	A person always checks answers to inquiries before sending them.

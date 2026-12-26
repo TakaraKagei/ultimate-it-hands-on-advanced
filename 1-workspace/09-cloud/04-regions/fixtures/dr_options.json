@@ -1,0 +1,11 @@
+{
+ "note": "東京リージョンが止まったときの案。費用は練習用の見積もり（月・円）。RPO・RTO は秒",
+ "requirement": {"rpo_s": 60, "rto_s": 900, "commit_budget_ms": 50},
+ "options": [
+  {"name": "backup-restore", "label": "バックアップから戻す", "rpo_s": 86400, "rto_s": 14400, "commit_extra_ms": 0, "monthly_yen": 30000},
+  {"name": "pilot-light", "label": "DB だけ複製しておく", "rpo_s": 1, "rto_s": 1800, "commit_extra_ms": 0, "monthly_yen": 60000},
+  {"name": "warm-standby", "label": "小さく動かしておく", "rpo_s": 1, "rto_s": 300, "commit_extra_ms": 0, "monthly_yen": 120000},
+  {"name": "sync-standby", "label": "同期で複製する", "rpo_s": 0, "rto_s": 300, "commit_extra_ms": 80, "monthly_yen": 130000},
+  {"name": "active-active", "label": "両方で受け付ける", "rpo_s": 1, "rto_s": 60, "commit_extra_ms": 0, "monthly_yen": 250000}
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "boundary": {
+  "host_os": "Darwin",
+  "host_cpus": 10,
+  "host_mem_gb": 16,
+  "vm_cpus": 2,
+  "vm_mem_gb": 3.8,
+  "vm_kernel": "6.8.0-117-generic",
+  "vm_arch": "aarch64",
+  "dmi_product": "Apple Virtualization Generic Platform",
+  "virtio_devices": 9
+ },
+ "files_inside_vm": {
+  "write_2000_ms": 24.4,
+  "read_2000_ms": 9.4,
+  "stat_2000_ms": 1.7,
+  "write_64mb_fsync_ms": 17.7
+ },
+ "files_bind_mount": {
+  "write_2000_ms": 275.0,
+  "read_2000_ms": 147.8,
+  "stat_2000_ms": 25.5,
+  "write_64mb_fsync_ms": 28.7
+ },
+ "files_host_native": {
+  "write_2000_ms": 77.6,
+  "read_2000_ms": 22.4,
+  "stat_2000_ms": 2.0,
+  "write_64mb_fsync_ms": 6.1
+ },
+ "cpu_container": {
+  "calc_ms": 142,
+  "getppid_ns": 165,
+  "time_ns": 48
+ },
+ "cpu_host": {
+  "calc_ms": 137,
+  "getppid_ns": 111,
+  "time_ns": 33
+ },
+ "container_start_s": 0.114
+}

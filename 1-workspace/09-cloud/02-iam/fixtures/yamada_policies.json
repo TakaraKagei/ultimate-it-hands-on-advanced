@@ -1,0 +1,18 @@
+{
+ "app_role": {"Version": "2012-10-17", "Statement": [
+  {"Sid": "EverythingButIam", "Effect": "Allow", "NotAction": "iam:*", "Resource": "*"}
+ ]},
+ "app_role_fixed": {"Version": "2012-10-17", "Statement": [
+  {"Sid": "Orders", "Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject"], "Resource": "arn:aws:s3:::komorebi-orders/orders/*"},
+  {"Sid": "Table", "Effect": "Allow", "Action": ["dynamodb:GetItem", "dynamodb:PutItem"], "Resource": "arn:aws:dynamodb:ap-northeast-1:111122223333:table/orders"},
+  {"Sid": "Logs", "Effect": "Allow", "Action": "logs:PutLogEvents", "Resource": "*"}
+ ]},
+ "bucket": {"Version": "2012-10-17", "Statement": [
+  {"Sid": "ForCdn", "Effect": "Allow", "Principal": "*", "Action": "s3:GetObject", "Resource": "arn:aws:s3:::komorebi-orders/*"},
+  {"Sid": "Partner", "Effect": "Allow", "Principal": {"AWS": "*"}, "Action": "s3:GetObject", "Resource": "arn:aws:s3:::komorebi-orders/shared/*",
+   "Condition": {"StringEquals": {"aws:PrincipalAccount": "444455556666"}}},
+  {"Sid": "Backup", "Effect": "Allow", "Principal": {"AWS": "arn:aws:iam::777788889999:root"}, "Action": "s3:*", "Resource": ["arn:aws:s3:::komorebi-orders", "arn:aws:s3:::komorebi-orders/*"]},
+  {"Sid": "DenyDeleteWithoutMfa", "Effect": "Deny", "Principal": "*", "Action": "s3:DeleteObject", "Resource": "arn:aws:s3:::komorebi-orders/*",
+   "Condition": {"Bool": {"aws:MultiFactorAuthPresent": "false"}}}
+ ]}
+}

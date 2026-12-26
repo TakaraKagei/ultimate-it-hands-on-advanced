@@ -1,0 +1,35 @@
+{
+ "base_backup_mb": "31",
+ "rows_at_backup": 600,
+ "rows_before_accident": 1200,
+ "time_before_accident": "2026-12-25 18:16:07.792148+00",
+ "rows_just_before_accident": 1300,
+ "accident_xid": "1151",
+ "accident_time": "2026-12-25 18:16:08.473606+00",
+ "rows_after_accident": 200,
+ "archived_wal_files": 126,
+ "waldump_lines": 2246,
+ "restore": {
+  "time": {
+   "target": {
+    "recovery_target_time": "2026-12-25 18:16:07.792148+00"
+   },
+   "sec": 0.64,
+   "rows": 1200
+  },
+  "xid": {
+   "target": {
+    "recovery_target_xid": "1151",
+    "recovery_target_inclusive": "false"
+   },
+   "sec": 0.64,
+   "rows": 1300
+  },
+  "end": {
+   "target": {},
+   "sec": 0.66,
+   "rows": 200
+  }
+ },
+ "rows_after_merge": 1500
+}

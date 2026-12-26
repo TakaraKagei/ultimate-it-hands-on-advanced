@@ -1,0 +1,98 @@
+[
+ {
+  "Plan": {
+   "Node Type": "Sort",
+   "Parallel Aware": false,
+   "Async Capable": false,
+   "Startup Cost": 184516.36,
+   "Total Cost": 187716.36,
+   "Plan Rows": 1280000,
+   "Plan Width": 12,
+   "Actual Startup Time": 290.806,
+   "Actual Total Time": 340.086,
+   "Actual Rows": 1280000.0,
+   "Actual Loops": 1,
+   "Disabled": false,
+   "Sort Key": [
+    "total DESC",
+    "id"
+   ],
+   "Sort Method": "external merge",
+   "Sort Space Used": 27640,
+   "Sort Space Type": "Disk",
+   "Shared Hit Blocks": 14368,
+   "Shared Read Blocks": 5638,
+   "Shared Dirtied Blocks": 0,
+   "Shared Written Blocks": 0,
+   "Local Hit Blocks": 0,
+   "Local Read Blocks": 0,
+   "Local Dirtied Blocks": 0,
+   "Local Written Blocks": 0,
+   "Temp Read Blocks": 6900,
+   "Temp Written Blocks": 6917,
+   "Plans": [
+    {
+     "Node Type": "Seq Scan",
+     "Parent Relationship": "Outer",
+     "Parallel Aware": false,
+     "Async Capable": false,
+     "Relation Name": "orders",
+     "Alias": "orders",
+     "Startup Cost": 0.0,
+     "Total Cost": 32800.0,
+     "Plan Rows": 1280000,
+     "Plan Width": 12,
+     "Actual Startup Time": 1.106,
+     "Actual Total Time": 64.162,
+     "Actual Rows": 1280000.0,
+     "Actual Loops": 1,
+     "Disabled": false,
+     "Shared Hit Blocks": 14362,
+     "Shared Read Blocks": 5638,
+     "Shared Dirtied Blocks": 0,
+     "Shared Written Blocks": 0,
+     "Local Hit Blocks": 0,
+     "Local Read Blocks": 0,
+     "Local Dirtied Blocks": 0,
+     "Local Written Blocks": 0,
+     "Temp Read Blocks": 0,
+     "Temp Written Blocks": 0
+    }
+   ]
+  },
+  "Planning": {
+   "Shared Hit Blocks": 130,
+   "Shared Read Blocks": 0,
+   "Shared Dirtied Blocks": 0,
+   "Shared Written Blocks": 0,
+   "Local Hit Blocks": 0,
+   "Local Read Blocks": 0,
+   "Local Dirtied Blocks": 0,
+   "Local Written Blocks": 0,
+   "Temp Read Blocks": 0,
+   "Temp Written Blocks": 0
+  },
+  "Planning Time": 0.131,
+  "Triggers": [],
+  "JIT": {
+   "Functions": 2,
+   "Options": {
+    "Inlining": false,
+    "Optimization": false,
+    "Expressions": true,
+    "Deforming": true
+   },
+   "Timing": {
+    "Generation": {
+     "Deform": 0.021,
+     "Total": 0.043
+    },
+    "Inlining": 0.0,
+    "Optimization": 0.075,
+    "Emission": 1.023,
+    "Total": 1.14
+   }
+  },
+  "Execution Time": 371.046
+ }
+]

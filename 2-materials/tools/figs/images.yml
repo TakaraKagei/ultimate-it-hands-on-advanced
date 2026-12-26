@@ -1,0 +1,644 @@
+- id: start-hero
+  file: 2-materials/lessons/advanced/00-start/img/hero.webp
+  aspect: '16:9'
+  alt: こもれび珈琲が全国のチェーンになり、たくさんの店とスマートフォンの注文が、一つの仕組みにつながっている様子
+  prompt: A bird's-eye view of a cozy Japanese coffee chain that has grown into many small shops across a stylized map of Japan. Thin glowing lines connect each shop and many smartphones held by customers to a single friendly cloud-shaped server in the center. A small team of engineers stands on a hill looking at the network with curiosity, holding a magnifying glass and a notebook.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: start-principles
+  file: 2-materials/lessons/advanced/00-start/img/principles.webp
+  aspect: '16:9'
+  alt: 3つの場面。左は時計を分解して歯車を手に取る人、中央はホワイトボードの2つの案を見比べて考える人、右は透明なロボットの中の歯車や光の流れを虫めがねでのぞく人
+  prompt: 'A horizontal triptych of three gentle scenes side by side, separated by soft vertical gaps. Left scene: a curious person at a workbench carefully taking apart a mechanical clock, holding a small gear up to the light, tools spread out neatly. Middle scene: a person standing in front of a large blank whiteboard with two different simple diagrams made only of shapes and arrows, hand on chin, comparing them thoughtfully. Right scene: a person looking through a large magnifying glass into a friendly transparent robot whose body reveals glowing gears, wires and flowing light particles inside.'
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: start-tools-blueprint
+  file: 2-materials/lessons/advanced/00-start/img/blueprint.webp
+  aspect: '16:9'
+  alt: 1枚の設計図から、まったく同じ形の作業台がいくつも組み立てられ、それぞれでエンジニアが同じ道具を使って作業している様子
+  prompt: 'A single large blueprint scroll on the left with simple geometric drawings of a workbench. Arrows of light flow from the blueprint to the right, where four identical workbenches stand in a row, each with exactly the same set of tools neatly arranged: a laptop, a small whale-shaped container box, a toolbox and a coffee cup. At each workbench a different small engineer works happily. The scene conveys that every workbench is built identically from one blueprint.'
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: start-measure-commute
+  file: 2-materials/lessons/advanced/00-start/img/commute.webp
+  aspect: '16:9'
+  alt: 同じ道を毎日歩いて通勤する人。信号で待つ日、すいすい進む日、雨で遅れる日があり、手元のストップウォッチの時間が毎日少しずつ違う様子
+  prompt: 'A friendly comic-strip-like scene without borders showing the same commuter walking the same short route to a small coffee shop on five different days, arranged left to right. Day one: waiting at a red traffic light. Day two: walking briskly under sunshine. Day three: walking slowly in the rain with an umbrella. Day four: stopping to tie a shoelace. Day five: walking normally. Above each day floats a simple round stopwatch whose hand points to a slightly different angle. No digits on the stopwatches.'
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-hero
+  file: 2-materials/lessons/advanced/14-aiml/img/hero.webp
+  aspect: '16:9'
+  alt: 大きな透明な機械の中に、光る点と糸が何層にも並び、小さなエンジニアたちがはしごに登って中をのぞき、つまみを調整している様子
+  prompt: A huge friendly transparent machine shaped like a rounded glass cabinet stands in a cozy workshop. Inside it, many layers of small glowing round nodes are connected by fine threads of light, arranged in clear vertical layers from left to right. Several small engineers climb ladders and stand on platforms around the machine, peering inside with flashlights and magnifying glasses, and gently turning small knobs attached to the threads. A coffee cup sits on a nearby workbench with notebooks and simple tools.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-tasters
+  file: 2-materials/lessons/advanced/14-aiml/img/tasters.webp
+  aspect: '16:9'
+  alt: 試飲係が2列に並んで、前の列の意見を聞きながら味を判断し、最後の係の判定がずれていたら、伝令が後ろから前へ走って、各係に調整の度合いを伝えている様子
+  prompt: A cozy coffee tasting room seen from the side. On the left, two bags of coffee beans are the inputs. In the middle, a column of eight tasting judges each sips coffee, each with a small dial in hand showing how much they like it. On the right, one head judge combines their opinions and holds up a single dial. Along the bottom, a small messenger runs from right to left, back toward the judges, carrying small notes, symbolizing feedback flowing backward. Thin dotted lines connect each bean bag to every judge, and every judge to the head judge.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-slips
+  file: 2-materials/lessons/advanced/14-aiml/img/slips.webp
+  aspect: '16:9'
+  alt: コーヒーを作る持ち場が一列に並び、それぞれの持ち場が小さな伝票を残している。最後のカップから、点検係が伝票を集めながら列を逆向きに歩いている
+  prompt: 'A long counter in a cozy coffee workshop seen from the side, with a row of five work stations from left to right: a bean grinder, a scale, a kettle pouring water, a mixing station, and a final cup on a saucer at the right end. At each station a worker has left a small blank paper slip pinned on a little stand, like a receipt of what they did. A small inspector character starts at the final cup on the right and walks to the left along the counter, collecting the blank slips one by one into a notebook, with faint footprints showing the backward path.'
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-beads
+  file: 2-materials/lessons/advanced/14-aiml/img/beads.webp
+  aspect: '16:9'
+  alt: 長い糸に通した小さな玉の列を、小さな職人たちが見て、よく隣り合う玉の組をひもで束ねて大きな玉にしている。束ねた玉は棚に並べられている
+  prompt: A long horizontal string of many small round beads in a few colors stretches across a cozy workshop table. Several small craftspeople walk along the string, find pairs of neighboring beads that appear together often, and tie each such pair into one bigger combined bead. Further along the string, some combined beads are tied again into even bigger ones. On a wooden shelf in the background, the combined beads are neatly lined up in small labeled-free boxes, like a growing dictionary of pieces.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-town
+  file: 2-materials/lessons/advanced/14-aiml/img/town.webp
+  aspect: '16:9'
+  alt: 上から見た町の地図。コーヒーカップ・ケーキ・ティーポットの形の建物が、種類ごとの地区に集まり、地区どうしを道がつないでいる
+  prompt: A charming illustrated town map seen from directly above. Small buildings shaped like coffee cups cluster together in one neighborhood, buildings shaped like slices of cake cluster in another neighborhood, buildings shaped like teapots cluster in a third, and buildings shaped like sandwiches in a fourth. Winding paths connect the neighborhoods; neighborhoods that are similar are closer together. A tiny person with a compass stands at a crossroads, measuring the distance between two buildings.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-spotlight
+  file: 2-materials/lessons/advanced/14-aiml/img/spotlight.webp
+  aspect: '16:9'
+  alt: 舞台に並んだ5枚の看板のうち、真ん中のプリンの看板に強いスポットライトが当たり、ほかの看板には弱い光が当たっている。客席の照明係が、手元のつまみで光の強さを調整している
+  prompt: A small cozy theater stage with five blank signboards standing in a row, each showing only a simple drawing of a different food or drink (a coffee cup, a slice of toast, a pudding, a bowl of soup, a latte), with no writing. From the audience seats, a lighting operator holds a control panel with several knobs. One bright spotlight beam falls strongly on the toast signboard, while the other signboards receive only faint dim light. The beams come from a single lamp that splits into five beams of different brightness.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-writer
+  file: 2-materials/lessons/advanced/14-aiml/img/writer.webp
+  aspect: '16:9'
+  alt: 小さなロボットが机に向かい、長い巻物に色つきの玉を1つずつ置いていく。ロボットは、腕の先の虫めがねで、前に置いた玉を見返している
+  prompt: A small friendly robot sitting at a wooden desk in a cozy cafe back room, building a long horizontal paper scroll by placing small colored beads on it one at a time, left to right. The scroll already holds a long row of beads in a few colors. The robot holds the next bead in one hand, and with a magnifying glass on a thin arm it looks back at the earlier beads on the scroll. The unrolled part of the scroll ahead is still empty.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-wheel
+  file: 2-materials/lessons/advanced/14-aiml/img/wheel.webp
+  aspect: '16:9'
+  alt: カフェのカウンターに置かれた回転盤。半分ほどを占める大きな区切り、中くらいの区切り、たくさんの細い区切りに分かれている。横で店員が丸いつまみを回している
+  prompt: A cafe counter with a large flat prize wheel standing upright, drawn like a pie chart seen from the front. One single teal slice covers almost half of the wheel. One coral slice covers about a quarter. One mustard slice covers about an eighth. The remaining part is split into many very thin slivers in pale colors. A small pointer sits at the top of the wheel. Next to the wheel, a cheerful barista turns a big round control knob mounted on a small stand. No numbers, letters or symbols anywhere.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-catalog
+  file: 2-materials/lessons/advanced/14-aiml/img/catalog.webp
+  aspect: '16:9'
+  alt: カフェの奥の資料室で、小さなロボットが引き出しの並んだカード棚から数枚のカードを取り出し、カウンターの店員に手渡している。店員は、カードを見ながらお客さまに答えている
+  prompt: A cozy cafe with a small archive room at the back. A tall wooden card catalog cabinet with many small drawers stands there. A small friendly robot has pulled out one drawer and holds three blank index cards, handing them to a barista at the counter. The barista looks at the cards while talking with a smiling customer across the counter. The cards and drawers are blank with no writing.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-tasting
+  file: 2-materials/lessons/advanced/14-aiml/img/tasting.webp
+  aspect: '16:9'
+  alt: カフェの作業台に、同じ形のカップが長い列で並んでいる。店員が一杯ずつ味見をして、カップを緑と赤の2つのトレイに分けている。横で小さなロボットが、次のカップを並べている
+  prompt: A cafe workbench with a long row of identical small coffee cups lined up in neat rows. A barista carefully tastes the cups one by one and sorts them into two trays, one green tray and one red tray. A small friendly robot beside the table keeps placing new cups at the end of the row. Calm, methodical mood of a quality check. No writing, no numbers, no labels anywhere.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-sand
+  file: 2-materials/lessons/advanced/14-aiml/img/sand.webp
+  aspect: '16:9'
+  alt: カフェのカウンターで、店員が小さなはけを使って、トレイいっぱいに散らばったコーヒーの粉を少しずつ寄せている。左のトレイでは粉が山になって散らばり、右に行くほど粉がコーヒーカップの絵の形にまとまっていく
+  prompt: Three wooden trays lined up on a cafe counter from left to right. In the left tray, coffee grounds are scattered randomly all over. In the middle tray, a barista uses a small brush to gently sweep the grounds, and a rough shape is starting to appear. In the right tray, the grounds have formed a clean outline picture of a coffee cup. Calm, careful mood. No writing, no numbers, no labels anywhere.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-sticky
+  file: 2-materials/lessons/advanced/14-aiml/img/sticky.webp
+  aspect: '16:9'
+  alt: カフェのカウンターに、分厚いレシピの本が開いて置かれている。本のページには手を加えず、店員が小さな付せんを数枚だけ貼って、自分の店に合わせた書き足しをしている
+  prompt: A thick, heavy recipe book lies open on a cafe counter. A barista carefully attaches a few small colored sticky notes onto its pages instead of rewriting the pages. A small stack of blank sticky notes is next to the book. The book pages show only abstract wavy lines, no readable text. Warm cafe interior. No writing, no numbers, no labels anywhere.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-relay
+  file: 2-materials/lessons/advanced/14-aiml/img/relay.webp
+  aspect: '16:9'
+  alt: カフェの長いカウンターで、数人の店員が1列に並び、1つのラテアートを順番に少しずつ直している。左の店員のカップはまだ形が崩れていて、右へ行くほど、きれいなハートになっていく
+  prompt: A long cafe counter where five baristas stand in a row, passing one latte cup from left to right. Each barista adds a small careful touch to the latte art with a thin pick. The cup on the far left has messy foam, and the art gets gradually cleaner toward the right, ending as a neat heart. Warm, friendly flat illustration. No writing, no numbers, no labels anywhere.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: aiml-balance
+  file: 2-materials/lessons/advanced/14-aiml/img/balance.webp
+  aspect: '16:9'
+  alt: カフェのカウンターに大きな天びんがあり、店員が、太陽・かさ・カレンダーの形をしたおもりを、それぞれ皿に載せている。おもりの大きさは、それぞれ違う
+  prompt: On a cafe counter stands a large old-fashioned balance scale. A barista is placing weights shaped like a sun, an umbrella, and a calendar onto the pans; the weights have clearly different sizes. A coffee cup sits at the pivot of the balance. Warm, friendly flat illustration. No writing, no numbers, no letters, no labels anywhere.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-hero
+  file: 2-materials/lessons/advanced/01-comp/img/hero.webp
+  aspect: '16:9'
+  alt: 大きく切り開かれたコンピュータの断面の中に、小さな作業員たちの町がある。中央の工場ではベルトコンベアが流れ、まわりには大きさの違う倉庫が何段にも並んでいる
+  prompt: A huge cutaway view of a computer chip drawn as a miniature busy town. In the center, a small factory with a long conveyor belt where tiny workers pass boxes from station to station. Around the factory, storage buildings of increasing size are arranged in rings - a tiny shelf right next to the workers, a small shed, a bigger warehouse, and a very large distant warehouse connected by a long road with small delivery trucks. A coffee cup sits on the edge of the chip like a landmark. Bird's-eye isometric view.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-guess
+  file: 2-materials/lessons/advanced/01-comp/img/guess.webp
+  aspect: '16:9'
+  alt: 長いベルトコンベアの途中に分かれ道があり、作業員が、箱が来る前に、どちらの道へ流すかをレバーで先に決めている。片方の道の先では、まちがえて流れた箱を、別の作業員が戻している
+  prompt: A long factory conveyor belt that splits into two paths at a fork. Before the boxes arrive at the fork, a worker standing on a small platform has already pulled a lever to choose one path, looking ahead with a confident guess. Many boxes are already moving down the chosen path. On the other side, a second worker sighs and carries back a few boxes that went down the wrong path, emptying them into a bin. Side view, clear and simple composition.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-shelves
+  file: 2-materials/lessons/advanced/01-comp/img/shelves.webp
+  aspect: '16:9'
+  alt: カフェのカウンターで、店員がすぐ後ろの棚から豆を取っている。窓の外のずっと遠くには大きな倉庫があり、そこから長い道を、トラックと人が運んでくる
+  prompt: Inside a cozy cafe, a barista at the counter grabs a coffee bean jar from a tiny shelf right at their elbow. Behind the barista, a door opens to a back room with a bigger shelf full of jars, where a second staff member is walking to fetch something. Through a large window, far away on a hill, there is a huge warehouse, and a small delivery truck drives along a long winding road from the warehouse toward the cafe. The composition clearly shows near-small, middle, and far-huge storage.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-wire
+  file: 2-materials/lessons/advanced/01-comp/img/wire.webp
+  aspect: '16:9'
+  alt: カフェのレジから細い線路が伸び、色で区切られた小さな箱が、列車になって走っている。箱の1つには、ひびが入っている。線路の先で、係の人が虫めがねで箱を1つずつ調べ、棚にしまっている
+  prompt: From a cafe cash register on the left, a thin miniature railway track runs to the right. A long train of small boxes travels along it; each box is divided into a few colored segments like stripes. At the right end, an inspector with a magnifying glass examines each box one by one, and gently sets aside a single box that has a small crack, while the good boxes continue into a storage shelf. Side view, clean and simple composition.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-ruler
+  file: 2-materials/lessons/advanced/01-comp/img/ruler.webp
+  aspect: '16:9'
+  alt: とても長い定規が遠くまで伸び、手前は目盛りが細かく、遠くは粗い。作業員が、粗い目盛りの間に落ちた豆を、どちらに寄せるか迷っている
+  prompt: A very long measuring ruler lies on the ground and stretches far into the distance in perspective. Near the viewer, the tick marks are very fine and densely packed; farther away, the gaps between tick marks become wider and wider. A small worker stands at a far part of the ruler, looking at a small coffee bean that has fallen between two widely spaced tick marks, and is deciding which tick mark to push it to. Clean, simple composition with lots of empty space.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-twins
+  file: 2-materials/lessons/advanced/01-comp/img/twins.webp
+  aspect: '16:9'
+  alt: 2枚のそっくりな会員カードが重なっている。虫めがねで見ると、片方の文字は小さなパズルの部品でできている。係の人が首をかしげている
+  prompt: Two membership cards that look exactly identical lie side by side on a cafe counter. A large magnifying glass hovers over one of them, and through the lens the printed characters on that card are revealed to be assembled from several small separate puzzle pieces, while the other card's characters are single solid shapes. A small cafe staff member stands nearby, tilting their head, puzzled. Clean, simple composition with lots of empty space. The cards show no readable text, only abstract blocky glyph shapes.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: comp-cards
+  file: 2-materials/lessons/advanced/01-comp/img/cards.webp
+  aspect: '16:9'
+  alt: 店員が指示カードの束を持ち、隣の人が1杯ずつ注いでいる。横では、機械が並んだカップをまとめて処理している
+  prompt: Inside a cafe kitchen. On the left, a staff member holds a tall stack of small instruction cards, flips them over one at a time and reads each one aloud, while a second staff member next to them performs each tiny step separately, such as picking up one cup or pouring a little. On the right, a compact machine processes a whole tray of cups at once in a single motion. Clean, simple composition with lots of empty space. The cards show only simple abstract icons, no readable text.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: os-hero
+  file: 2-materials/lessons/advanced/02-os/img/hero.webp
+  aspect: '16:9'
+  alt: 建物の断面。上の階では店員たちが机で働き、下の左右には倉庫と郵便室がある。真ん中の窓口を通って、頼みごとが上下に行き来している
+  prompt: A cutaway illustration of a large building. On the upper floor, many small cafe staff members work at their own desks. On the lower floor there are a warehouse with shelves, an electrical room, and a mail room. Between the two floors there is a single service counter window, and small request slips pass down through the window and results come back up. Clean, simple composition with lots of empty space, no readable text.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: os-window
+  file: 2-materials/lessons/advanced/02-os/img/window.webp
+  aspect: '16:9'
+  alt: 窓口の係がはんこを押している。左の店員は小さな紙を1枚ずつ持って何度も往復し、右の店員は束をまとめて1回で渡している
+  prompt: A service counter window inside a building. On the left, a cafe staff member walks back and forth carrying one tiny paper slip at a time to the window, and the clerk behind the window stamps each slip one by one; a long queue of small trips is suggested by footprints. On the right, another staff member hands a whole thick bundle of papers through the window in one go. Clean, simple composition with lots of empty space, no readable text.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: os-hotel
+  file: 2-materials/lessons/advanced/02-os/img/hotel.webp
+  aspect: '16:9'
+  alt: 受付の台から、とても長い台帳が床まで伸びている。後ろの建物では、明かりのついた部屋は一部だけ。係が、新しい客のために部屋の明かりをつけている
+  prompt: A hotel front desk with a very long guest ledger book listing a huge number of room numbers, unrolling off the desk. Behind the desk, a cutaway view of the hotel building shows that only a small portion of the rooms have their lights on, while most rooms are dark. A clerk is reaching up to switch on the light of one more room as a new guest arrives. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image; the building has no name sign.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: os-tray
+  file: 2-materials/lessons/advanced/02-os/img/tray.webp
+  aspect: '16:9'
+  alt: 店員が注文の紙を受け箱に入れ、もう1人が紙の束を金庫に移している。電球がちらつき、金庫に入っていない紙が飛ばされている
+  prompt: A cozy office scene in flat illustration style. A clerk drops paper order slips into an open in-tray on a desk. In the back, a sturdy safe; another worker occasionally carries a bundle of slips from the tray into the safe. The room lights are flickering as if a power cut is starting, and the loose slips in the open tray are about to blow away, while the slips inside the safe are secure. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-hero
+  file: 2-materials/lessons/advanced/03-net/img/hero.webp
+  aspect: '16:9'
+  alt: 家のような小さな店がいくつもあり、道路でつながっている。道路の上を小さな車が行き来している。右上の遠い店への道には、車が並んで詰まっている
+  prompt: A bird's-eye view flat illustration of a small town with several little cafe shops and one central kitchen building, all connected by winding roads. Small delivery vans carrying colorful little boxes travel along the roads in both directions. The road to a far-away shop is long and has a small traffic jam on it. Warm, friendly colors, clean simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-parcels
+  file: 2-materials/lessons/advanced/03-net/img/parcels.webp
+  aspect: '16:9'
+  alt: ベルトコンベアの横で、係が紙を持って棚を見ている。棚の箱の列には1つ分のすき間があり、1つの箱は床に落ちている。左では、別の人が箱を持って送り直そうとしている
+  prompt: Flat illustration. A receiving clerk stands at the end of a conveyor belt where colorful boxes arrive one after another and are lined up in order on a shelf. One box has fallen off the conveyor earlier and lies on the floor, leaving a clear one-box gap in the neat row on the shelf. The clerk points at the gap and holds up a blank paper slip toward a distant sender who is about to send a replacement box. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-pipe
+  file: 2-materials/lessons/advanced/03-net/img/pipe.webp
+  aspect: '16:9'
+  alt: 倉庫から遠くの店まで、長い透明な管がのびている。管の中を箱が流れ、店の人は紙飛行機で返事を返している。倉庫の人は、返事が来るまで次の箱を手に持って待っている
+  prompt: Flat illustration. A long transparent pipe stretches across gentle hills from a warehouse on the left to a small shop far away on the right. Colorful boxes travel inside the pipe toward the shop, spaced apart with empty stretches between them. At the shop end, a person sends small paper airplanes back toward the warehouse along the top of the pipe. At the warehouse end, a worker stands holding the next boxes, waiting for the paper airplanes to arrive. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-tls
+  file: 2-materials/lessons/advanced/03-net/img/tls.webp
+  aspect: '16:9'
+  alt: 店の裏口で、係が本を開き、丸い印のバッジを持つ配達員と見くらべている。三角の印を掲げる別の配達員は、鍵のかかった箱を持っている。遠くの街灯のそばで、フードの人が様子を見ている
+  prompt: Flat illustration. At the back door of a small cafe, a calm guard compares a delivery person's badge with a stamp seal kept in a little book; the badge seal and the book seal match, and the delivery person carries a locked metal box. A few steps behind, a second person in a similar uniform holds a badge with a clearly different seal shape and is being stopped by a raised hand. A hooded figure leans on a lamppost in the distance, watching, but can only see the outside of the locked box. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-hol
+  file: 2-materials/lessons/advanced/03-net/img/hol.webp
+  aspect: '16:9'
+  alt: 左では、色の違う箱が1本のベルトにぎっしり並び、先頭で係が落ちた箱を拾っている。右では、3本のベルトに箱がまばらに流れ、2本のベルトの端で係が箱を扱っている
+  prompt: Flat illustration split into two halves by a thin vertical gap. Left half - one wide conveyor belt carries many small parcels of three different colors mixed together toward a counter; one parcel has fallen off near the front, and a worker has stopped the whole belt to pick it up, so every parcel behind it is waiting. Right half - three narrow separate conveyor belts, each carrying parcels of a single color toward the same kind of counter; one belt is stopped because a parcel fell off, while the other two belts keep moving. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-lb
+  file: 2-materials/lessons/advanced/03-net/img/lb.webp
+  aspect: '16:9'
+  alt: 3つの受付が並んでいる。左の受付は空いていて、真ん中では1人が注文している。右の受付の前には長い列ができている。左では、案内の人が客を受付へ手で案内している
+  prompt: Flat illustration of a busy cafe with three order counters side by side. At the entrance, a guide with an open palm directs a line of customers toward the counters. The left and middle counters each have a clerk working and a short line. At the right counter, the clerk has stopped and is looking at a frozen register, and a long line of customers has built up in front of it. The guide is pointing the next customer toward the middle counter with the shortest line. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-dns
+  file: 2-materials/lessons/advanced/03-net/img/dns.webp
+  aspect: '16:9'
+  alt: 左に、窓のシャッターが閉まった古い店と、引っ越しのトラックがある。右には新しい店がある。6人の客は手元のメモを見ながら古い店の前を歩き、1人だけが新しい店へ向かっている
+  prompt: Flat illustration of a small street. On the left, an old cafe building with its shutters closed and a moving truck parked in front of it. On the right, far down the street, a bright new cafe building that is open. In the foreground, several customers each look at a small paper memo card in their hands; most of them are walking toward the closed old cafe on the left, and only one customer, holding a fresh memo card, walks toward the new cafe on the right. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-bgp
+  file: 2-materials/lessons/advanced/03-net/img/bgp.webp
+  aspect: '16:9'
+  alt: 下に小さな店があり、そこから2本の道が、左右の大きな倉庫へのびている。左の道は倒れた木でふさがれ、トラックは右の道を通って店へ向かっている。倉庫の先には家が並んでいる
+  prompt: Flat isometric illustration seen from slightly above, wordless picture. A tiny building with a striped awning sits at the bottom center. Two separate roads lead up from it, one to a large warehouse building on the left and one to a large warehouse building on the right. From each warehouse, more roads branch out to clusters of small houses in the distance. The road between the tiny building and the left warehouse is blocked by a fallen tree, and small trucks from the houses are driving around through the right warehouse to reach the tiny building. All buildings and trucks are plain blocks of color with blank walls. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: net-incident
+  file: 2-materials/lessons/advanced/03-net/img/incident.webp
+  aspect: '16:9'
+  alt: 左に低いトンネルがあり、小さな車が通り抜けている。手前には、箱を高く積んだトラックが止まっている。右では、大きな壁の前で、係の人が旗を振っている
+  prompt: Flat illustration, wordless picture. A road leads into a low tunnel. Small vans pass through the tunnel easily. In front of the tunnel entrance, a large truck carrying a tall stack of boxes has stopped because the stack is taller than the tunnel; the driver keeps backing up and trying again. Beside the tunnel, a guard waving a flag to warn the driver stands behind a tall solid wall, so the driver cannot see the guard. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-cache
+  file: 2-materials/lessons/advanced/06-web/img/cache.webp
+  aspect: '16:9'
+  alt: 右上の丘に大きな建物があり、長い道でつながっている。手前には箱を並べた小屋がいくつもあり、自転車が箱を運んでいる。係の人が箱を確かめている
+  prompt: Flat illustration seen from slightly above, wordless picture. Far away on the right, a large central kitchen building on a hill. In the foreground, several small storage sheds stand near many small shops. Each shed has shelves stocked with identical boxes. Small delivery bikes take boxes from the nearby sheds to the shops in a moment, while one long truck slowly drives the long road from the distant central kitchen to refill a shed. A worker at one shed checks a box against a clipboard with a simple tick mark. All buildings are plain blocks of color with blank walls. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-hero
+  file: 2-materials/lessons/advanced/06-web/img/hero.webp
+  aspect: '16:9'
+  alt: 左に3つの小さな店があり、店員がタブレットを持っている。右に大きな建物がある。そのあいだを封筒が線に乗って行き来し、門の前では係の人が、鍵を掲げた人を確かめている。左上の雲には箱が積まれている
+  prompt: Flat illustration, wordless picture. On the left, several small shops; staff inside hold tablets. On the right, a large central building. Between them, glowing thin lines carry small envelopes and small boxes back and forth through the air. In the middle, a small gatehouse where a guard checks a key held up by a courier. Above, a small cloud-shaped storage holds stacks of boxes close to the shops. All buildings are plain blocks of color with blank walls, screens show only simple shapes. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-api
+  file: 2-materials/lessons/advanced/06-web/img/api.webp
+  aspect: '16:9'
+  alt: 左の家には細長い郵便受けがあり、配達の人が持つ星の形の荷物は入らない。右の家には星の形の口がある。台車には、四角い箱と星の荷物の両方が積んである
+  prompt: Flat illustration, wordless picture. A delivery person holds a new, wide, star-shaped package in front of an old small house whose mail slot is a narrow rectangle, so the package cannot go in. Next to it, a new house has a wide star-shaped slot. Behind the delivery person, a cart carries both the old narrow rectangular packages and the new star-shaped packages, so both houses can receive mail. All buildings are plain blocks of color with blank walls. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-oauth
+  file: 2-materials/lessons/advanced/06-web/img/oauth.webp
+  aspect: '16:9'
+  alt: 右の受付で、係の人が客にカードの鍵を渡している。左では客がカードで扉を開け、緑の明かりがついている。真ん中では、帽子の人が別のカードを当て、赤い明かりがついている
+  prompt: Flat illustration, wordless picture. At a hotel-like front desk on the right, a receptionist checks a guest's face and hands over a plain room key card. On the left, the guest uses the key card at a door of a small room; the door has a card reader with a small green light. In the middle, a suspicious person in a hat tries to use a copied card at another door, and that door's reader shows a red light. No master key is given to anyone. All objects are plain blocks of color, cards are blank. Clean, simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-passkey
+  file: 2-materials/lessons/advanced/06-web/img/passkey.webp
+  aspect: '16:9'
+  alt: 左に、棒で支えた見せかけの扉があり、その陰で人が釣りざおを垂らしている。右では、人が大きな鍵を、本物の扉の鍵穴に合わせようとしている
+  prompt: Flat illustration, wordless picture. On the right, a real shop door with a lock shaped exactly like a unique key; a person holds that unique key, which fits only this lock. On the left, a fake look-alike door made of flat painted cardboard, propped up by sticks; a sneaky figure behind it holds a fishing rod with a hook dangling in front of the fake door, trying to catch keys. The person's key does not fit the fake door's keyhole at all. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-realtime
+  file: 2-materials/lessons/advanced/06-web/img/realtime.webp
+  aspect: '16:9'
+  alt: 左では、店員が何度も厨房の入口へ歩いて聞きに行き、床に足あとが残っている。真ん中では、厨房から筒が伸び、中を小さな入れ物が流れてくる。右では、厨房の人と店員が糸電話で話している
+  prompt: Flat illustration, wordless picture, split into three side-by-side panels of the same small restaurant counter and a central kitchen. Left panel, a waiter keeps walking back and forth to the kitchen to ask, worn out footprints on the floor. Middle panel, a long pneumatic tube runs from the kitchen to the counter and small capsules slide down it one after another to a waiting waiter. Right panel, the kitchen and the counter are connected by a taut string telephone made of two cups, both a cook and a waiter talking into their cups. Clean, simple composition with plenty of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: web-browser
+  file: 2-materials/lessons/advanced/06-web/img/browser.webp
+  aspect: '16:9'
+  alt: 舞台の上で、係の人たちが背景の幕を運び、机を置き、明かりを立てている。額縁はまだ空で、いすが傾いている。客席では、客が飲み物を飲みながら待っている
+  prompt: Flat illustration, wordless picture. A small theater stage seen from the audience. Stagehands are setting up the scene behind a half-open curtain - one carries a painted backdrop, another places a table, another waits holding a large framed picture that has not arrived on its hook yet. In the front row, a customer with a coffee cup is waiting and looking at a watch. On the stage, a lamp has just been placed and pushes a chair to the side so it shifts position. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-profile
+  file: 2-materials/lessons/advanced/04-prog/img/profile.webp
+  aspect: '16:9'
+  alt: 左に箱の山がある。台所で3人の料理人が働き、その横で人がカメラで写真を撮っている。右の板には、撮った写真が並んでいる
+  prompt: Flat illustration, wordless picture. A busy cafe kitchen seen from above like a floor plan, with several cooks at stations. A manager stands at the side with a camera taking a snapshot every moment, and beside the manager a pinned board of snapshot photos where most photos show the same single cook digging through a huge messy pile of boxes to find one item. The other cooks work quickly and smoothly. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-hero
+  file: 2-materials/lessons/advanced/04-prog/img/hero.webp
+  aspect: '16:9'
+  alt: 作業台の上で、木の箱のふたが開き、中の歯車と引き出しが見えている。1人が虫めがねで中をのぞき、ストップウォッチを持っている。右の人は、小さな積み木を木の形の棚に並べている
+  prompt: Flat illustration, wordless picture. A workshop table with the cover of a large wooden machine opened, showing gears, drawers and small sorting trays inside. A person with a magnifying glass looks inside, another person holds a stopwatch, and a third arranges small blocks into neat stacks and a tree-shaped rack. Warm, calm mood. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-memory
+  file: 2-materials/lessons/advanced/04-prog/img/memory.webp
+  aspect: '16:9'
+  alt: 左では、倉庫に箱が天井まで詰まり、人が両手を上げて困っている。右では、ベルトコンベアで流れてくる箱を、人が1つずつ見て、板に書きとめている
+  prompt: Flat illustration, wordless picture, two scenes side by side. Left, a small storeroom completely overflowing with paper boxes piled to the ceiling, the door bulging and one worker squeezed against the wall. Right, the same small storeroom tidy, a worker takes one box at a time from a moving conveyor belt, notes a tally on a small board, and passes the box out the other side. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-structures
+  file: 2-materials/lessons/advanced/04-prog/img/structures.webp
+  aspect: '16:9'
+  alt: 左では、人が棚の小さな区画に荷物を直接入れている。中では、木箱の山のいちばん上の箱を持ち上げている。右では、木の形の本棚で2人が本を並べている
+  prompt: Flat illustration, wordless picture, three storage scenes in a row inside a cafe back office. Left, a wall of small numbered-looking cubby lockers where a worker drops a parcel straight into one cubby (no visible numbers). Middle, a pyramid of stacked crates where a worker lifts the single crate from the very top. Right, a tall bookshelf shaped like a branching tree where a worker runs a finger along one branch of neatly ordered books. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-algo
+  file: 2-materials/lessons/advanced/04-prog/img/algo.webp
+  aspect: '16:9'
+  alt: 左では、店員がカップの列を、1つのカップを境にして2つの組へ分け、下でさらに枝分かれさせている。右では、カップを1つずつしか分けられず、長い階段のように並んでいる
+  prompt: Flat illustration, wordless picture, two scenes side by side in a cafe storeroom. Left, a worker splits a row of mixed-height cups into two groups around one chosen cup, and the groups are split again below in a neat branching pattern. Right, the same worker faces an already perfectly ordered row of cups and splits off only one cup at a time, forming a very long staircase of steps going down off to the right, looking tired. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-types
+  file: 2-materials/lessons/advanced/04-prog/img/types.webp
+  aspect: '16:9'
+  alt: 壁に丸・四角・三角の穴がある。左の料理人が丸い皿を丸い穴に通し、三角の穴には四角い板が引っかかっている
+  prompt: Flat illustration, wordless picture, a cafe kitchen pass-through counter with a row of differently shaped openings (round, square, triangle) like a shape-sorter, built into a wall. A cook on one side pushes dishes of matching shapes through; one dish with the wrong shape is stopped at the opening before it reaches the dining side, while another cook on the far side receives the correctly shaped dishes calmly. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-dsl
+  file: 2-materials/lessons/advanced/04-prog/img/dsl.webp
+  aspect: '16:9'
+  alt: 店長が記号の札をカウンターに並べている。横の機械が札を受け取り、窓の中で枝分かれした木の形に並べ、下から1つの答えを出している
+  prompt: Flat illustration, wordless picture, a cafe store manager places a row of simple colored tiles with abstract symbols (circles, bars, small arrows, no letters) on a counter. Next to her, a small friendly machine with a funnel on top takes the tiles, sorts them into a little branching tree of tiles inside a glass window, and at the bottom drops out a single coin-like token onto a tray. The machine sits inside a fenced box, separated from shelves of other equipment behind the fence. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-testing
+  file: 2-materials/lessons/advanced/04-prog/img/testing.webp
+  aspect: '16:9'
+  alt: 左では、検査の係は皿の通過だけをチェックし、ひびの入った皿が流れていく。右では、係がわざと料理に塩を足し、味見する人がその皿を指さしている
+  prompt: Flat illustration, wordless picture, a cafe kitchen inspection scene. On the left, an inspector checks only that every plate passed through the kitchen door, ticking boxes, while a plate with a hidden crack slips by. On the right, another inspector deliberately puts a small flaw into one dish (a pinch of salt from a shaker) and watches whether the taster at the counter notices it, the taster frowning and pointing at that dish. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-25'
+- id: prog-design
+  file: 2-materials/lessons/advanced/04-prog/img/design.webp
+  aspect: '16:9'
+  alt: 左の機械はコードが絡み合い、トースターを動かすと、ほかの機械まで引っぱられる。右の機械はそれぞれ壁のコンセントにつながり、店員も笑顔でトースターを差しかえている
+  prompt: Flat illustration, wordless picture, two cafe counters side by side. On the left, a coffee machine, a toaster and a kettle are hardwired straight into the wall with a messy tangle of cables, and a worried staff member tries to pull one appliance out while the cables drag the others along. On the right, the same appliances are plugged into neat standard wall outlets, and a smiling staff member easily unplugs the toaster and plugs in a new one. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: prog-package
+  file: 2-materials/lessons/advanced/04-prog/img/package.webp
+  aspect: '16:9'
+  alt: 左の3つの店は、ソースの作り方を手で写し、ソースの色がそれぞれ違う。右の中央の厨房は、同じソースを同じびんに詰める。配達の人がそれをまとめて運ぶ
+  prompt: Flat illustration, wordless picture. On the left, three cafe branch kitchens each copy a sauce recipe by hand onto scraps of paper, and their sauces come out in slightly different colors. On the right, a central kitchen packs the same sauce into identical sealed jars with a small colored label and a checklist card, and a delivery person carries a crate of identical jars to the three branches. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: prog-legacy
+  file: 2-materials/lessons/advanced/04-prog/img/legacy.webp
+  aspect: '16:9'
+  alt: 営業中の店で、作業の人は棚や椅子の写真を撮る。もう1人は写真と見比べながら、床板を1枚だけ取りかえている。客はそのままコーヒーを飲んでいる
+  prompt: Flat illustration, wordless picture, renovating an old wooden cafe while it stays open. A worker first takes photos and measurements of every shelf and chair with a camera and a tape measure, then replaces just one old floor board at a time, comparing it with a photo held in the other hand. Customers keep sitting at their tables drinking coffee. In the background, a faint dotted outline suggests the whole building could have been torn down instead, but it was not. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: git-hero
+  file: 2-materials/lessons/advanced/05-git/img/hero.webp
+  aspect: '16:9'
+  alt: 壁一面に小さな引き出しが並び、どれも封で閉じてある。引き出しどうしは糸でつながる。左の人が封筒をしまう。右の人は虫めがねで封を見ている
+  prompt: Flat illustration, wordless picture. A large wooden archive room in a cafe's back office. Rows of small identical drawers line the walls, each drawer closed with a wax seal stamp. In the center, a person places a new sealed envelope into a drawer, while a long thread runs from drawer to drawer like a chain, connecting newer drawers to older ones. A second person holds a magnifying glass up to a seal. Warm wood tones, plain blocks of color, clean simple composition with lots of empty space. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: git-internals
+  file: 2-materials/lessons/advanced/05-git/img/internals.webp
+  aspect: '16:9'
+  alt: 店の棚のびんは、ふたに中身から作った指紋のような印がある。中身が同じ豆は、びん1つにまとめてある。左の板では、写真の札が古い札へ線でつながる。右の人は、ふたの印を虫めがねで確かめている
+  prompt: Flat illustration, wordless picture. A cafe storeroom where every jar's lid is sealed with a unique fingerprint-like stamp made from the jar's contents. Two jars with exactly the same coffee beans share one single jar on the shelf instead of two. On a corkboard, a family-tree-like chart of photo cards, each card pointing with a string to an older card. A small paper tag hangs on the newest card. A person compares a stamp on a lid with a stamp on a card. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: git-leak
+  file: 2-materials/lessons/advanced/05-git/img/leak.webp
+  aspect: '16:9'
+  alt: 左では作業の人が扉の鍵を新しいものに取りかえている。真ん中の人は掲示板から鍵の紙をはがす。右の2人の板や壁の絵には、同じ鍵の写しが残っている
+  prompt: Flat illustration, wordless picture. A cafe staff member realizes the shop's master key was left hanging on the public notice board outside. First, a locksmith is already changing the lock on the back door with a brand-new key. Behind, another staff member takes the key-shaped paper off the board, but faint copies of the same key are visible on a neighbor's photo, in a passerby's notebook, and on a delivery person's clipboard. Calm, orderly mood, clean simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: git-bisect
+  file: 2-materials/lessons/advanced/05-git/img/bisect.webp
+  aspect: '16:9'
+  alt: 長いカウンターにコーヒーのカップが遠くまで並ぶ。1人は列の途中のカップを味見する。もう1人はストップウォッチを持ち、同じカップを何度も確かめている
+  prompt: Flat illustration, wordless picture. A long row of identical coffee cups on a very long counter, stretching into the distance. A barista tastes the cup exactly in the middle of the row with a small spoon, while the cups to one side are softly faded out as already checked. A second barista holds a stopwatch and tastes the same cup several times, writing tick marks on a small card without any text. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: git-release
+  file: 2-materials/lessons/advanced/05-git/img/release.webp
+  aspect: '16:9'
+  alt: 倉庫の門で、係の人が封つきの箱を受け取る。後ろの板には封の見本が貼ってある。棚には封をしたびんが並ぶ。左の人は封のない箱を抱えている
+  prompt: Flat illustration, wordless picture. The back door of a cafe warehouse with a calm gatekeeper at a small desk. A delivery person hands over a sealed box, and the gatekeeper compares the wax seal on the box with a seal sample pinned on a board. Behind the gatekeeper, shelves hold numbered-looking but blank sealed jars glued firmly in place so they cannot be moved. Another person outside holds an unsealed box and is politely turned away. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: git-review
+  file: 2-materials/lessons/advanced/05-git/img/review.webp
+  aspect: '16:9'
+  alt: 山積みの木箱には、並べ替えただけの粉の袋が入っている。右の人は、ランプの下の小さな箱2つをルーペで調べる。箱には割れ目がある。左の人は山を小さなトレーに分けている
+  prompt: Flat illustration, wordless picture. A cafe kitchen inspector at a long table faces a huge pile of delivered crates. Most crates hold identical bags of flour that were only rearranged, and they are stacked neatly to one side after a quick glance. The inspector uses a magnifying glass on two small boxes set apart under a lamp, where one box has a tiny crack and a hidden hole in its lid. A colleague nearby sorts the big pile into small separate trays in a row. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-hero
+  file: 2-materials/lessons/advanced/07-db/img/hero.webp
+  aspect: '16:9'
+  alt: 壁一面の棚に、同じ帳面がぎっしり並ぶ。左の人は、引き出しからカードを1枚抜いている。右の2人は1冊の帳面を同時に持つ。右下の小さなベルトは紙を箱へ運ぶ
+  prompt: Flat illustration, wordless picture. The back room of a cozy cafe turned into a tall archive. Rows of tall shelves full of identical ledgers reach the ceiling. In front, a wooden card catalog cabinet with many small drawers stands open, and a librarian pulls one card that points to a single shelf. On one side, two clerks reach for the same ledger at the same time and politely wait for each other. A small conveyor belt in the corner carries thin slips of paper into a sealed box for safekeeping. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-explain
+  file: 2-materials/lessons/advanced/07-db/img/explain.webp
+  aspect: '16:9'
+  alt: 左の人は、棚の箱を1つずつ明かりで調べる。右の人は1つの箱だけを持って歩く。手前の机では、係の人が木の形の段取りの図を見ている。横には時計がある
+  prompt: Flat illustration, wordless picture. A large cafe warehouse seen from above at an angle. On the left, a tired worker walks down every long aisle, checking each box one by one with a flashlight. On the right, another worker uses a small card catalog drawer and walks straight to one shelf, picking a single box. In the foreground, a supervisor at a desk studies a step-by-step plan drawn as a simple tree of connected empty boxes on a large sheet, with a stopwatch beside it. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-btree
+  file: 2-materials/lessons/advanced/07-db/img/btree.webp
+  aspect: '16:9'
+  alt: 上の段の引き出しは1つ。中の段は3つ。下の段にはたくさん並ぶ。はしごの上の人はカードを持つ。赤い点線は、上の段から下の段の1つへ続く。左の人は、あふれた引き出しのカードを分けている
+  prompt: Flat illustration, wordless picture. A tall wooden cabinet of small drawers arranged like a family tree inside a cafe storeroom. One drawer at the top, a few drawers in the middle row, and a long bottom row of many drawers linked side by side by a red string. A librarian on a rolling ladder follows a path from the top drawer down to one bottom drawer, holding a single card. At the side, a helper is splitting one overstuffed drawer into two drawers, cards spilling slightly. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-window
+  file: 2-materials/lessons/advanced/07-db/img/window.webp
+  aspect: '16:9'
+  alt: 壁にレシートが並ぶ。2人が大きな木の枠を持つ。枠の中には、数枚のレシートが見える。右の人は、レシートを山に分けている。机のメモには、上がっていく線のグラフがある
+  prompt: Flat illustration, wordless picture. Inside a cafe back office, a long wall shows a single row of many daily receipts pinned in order from left to right. A staff member holds up a large empty wooden picture frame in front of the wall so that exactly a handful of receipts are visible through it, and slides it one step to the right. Below the frame, a small notepad shows a simple line chart with a smooth curve. Another staff member on the right stacks receipts into separate piles by color. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-lock
+  file: 2-materials/lessons/advanced/07-db/img/lock.webp
+  aspect: '16:9'
+  alt: 2つの戸棚のあいだで、店員2人が腕を組んで困っている。それぞれ自分の側の戸棚のかぎを持つ。後ろで、店長が砂時計を持って見ている
+  prompt: Flat illustration, wordless picture. A narrow cafe back corridor with two storage cupboards side by side. Two staff members stand face to face in the corridor. One holds the key of the left cupboard and reaches toward the right cupboard; the other holds the key of the right cupboard and reaches toward the left cupboard. Both look stuck and puzzled, arms crossed over each other. In the background, a calm manager with a small hourglass in hand watches them. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-mvcc
+  file: 2-materials/lessons/advanced/07-db/img/mvcc.webp
+  aspect: '16:9'
+  alt: 壁の掲示板に、紙が重ねて貼られている。左の人はカメラで掲示板を写す。右の店員は新しい紙を貼り、もう1人は落ちた古い紙をほうきで集める
+  prompt: Flat illustration, wordless picture. A cafe menu board on a wall, where an old paper card is not erased but a new card is pinned on top of it, slightly offset so the older cards underneath are still visible as a small stack. On the left, a customer reads the menu through a small handheld camera photo taken earlier, calmly. On the right, a staff member pins the newest card. At the bottom right, another staff member sweeps old fallen cards into a dustpan. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-migrate
+  file: 2-materials/lessons/advanced/07-db/img/migrate.webp
+  aspect: '16:9'
+  alt: 営業中のカフェ。左では、いつもどおり客に飲み物を出している。右では、古い棚の横に新しい棚を組み立て、店員がカップを少しずつ運ぶ。奥の古い棚には布がかけてある
+  prompt: Flat illustration, wordless picture. A busy cafe that stays open while workers renovate it step by step. On the left, customers are served at the counter as usual. In the middle, a worker builds a new shelf next to the old shelf, and another worker carefully moves cups one tray at a time from the old shelf to the new shelf. On the right, the old shelf is partly covered with a cloth, ready to be removed later. Calm atmosphere, nobody is waiting. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-pitr
+  file: 2-materials/lessons/advanced/07-db/img/pitr.webp
+  aspect: '16:9'
+  alt: 店員が大きな帳簿を広げ、インクのしみのあるページの手前にしおりを挟んでいる。奥の窓の向こうでも同じ帳簿を写していて、そこにも同じしみがある
+  prompt: Flat illustration, wordless picture. A cafe staff member stands at a long table with a large thick logbook and a row of small numbered-looking blank cards laid out in order from left to right. She carefully turns back the pages of the logbook with a ribbon bookmark placed just before a page where a big ink spill is. Behind her, a second identical cafe counter is visible through a window, where a colleague copies the same entries a moment later. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-normal
+  file: 2-materials/lessons/advanced/07-db/img/normal.webp
+  aspect: '16:9'
+  alt: 壁の大きな紙に同じ店の絵が何度も描かれ、2つだけ色がちがう。店員がカードを4つの箱に分けて入れ、となりでは黒板の集計を別の人が書きかえている
+  prompt: Flat illustration, wordless picture. Left side of a cafe back office, a single enormous cluttered paper sheet hangs on a wall, with the same small store icon drawn many times, one copy painted a different color. Right side, a staff member neatly files small cards into four tidy labeled-looking boxes (blank labels), each box holding one kind of card. On a side desk, a small chalkboard with a quick tally of marks is being updated by a hurried colleague while another colleague waits in line behind them holding a card. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: db-storage
+  file: 2-materials/lessons/advanced/07-db/img/storage.webp
+  aspect: '16:9'
+  alt: 店員が長い紙のロールに注文を書き足し、壁の板にも留める。別の人は板のカードを薄いファイルにして棚に並べ、もう1人が何冊かを1冊にまとめている。棚の手前にざるがある
+  prompt: Flat illustration, wordless picture. A cafe staff member quickly jots each new order on a long paper receipt roll that keeps growing (an append-only log), while also clipping the same order to a small corkboard. When the corkboard is full, a colleague neatly files its cards in sorted order into a thin binder and places it on a shelf with a row of similar binders, newest on the right. A third person at the end of the shelf merges several thin binders into one thick binder. A small sieve-like net sits in front of the shelf, catching questions before anyone opens a binder. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: virt-hero
+  file: 2-materials/lessons/advanced/08-virt/img/hero.webp
+  aspect: '16:9'
+  alt: ガラスで仕切った小部屋が、大きなかまどを囲んで並ぶ。どの部屋の料理人も自分の部屋だけを使い、外の人が目盛りを見ながら歩いている
+  prompt: Flat illustration, wordless picture. A large open-plan cafe kitchen seen from above, divided into several small booths by translucent glass partitions on one shared floor. Each booth has its own little worktable and a meter dial on the wall, and the cooks inside can only see their own booth. All booths share one big oven at the center through small hatches. A manager walks a narrow aisle with a clipboard, turning a dial on one booth. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: virt-build
+  file: 2-materials/lessons/advanced/08-virt/img/build.webp
+  aspect: '16:9'
+  alt: 店員が透明な紙に描き、別の店員はついたての中に座っている。床には紙の束と板の束、蛇口と目盛りの付いた計器が置いてある
+  prompt: Flat illustration, wordless picture. A cafe worker builds a small booth by hand from three kinds of parts laid on the floor - a stack of transparent sheets placed on top of each other like layered tracing paper (with one top sheet where the worker draws), a set of folding screens that block the view, and a water tap and a power dial with limits attached to the booth. Inside the finished booth a second worker sees only their own space. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: virt-image
+  file: 2-materials/lessons/advanced/08-virt/img/image.webp
+  aspect: '16:9'
+  alt: 透明な板を重ねた山を、虫めがねを持った人が横から見ている。上から見ると色の板で隠れている金色の鍵が、横からははっきり見える。隣には封をした封筒が天秤にのっている
+  prompt: Flat illustration, wordless picture. A stack of transparent sheets seen from the side, like a layered cake of glass plates. On one middle plate there is a small golden key, and on the plate above it someone has painted an opaque patch that hides the key when viewed from the top, but from the side the key is still clearly visible. A cafe inspector with a magnifying glass looks at the stack from the side and notices the key. Next to the stack, a sealed envelope with a wax seal sits on a small scale. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: virt-compose
+  file: 2-materials/lessons/advanced/08-virt/img/compose.webp
+  aspect: '16:9'
+  alt: 壁の額に黄色と青の透明な板が重なっている。中央では料理人が生地をのせた盆を持ってオーブンの前で待ち、右では同じ姿の店員3人が1つのカウンターに並んでお客さんを迎えている
+  prompt: Flat illustration, wordless picture. A cafe kitchen seen from the front. On the left wall hangs one plain recipe card, and two transparent colored sheets are being laid over it, one tinted yellow and one tinted blue, so the card underneath changes color where they overlap. In the middle, a large oven with a small round lamp; one cook waits patiently holding a tray of dough until the lamp turns green. On the right, three identical baristas stand side by side behind one long counter, and a single customer queue splits toward them. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: virt-controller
+  file: 2-materials/lessons/advanced/08-virt/img/controller.webp
+  aspect: '16:9'
+  alt: カウンターの受け皿に、カップが2つだけのっている。床には割れたカップがあり、輪の道を回る係が新しいカップを運んでいる。壁には、カップ3つの絵のカードと、丸い温度計の目盛りがある
+  prompt: Flat illustration, wordless picture. A cafe counter where exactly three coffee cups should always stand on a row of three round coasters. One coaster is empty because a cup has just fallen and broken on the floor. A small tireless helper character walks a circular path around the counter, glancing at a pinned card on the wall that shows a simple drawing of three cups, and is already carrying a fresh cup toward the empty coaster. On the wall, a round thermostat dial. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: virt-vm
+  file: 2-materials/lessons/advanced/08-virt/img/vm.webp
+  aspect: '16:9'
+  alt: 左は大きな1つの換気扇の下で、低いガラスの仕切りごとに料理人が働く厨房。右は倉庫の中に、煙突のあるキッチンカーが並び、入り口の係が鍵を渡している。ベルトで箱が1台に運ばれていく
+  prompt: Flat illustration, wordless picture. On the left, one large shared kitchen where several cooks work at separate stations under a single big stove hood, divided only by low glass partitions. On the right, a row of small self-contained food trucks parked inside a large warehouse, each truck with its own little stove and chimney, and a warehouse manager at the entrance handing keys to each truck. A thin conveyor belt carries boxes from outside the warehouse into one truck through a small hatch. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: cloud-hero
+  file: 2-materials/lessons/advanced/09-cloud/img/hero.webp
+  aspect: '16:9'
+  alt: テーブルの上の小さな町。柵で囲まれた4つの地区に店が並び、細い線でつながっている。指し棒を持った人が地区を見回し、テーブルの端の天秤には硬貨とサーバーの箱がのっている
+  prompt: Flat illustration, wordless picture. A cafe chain seen as a small model city on a large table, with several identical cafe buildings grouped into three separate fenced districts. Thin glowing lines connect the districts. A planner with a long pointer stands beside the table checking a gate at the entrance of one district, while a small scale on the table edge balances a pile of coins against a stack of tiny server boxes. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: cloud-review
+  file: 2-materials/lessons/advanced/09-cloud/img/review.webp
+  aspect: '16:9'
+  alt: 点検の係が鎖を引っぱると、1つの輪が細くて切れかけている。後ろでは同じコーヒーマシン2台が、脚の1本しかない小さな台にのっている。壁には色の違う丸い印が並ぶ
+  prompt: Flat illustration, wordless picture. A building inspector at a cafe holds a chain made of six links in both hands and tugs it; five links are thick and strong, but one link in the middle is thin and about to break. Behind the inspector, two identical coffee machines stand on the same small table, and the table has one wobbly leg. On the wall, six simple round badges in different colors hang in a row. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: cloud-iam
+  file: 2-materials/lessons/advanced/09-cloud/img/iam.webp
+  aspect: '16:9'
+  alt: 4つの門が並び、それぞれの門で係が色の違うカードを確かめている。最初の門の係は、誰でも止められる赤い札を持つ。最後の門の奥には、瓶の並ぶ棚がある
+  prompt: Flat illustration, wordless picture. A visitor walks along a corridor inside a cafe building that has a series of four gates one after another. At each gate a guard checks a different colored card the visitor holds up. One guard at the first gate holds a big red stop paddle that can halt anyone, while the other gates simply stay closed unless the right card is shown. At the end of the corridor is a small storeroom with a shelf of jars. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: cloud-layers
+  file: 2-materials/lessons/advanced/09-cloud/img/layers.webp
+  aspect: '16:9'
+  alt: 3段の店。上の入り口では、係が客の持ち物を見て、バールを持った人を止めている。中の段には行きも帰りも調べる柵があり、盆を持った店員が柵の前にいる。下の段では、料理人が顔見知りの店員を通している
+  prompt: Flat illustration, wordless picture. A cafe seen in cross-section with three layers of protection from the street to the kitchen. At the outer street gate a host reads what each customer is carrying and politely turns away one person hiding a crowbar. In the middle, a turnstile on the floor of the shop that checks every person both coming in and going out, where a waiter carrying a tray outward is stuck at the turnstile. At the kitchen door, a cook who remembers faces lets the same waiter back through. A camera on the ceiling quietly records everyone passing. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: cloud-regions
+  file: 2-materials/lessons/advanced/09-cloud/img/regions.webp
+  aspect: '16:9'
+  alt: 海をはさんだ2つの店が、細い線でつながっている。手前の店の係が帳面の写しを鳥に渡し、向こうの店の係が同じ帳面に書き写している。手前には、部屋を分けたビルが建っている
+  prompt: Flat illustration, wordless picture. Two cafe buildings far apart on opposite sides of a wide sea, connected by a long thin cable. In the near cafe a clerk writes an order in a ledger and hands a copy to a carrier pigeon flying toward the far cafe, where another clerk copies it into an identical ledger. In the near cafe, a separate small room behind a locked door holds a different team, and an office building with several fenced sections stands nearby. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: cloud-cost
+  file: 2-materials/lessons/advanced/09-cloud/img/cost.webp
+  aspect: '16:9'
+  alt: 長いレシートを持って首をかしげる店主。出しっぱなしの蛇口・誰も使わない機械・箱を何度も送り出す窓口から硬貨がバケツに流れ、虫眼鏡を持った人がたどっている
+  prompt: Flat illustration, wordless picture. A cafe owner looks at a long paper receipt unrolling across the floor, puzzled. Around the cafe, three things quietly drain coins into small buckets - a faucet left running into a sink, a big machine humming alone in a back room with nobody using it, and a delivery hatch through which the same heavy box is passed out again and again. A helper with a magnifying glass follows the coin trails back to each source. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-hero
+  file: 2-materials/lessons/advanced/10-devops/img/hero.webp
+  aspect: '16:9'
+  alt: ふたをした料理がベルトで運ばれ、味見・機械の腕・鍵のない箱を握手で開ける場面を通り、窓の向こうの1つのテーブルだけに新しい料理が出される
+  prompt: Flat illustration, wordless picture. A small cafe kitchen arranged like a careful assembly line. A small covered plate with a new dish travels along a conveyor through several stations - a taster checking a spoonful, a robot arm stamping a seal of approval, a locked box with no key being opened by a handshake, and finally a serving window where only one small table of guests gets the new dish first while the others still enjoy the old one. Calm, orderly, safe mood. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-deploy
+  file: 2-materials/lessons/advanced/10-devops/img/deploy.webp
+  aspect: '16:9'
+  alt: 厨房の近くの1つのテーブルで2人が新しい料理を試し、店員が表情を見ている。ほかのテーブルはいつもの料理。横には青と緑の2つの扉と切りかえのレバー
+  prompt: Flat illustration, wordless picture. A cafe dining room seen from above. At one small table near the kitchen, two guests try a new dish while a staff member with a clipboard watches their faces closely; one guest frowns. At all the other tables, guests happily eat the familiar dish. A cook stands at the kitchen door ready to pull the new dish back. A second scene on the side shows two identical kitchens side by side, one blue and one green, with a single switch lever between them. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-workflow
+  file: 2-materials/lessons/advanced/10-devops/img/workflow.webp
+  aspect: '16:9'
+  alt: 左では料理人が皿洗いから盛りつけまで1人で順に行う。右では3人が同じ量の皿を並んで受け持ち、棚のソースの瓶を使い、出口で1人が旗を持つ
+  prompt: Flat illustration, wordless picture. A cafe kitchen before opening. On the left, one tired cook alone does every task in a long single line - washing, chopping, tasting, plating - while a big pile of identical dishes waits. On the right, the same kitchen reorganized - four cooks work side by side at equal stations each with a similar sized pile, a shelf of ready-made sauce jars saves time, and one supervisor holds a single green flag at the exit. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-oidc
+  file: 2-materials/lessons/advanced/10-devops/img/oidc.webp
+  aspect: '16:9'
+  alt: 左では店員が落とした大きな鍵を怪しい人が拾い、箱には同じ合鍵が並ぶ。右では配達の人が裏口で写真付きの札を見せ、短い時間だけ使える紙の券を受け取る
+  prompt: Flat illustration, wordless picture. Left side - a worried cafe worker drops a big heavy metal key on the street and a shadowy figure picks it up, while a pile of identical master keys sits in an open drawer. Right side - at a cafe back door, a delivery worker shows a small photo badge to a guard at a booth; the guard compares the badge with a reference card on the wall and hands over a small paper ticket with a little clock drawing that will soon fade away. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-terraform
+  file: 2-materials/lessons/advanced/10-devops/img/terraform.webp
+  aspect: '16:9'
+  alt: 壁の3枚の少しずつ違う設計図を見比べて困る作業員。右には1つの設計図と色の札があり、色だけ違う同じ形の店が3つ並ぶ。台車が家具を運ぶ
+  prompt: Flat illustration, wordless picture. Left side - three slightly different hand-copied blueprints of the same small cafe building pinned to a wall, with small mismatched details, and a confused builder comparing them. Right side - one clean master blueprint in the center with three small cards beside it, each card showing only a different paint color swatch or size marker, and three identical small cafe buildings standing in a row, each painted differently. A moving cart carries furniture from an old box into a new labeled-free box without breaking anything. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-supply
+  file: 2-materials/lessons/advanced/10-devops/img/supply.webp
+  aspect: '16:9'
+  alt: 料理人が虫眼鏡で、届いた箱の封と伝票を壁の見本と比べる。材料の図が線でつながり、奥では封の違う箱を持つ人が入口に立つ
+  prompt: Flat illustration, wordless picture. A small cafe kitchen receiving a delivery box. The box has a wax seal and an attached shipping slip with a stamp, and a cook holds a magnifying glass comparing the seal and the slip against a reference card on the wall. Next to it, a plain board shows simple unlabeled shapes of ingredients (a sack, an egg, a jug, a bowl) connected by thin lines, with no text on any container. In the background, a suspicious delivery person in a hood tries to hand over a similar-looking box with a broken seal and is stopped at the door. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-policy
+  file: 2-materials/lessons/advanced/10-devops/img/policy.webp
+  aspect: '16:9'
+  alt: 皿が流れる台の上に3色の灯りの門があり、店長が札に判を押して通す。横では、止めずに試しの門を見ながら記録をとる人がいる
+  prompt: Flat illustration, wordless picture. A cafe kitchen pass-through window where finished plates come out on a conveyor. A small inspection gate stands over the conveyor with three colored lamps (grey, yellow, red). Plates pass under the gate; one plate gets a grey lamp and passes, one gets a yellow lamp and a manager stamps a small card to let it through, one gets a red lamp and is pushed aside. On the side, a person quietly watches a trial gate on a second empty conveyor and makes tally marks with dots on a clipboard, without stopping anything. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: devops-ci-agent
+  file: 2-materials/lessons/advanced/10-devops/img/ci-agent.webp
+  aspect: '16:9'
+  alt: ガラスの部屋の中でロボットが紙の束を読み、仕上げた紙を小窓から人に渡す。人は確かめて板に貼る。金庫は部屋の外にある
+  prompt: Flat illustration, wordless picture. A friendly robot helper working at a small desk inside a glass room in a cafe back office. The robot reads a stack of papers; one paper has a hidden folded note tucked inside it. The glass room has no cables going out, and a locked safe sits outside the glass room, out of the robot's reach. The robot hands a finished page through a small slot to a human manager outside, who reviews it before pinning it on a board. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'

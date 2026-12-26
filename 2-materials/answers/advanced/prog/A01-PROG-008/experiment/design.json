@@ -1,0 +1,113 @@
+{
+ "python": "3.14.6",
+ "tangled": {
+  "modules": 5,
+  "edges": 8,
+  "lazy": [],
+  "cycles": [
+   [
+    "tangled.db",
+    "tangled.models",
+    "tangled.pricing"
+   ]
+  ],
+  "violations": [],
+  "impact": {
+   "tangled.db": 4,
+   "tangled.mail": 1,
+   "tangled.models": 4,
+   "tangled.pricing": 4,
+   "tangled.web": 0
+  },
+  "instability": {
+   "tangled.db": 0.25,
+   "tangled.mail": 0.5,
+   "tangled.models": 0.333,
+   "tangled.pricing": 0.333,
+   "tangled.web": 1.0
+  }
+ },
+ "yamada": {
+  "modules": 6,
+  "edges": 7,
+  "lazy": [
+   "yamada_cafe.domain.order→yamada_cafe.infra.db:24",
+   "yamada_cafe.service.place→yamada_cafe.infra.mailer:5"
+  ],
+  "cycles": [
+   [
+    "yamada_cafe.domain.order",
+    "yamada_cafe.service.events"
+   ]
+  ],
+  "violations": [
+   "yamada_cafe.domain.order→yamada_cafe.service.events:3"
+  ],
+  "impact": {
+   "yamada_cafe.domain.order": 2,
+   "yamada_cafe.infra.db": 3,
+   "yamada_cafe.infra.mailer": 4,
+   "yamada_cafe.service.events": 2,
+   "yamada_cafe.service.place": 0,
+   "yamada_cafe.utils": 3
+  },
+  "instability": {
+   "yamada_cafe.domain.order": 0.6,
+   "yamada_cafe.infra.db": 0.0,
+   "yamada_cafe.infra.mailer": 0.0,
+   "yamada_cafe.service.events": 0.5,
+   "yamada_cafe.service.place": 1.0,
+   "yamada_cafe.utils": 0.5
+  },
+  "violations_with_utils": [
+   "yamada_cafe.domain.order→yamada_cafe.service.events:3",
+   "yamada_cafe.utils→yamada_cafe.infra.mailer:3"
+  ],
+  "own_check": "違反は 0 件",
+  "name_import": {
+   "yamada_cafe.service.place": "ImportError: cannot import name 'Order' from partially initialized module 'yamada_cafe.domain.order' (most likely due to",
+   "yamada_cafe.domain.order": "ImportError: cannot import name 'Order' from partially initialized module 'yamada_cafe.domain.order' (most likely due to",
+   "yamada_cafe.service.events": "OK"
+  }
+ },
+ "cafe": {
+  "modules": 5,
+  "edges": 6,
+  "lazy": [],
+  "cycles": [],
+  "violations": [],
+  "impact": {
+   "cafe.adapters": 1,
+   "cafe.domain": 4,
+   "cafe.main": 0,
+   "cafe.ports": 2,
+   "cafe.service": 1
+  },
+  "instability": {
+   "cafe.adapters": 0.5,
+   "cafe.domain": 0.0,
+   "cafe.main": 1.0,
+   "cafe.ports": 0.5,
+   "cafe.service": 0.667
+  }
+ },
+ "scenario": {
+  "same_results": true,
+  "same_sales": true,
+  "same_mails": true,
+  "sales": [
+   2852,
+   830
+  ],
+  "mails": 4
+ },
+ "forgot_db_patch": {
+  "sales_2026_12_23": 0,
+  "stored_day_is_today": true
+ },
+ "per_test_us": {
+  "tangled": 1259.1,
+  "cafe_service_memory_db": 44.2,
+  "cafe_domain": 0.3
+ }
+}

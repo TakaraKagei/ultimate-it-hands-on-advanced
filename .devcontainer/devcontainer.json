@@ -1,0 +1,16 @@
+{
+  // 上級編の開発環境を「コード」で決める（A01-START-002）。
+  // VS Code の拡張機能「Dev Containers」で、このフォルダを開くと、同じ環境が作られる。
+  "name": "Ultimate IT Hands-on 上級編",
+  "image": "mcr.microsoft.com/devcontainers/python:3.14",
+  "features": {
+    // コンテナの中から、パソコンのDockerを使う（Linuxの実験室を動かすため）。
+    // moby は Debian trixie では使えないので、Docker社の公式のパッケージを入れる
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": { "moby": false }
+  },
+  // パッケージは、コンテナの中のPythonに入れる（パソコン側の .venv とは混ぜない）
+  "postCreateCommand": "pip install --user -r requirements.txt",
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

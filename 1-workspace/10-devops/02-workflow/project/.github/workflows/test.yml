@@ -1,0 +1,23 @@
+# 再利用するワークフロー（教材用）
+name: test
+on:
+  workflow_call:
+    inputs:
+      python:
+        type: string
+        required: true
+      shard:
+        type: number
+        required: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/deps
+          key: deps-${{ inputs.python }}-${{ hashFiles('requirements.lock') }}
+          restore-keys: deps-${{ inputs.python }}-
+      - run: python tools/fake_build.py requirements.lock /tmp/cache
+      - run: python tools/run_tests.py $(python tools/shard.py ${{ inputs.shard }} 4)

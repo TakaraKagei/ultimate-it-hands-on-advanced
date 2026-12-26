@@ -1,0 +1,7 @@
+{
+ "note": "こもれびの注文のサイトの、1か月の見込み（練習用）",
+ "visits": 600000,
+ "returning_share": 0.6,
+ "per_visit": {"menu.json": 1, "photo.bin": 8},
+ "api_requests": 12000000
+}

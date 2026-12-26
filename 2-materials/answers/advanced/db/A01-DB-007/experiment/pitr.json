@@ -1,0 +1,73 @@
+{
+ "accident": {
+  "base_backup_mb": "31",
+  "rows_at_backup": 600,
+  "rows_before_accident": 1200,
+  "time_before_accident": "2026-12-25 18:16:07.792148+00",
+  "rows_just_before_accident": 1300,
+  "accident_xid": "1151",
+  "accident_time": "2026-12-25 18:16:08.473606+00",
+  "rows_after_accident": 200,
+  "archived_wal_files": 126,
+  "waldump_lines": 2246,
+  "restore": {
+   "time": {
+    "target": {
+     "recovery_target_time": "2026-12-25 18:16:07.792148+00"
+    },
+    "sec": 0.64,
+    "rows": 1200
+   },
+   "xid": {
+    "target": {
+     "recovery_target_xid": "1151",
+     "recovery_target_inclusive": "false"
+    },
+    "sec": 0.64,
+    "rows": 1300
+   },
+   "end": {
+    "target": {},
+    "sec": 0.66,
+    "rows": 200
+   }
+  },
+  "rows_after_merge": 1500
+ },
+ "replica": {
+  "replica_in_recovery": "t",
+  "write_on_replica": "ERROR:  cannot execute INSERT in a read-only transaction",
+  "visible_ms": {
+   "min": 0.2,
+   "median": 0.3,
+   "max": 9.1
+  },
+  "delete_reached_replica_ms": 0.2,
+  "paused_sec": 4.1,
+  "samples": 73,
+  "rows_primary": "1500000",
+  "rows_replica": "1500000"
+ },
+ "waldump": {
+  "suspect_xid": 1151,
+  "deletes": 1300,
+  "commit_time": "2026-12-25 18:16:08.473652 UTC",
+  "first_lsn": "0/7E022DC0",
+  "inserts_after": 200,
+  "commits": 46
+ },
+ "lag": {
+  "max_bytes": 175426536,
+  "stalls": [
+   {
+    "start": 1798222581.012626,
+    "end": 1798222585.163865,
+    "sec": 4.15,
+    "max_bytes": 175426536,
+    "reported_lag_mid": 0.048262
+   }
+  ],
+  "replay_rate_mb_s": 575.9,
+  "max_bytes_during_load": 89524000
+ }
+}

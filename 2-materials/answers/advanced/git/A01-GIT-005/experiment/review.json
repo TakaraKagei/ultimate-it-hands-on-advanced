@@ -1,0 +1,147 @@
+{
+ "analyze_sec": 1.74,
+ "summary": {
+  "files": 53,
+  "total": 3418,
+  "by_kind": {
+   "code": {
+    "files": 2,
+    "lines": 22
+   },
+   "format": {
+    "files": 40,
+    "lines": 2240
+   },
+   "generated": {
+    "files": 1,
+    "lines": 1144
+   },
+   "rename": {
+    "files": 8,
+    "lines": 0
+   },
+   "test": {
+    "files": 2,
+    "lines": 12
+   }
+  },
+  "review_lines": 34
+ },
+ "api_changes": [
+  [
+   "shop/orders.py",
+   "cancel",
+   "cancel(db, order_id, member_id)",
+   "cancel(db, order_id)"
+  ]
+ ],
+ "shortstat": "53 files changed, 1708 insertions(+), 1710 deletions(-)",
+ "split": [
+  {
+   "branch": "split/1-rename",
+   "files": 8,
+   "lines": 0,
+   "tests": {
+    "ok": true,
+    "last": "OK"
+   }
+  },
+  {
+   "branch": "split/2-format",
+   "files": 40,
+   "lines": 2240,
+   "tests": {
+    "ok": true,
+    "last": "OK"
+   }
+  },
+  {
+   "branch": "split/3-generated",
+   "files": 1,
+   "lines": 1144,
+   "tests": {
+    "ok": true,
+    "last": "OK"
+   }
+  },
+  {
+   "branch": "split/4-code-orders",
+   "files": 2,
+   "lines": 24,
+   "tests": {
+    "ok": true,
+    "last": "OK"
+   }
+  },
+  {
+   "branch": "split/5-code-points",
+   "files": 2,
+   "lines": 10,
+   "tests": {
+    "ok": true,
+    "last": "OK"
+   }
+  }
+ ],
+ "split_final_same_tree": true,
+ "list_orders": {
+  "1000": {
+   "main": {
+    "ms": 0.15,
+    "rows": 500
+   },
+   "yamada": {
+    "ms": 0.42,
+    "rows": 500
+   }
+  },
+  "10000": {
+   "main": {
+    "ms": 1.58,
+    "rows": 5000
+   },
+   "yamada": {
+    "ms": 4.09,
+    "rows": 5000
+   }
+  },
+  "queries_yamada_per_call": 5001
+ },
+ "find_by_item": {
+  "input": "' OR '1'='1",
+  "orders_in_db": 30,
+  "main": {
+   "rows": 0,
+   "apostrophe": "ok"
+  },
+  "yamada": {
+   "rows": 30,
+   "apostrophe": "OperationalError: near \"s\": syntax error"
+  }
+ },
+ "cancel_other_member_yamada": "cancelled",
+ "earn": {
+  "main": {
+   "150": 1,
+   "250": 2,
+   "350": 3,
+   "1050": 10,
+   "1150": 11
+  },
+  "yamada": {
+   "150": 2,
+   "250": 2,
+   "350": 4,
+   "1050": 10,
+   "1150": 12
+  },
+  "totals_1_to_5000_changed": 2475
+ },
+ "indent_trap": {
+  "diff_lines": [
+   "1",
+   "1"
+  ],
+  "diff_w_lines": []
+ }
+}

@@ -1,0 +1,10 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-COMP-007-H2
+lesson: A01-COMP-007
+target: 01-comp/07-pyvm          # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/comp/A01-COMP-007
+files:                           # 学習者が作るファイル
+  - compiler.py
+needs:                           # 動作確認に使う、ほかの演習のファイル
+  - file: minivm.py
+    from: A01-COMP-007-H1

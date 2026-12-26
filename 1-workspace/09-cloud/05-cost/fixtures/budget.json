@@ -1,0 +1,2 @@
+{"month": "2026-12", "days_in_month": 31, "budget_yen": 100000, "november_total_yen": 82400,
+ "alerts": [{"type": "actual", "ratio": 0.8}, {"type": "actual", "ratio": 1.0}, {"type": "forecast", "ratio": 1.0}]}

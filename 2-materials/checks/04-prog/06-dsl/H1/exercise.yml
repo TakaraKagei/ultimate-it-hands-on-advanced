@@ -1,0 +1,7 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-PROG-006-H1
+lesson: A01-PROG-006
+target: 04-prog/06-dsl           # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/prog/A01-PROG-006
+files:                           # 学習者が作るファイル
+  - rules_parse.py

@@ -1,0 +1,40 @@
+# ポリシーのテスト（良い例・悪い例と、出るはずのルール）
+# "on" は引用符で囲む（囲まないと、PyYAML が True に変える）
+- name: 良いCI
+  kind: workflow
+  doc: {"on": [push], permissions: {contents: read}, jobs: {t: {steps: [{uses: "actions/checkout@1111111111111111111111111111111111111111"}, {uses: ./.github/actions/x}, {run: pytest}]}}}
+  expect: []
+- name: permissionsがない
+  kind: workflow
+  doc: {"on": [push], jobs: {t: {steps: [{run: pytest}]}}}
+  expect: [wf-permissions-set]
+- name: write-all
+  kind: workflow
+  doc: {"on": [push], permissions: write-all, jobs: {t: {steps: [{run: pytest}]}}}
+  expect: [wf-no-write-all]
+- name: タグで指定
+  kind: workflow
+  doc: {"on": [push], permissions: {}, jobs: {t: {steps: [{uses: actions/checkout@v4}]}}}
+  expect: [wf-pin-sha]
+- name: prtでPRのコードを取り出す
+  kind: workflow
+  doc: {"on": pull_request_target, permissions: {}, jobs: {t: {steps: [{uses: "actions/checkout@1111111111111111111111111111111111111111", with: {ref: "${{ github.event.pull_request.head.sha }}"}}]}}}
+  expect: [wf-prt-no-head-checkout]
+- name: prtでラベルだけ
+  kind: workflow
+  doc: {"on": {pull_request_target: {types: [opened]}}, permissions: {pull-requests: write}, jobs: {t: {steps: [{uses: "actions/labeler@3333333333333333333333333333333333333333"}]}}}
+  expect: []
+- name: runにsecrets
+  kind: workflow
+  doc: {"on": [push], permissions: {}, jobs: {t: {steps: [{run: "echo ${{ secrets.TOKEN }} > f"}]}}}
+  expect: [wf-no-secret-in-run]
+- name: prodで作り直し
+  kind: plan
+  meta: {env: prod}
+  doc: {resource_changes: [{name: web, actions: [delete, create]}]}
+  expect: [tf-prod-no-destroy]
+- name: devでDBを作り直し
+  kind: plan
+  meta: {env: dev}
+  doc: {resource_changes: [{name: db, actions: [create, delete]}, {name: web, actions: [update]}]}
+  expect: [tf-db-no-replace]

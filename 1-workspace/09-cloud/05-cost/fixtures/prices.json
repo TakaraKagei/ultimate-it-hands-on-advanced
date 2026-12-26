@@ -1,0 +1,10 @@
+{
+ "note": "練習用の単価（円）。本物の値段はリージョンや時期で変わるので、使うときは公式の料金ページで確かめる",
+ "compute_hour": {"web.small": 6, "gpu.large": 180},
+ "nat_hour": 9,
+ "nat_gb": 9,
+ "transfer_out_tiers": [[10240, 17], [40960, 13], [null, 11]],
+ "logs_ingest_gb": 90,
+ "logs_store_gb_month": 4,
+ "storage_gb_month": 3.5
+}

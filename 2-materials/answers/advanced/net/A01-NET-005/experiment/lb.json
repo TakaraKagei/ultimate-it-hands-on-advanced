@@ -1,0 +1,257 @@
+{
+ "strategy": {
+  "rr-nopause": {
+   "strategy": "rr-nopause",
+   "result": {
+    "sent": 3000,
+    "ok": 3000,
+    "errors": 0,
+    "p50": 12.5,
+    "p95": 13.2,
+    "p99": 13.7,
+    "max": 15.6,
+    "by_backend": {
+     "9001": 1000,
+     "9002": 1000,
+     "9003": 1000
+    },
+    "errors_per_sec": {}
+   }
+  },
+  "rr": {
+   "strategy": "rr",
+   "result": {
+    "sent": 3000,
+    "ok": 3000,
+    "errors": 0,
+    "p50": 12.6,
+    "p95": 126.8,
+    "p99": 367.8,
+    "max": 420.4,
+    "by_backend": {
+     "9001": 1000,
+     "9002": 1000,
+     "9003": 1000
+    },
+    "errors_per_sec": {}
+   }
+  },
+  "random": {
+   "strategy": "random",
+   "result": {
+    "sent": 3000,
+    "ok": 3000,
+    "errors": 0,
+    "p50": 12.6,
+    "p95": 135.5,
+    "p99": 360.9,
+    "max": 422.3,
+    "by_backend": {
+     "9001": 961,
+     "9002": 1040,
+     "9003": 999
+    },
+    "errors_per_sec": {}
+   }
+  },
+  "least": {
+   "strategy": "least",
+   "result": {
+    "sent": 3000,
+    "ok": 3000,
+    "errors": 0,
+    "p50": 12.6,
+    "p95": 12.9,
+    "p99": 14.5,
+    "max": 410.0,
+    "by_backend": {
+     "9001": 1099,
+     "9002": 1098,
+     "9003": 803
+    },
+    "errors_per_sec": {}
+   }
+  },
+  "p2c": {
+   "strategy": "p2c",
+   "result": {
+    "sent": 3000,
+    "ok": 3000,
+    "errors": 0,
+    "p50": 12.7,
+    "p95": 13.3,
+    "p99": 15.2,
+    "max": 411.7,
+    "by_backend": {
+     "9001": 1116,
+     "9002": 1057,
+     "9003": 827
+    },
+    "errors_per_sec": {}
+   }
+  }
+ },
+ "fail": {
+  "nohealth": {
+   "mode": "nohealth",
+   "result": {
+    "sent": 3000,
+    "ok": 2647,
+    "errors": 353,
+    "p50": 12.5,
+    "p95": 13.0,
+    "p99": 13.4,
+    "max": 22.6,
+    "by_backend": {
+     "9001": 1000,
+     "9002": 647,
+     "9003": 1000
+    },
+    "errors_per_sec": {
+     "4": 6,
+     "5": 50,
+     "6": 50,
+     "7": 50,
+     "8": 50,
+     "9": 50,
+     "10": 50,
+     "11": 47
+    }
+   },
+   "lb_log": []
+  },
+  "health": {
+   "mode": "health",
+   "result": {
+    "sent": 3000,
+    "ok": 2995,
+    "errors": 5,
+    "p50": 12.5,
+    "p95": 13.7,
+    "p99": 15.0,
+    "max": 18.2,
+    "by_backend": {
+     "9001": 1250,
+     "9002": 496,
+     "9003": 1249
+    },
+    "errors_per_sec": {
+     "4": 4,
+     "5": 1
+    }
+   },
+   "lb_log": [
+    "11:24:26 9002 down",
+    "11:24:32 9002 up"
+   ]
+  }
+ },
+ "l4l7": {
+  "l7": {
+   "sent": 3317,
+   "ok": 3317,
+   "errors": 0,
+   "p50": 11.9,
+   "p95": 13.4,
+   "p99": 14.5,
+   "max": 17.0,
+   "by_backend": {
+    "9001": 1106,
+    "9002": 1106,
+    "9003": 1105
+   },
+   "errors_per_sec": {}
+  },
+  "l4": {
+   "sent": 3041,
+   "ok": 3041,
+   "errors": 0,
+   "p50": 10.9,
+   "p95": 50.9,
+   "p99": 52.3,
+   "max": 53.2,
+   "by_backend": {
+    "9001": 1521,
+    "9002": 727,
+    "9003": 793
+   },
+   "errors_per_sec": {}
+  }
+ },
+ "retry": {
+  "yamada": {
+   "which": "yamada",
+   "result": {
+    "sent": 2000,
+    "ok": 2000,
+    "errors": 0,
+    "p50": 12.5,
+    "p95": 117.1,
+    "p99": 313.6,
+    "max": 413.5,
+    "by_backend": {
+     "9001": 680,
+     "9002": 680,
+     "9003": 640
+    },
+    "errors_per_sec": {}
+   },
+   "stats": {
+    "9001": {
+     "server": 9001,
+     "orders": 680,
+     "lost_replies": 0
+    },
+    "9002": {
+     "server": 9002,
+     "orders": 680,
+     "lost_replies": 0
+    },
+    "9003": {
+     "server": 9003,
+     "orders": 679,
+     "lost_replies": 39
+    }
+   },
+   "orders": 2039,
+   "lost_replies": 39
+  },
+  "ours": {
+   "which": "ours",
+   "result": {
+    "sent": 2000,
+    "ok": 2000,
+    "errors": 0,
+    "p50": 12.7,
+    "p95": 115.2,
+    "p99": 354.4,
+    "max": 410.2,
+    "by_backend": {
+     "9001": 667,
+     "9002": 667,
+     "9003": 666
+    },
+    "errors_per_sec": {}
+   },
+   "stats": {
+    "9001": {
+     "server": 9001,
+     "orders": 667,
+     "lost_replies": 0
+    },
+    "9002": {
+     "server": 9002,
+     "orders": 667,
+     "lost_replies": 0
+    },
+    "9003": {
+     "server": 9003,
+     "orders": 666,
+     "lost_replies": 0
+    }
+   },
+   "orders": 2000,
+   "lost_replies": 0
+  }
+ }
+}

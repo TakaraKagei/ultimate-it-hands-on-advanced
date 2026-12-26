@@ -1,0 +1,235 @@
+{
+ "rows": 200000,
+ "gen_s": 0.301,
+ "plain": [
+  1.7446043140080292,
+  1.7507457390020136
+ ],
+ "cprofile_s": 2.821390173980035,
+ "cprofile_top": [
+  [
+   "find_item",
+   0.409
+  ],
+  [
+   "_strptime",
+   0.204
+  ],
+  [
+   "build",
+   0.056
+  ],
+  [
+   "money",
+   0.037
+  ],
+  [
+   "_strptime_datetime_datetime",
+   0.029
+  ],
+  [
+   "<built-in method strptime>",
+   0.027
+  ],
+  [
+   "<method 'get' of 'dict' objects>",
+   0.026
+  ],
+  [
+   "normalize",
+   0.02
+  ]
+ ],
+ "cprofile_calls": 6400002,
+ "sampler": [
+  {
+   "interval": 0.001,
+   "s": 1.751391692989273,
+   "samples": 1750,
+   "top": [
+    [
+     "find_item",
+     0.635,
+     0.635
+    ],
+    [
+     "_strptime",
+     0.156,
+     0.186
+    ],
+    [
+     "_strptime_datetime_datetime",
+     0.066,
+     0.251
+    ],
+    [
+     "money",
+     0.058,
+     0.058
+    ],
+    [
+     "build",
+     0.028,
+     1.0
+    ],
+    [
+     "parse_day",
+     0.021,
+     0.273
+    ]
+   ]
+  },
+  {
+   "interval": 0.001,
+   "s": 1.7505112859944347,
+   "samples": 1749,
+   "top": [
+    [
+     "find_item",
+     0.659,
+     0.659
+    ],
+    [
+     "_strptime",
+     0.162,
+     0.184
+    ],
+    [
+     "money",
+     0.054,
+     0.054
+    ],
+    [
+     "_strptime_datetime_datetime",
+     0.045,
+     0.228
+    ],
+    [
+     "build",
+     0.027,
+     1.0
+    ],
+    [
+     "parse_day",
+     0.025,
+     0.253
+    ]
+   ]
+  },
+  {
+   "interval": 0.001,
+   "s": 1.7601353400095832,
+   "samples": 1759,
+   "top": [
+    [
+     "find_item",
+     0.647,
+     0.647
+    ],
+    [
+     "_strptime",
+     0.164,
+     0.192
+    ],
+    [
+     "_strptime_datetime_datetime",
+     0.06,
+     0.252
+    ],
+    [
+     "money",
+     0.053,
+     0.053
+    ],
+    [
+     "build",
+     0.023,
+     1.0
+    ],
+    [
+     "parse_day",
+     0.021,
+     0.273
+    ]
+   ]
+  },
+  {
+   "interval": 0.01,
+   "s": 1.7501140349777415,
+   "samples": 174,
+   "top": [
+    [
+     "find_item",
+     0.638,
+     0.638
+    ],
+    [
+     "_strptime",
+     0.184,
+     0.201
+    ],
+    [
+     "_strptime_datetime_datetime",
+     0.069,
+     0.27
+    ],
+    [
+     "build",
+     0.04,
+     1.0
+    ],
+    [
+     "money",
+     0.04,
+     0.04
+    ],
+    [
+     "normalize",
+     0.011,
+     0.011
+    ]
+   ]
+  }
+ ],
+ "folded_1ms": "build 35\nbuild;find_item 1150\nbuild;parse_day 36\nbuild;parse_day;_strptime_datetime_datetime 90\nbuild;parse_day;_strptime_datetime_datetime;_strptime 294\nbuild;parse_day;_strptime_datetime_datetime;_strptime;_getlang 4\nbuild;parse_day;_strptime_datetime_datetime;_strptime;_getlang;getlocale 14\nbuild;parse_day;_strptime_datetime_datetime;_strptime;_getlang;getlocale;_parse_localename 4\nbuild;parse_day;_strptime_datetime_datetime;_strptime;_getlang;getlocale;_parse_localename;normalize 27\nbuild;with_tax 7\nbuild;with_tax;money 93",
+ "flame_rects": 11,
+ "yamada_warm": [
+  1.2188248249876779,
+  1.2208477369858883
+ ],
+ "yamada_cold": [
+  1.6697288540017325,
+  1.6706991420069244
+ ],
+ "yamada_cache": {
+  "money": {
+   "hits": 199958,
+   "misses": 42,
+   "maxsize": null,
+   "currsize": 42
+  },
+  "parse_day": {
+   "hits": 13517,
+   "misses": 186483,
+   "maxsize": null,
+   "currsize": 186483
+  }
+ },
+ "yamada_before_measure_s": 2.218053101998521,
+ "fast": [
+  0.11847289599245414,
+  0.11877813300816342
+ ],
+ "fast_top": [
+  [
+   "money",
+   0.615,
+   0.615
+  ],
+  [
+   "build_fast",
+   0.385,
+   1.0
+  ]
+ ]
+}

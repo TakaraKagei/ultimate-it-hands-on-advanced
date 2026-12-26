@@ -1,0 +1,11 @@
+{
+  "soa": {"name": "shop.test", "ttl": 300, "mname": "ns.shop.test", "rname": "admin.shop.test",
+          "serial": 2026122501, "refresh": 3600, "retry": 600, "expire": 86400, "minimum": 30},
+  "records": [
+    {"name": "menu.shop.test", "type": "A", "ttl": 60, "data": "10.0.0.5"},
+    {"name": "www.shop.test", "type": "CNAME", "ttl": 300, "data": "menu.shop.test"},
+    {"name": "shop.test", "type": "MX", "ttl": 3600, "data": [10, "mail.shop.test"]},
+    {"name": "shop.test", "type": "TXT", "ttl": 3600, "data": "v=spf1 ip4:192.0.2.0/24 include:_spf.mailer.test -all"},
+    {"name": "_dmarc.shop.test", "type": "TXT", "ttl": 3600, "data": "v=DMARC1; p=quarantine; rua=mailto:dmarc@shop.test"}
+  ]
+}

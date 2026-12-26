@@ -1,0 +1,18 @@
+# 本番用：docker compose -f compose.yaml -f compose.prod.yaml で重ねる
+services:
+  api:
+    command: ["python", "-O", "/app/server.py"]
+    environment:
+      LOG_LEVEL: warning
+    deploy:
+      replicas: 3
+    ports:
+      - "127.0.0.1:9100:9100"
+  db:
+    volumes:
+      - /srv/komorebi/pg:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "komorebi"]
+  worker:
+    deploy:
+      replicas: 2

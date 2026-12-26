@@ -1,0 +1,14 @@
+{
+ "replica_in_recovery": "t",
+ "write_on_replica": "ERROR:  cannot execute INSERT in a read-only transaction",
+ "visible_ms": {
+  "min": 0.2,
+  "median": 0.3,
+  "max": 9.1
+ },
+ "delete_reached_replica_ms": 0.2,
+ "paused_sec": 4.1,
+ "samples": 73,
+ "rows_primary": "1500000",
+ "rows_replica": "1500000"
+}

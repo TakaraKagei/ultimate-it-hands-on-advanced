@@ -1,0 +1,11 @@
+# PR にラベルを付けるだけ（PR のコードは取り出さない。教材用）
+name: label
+on: pull_request_target
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/labeler@3333333333333333333333333333333333333333

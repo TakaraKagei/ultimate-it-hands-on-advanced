@@ -1,0 +1,54 @@
+{
+ "python": "3.14.11",
+ "gc_threshold": [
+  2000,
+  10,
+  10
+ ],
+ "layout_mib": {
+  "dict": 183.5,
+  "class": 107.2,
+  "namedtuple": 92.0,
+  "tuple": 84.4,
+  "slots": 69.1,
+  "dataclass_slots": 69.1
+ },
+ "one_row_deep": {
+  "dict": 772,
+  "slots": 215
+ },
+ "cycle_build_s": 0.625,
+ "cycle": {
+  "built_mib": 81.0,
+  "after_del_mib": 80.1,
+  "after_gc_mib": 0.0,
+  "gc_found": 286533
+ },
+ "weak": {
+  "built_mib": 80.5,
+  "after_del_mib": 0.0,
+  "gc_found": 0
+ },
+ "yamada_collect_s": 0.758,
+ "yamada_nocollect_s": 0.198,
+ "yamada_seen_mib": [
+  23.4,
+  46.8,
+  71.5
+ ],
+ "yamada_seen_len": 89999,
+ "run_load_all": "時間 1.21 秒　peak 0.0 MiB　maxrss 698.2 MiB",
+ "run_stream": "時間 1.05 秒　peak 0.0 MiB　maxrss 14.4 MiB",
+ "limit": {
+  "load_all": {
+   "exit": 137,
+   "last": "",
+   "oom_killed": true
+  },
+  "stream": {
+   "exit": 0,
+   "last": "時間 1.05 秒　peak 0.0 MiB　maxrss 14.4 MiB",
+   "oom_killed": false
+  }
+ }
+}

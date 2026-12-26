@@ -1,0 +1,32 @@
+# 山田さんのルール案（全部 hard。明日から全リポジトリで止める）
+- id: y-no-prt
+  tags: [prt-head-checkout]
+  kind: workflow
+  level: hard
+  select: ""
+  assert: [{path: "on", not_has: pull_request_target}]
+  message: pull_request_target は危ないので全部禁止
+
+- id: y-pin-all
+  tags: [unpinned-third-party]
+  kind: workflow
+  level: hard
+  select: jobs.*.steps.*.uses
+  assert: [{match: '^[^@]+@[0-9a-f]{40}$'}]
+  message: uses は全部 SHA に
+
+- id: y-permissions
+  tags: [permissions-missing]
+  kind: workflow
+  level: hard
+  select: permissions
+  required: true
+  message: permissions を書く
+
+- id: y-no-destroy
+  tags: [prod-destroy]
+  kind: plan
+  level: hard
+  select: resource_changes.*
+  assert: [{path: actions, not_contains: delete}]
+  message: 消す計画は全部止める

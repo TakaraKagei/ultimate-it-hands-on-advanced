@@ -1,0 +1,357 @@
+{
+ "serial": {
+  "wall": 94.77,
+  "files": {
+   "test_admin_menu.py": {
+    "seconds": 0.41,
+    "ok": true
+   },
+   "test_admin_report.py": {
+    "seconds": 0.81,
+    "ok": true
+   },
+   "test_cart.py": {
+    "seconds": 1.51,
+    "ok": true
+   },
+   "test_coupon.py": {
+    "seconds": 12.01,
+    "ok": true
+   },
+   "test_delivery.py": {
+    "seconds": 1.01,
+    "ok": true
+   },
+   "test_export.py": {
+    "seconds": 0.61,
+    "ok": true
+   },
+   "test_holiday.py": {
+    "seconds": 1.01,
+    "ok": true
+   },
+   "test_image.py": {
+    "seconds": 4.01,
+    "ok": true
+   },
+   "test_import_csv.py": {
+    "seconds": 6.01,
+    "ok": true
+   },
+   "test_login.py": {
+    "seconds": 0.61,
+    "ok": true
+   },
+   "test_mail.py": {
+    "seconds": 1.01,
+    "ok": true
+   },
+   "test_menu.py": {
+    "seconds": 6.01,
+    "ok": true
+   },
+   "test_order.py": {
+    "seconds": 12.0,
+    "ok": true
+   },
+   "test_password.py": {
+    "seconds": 3.01,
+    "ok": true
+   },
+   "test_payment.py": {
+    "seconds": 2.01,
+    "ok": true
+   },
+   "test_point.py": {
+    "seconds": 9.01,
+    "ok": true
+   },
+   "test_push.py": {
+    "seconds": 2.51,
+    "ok": true
+   },
+   "test_receipt.py": {
+    "seconds": 4.01,
+    "ok": true
+   },
+   "test_review.py": {
+    "seconds": 3.01,
+    "ok": true
+   },
+   "test_search.py": {
+    "seconds": 9.01,
+    "ok": true
+   },
+   "test_shop_hours.py": {
+    "seconds": 0.41,
+    "ok": true
+   },
+   "test_signup.py": {
+    "seconds": 2.01,
+    "ok": true
+   },
+   "test_stock.py": {
+    "seconds": 12.01,
+    "ok": true
+   },
+   "test_tax.py": {
+    "seconds": 0.41,
+    "ok": true
+   }
+  }
+ },
+ "naive4": {
+  "wall": 32.96,
+  "shards": [
+   {
+    "wall": 16.78,
+    "files": {
+     "test_admin_menu.py": {
+      "seconds": 0.4,
+      "ok": true
+     },
+     "test_admin_report.py": {
+      "seconds": 0.81,
+      "ok": true
+     },
+     "test_cart.py": {
+      "seconds": 1.51,
+      "ok": true
+     },
+     "test_coupon.py": {
+      "seconds": 12.01,
+      "ok": true
+     },
+     "test_delivery.py": {
+      "seconds": 1.01,
+      "ok": true
+     },
+     "test_export.py": {
+      "seconds": 0.61,
+      "ok": true
+     }
+    }
+   },
+   {
+    "wall": 19.06,
+    "files": {
+     "test_holiday.py": {
+      "seconds": 1.01,
+      "ok": true
+     },
+     "test_image.py": {
+      "seconds": 4.0,
+      "ok": true
+     },
+     "test_import_csv.py": {
+      "seconds": 6.01,
+      "ok": true
+     },
+     "test_login.py": {
+      "seconds": 0.61,
+      "ok": true
+     },
+     "test_mail.py": {
+      "seconds": 1.0,
+      "ok": true
+     },
+     "test_menu.py": {
+      "seconds": 6.01,
+      "ok": true
+     }
+    }
+   },
+   {
+    "wall": 32.95,
+    "files": {
+     "test_order.py": {
+      "seconds": 12.0,
+      "ok": true
+     },
+     "test_password.py": {
+      "seconds": 3.01,
+      "ok": true
+     },
+     "test_payment.py": {
+      "seconds": 2.01,
+      "ok": true
+     },
+     "test_point.py": {
+      "seconds": 9.01,
+      "ok": true
+     },
+     "test_push.py": {
+      "seconds": 2.5,
+      "ok": true
+     },
+     "test_receipt.py": {
+      "seconds": 4.01,
+      "ok": true
+     }
+    }
+   },
+   {
+    "wall": 27.25,
+    "files": {
+     "test_review.py": {
+      "seconds": 3.01,
+      "ok": true
+     },
+     "test_search.py": {
+      "seconds": 9.01,
+      "ok": true
+     },
+     "test_shop_hours.py": {
+      "seconds": 0.4,
+      "ok": true
+     },
+     "test_signup.py": {
+      "seconds": 2.01,
+      "ok": true
+     },
+     "test_stock.py": {
+      "seconds": 12.01,
+      "ok": true
+     },
+     "test_tax.py": {
+      "seconds": 0.4,
+      "ok": true
+     }
+    }
+   }
+  ]
+ },
+ "lpt4": {
+  "wall": 24.15,
+  "shards": [
+   {
+    "wall": 23.79,
+    "files": {
+     "test_coupon.py": {
+      "seconds": 12.01,
+      "ok": true
+     },
+     "test_menu.py": {
+      "seconds": 6.01,
+      "ok": true
+     },
+     "test_review.py": {
+      "seconds": 3.01,
+      "ok": true
+     },
+     "test_delivery.py": {
+      "seconds": 1.01,
+      "ok": true
+     },
+     "test_mail.py": {
+      "seconds": 1.0,
+      "ok": true
+     },
+     "test_admin_menu.py": {
+      "seconds": 0.4,
+      "ok": true
+     }
+    }
+   },
+   {
+    "wall": 24.1,
+    "files": {
+     "test_stock.py": {
+      "seconds": 12.01,
+      "ok": true
+     },
+     "test_image.py": {
+      "seconds": 4.01,
+      "ok": true
+     },
+     "test_receipt.py": {
+      "seconds": 4.01,
+      "ok": true
+     },
+     "test_payment.py": {
+      "seconds": 2.01,
+      "ok": true
+     },
+     "test_holiday.py": {
+      "seconds": 1.01,
+      "ok": true
+     },
+     "test_login.py": {
+      "seconds": 0.61,
+      "ok": true
+     }
+    }
+   },
+   {
+    "wall": 24.14,
+    "files": {
+     "test_order.py": {
+      "seconds": 12.01,
+      "ok": true
+     },
+     "test_import_csv.py": {
+      "seconds": 6.01,
+      "ok": true
+     },
+     "test_password.py": {
+      "seconds": 3.01,
+      "ok": true
+     },
+     "test_cart.py": {
+      "seconds": 1.51,
+      "ok": true
+     },
+     "test_admin_report.py": {
+      "seconds": 0.81,
+      "ok": true
+     },
+     "test_tax.py": {
+      "seconds": 0.4,
+      "ok": true
+     }
+    }
+   },
+   {
+    "wall": 23.98,
+    "files": {
+     "test_point.py": {
+      "seconds": 9.01,
+      "ok": true
+     },
+     "test_search.py": {
+      "seconds": 9.01,
+      "ok": true
+     },
+     "test_push.py": {
+      "seconds": 2.51,
+      "ok": true
+     },
+     "test_signup.py": {
+      "seconds": 2.01,
+      "ok": true
+     },
+     "test_export.py": {
+      "seconds": 0.61,
+      "ok": true
+     },
+     "test_shop_hours.py": {
+      "seconds": 0.41,
+      "ok": true
+     }
+    }
+   }
+  ]
+ },
+ "build_miss": {
+  "key": "deps-225545d79512a253",
+  "cache": "miss",
+  "seconds": 15.02,
+  "wall": 15.2
+ },
+ "build_hit": {
+  "key": "deps-225545d79512a253",
+  "cache": "hit",
+  "seconds": 0.0,
+  "wall": 0.16
+ }
+}

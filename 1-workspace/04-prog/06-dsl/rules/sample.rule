@@ -1,0 +1,5 @@
+# 駅前店の割引ルール（店長が書く）
+rule "ランチ": when hour >= 11 and hour < 14 and weekday then 100
+rule "ゴールド会員": when rank == "gold" then total * 0.1
+rule "まとめ買い": when items >= 5 then min(300, floor(total * 0.05))
+rule "雨の日": when rain and not (rank == "gold") then 50

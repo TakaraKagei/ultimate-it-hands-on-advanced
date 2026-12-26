@@ -1,0 +1,52 @@
+{
+ "setup_sec": 2.6,
+ "rows": {
+  "orders": 1164203,
+  "order_items": 2328351,
+  "products": 300,
+  "stores": 40
+ },
+ "norm_ms": 742.65,
+ "flat_build_sec": 2.0,
+ "flat_ms": 117.17,
+ "mv_build_sec": 0.8,
+ "mv_ms": 0.03,
+ "mv_refresh_sec": 0.83,
+ "mv_refresh_concurrently_sec": 0.83,
+ "summary_build_sec": 0.8,
+ "summary_ms": 0.03,
+ "same_answer": true,
+ "groups": 300,
+ "size_mb": {
+  "order_items": 186.0,
+  "orders": 108.0,
+  "sales_flat": 269.5,
+  "mv_monthly": 0.1,
+  "sales_monthly": 0.1
+ },
+ "insert_10k_sec": {
+  "plain": 0.006,
+  "with_summary_trigger": 0.27
+ },
+ "summary_matches_after_insert": true,
+ "flat_matches_after_insert": false,
+ "mv_matches_after_insert": false,
+ "hot_row": {
+  "b_waited": true,
+  "b_sec": 0.82,
+  "b_other_group_sec": 0.003
+ },
+ "mv_read_during_refresh": {
+  "plain": "待たされた",
+  "concurrently": "読めた"
+ },
+ "recategorize": {
+  "flat_stale_rows": 551214,
+  "summary_stale_groups": 60,
+  "fix_flat_sec": 2.7
+ },
+ "price_history": {
+  "actual_2025": 1018428094,
+  "with_current_price_2025": 1197477416
+ }
+}

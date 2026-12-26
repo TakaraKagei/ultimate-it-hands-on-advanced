@@ -1,0 +1,144 @@
+{
+ "keygen": [
+  "ログインのサービス http://127.0.0.1:9000（鍵 k-1e55d39e を 0.4 秒で作った、PKCE 必須）",
+  "ログインのサービス http://127.0.0.1:9000（鍵 k-00682f6e を 0.4 秒で作った、PKCE なし）",
+  "ログインのサービス http://127.0.0.1:9000（鍵 k-7cf7b4ac を 0.3 秒で作った、PKCE 必須）",
+  "ログインのサービス http://127.0.0.1:9000（鍵 k-0c033b07 を 0.6 秒で作った、PKCE 必須）",
+  "ログインのサービス http://127.0.0.1:9000（鍵 k-f835d093 を 0.2 秒で作った、PKCE 必須）"
+ ],
+ "flow": "1. ブラウザを、ログインのサービスへ： http://127.0.0.1:9000/authorize?response_type=code&client_id=shop-app&redirect_uri=http%3A%2F%2F127.0.0.1%3A8001%2Fcallb…\n2. ログインが済み、302 でアプリへ戻る： http://127.0.0.1:8001/callback?code=-C16d6FmWpv3uCYmIsEXqTADpTT3qcsx&state=zqlWqVaTjZwYrnZC8Fd3FQ\n3. アプリが code と code_verifier を送る → 200： {'access_token': 'GiwqiYOf-aakXIwsbyhzrcOi…', 'token_type': 'Bearer', 'expires_in': '300', 'refresh_token': 'aI4GYuz17tTdyzMw0lVSTMUF…', 'scope': 'openid profile', 'id_token': 'eyJhbGciOiJSUzI1NiIsInR5…'}\n4. ID トークンの中身： {'alg': 'RS256', 'typ': 'JWT', 'kid': 'k-1e55d39e'} {'iss': 'http://127.0.0.1:9000', 'sub': 'alice', 'aud': 'shop-app', 'iat': 1798202618, 'exp': 1798203218, 'nonce': 'n-Tnm8xtTlRIaypCd8', 'name': 'Alice'}\n   確かめた結果： alice\n5. アクセストークンで userinfo → 200： {\"sub\": \"alice\", \"name\": \"Alice\", \"client\": \"shop-app\"}\n6. リフレッシュトークンで更新 → 200：新しいリフレッシュトークン TIe7LRYq8niu-2bErImCMNOb…\n7. 古いリフレッシュトークンをもう一度 → 400： {'error': 'invalid_grant', 'error_description': '使用済みのリフレッシュトークン'}\n8. 取り消し → 200\n9. 取り消したあとの userinfo → 401： {\"error\": \"invalid_token\"}\n",
+ "csrf_pkce": {
+  "naive_app_logged_in_as": "400 invalid_grant",
+  "state_check": "rejected: state が違う（ほかの人が始めたログインかもしれない）"
+ },
+ "intercept_pkce": {
+  "attacker": [
+   400,
+   "invalid_grant",
+   false
+  ],
+  "victim_after": [
+   400,
+   "invalid_grant"
+  ]
+ },
+ "refresh_rotation": [
+  [
+   "victim refresh",
+   200
+  ],
+  [
+   "attacker uses stolen",
+   400,
+   "invalid_grant"
+  ],
+  [
+   "victim refresh again",
+   400,
+   "invalid_grant"
+  ],
+  [
+   "victim userinfo",
+   401
+  ],
+  [
+   "attacker 20 more tries ok",
+   0
+  ]
+ ],
+ "forge": {
+  "valid": {
+   "naive_decode_sub": "alice",
+   "verify": "alice"
+  },
+  "alg_none": {
+   "naive_decode_sub": "mallory",
+   "verify": "rejected: アルゴリズム 'none' は受け付けない（RS256 だけ）"
+  },
+  "hs256_with_public_key": {
+   "naive_decode_sub": "mallory",
+   "verify": "rejected: アルゴリズム 'HS256' は受け付けない（RS256 だけ）"
+  },
+  "tampered_sub": {
+   "naive_decode_sub": "mallory",
+   "verify": "rejected: 署名が正しくない"
+  },
+  "other_app_token": {
+   "naive_decode_sub": "bob",
+   "verify": "rejected: aud にこのアプリが入っていない"
+  },
+  "replayed_nonce": {
+   "naive_decode_sub": "alice",
+   "verify": "rejected: nonce が違う（使い回しかもしれない）"
+  },
+  "expired": {
+   "naive_decode_sub": "alice",
+   "verify": "rejected: 期限切れ"
+  }
+ },
+ "redirect_strict": {
+  "http://127.0.0.1:8001/callback": "302 → http://127.0.0.1:8001/callback",
+  "http://127.0.0.1:8001/callback/../steal": 400,
+  "http://127.0.0.1:8001.evil.test/steal": 400,
+  "http://127.0.0.1:8001/callbackX": 400
+ },
+ "intercept_no_pkce_server": {
+  "pkce": {
+   "attacker": [
+    400,
+    "invalid_grant",
+    false
+   ],
+   "victim_after": [
+    400,
+    "invalid_grant"
+   ]
+  },
+  "no_pkce": {
+   "attacker": [
+    200,
+    null,
+    true
+   ],
+   "victim_after": [
+    400,
+    "invalid_grant"
+   ]
+  }
+ },
+ "csrf_no_pkce": {
+  "naive_app_logged_in_as": "mallory",
+  "state_check": "rejected: state が違う（ほかの人が始めたログインかもしれない）"
+ },
+ "refresh_no_rotation": [
+  [
+   "victim refresh",
+   200
+  ],
+  [
+   "attacker uses stolen",
+   200,
+   null
+  ],
+  [
+   "victim refresh again",
+   200,
+   null
+  ],
+  [
+   "victim userinfo",
+   200
+  ],
+  [
+   "attacker 20 more tries ok",
+   20
+  ]
+ ],
+ "redirect_loose": {
+  "http://127.0.0.1:8001/callback": "302 → http://127.0.0.1:8001/callback",
+  "http://127.0.0.1:8001/callback/../steal": "302 → http://127.0.0.1:8001/callback/../steal",
+  "http://127.0.0.1:8001.evil.test/steal": "302 → http://127.0.0.1:8001.evil.test/steal",
+  "http://127.0.0.1:8001/callbackX": "302 → http://127.0.0.1:8001/callbackX"
+ },
+ "verify_ms": 0.112
+}

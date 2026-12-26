@@ -1,0 +1,93 @@
+{
+ "git": "git version 2.54.0",
+ "pushes": [
+  {
+   "name": "アリスが署名して main へ",
+   "expected": true,
+   "accepted": true,
+   "message": []
+  },
+  {
+   "name": "アリスが署名せずに main へ",
+   "expected": false,
+   "accepted": false,
+   "message": [
+    "決まりに反しています：unsigned 97bf7d692ca7dde6df68ea841116156911418799"
+   ]
+  },
+  {
+   "name": "アリスの名前で、許していない鍵の署名",
+   "expected": false,
+   "accepted": false,
+   "message": [
+    "決まりに反しています：bad d456d90b47ef2fe0156bd91a13cc68c8318d42b0"
+   ]
+  },
+  {
+   "name": "push 済みのコミットを書きかえて force push",
+   "expected": false,
+   "accepted": false,
+   "message": [
+    "決まりに反しています：main-force refs/heads/main"
+   ]
+  },
+  {
+   "name": "main を消す",
+   "expected": false,
+   "accepted": false,
+   "message": [
+    "決まりに反しています：main-delete refs/heads/main"
+   ]
+  },
+  {
+   "name": "v1.0.0 のタグを別のコミットへ動かす",
+   "expected": false,
+   "accepted": false,
+   "message": [
+    "決まりに反しています：tag-change refs/tags/v1.0.0"
+   ]
+  },
+  {
+   "name": "main にないコミットに v1.1.0 を付ける",
+   "expected": false,
+   "accepted": false,
+   "message": [
+    "決まりに反しています：tag-not-on-main refs/tags/v1.1.0"
+   ]
+  },
+  {
+   "name": "main のコミットに v1.1.0 を付ける",
+   "expected": true,
+   "accepted": true,
+   "message": []
+  },
+  {
+   "name": "作業のブランチへ、署名なしで",
+   "expected": true,
+   "accepted": true,
+   "message": []
+  }
+ ],
+ "push_50_signed_sec": {
+  "with_rules": 1.11,
+  "no_hook": 0.05
+ },
+ "release": {
+  "latest_tag": "v1.0.0",
+  "commits": 8,
+  "next_all": "v2.0.0",
+  "next_fix_only": "v1.0.1",
+  "next_feat": "v1.1.0",
+  "next_docs_only": null,
+  "notes": "## v2.0.0\n\n### 互換性のない変更\n\n- **points**：ポイントの計算を税こみの金額にする（`aa00d19`）\n- 名前を整える（`dee8028`）\n\n### 新しい機能\n\n- **menu**：並べ替えを足す（`2f2530a`）\n\n### 直したこと\n\n- 全角の空白で検索できない（`5744aa3`）\n- **menu**：並べ替えで同じ名前が消える（`f4ed086`）\n\n形の決まりに合わないコミットが 1 個あり、ノートに入れていません。\n"
+ },
+ "moved_tag": {
+  "server_v1.0.0_changed": true,
+  "customer_fetch_rc": 1,
+  "customer_message": [
+   "! [rejected] v1.0.0     -> v1.0.0  (would clobber existing tag)"
+  ],
+  "customer_still_old": true,
+  "new_customer_gets_new": true
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "direct": {
+  "requests": 3300,
+  "errors": 0,
+  "outcomes": {
+   "-": 3300
+  },
+  "p50": 103.2,
+  "p95": 112.1,
+  "max": 1121.1,
+  "stale_max": 0.0,
+  "stale_share": 0.0,
+  "origin": {
+   "requests": 3301,
+   "bytes": 184996838,
+   "304": 0
+  }
+ },
+ "none": {
+  "requests": 3300,
+  "errors": 0,
+  "outcomes": {
+   "MISS": 73,
+   "HIT": 3227
+  },
+  "p50": 0.9,
+  "p95": 1.2,
+  "max": 113.7,
+  "stale_max": 21.0,
+  "stale_share": 0.7,
+  "origin": {
+   "requests": 74,
+   "bytes": 4366794,
+   "304": 0
+  }
+ },
+ "nocache": {
+  "requests": 3300,
+  "errors": 0,
+  "outcomes": {
+   "MISS": 11,
+   "REVALIDATED": 3285,
+   "EXPIRED": 4
+  },
+  "p50": 105.1,
+  "p95": 113.8,
+  "max": 1168.2,
+  "stale_max": 0.0,
+  "stale_share": 0.0,
+  "origin": {
+   "requests": 3301,
+   "bytes": 625728,
+   "304": 3285
+  }
+ },
+ "maxage": {
+  "requests": 3300,
+  "errors": 0,
+  "outcomes": {
+   "MISS": 76,
+   "HIT": 3215,
+   "REVALIDATED": 6,
+   "EXPIRED": 3
+  },
+  "p50": 0.9,
+  "p95": 1.4,
+  "max": 111.9,
+  "stale_max": 1.0,
+  "stale_share": 0.107,
+  "origin": {
+   "requests": 86,
+   "bytes": 4557883,
+   "304": 6
+  }
+ },
+ "swr": {
+  "requests": 3300,
+  "errors": 0,
+  "outcomes": {
+   "MISS": 75,
+   "HIT": 3213,
+   "STALE": 12
+  },
+  "p50": 0.9,
+  "p95": 1.3,
+  "max": 111.4,
+  "stale_max": 0.7,
+  "stale_share": 0.067,
+  "origin": {
+   "requests": 88,
+   "bytes": 4496448,
+   "304": 9
+  }
+ },
+ "yamada": {
+  "requests": 3300,
+  "errors": 0,
+  "outcomes": {
+   "MISS": 76,
+   "HIT": 3224
+  },
+  "p50": 0.9,
+  "p95": 1.2,
+  "max": 112.1,
+  "stale_max": 21.0,
+  "stale_share": 0.7,
+  "origin": {
+   "requests": 77,
+   "bytes": 4551114,
+   "304": 0
+  }
+ },
+ "leak": {
+  "yamada": [
+   {
+    "asked": "yamada",
+    "got": "yamada",
+    "x_cache": "MISS",
+    "age": "0"
+   },
+   {
+    "asked": "kitamura",
+    "got": "yamada",
+    "x_cache": "HIT",
+    "age": "0"
+   },
+   {
+    "asked": "sato",
+    "got": "yamada",
+    "x_cache": "HIT",
+    "age": "0"
+   }
+  ],
+  "fixed": [
+   {
+    "asked": "yamada",
+    "got": "yamada",
+    "x_cache": "BYPASS"
+   },
+   {
+    "asked": "kitamura",
+    "got": "kitamura",
+    "x_cache": "BYPASS"
+   }
+  ]
+ },
+ "peek": "--- 1 回目\nHTTP/2 200 \ncache-control: public, max-age=31536000, s-maxage=31536000, immutable\netag: W/\"6b35-5b57b6add7dee6e5\"\nx-served-by: cache-fra-etou8220109-FRA, cache-icn1450055-ICN\nx-cache: HIT, MISS\nvary: Accept-Encoding\nage: 1835444\ncf-cache-status: HIT\n--- 2 回目\nHTTP/2 200 \ncache-control: public, max-age=31536000, s-maxage=31536000, immutable\netag: W/\"6b35-5b57b6add7dee6e5\"\nx-served-by: cache-fra-etou8220109-FRA, cache-icn1450055-ICN\nx-cache: HIT, MISS\nvary: Accept-Encoding\nage: 1835447\ncf-cache-status: HIT\n"
+}

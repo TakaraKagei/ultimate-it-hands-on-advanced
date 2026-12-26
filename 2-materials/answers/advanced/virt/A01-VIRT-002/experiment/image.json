@@ -1,0 +1,94 @@
+{
+ "images": {
+  "fat": {
+   "size_mb": 405.7,
+   "user": "（root）",
+   "tools": [
+    "sh",
+    "bash",
+    "apt-get",
+    "gcc",
+    "make",
+    "curl",
+    "wget",
+    "git",
+    "perl",
+    "ssh"
+   ],
+   "packages": 469,
+   "uid": 0
+  },
+  "slim": {
+   "size_mb": 44.1,
+   "user": "10001",
+   "tools": [
+    "sh",
+    "bash",
+    "apt-get",
+    "perl"
+   ],
+   "packages": 87,
+   "uid": 10001
+  },
+  "leak-copy": {
+   "size_mb": 44.1,
+   "user": "（root）",
+   "layers": 7,
+   "save_mb": 44.1,
+   "found_in_layers": [
+    {
+     "layer": 4,
+     "path": "app/secret.env",
+     "contains_token": true
+    },
+    {
+     "layer": 5,
+     "path": "app/.wh.secret.env",
+     "contains_token": false
+    }
+   ],
+   "token_in_history": []
+  },
+  "leak-arg": {
+   "size_mb": 44.1,
+   "user": "（root）",
+   "layers": 6,
+   "save_mb": 44.1,
+   "found_in_layers": [],
+   "token_in_history": [
+    "|1 API_TOKEN=uitho-dummy-token-7f3a9c /bin/sh -c echo \"token の長さ: ${#API_TOKEN}\" > /tmp/len.txt"
+   ]
+  },
+  "multistage": {
+   "size_mb": 44.1,
+   "user": "10001",
+   "layers": 7,
+   "save_mb": 44.1,
+   "found_in_layers": [],
+   "token_in_history": []
+  },
+  "secret-mount": {
+   "seen_in_build": [
+    "token の長さ: 24"
+   ],
+   "layers": 7,
+   "save_mb": 44.1,
+   "found_in_layers": [],
+   "token_in_history": []
+  }
+ },
+ "sign": {
+  "digest": "sha256:aab197e43741c36d52278a3d570d6207117b2829fe4128287d0324749a196dcf",
+  "verify_original": [
+   true,
+   "Good \"uitho-image\" signature for ops@komorebi with ED25519 key SHA256:ySJzEyOyj9s6p6WXrzN6IOmWHT24WiNw5S68I1h/aH0"
+  ],
+  "digest_changed": "sha256:6bc428788ce9977d48e7df2b8ecc108978a97474f68fdaef6b20fbdffc27f506",
+  "verify_changed": [
+   false,
+   "Could not verify signature.\nSignature verification failed: incorrect signature"
+  ]
+ },
+ "dpkg_pairs": 30,
+ "dpkg_packages_slim": 87
+}

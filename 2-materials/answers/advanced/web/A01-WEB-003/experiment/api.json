@@ -1,0 +1,256 @@
+{
+ "deep": {
+  "rows": 1000000,
+  "sqlite": "3.46.1",
+  "results": [
+   {
+    "depth": 0,
+    "offset_ms": 0.007,
+    "cursor_ms": 0.008,
+    "same": true
+   },
+   {
+    "depth": 1000,
+    "offset_ms": 0.019,
+    "cursor_ms": 0.008,
+    "same": true
+   },
+   {
+    "depth": 10000,
+    "offset_ms": 0.117,
+    "cursor_ms": 0.008,
+    "same": true
+   },
+   {
+    "depth": 100000,
+    "offset_ms": 1.119,
+    "cursor_ms": 0.008,
+    "same": true
+   },
+   {
+    "depth": 500000,
+    "offset_ms": 5.562,
+    "cursor_ms": 0.008,
+    "same": true
+   },
+   {
+    "depth": 999980,
+    "offset_ms": 11.117,
+    "cursor_ms": 0.008,
+    "same": true
+   }
+  ]
+ },
+ "retry": {
+  "nokey": [
+   {
+    "sent": 200,
+    "retries": 60,
+    "failed": 1,
+    "codes": {
+     "201": 199
+    },
+    "server": {
+     "with_ref": 260,
+     "distinct_refs": 200,
+     "duplicates": 60
+    }
+   },
+   {
+    "sent": 200,
+    "retries": 60,
+    "failed": 1,
+    "codes": {
+     "201": 199
+    },
+    "server": {
+     "with_ref": 260,
+     "distinct_refs": 200,
+     "duplicates": 60
+    }
+   },
+   {
+    "sent": 200,
+    "retries": 61,
+    "failed": 0,
+    "codes": {
+     "201": 200
+    },
+    "server": {
+     "with_ref": 261,
+     "distinct_refs": 200,
+     "duplicates": 61
+    }
+   }
+  ],
+  "key": [
+   {
+    "sent": 200,
+    "retries": 48,
+    "failed": 0,
+    "codes": {
+     "201": 200
+    },
+    "server": {
+     "with_ref": 200,
+     "distinct_refs": 200,
+     "duplicates": 0
+    }
+   },
+   {
+    "sent": 200,
+    "retries": 48,
+    "failed": 0,
+    "codes": {
+     "201": 200
+    },
+    "server": {
+     "with_ref": 200,
+     "distinct_refs": 200,
+     "duplicates": 0
+    }
+   },
+   {
+    "sent": 200,
+    "retries": 48,
+    "failed": 0,
+    "codes": {
+     "201": 200
+    },
+    "server": {
+     "with_ref": 200,
+     "distinct_refs": 200,
+     "duplicates": 0
+    }
+   }
+  ]
+ },
+ "pages": {
+  "offset": [
+   {
+    "mode": "offset",
+    "pages": 102,
+    "seen": 2032,
+    "duplicates": 48,
+    "missing": 6
+   },
+   {
+    "mode": "offset",
+    "pages": 102,
+    "seen": 2031,
+    "duplicates": 45,
+    "missing": 5
+   },
+   {
+    "mode": "offset",
+    "pages": 102,
+    "seen": 2032,
+    "duplicates": 46,
+    "missing": 5
+   }
+  ],
+  "cursor": [
+   {
+    "mode": "cursor",
+    "pages": 100,
+    "seen": 1989,
+    "duplicates": 0,
+    "missing": 0
+   },
+   {
+    "mode": "cursor",
+    "pages": 100,
+    "seen": 1991,
+    "duplicates": 0,
+    "missing": 0
+   },
+   {
+    "mode": "cursor",
+    "pages": 100,
+    "seen": 1991,
+    "duplicates": 0,
+    "missing": 0
+   }
+  ],
+  "quiet": [
+   {
+    "mode": "offset",
+    "pages": 101,
+    "seen": 2000,
+    "duplicates": 0,
+    "missing": 0
+   },
+   {
+    "mode": "cursor",
+    "pages": 100,
+    "seen": 2000,
+    "duplicates": 0,
+    "missing": 0
+   }
+  ]
+ },
+ "idem": {
+  "while_running": {
+   "status": 409,
+   "type": "application/problem+json",
+   "replayed": null,
+   "body": {
+    "type": "about:blank",
+    "title": "Conflict",
+    "status": 409,
+    "detail": "同じ冪等キーのリクエストを、まだ処理しています"
+   }
+  },
+  "first": {
+   "status": 201,
+   "type": "application/json",
+   "replayed": null,
+   "body": {
+    "id": 1,
+    "total": 900
+   }
+  },
+  "replay": {
+   "status": 201,
+   "type": "application/json",
+   "replayed": "true",
+   "body": {
+    "id": 1,
+    "total": 900
+   }
+  },
+  "other_body": {
+   "status": 422,
+   "type": "application/problem+json",
+   "replayed": null,
+   "body": {
+    "type": "about:blank",
+    "title": "Unprocessable Content",
+    "status": 422,
+    "detail": "同じ冪等キーが、違う中身のリクエストに使われました"
+   }
+  },
+  "no_key": {
+   "status": 400,
+   "type": "application/problem+json",
+   "replayed": null,
+   "body": {
+    "type": "about:blank",
+    "title": "Bad Request",
+    "status": 400,
+    "detail": "Idempotency-Key ヘッダーが必要です"
+   }
+  },
+  "bad_json": {
+   "status": 400,
+   "type": "application/problem+json",
+   "replayed": null,
+   "body": {
+    "type": "about:blank",
+    "title": "Bad Request",
+    "status": 400,
+    "detail": "中身が JSON ではありません"
+   }
+  }
+ }
+}

@@ -1,0 +1,2348 @@
+{
+ "accounts": {
+  "komorebi": "111122223333",
+  "partner": "444455556666"
+ },
+ "cases": [
+  {
+   "id": "c01",
+   "note": "読むだけの方針で読む",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/2026/a.json",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c02",
+   "note": "読むだけの方針で書く",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/2026/a.json",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c03",
+   "note": "操作の名前は大文字小文字を区別しない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "S3:getobject",
+    "resource": "arn:aws:s3:::komorebi-orders/2026/a.json",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c04",
+   "note": "1つの文に操作とARNを並べると、全部の組み合わせを許す",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "note": "何も書かれていない操作は暗黙の拒否",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     },
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Nothing",
+        "Effect": "Allow",
+        "Action": "sns:Publish",
+        "Resource": "arn:aws:sns:ap-northeast-1:111122223333:none"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c06",
+   "note": "MFAありで消す",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:MultiFactorAuthPresent": "true",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "DeleteWithMfa",
+        "Effect": "Allow",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "Bool": {
+          "aws:MultiFactorAuthPresent": "true"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c07",
+   "note": "MFAなし（キーなし）で消す：Allow側のBool",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "DeleteWithMfa",
+        "Effect": "Allow",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "Bool": {
+          "aws:MultiFactorAuthPresent": "true"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c08",
+   "note": "MFAなし（キーなし）：Deny側のBoolIfExists",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "AllowDelete",
+        "Effect": "Allow",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*"
+       },
+       {
+        "Sid": "DenyDeleteWithoutMfa",
+        "Effect": "Deny",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "BoolIfExists": {
+          "aws:MultiFactorAuthPresent": "false"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c09",
+   "note": "MFAなし（キーなし）：Deny側のBool",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "AllowDelete",
+        "Effect": "Allow",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*"
+       },
+       {
+        "Sid": "DenyDeleteWithoutMfa",
+        "Effect": "Deny",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "Bool": {
+          "aws:MultiFactorAuthPresent": "false"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "note": "MFAあり：Deny側のBoolIfExists",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:MultiFactorAuthPresent": "true",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "AllowDelete",
+        "Effect": "Allow",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*"
+       },
+       {
+        "Sid": "DenyDeleteWithoutMfa",
+        "Effect": "Deny",
+        "Action": "s3:DeleteObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "BoolIfExists": {
+          "aws:MultiFactorAuthPresent": "false"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "note": "事務所のIPから",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "FromOffice",
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ],
+        "Condition": {
+         "IpAddress": {
+          "aws:SourceIp": [
+           "203.0.113.0/24",
+           "198.51.100.7/32"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c12",
+   "note": "家のIPから",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "192.0.2.44",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "FromOffice",
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ],
+        "Condition": {
+         "IpAddress": {
+          "aws:SourceIp": [
+           "203.0.113.0/24",
+           "198.51.100.7/32"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "note": "値が複数ならOR（2つめのIP）",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "198.51.100.7",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "FromOffice",
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ],
+        "Condition": {
+         "IpAddress": {
+          "aws:SourceIp": [
+           "203.0.113.0/24",
+           "198.51.100.7/32"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c14",
+   "note": "NotAction：IAM以外は全部できてしまう",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:TerminateInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "EverythingButIam",
+        "Effect": "Allow",
+        "NotAction": "iam:*",
+        "Resource": "*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c15",
+   "note": "NotAction：IAMはできない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "iam:CreateUser",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "EverythingButIam",
+        "Effect": "Allow",
+        "NotAction": "iam:*",
+        "Resource": "*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c16",
+   "note": "東京なら管理者",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Admin",
+        "Effect": "Allow",
+        "Action": "*",
+        "Resource": "*"
+       },
+       {
+        "Sid": "OnlyTokyo",
+        "Effect": "Deny",
+        "Action": "*",
+        "Resource": "*",
+        "Condition": {
+         "StringNotEquals": {
+          "aws:RequestedRegion": "ap-northeast-1"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "note": "大阪では明示的な拒否",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-3",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Admin",
+        "Effect": "Allow",
+        "Action": "*",
+        "Resource": "*"
+       },
+       {
+        "Sid": "OnlyTokyo",
+        "Effect": "Deny",
+        "Action": "*",
+        "Resource": "*",
+        "Condition": {
+         "StringNotEquals": {
+          "aws:RequestedRegion": "ap-northeast-1"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "note": "チームのタグがopsなら消せる",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:PrincipalTag/team": "ops",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Admin",
+        "Effect": "Allow",
+        "Action": "*",
+        "Resource": "*"
+       },
+       {
+        "Sid": "DenyNotOps",
+        "Effect": "Deny",
+        "Action": "s3:DeleteObject",
+        "Resource": "*",
+        "Condition": {
+         "StringNotEquals": {
+          "aws:PrincipalTag/team": "ops"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "note": "チームのタグがない：否定の演算子はキーなしで真",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/sato",
+    "principal_account": "111122223333",
+    "action": "s3:DeleteObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "sato"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Admin",
+        "Effect": "Allow",
+        "Action": "*",
+        "Resource": "*"
+       },
+       {
+        "Sid": "DenyNotOps",
+        "Effect": "Deny",
+        "Action": "s3:DeleteObject",
+        "Resource": "*",
+        "Condition": {
+         "StringNotEquals": {
+          "aws:PrincipalTag/team": "ops"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "note": "ForAllValues：許されたキーだけ",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:CreateTags",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:TagKeys": [
+      "team"
+     ],
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OnlyTheseKeys",
+        "Effect": "Allow",
+        "Action": "ec2:CreateTags",
+        "Resource": "*",
+        "Condition": {
+         "ForAllValues:StringEquals": {
+          "aws:TagKeys": [
+           "team",
+           "env"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "note": "ForAllValues：知らないキーが混ざる",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:CreateTags",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:TagKeys": [
+      "team",
+      "owner"
+     ],
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OnlyTheseKeys",
+        "Effect": "Allow",
+        "Action": "ec2:CreateTags",
+        "Resource": "*",
+        "Condition": {
+         "ForAllValues:StringEquals": {
+          "aws:TagKeys": [
+           "team",
+           "env"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "note": "ForAllValues：キーが1つもない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:CreateTags",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OnlyTheseKeys",
+        "Effect": "Allow",
+        "Action": "ec2:CreateTags",
+        "Resource": "*",
+        "Condition": {
+         "ForAllValues:StringEquals": {
+          "aws:TagKeys": [
+           "team",
+           "env"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "note": "ForAnyValue：キーが1つもない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:CreateTags",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "AnyOfKeys",
+        "Effect": "Allow",
+        "Action": "ec2:CreateTags",
+        "Resource": "*",
+        "Condition": {
+         "ForAnyValue:StringEquals": {
+          "aws:TagKeys": [
+           "team",
+           "env"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "note": "Null：teamタグなしで起動",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Run",
+        "Effect": "Allow",
+        "Action": "ec2:RunInstances",
+        "Resource": "*"
+       },
+       {
+        "Sid": "DenyWithoutTeam",
+        "Effect": "Deny",
+        "Action": "ec2:RunInstances",
+        "Resource": "*",
+        "Condition": {
+         "Null": {
+          "aws:RequestTag/team": "true"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "note": "Null：teamタグありで起動",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:RequestTag/team": "ops",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Run",
+        "Effect": "Allow",
+        "Action": "ec2:RunInstances",
+        "Resource": "*"
+       },
+       {
+        "Sid": "DenyWithoutTeam",
+        "Effect": "Deny",
+        "Action": "ec2:RunInstances",
+        "Resource": "*",
+        "Condition": {
+         "Null": {
+          "aws:RequestTag/team": "true"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "note": "期限の前",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "TemporaryRead",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "DateLessThan": {
+          "aws:CurrentTime": "2027-01-01T00:00:00Z"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "note": "期限のあと",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2027-02-01T00:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "TemporaryRead",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "DateLessThan": {
+          "aws:CurrentTime": "2027-01-01T00:00:00Z"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "note": "数の比較：100件まで",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:ListBucket",
+    "resource": "arn:aws:s3:::komorebi-orders",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "s3:max-keys": "50",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "SmallList",
+        "Effect": "Allow",
+        "Action": "s3:ListBucket",
+        "Resource": "arn:aws:s3:::komorebi-orders",
+        "Condition": {
+         "NumericLessThanEquals": {
+          "s3:max-keys": "100"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "note": "数の比較：1000件",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:ListBucket",
+    "resource": "arn:aws:s3:::komorebi-orders",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "s3:max-keys": "1000",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "SmallList",
+        "Effect": "Allow",
+        "Action": "s3:ListBucket",
+        "Resource": "arn:aws:s3:::komorebi-orders",
+        "Condition": {
+         "NumericLessThanEquals": {
+          "s3:max-keys": "100"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "note": "?は1文字",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/report-2026-12.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Reports",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/report-202?-*.csv"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "note": "?は1文字（2文字ある）",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/report-20261-12.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Reports",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/report-202?-*.csv"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "note": "キーが2つならAND（HTTP）",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "false",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Both",
+        "Effect": "Allow",
+        "Action": "s3:PutObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "StringEquals": {
+          "aws:RequestedRegion": [
+           "ap-northeast-1",
+           "us-east-1"
+          ]
+         },
+         "Bool": {
+          "aws:SecureTransport": "true"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "note": "キーが2つならAND（両方満たす）",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "us-east-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Both",
+        "Effect": "Allow",
+        "Action": "s3:PutObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/*",
+        "Condition": {
+         "StringEquals": {
+          "aws:RequestedRegion": [
+           "ap-northeast-1",
+           "us-east-1"
+          ]
+         },
+         "Bool": {
+          "aws:SecureTransport": "true"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "note": "方針の変数：自分のフォルダ",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/home/yamada/memo.txt",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OwnFolder",
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": "arn:aws:s3:::komorebi-orders/home/${aws:username}/*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "note": "方針の変数：人のフォルダ",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/home/sato/memo.txt",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OwnFolder",
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": "arn:aws:s3:::komorebi-orders/home/${aws:username}/*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "note": "タグの変数：自分のチームのバケット",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-ops/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:PrincipalTag/team": "ops",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OwnTeamBucket",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::komorebi-${aws:PrincipalTag/team}/*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "note": "タグの変数：タグがない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/sato",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-ops/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "sato"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "OwnTeamBucket",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::komorebi-${aws:PrincipalTag/team}/*"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "note": "同じアカウント：リソースポリシーだけで許可（ユーザーのARN）",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/inbox/x.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Nothing",
+        "Effect": "Allow",
+        "Action": "sns:Publish",
+        "Resource": "arn:aws:sns:ap-northeast-1:111122223333:none"
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "DenyHttp",
+       "Effect": "Deny",
+       "Principal": "*",
+       "Action": "s3:*",
+       "Resource": [
+        "arn:aws:s3:::komorebi-orders",
+        "arn:aws:s3:::komorebi-orders/*"
+       ],
+       "Condition": {
+        "Bool": {
+         "aws:SecureTransport": "false"
+        }
+       }
+      },
+      {
+       "Sid": "YamadaInbox",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::111122223333:user/yamada"
+       },
+       "Action": "s3:PutObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+      },
+      {
+       "Sid": "PartnerShared",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::444455556666:root"
+       },
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/shared/*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c39",
+   "note": "HTTPはリソースポリシーの明示的な拒否",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/inbox/x.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "false",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "PutInbox",
+        "Effect": "Allow",
+        "Action": "s3:PutObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "DenyHttp",
+       "Effect": "Deny",
+       "Principal": "*",
+       "Action": "s3:*",
+       "Resource": [
+        "arn:aws:s3:::komorebi-orders",
+        "arn:aws:s3:::komorebi-orders/*"
+       ],
+       "Condition": {
+        "Bool": {
+         "aws:SecureTransport": "false"
+        }
+       }
+      },
+      {
+       "Sid": "YamadaInbox",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::111122223333:user/yamada"
+       },
+       "Action": "s3:PutObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+      },
+      {
+       "Sid": "PartnerShared",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::444455556666:root"
+       },
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/shared/*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c40",
+   "note": "別のアカウント：両方が許可",
+   "request": {
+    "principal": "arn:aws:iam::444455556666:user/partner-app",
+    "principal_account": "444455556666",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/shared/menu.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "partner-app"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "DenyHttp",
+       "Effect": "Deny",
+       "Principal": "*",
+       "Action": "s3:*",
+       "Resource": [
+        "arn:aws:s3:::komorebi-orders",
+        "arn:aws:s3:::komorebi-orders/*"
+       ],
+       "Condition": {
+        "Bool": {
+         "aws:SecureTransport": "false"
+        }
+       }
+      },
+      {
+       "Sid": "YamadaInbox",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::111122223333:user/yamada"
+       },
+       "Action": "s3:PutObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+      },
+      {
+       "Sid": "PartnerShared",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::444455556666:root"
+       },
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/shared/*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c41",
+   "note": "別のアカウント：相手の方針がない",
+   "request": {
+    "principal": "arn:aws:iam::444455556666:user/partner-app",
+    "principal_account": "444455556666",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/shared/menu.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "partner-app"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Nothing",
+        "Effect": "Allow",
+        "Action": "sns:Publish",
+        "Resource": "arn:aws:sns:ap-northeast-1:111122223333:none"
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "DenyHttp",
+       "Effect": "Deny",
+       "Principal": "*",
+       "Action": "s3:*",
+       "Resource": [
+        "arn:aws:s3:::komorebi-orders",
+        "arn:aws:s3:::komorebi-orders/*"
+       ],
+       "Condition": {
+        "Bool": {
+         "aws:SecureTransport": "false"
+        }
+       }
+      },
+      {
+       "Sid": "YamadaInbox",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::111122223333:user/yamada"
+       },
+       "Action": "s3:PutObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+      },
+      {
+       "Sid": "PartnerShared",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::444455556666:root"
+       },
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/shared/*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c42",
+   "note": "別のアカウント：バケット側が許可していない",
+   "request": {
+    "principal": "arn:aws:iam::444455556666:user/partner-app",
+    "principal_account": "444455556666",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/2026/a.json",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "partner-app"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "DenyHttp",
+       "Effect": "Deny",
+       "Principal": "*",
+       "Action": "s3:*",
+       "Resource": [
+        "arn:aws:s3:::komorebi-orders",
+        "arn:aws:s3:::komorebi-orders/*"
+       ],
+       "Condition": {
+        "Bool": {
+         "aws:SecureTransport": "false"
+        }
+       }
+      },
+      {
+       "Sid": "YamadaInbox",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::111122223333:user/yamada"
+       },
+       "Action": "s3:PutObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+      },
+      {
+       "Sid": "PartnerShared",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::444455556666:root"
+       },
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/shared/*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c43",
+   "note": "境界：方針はPut・境界は読むだけ",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "PutInbox",
+        "Effect": "Allow",
+        "Action": "s3:PutObject",
+        "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+       }
+      ]
+     },
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "FromOffice",
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ],
+        "Condition": {
+         "IpAddress": {
+          "aws:SourceIp": [
+           "203.0.113.0/24",
+           "198.51.100.7/32"
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ],
+    "boundary": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "ReadOnly",
+       "Effect": "Allow",
+       "Action": [
+        "s3:Get*",
+        "s3:List*"
+       ],
+       "Resource": "*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c44",
+   "note": "境界：方針も境界も読める",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::komorebi-orders/a",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "ReadOrders",
+        "Effect": "Allow",
+        "Action": [
+         "s3:GetObject",
+         "s3:ListBucket"
+        ],
+        "Resource": [
+         "arn:aws:s3:::komorebi-orders",
+         "arn:aws:s3:::komorebi-orders/*"
+        ]
+       }
+      ]
+     }
+    ],
+    "boundary": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "ReadOnly",
+       "Effect": "Allow",
+       "Action": [
+        "s3:Get*",
+        "s3:List*"
+       ],
+       "Resource": "*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c45",
+   "note": "境界：リソースポリシーがユーザーを名指しで許可",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::komorebi-orders/inbox/x.csv",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Nothing",
+        "Effect": "Allow",
+        "Action": "sns:Publish",
+        "Resource": "arn:aws:sns:ap-northeast-1:111122223333:none"
+       }
+      ]
+     }
+    ],
+    "resource": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "DenyHttp",
+       "Effect": "Deny",
+       "Principal": "*",
+       "Action": "s3:*",
+       "Resource": [
+        "arn:aws:s3:::komorebi-orders",
+        "arn:aws:s3:::komorebi-orders/*"
+       ],
+       "Condition": {
+        "Bool": {
+         "aws:SecureTransport": "false"
+        }
+       }
+      },
+      {
+       "Sid": "YamadaInbox",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::111122223333:user/yamada"
+       },
+       "Action": "s3:PutObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/inbox/*"
+      },
+      {
+       "Sid": "PartnerShared",
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": "arn:aws:iam::444455556666:root"
+       },
+       "Action": "s3:GetObject",
+       "Resource": "arn:aws:s3:::komorebi-orders/shared/*"
+      }
+     ]
+    },
+    "boundary": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Sid": "ReadOnly",
+       "Effect": "Allow",
+       "Action": [
+        "s3:Get*",
+        "s3:List*"
+       ],
+       "Resource": "*"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c46",
+   "note": "SCP：全部許可の下で",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "EverythingButIam",
+        "Effect": "Allow",
+        "NotAction": "iam:*",
+        "Resource": "*"
+       }
+      ]
+     }
+    ],
+    "scp": [
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "note": "SCP：リージョンの制限",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "eu-west-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "EverythingButIam",
+        "Effect": "Allow",
+        "NotAction": "iam:*",
+        "Resource": "*"
+       }
+      ]
+     }
+    ],
+    "scp": [
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        },
+        {
+         "Sid": "DenyOtherRegions",
+         "Effect": "Deny",
+         "NotAction": [
+          "iam:*",
+          "sts:*"
+         ],
+         "Resource": "*",
+         "Condition": {
+          "StringNotEquals": {
+           "aws:RequestedRegion": [
+            "ap-northeast-1",
+            "us-east-1"
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "note": "SCP：途中の段に許可がない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "EverythingButIam",
+        "Effect": "Allow",
+        "NotAction": "iam:*",
+        "Resource": "*"
+       }
+      ]
+     }
+    ],
+    "scp": [
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "DenyLeave",
+         "Effect": "Deny",
+         "Action": "organizations:LeaveOrganization",
+         "Resource": "*"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "c49",
+   "note": "SCPは権限を与えない",
+   "request": {
+    "principal": "arn:aws:iam::111122223333:user/yamada",
+    "principal_account": "111122223333",
+    "action": "ec2:RunInstances",
+    "resource": "*",
+    "resource_account": "111122223333",
+    "context": {
+     "aws:SecureTransport": "true",
+     "aws:RequestedRegion": "ap-northeast-1",
+     "aws:SourceIp": "203.0.113.10",
+     "aws:CurrentTime": "2026-12-26T10:00:00Z",
+     "aws:username": "yamada"
+    }
+   },
+   "policies": {
+    "identity": [
+     {
+      "Version": "2012-10-17",
+      "Statement": [
+       {
+        "Sid": "Nothing",
+        "Effect": "Allow",
+        "Action": "sns:Publish",
+        "Resource": "arn:aws:sns:ap-northeast-1:111122223333:none"
+       }
+      ]
+     }
+    ],
+    "scp": [
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "Version": "2012-10-17",
+       "Statement": [
+        {
+         "Sid": "FullAWSAccess",
+         "Effect": "Allow",
+         "Action": "*",
+         "Resource": "*"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  }
+ ]
+}

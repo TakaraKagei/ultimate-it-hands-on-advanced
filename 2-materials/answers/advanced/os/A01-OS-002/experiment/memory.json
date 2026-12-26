@@ -1,0 +1,122 @@
+{
+ "basic": {
+  "page": 4096,
+  "overcommit": "1",
+  "MemTotal": 3998492,
+  "SwapTotal": 0,
+  "map10g": {
+   "before": {
+    "VmSize": 21040,
+    "VmRSS": 15800
+   },
+   "after": {
+    "VmSize": 10506800,
+    "VmRSS": 15800
+   }
+  },
+  "curve": [
+   {
+    "touched_mb": 0.0,
+    "rss_kb": 15800,
+    "vsz_kb": 10506800,
+    "minflt": 0
+   },
+   {
+    "touched_mb": 20.0,
+    "rss_kb": 36280,
+    "vsz_kb": 10506800,
+    "minflt": 5120
+   },
+   {
+    "touched_mb": 40.0,
+    "rss_kb": 56760,
+    "vsz_kb": 10506800,
+    "minflt": 10240
+   },
+   {
+    "touched_mb": 60.0,
+    "rss_kb": 77240,
+    "vsz_kb": 10506800,
+    "minflt": 15360
+   },
+   {
+    "touched_mb": 80.0,
+    "rss_kb": 97720,
+    "vsz_kb": 10506800,
+    "minflt": 20480
+   },
+   {
+    "touched_mb": 100.0,
+    "rss_kb": 118200,
+    "vsz_kb": 10506800,
+    "minflt": 25600
+   },
+   {
+    "touched_mb": 120.0,
+    "rss_kb": 138680,
+    "vsz_kb": 10506800,
+    "minflt": 30720
+   },
+   {
+    "touched_mb": 140.0,
+    "rss_kb": 159160,
+    "vsz_kb": 10506800,
+    "minflt": 35840
+   },
+   {
+    "touched_mb": 160.0,
+    "rss_kb": 179640,
+    "vsz_kb": 10506800,
+    "minflt": 40960
+   },
+   {
+    "touched_mb": 180.0,
+    "rss_kb": 200120,
+    "vsz_kb": 10506800,
+    "minflt": 46080
+   },
+   {
+    "touched_mb": 200.0,
+    "rss_kb": 220600,
+    "vsz_kb": 10506800,
+    "minflt": 51200
+   }
+  ],
+  "first_ns": 331.2,
+  "again_ns": 10.1,
+  "csv_mb": 31.000026,
+  "peak_kb": {
+   "dicts": 425972,
+   "tuples": 273824,
+   "array": 17080,
+   "stream": 8652
+  }
+ },
+ "oom": {
+  "memory_max": "268435456",
+  "grab": {
+   "returncode": -9,
+   "last": "240",
+   "stderr": "",
+   "oom_kill": 1
+  },
+  "grab_ulimit": {
+   "returncode": 0,
+   "last": "MemoryError 180"
+  },
+  "load_all": {
+   "returncode": -9,
+   "stdout": "",
+   "stderr": "",
+   "oom_kill": 1,
+   "time": 0.3924916440155357
+  },
+  "stream_total": {
+   "returncode": 0,
+   "stdout": "1,000,000行 {'公園店': 318650280, '大学店': 318136570, '駅前店': 319753350}",
+   "stderr": "",
+   "oom_kill": 0,
+   "time": 0.6294456520117819
+  }
+ }
+}

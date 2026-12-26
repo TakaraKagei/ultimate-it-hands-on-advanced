@@ -1,0 +1,29 @@
+{
+ "delay_ms_one_way": 40,
+ "ping_far_ms": 92.52,
+ "async_commit_ms": 0.097,
+ "async_c4_latency_ms": 0.206,
+ "async_c4_tps": 19445.332233,
+ "replay_lag_ms_after": 84.4,
+ "sync_commit_ms": 92.347,
+ "sync_c4_latency_ms": 94.054,
+ "sync_c4_tps": 42.528567,
+ "crash_async": {
+  "sync": false,
+  "acked": 117194,
+  "on_replica": 115398,
+  "lost": 1796,
+  "extra": 0,
+  "promote_s": 0.22,
+  "cut_at_s": 6
+ },
+ "crash_sync": {
+  "sync": true,
+  "acked": 260,
+  "on_replica": 264,
+  "lost": 0,
+  "extra": 4,
+  "promote_s": 0.23,
+  "cut_at_s": 6
+ }
+}

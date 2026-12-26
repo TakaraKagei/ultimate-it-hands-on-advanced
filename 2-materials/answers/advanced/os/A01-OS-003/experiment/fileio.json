@@ -1,0 +1,57 @@
+{
+ "fs": "overlay",
+ "us_per_record": {
+  "none": 0.31606899574398994,
+  "every100": 5.3622114937752485,
+  "every10": 40.95845601113979,
+  "fdatasync": 421.1325499927625,
+  "fsync": 411.64870849752333
+ },
+ "write256": {
+  "write_s": 0.037986599025316536,
+  "fsync_s": 0.06714903001557104,
+  "dirty_kb": [
+   1080,
+   263180,
+   1088
+  ]
+ },
+ "read256": {
+  "cold_s": 0.02776723398710601,
+  "warm_s": 0.016879725008038804
+ },
+ "save_speed": {
+  "naive": {
+   "seconds": 1.1221071160107385,
+   "bytes": 155893
+  },
+  "atomic": {
+   "seconds": 1.2045821110077668,
+   "bytes": 155893
+  },
+  "append": {
+   "seconds": 0.39888134799548425,
+   "bytes": 154893
+  }
+ },
+ "crash": {
+  "naive": {
+   "ok": 1,
+   "empty": 7,
+   "broken": 32,
+   "torn_tail": 0
+  },
+  "atomic": {
+   "ok": 40,
+   "empty": 0,
+   "broken": 0,
+   "torn_tail": 0
+  },
+  "append": {
+   "ok": 40,
+   "empty": 0,
+   "broken": 0,
+   "torn_tail": 0
+  }
+ }
+}

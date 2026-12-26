@@ -1,0 +1,168 @@
+{
+ "before": {
+  "yamada": {
+   "private_key": [
+    "refs/heads/feature/menu",
+    "refs/heads/main",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "kmr_key": [
+    "refs/heads/feature/menu",
+    "refs/heads/main",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "assignment": [
+    "refs/heads/feature/menu",
+    "refs/heads/main",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main",
+    "refs/tags/v1.0"
+   ]
+  },
+  "objects": 19
+ },
+ "scan_sec": 0.187,
+ "timeline_min": {
+  "push_to_unknown_use": 6,
+  "noticed_after": 369
+ },
+ "yamada_way": {
+  "yamada_left": {
+   "private_key": [
+    "refs/heads/feature/menu",
+    "refs/heads/main",
+    "refs/original/refs/heads/main",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "kmr_key": [
+    "refs/heads/feature/menu",
+    "refs/original/refs/heads/main",
+    "refs/remotes/origin/feature/menu"
+   ],
+   "assignment": [
+    "refs/heads/feature/menu",
+    "refs/heads/main",
+    "refs/original/refs/heads/main",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main",
+    "refs/tags/v1.0"
+   ]
+  },
+  "origin_left": {
+   "private_key": [
+    "refs/heads/feature/menu",
+    "refs/heads/main"
+   ],
+   "kmr_key": [
+    "refs/heads/feature/menu"
+   ],
+   "assignment": [
+    "refs/heads/feature/menu",
+    "refs/heads/main",
+    "refs/tags/v1.0"
+   ]
+  },
+  "origin_old_commit": "commit",
+  "log_p_shows_env_on_main": false,
+  "bare_has_reflog": false,
+  "bob_merge_main_has_env": true,
+  "origin_main_has_env_after_bob_push": true,
+  "bob_rebase_main_has_env": false,
+  "bob_rebase_kept_own_commit": "ポイントの計算"
+ },
+ "same_as_filter_branch": {
+  "main": true,
+  "feature/menu": true,
+  "v1.0": true
+ },
+ "unchanged_commits_keep_id": true,
+ "filter_branch_backup_refs": [
+  "refs/original/refs/heads/feature/menu",
+  "refs/original/refs/heads/main"
+ ],
+ "right_way": {
+  "rewrite_sec": 0.198,
+  "commits_changed": 4,
+  "commits": 5,
+  "yamada_before_forget": {
+   "private_key": [
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "kmr_key": [
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "assignment": [
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ]
+  },
+  "yamada_after_forget": {
+   "private_key": [
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "kmr_key": [
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "assignment": [
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ]
+  },
+  "yamada_after_push_and_forget": {},
+  "origin_old_commit_after_push": "commit",
+  "origin_after_push": {
+   "private_key": [
+    "（どこからも届かないが、まだある）"
+   ],
+   "kmr_key": [
+    "（どこからも届かないが、まだある）"
+   ],
+   "assignment": [
+    "（どこからも届かないが、まだある）"
+   ]
+  },
+  "clone_before_gc": {
+   "private_key": [
+    "（どこからも届かないが、まだある）"
+   ],
+   "kmr_key": [
+    "（どこからも届かないが、まだある）"
+   ],
+   "assignment": [
+    "（どこからも届かないが、まだある）"
+   ]
+  },
+  "clone_before_gc_file_url": {},
+  "origin_old_commit_after_gc": "ERROR: fatal: git cat-file: could not get object info",
+  "origin_after_gc": {},
+  "fresh_clone": {},
+  "old_bob_clone_still": {
+   "private_key": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "kmr_key": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main"
+   ],
+   "assignment": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/feature/menu",
+    "refs/remotes/origin/main",
+    "refs/tags/v1.0"
+   ]
+  }
+ }
+}

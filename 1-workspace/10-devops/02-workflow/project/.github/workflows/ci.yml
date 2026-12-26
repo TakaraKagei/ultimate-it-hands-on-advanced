@@ -1,0 +1,56 @@
+# 直した CI（教材用。GitHub には置かない）
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      code: ${{ steps.f.outputs.code }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        run: python tools/changed.py --paths 'shop/**' 'tests/**' 'requirements.lock' '!**/*.md' >> "$GITHUB_OUTPUT"
+  lint:
+    needs: changes
+    if: needs.changes.outputs.code == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m ruff check .
+  test:
+    needs: [changes, lint]
+    if: needs.changes.outputs.code == 'true'
+    strategy:
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+        shard: [0, 1, 2, 3]
+        exclude:
+          - python: "3.12"
+            shard: 3
+        include:
+          - python: "3.12"
+            shard: 3
+            slow: true
+    uses: ./.github/workflows/test.yml
+    with:
+      python: ${{ matrix.python }}
+      shard: ${{ matrix.shard }}
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t shop .
+  ok:
+    # ブランチの保護で「必須」にするのは、いつも動くこのジョブだけ
+    needs: [changes, lint, test, build]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: python tools/all_ok.py '${{ toJSON(needs) }}'

@@ -1,0 +1,315 @@
+{
+ "python": "3.14.6",
+ "metrics_legacy": {
+  "calc_invoice": {
+   "lines": 75,
+   "depth": 5,
+   "branches": 23,
+   "global": true
+  }
+ },
+ "metrics_new": {
+  "parse_fields": {
+   "lines": 7,
+   "depth": 2,
+   "branches": 2,
+   "global": false
+  },
+  "parse_qty": {
+   "lines": 9,
+   "depth": 1,
+   "branches": 2,
+   "global": false
+  },
+  "read_line": {
+   "lines": 17,
+   "depth": 1,
+   "branches": 4,
+   "global": false
+  },
+  "read_lines": {
+   "lines": 9,
+   "depth": 3,
+   "branches": 3,
+   "global": false
+  },
+  "rank_discount": {
+   "lines": 7,
+   "depth": 1,
+   "branches": 2,
+   "global": false
+  },
+  "coupon_discount": {
+   "lines": 8,
+   "depth": 1,
+   "branches": 4,
+   "global": false
+  },
+  "line_tax": {
+   "lines": 3,
+   "depth": 0,
+   "branches": 0,
+   "global": false
+  },
+  "write_log": {
+   "lines": 5,
+   "depth": 1,
+   "branches": 0,
+   "global": false
+  },
+  "calc_invoice": {
+   "lines": 19,
+   "depth": 1,
+   "branches": 4,
+   "global": false
+  }
+ },
+ "record_s": 0.044,
+ "cases": 2000,
+ "errors_in_cases": 516,
+ "coverage": {
+  "lines_hit": 66,
+  "file_lines": 86,
+  "minimized_inputs": 4,
+  "minimized_lines": 66,
+  "stmts": 66,
+  "stmts_hit": 64,
+  "stmts_missed": [
+   24,
+   79
+  ]
+ },
+ "new_diffs": 0,
+ "verify_s": 0.048,
+ "log_same": true,
+ "yamada": {
+  "diffs": 1363,
+  "kinds": {
+   "tax": 671,
+   "total": 574,
+   "warnings": 425,
+   "discount": 327,
+   "error:ValueError: 知らないクーポン：FREE": 241,
+   "error:ValueError: 知らないクーポン：LUNCH": 213,
+   "lines": 189,
+   "subtotal": 189,
+   "error:ValueError: 知らないクーポン：HALF": 98
+  },
+  "diffs_on_minimized": 3,
+  "example_inputs": {
+   "tax": [
+    "at=2026-12-23T10:59;member=M3;rank=silver;items=cake*0,cake*1,tea* 2,cake*0",
+    {
+     "output": {
+      "id": "INV-20261223",
+      "member": "M3",
+      "lines": [
+       [
+        "cake",
+        1,
+        480
+       ],
+       [
+        "tea",
+        2,
+        800
+       ]
+      ],
+      "subtotal": 1280,
+      "discount": 64,
+      "tax": 128,
+      "total": 1344,
+      "warnings": [
+       "数がおかしい：cake*0",
+       "数がおかしい：cake*0"
+      ]
+     },
+     "error": null
+    },
+    {
+     "output": {
+      "id": "INV-20261223",
+      "member": "M3",
+      "lines": [
+       [
+        "cake",
+        1,
+        480
+       ],
+       [
+        "tea",
+        2,
+        800
+       ]
+      ],
+      "subtotal": 1280,
+      "discount": 64,
+      "tax": 121,
+      "total": 1337,
+      "warnings": [
+       "数がおかしい：cake*0",
+       "数がおかしい：cake*0"
+      ]
+     },
+     "error": null
+    }
+   ],
+   "error": [
+    "rank=GOLD;coupon=HALF;at=2026-12-24T12:30;member=M3;items=*x",
+    {
+     "output": {
+      "id": "INV-20261224",
+      "member": "M3",
+      "lines": [],
+      "subtotal": 0,
+      "discount": 0,
+      "tax": 0,
+      "total": 0,
+      "warnings": [
+       "数がおかしい：*x"
+      ]
+     },
+     "error": null
+    },
+    {
+     "output": null,
+     "error": "ValueError: 知らないクーポン：HALF"
+    }
+   ],
+   "discount": [
+    "member=M1;coupon=lunch;at=2026-12-23T11:00",
+    {
+     "output": {
+      "id": "INV-20261223",
+      "member": "M1",
+      "lines": [],
+      "subtotal": 0,
+      "discount": 0,
+      "tax": 0,
+      "total": 0,
+      "warnings": []
+     },
+     "error": null
+    },
+    {
+     "output": {
+      "id": "INV-20261223",
+      "member": "M1",
+      "lines": [],
+      "subtotal": 0,
+      "discount": 100,
+      "tax": -10,
+      "total": 0,
+      "warnings": []
+     },
+     "error": null
+    }
+   ],
+   "warnings": [
+    "rank=gold;at=2026-12-23T11:00;coupon=;member=M3",
+    {
+     "output": {
+      "id": "INV-20261223",
+      "member": "M3",
+      "lines": [],
+      "subtotal": 0,
+      "discount": 0,
+      "tax": 0,
+      "total": 0,
+      "warnings": [
+       "知らないクーポン："
+      ]
+     },
+     "error": null
+    },
+    {
+     "output": {
+      "id": "INV-20261223",
+      "member": "M3",
+      "lines": [],
+      "subtotal": 0,
+      "discount": 0,
+      "tax": 0,
+      "total": 0,
+      "warnings": []
+     },
+     "error": null
+    }
+   ],
+   "lines": [
+    "member=M3;rank=GOLD;items=sandwich*21,pizza*1;at=2026-12-24T12:30",
+    {
+     "output": {
+      "id": "INV-20261224",
+      "member": "M3",
+      "lines": [
+       [
+        "sandwich",
+        20,
+        13600
+       ]
+      ],
+      "subtotal": 13600,
+      "discount": 0,
+      "tax": 1360,
+      "total": 14960,
+      "warnings": [
+       "20個まで：sandwich",
+       "メニューにない：pizza"
+      ]
+     },
+     "error": null
+    },
+    {
+     "output": {
+      "id": "INV-20261224",
+      "member": "M3",
+      "lines": [
+       [
+        "sandwich",
+        21,
+        14280
+       ]
+      ],
+      "subtotal": 14280,
+      "discount": 1428,
+      "tax": 1285,
+      "total": 14137,
+      "warnings": [
+       "メニューにない：pizza"
+      ]
+     },
+     "error": null
+    }
+   ]
+  }
+ },
+ "quirks": {
+  "GOLD_upper_discount": 0,
+  "silver_coffee3_round": 68,
+  "silver_coffee3_int": 67,
+  "qty20_in_inputs": false,
+  "line79_hit": false
+ },
+ "mutation": {
+  "total": 68,
+  "killed_full_2000": 54,
+  "killed_minimized": 41,
+  "survived_full": [
+   "8行：0 → 1",
+   "17行：1 → 2",
+   "30行：0 → 1",
+   "37行：1 → 2",
+   "49行：> → >=",
+   "56行：> → >=",
+   "71行：0 → 1",
+   "78行：< → <=",
+   "78行：0 → 1",
+   "79行：0 → 1",
+   "80行：+ → -",
+   "80行：1 → 2",
+   "81行：1000 → 1001",
+   "81行：9999 → 10000"
+  ]
+ }
+}

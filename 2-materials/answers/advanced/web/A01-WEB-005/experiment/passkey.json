@@ -1,0 +1,561 @@
+{
+ "stuffing": {
+  "users": 1000,
+  "reused_share": 0.3,
+  "password_only": 280,
+  "with_totp": 0
+ },
+ "phish_totp": {
+  "attacker_login": true,
+  "same_code_again": false
+ },
+ "phish_passkey": {
+  "phish_asks_real_rp": "browser refused: このページ（shop-example.login.test）は、rp_id shop.example を使えない",
+  "phish_own_rp": "no credential: shop-example.login.test のパスキーは、この端末にない",
+  "relay_to_real": "rejected: origin が違う：https://shop-example.login.test",
+  "real_login": "alice"
+ },
+ "clone": [
+  [
+   "alice",
+   "alice",
+   1
+  ],
+  [
+   "alice",
+   "alice",
+   2
+  ],
+  [
+   "alice",
+   "alice",
+   3
+  ],
+  [
+   "copy",
+   "rejected: signCount が増えていない（3 → 3）。鍵が写された疑い"
+  ]
+ ],
+ "brute_w1": [
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 884848,
+   "seconds": 8848
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 60081,
+   "seconds": 601
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 183896,
+   "seconds": 1839
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 14646,
+   "seconds": 146
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 78538,
+   "seconds": 785
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 1034789,
+   "seconds": 10348
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 678745,
+   "seconds": 6787
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 589881,
+   "seconds": 5899
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 12973,
+   "seconds": 130
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 390816,
+   "seconds": 3908
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 583238,
+   "seconds": 5832
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 804084,
+   "seconds": 8041
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 168944,
+   "seconds": 1689
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 231061,
+   "seconds": 2311
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 255362,
+   "seconds": 2554
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 59864,
+   "seconds": 599
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 639775,
+   "seconds": 6398
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 778233,
+   "seconds": 7782
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 824578,
+   "seconds": 8246
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 1579173,
+   "seconds": 15792
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 788977,
+   "seconds": 7890
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 339175,
+   "seconds": 3392
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 297557,
+   "seconds": 2976
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 253771,
+   "seconds": 2538
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 26753,
+   "seconds": 268
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 33616,
+   "seconds": 336
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 552327,
+   "seconds": 5523
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 474492,
+   "seconds": 4745
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 7468,
+   "seconds": 75
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 1,
+   "result": "broken",
+   "tries": 1042748,
+   "seconds": 10427
+  }
+ ],
+ "brute_w10": [
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 21828,
+   "seconds": 218
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 31656,
+   "seconds": 317
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 77921,
+   "seconds": 779
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 23181,
+   "seconds": 232
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 7985,
+   "seconds": 80
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 29225,
+   "seconds": 292
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 113763,
+   "seconds": 1138
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 87652,
+   "seconds": 877
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 25954,
+   "seconds": 260
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 53376,
+   "seconds": 534
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 209517,
+   "seconds": 2095
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 125409,
+   "seconds": 1254
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 56015,
+   "seconds": 560
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 16963,
+   "seconds": 170
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 10587,
+   "seconds": 106
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 16344,
+   "seconds": 163
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 11259,
+   "seconds": 113
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 60232,
+   "seconds": 602
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 33220,
+   "seconds": 332
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 9166,
+   "seconds": 92
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 2496,
+   "seconds": 25
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 9569,
+   "seconds": 96
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 13841,
+   "seconds": 138
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 3816,
+   "seconds": 38
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 39285,
+   "seconds": 393
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 87549,
+   "seconds": 875
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 58340,
+   "seconds": 583
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 60119,
+   "seconds": 601
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 101879,
+   "seconds": 1019
+  },
+  {
+   "rate": 100,
+   "lock": null,
+   "window": 10,
+   "result": "broken",
+   "tries": 78309,
+   "seconds": 783
+  }
+ ],
+ "brute_lock100": [
+  {
+   "rate": 100,
+   "lock": 100,
+   "window": 1,
+   "result": "locked",
+   "tries": 100
+  },
+  {
+   "rate": 100,
+   "lock": 100,
+   "window": 1,
+   "result": "locked",
+   "tries": 100
+  },
+  {
+   "rate": 100,
+   "lock": 100,
+   "window": 1,
+   "result": "locked",
+   "tries": 100
+  },
+  {
+   "rate": 100,
+   "lock": 100,
+   "window": 1,
+   "result": "locked",
+   "tries": 100
+  },
+  {
+   "rate": 100,
+   "lock": 100,
+   "window": 1,
+   "result": "locked",
+   "tries": 100
+  }
+ ],
+ "verify_ms": 7.77
+}

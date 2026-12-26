@@ -1,0 +1,93 @@
+{
+ "sqlite": "3.54.1",
+ "as_written": "OperationalError: misuse of aliased window function rank_in_day",
+ "lag_gap": {
+  "store3_12_12_diff": 10500,
+  "prev_row_day": "2026-12-09",
+  "sales_12_09": 57000,
+  "sales_12_12": 67500
+ },
+ "running_total": {
+  "store1_last_running": 1971500,
+  "store1_true_total": 651500,
+  "same_day_values": [
+   429000
+  ]
+ },
+ "avg_7days": {
+  "store1_12_14": 46937.5,
+  "mean_of_8_rows": 46937.5,
+  "mean_of_7_rows": 45785.7
+ },
+ "last_value": {
+  "equal_to_sales_rows": 38,
+  "rows": 38
+ },
+ "rank_ties": [],
+ "postgres": {
+  "sizes": {
+   "daily_sales": 29200,
+   "product_sales": 12000,
+   "staff": 3000
+  },
+  "naive": {
+   "running_total/window": {
+    "ms": 7.9,
+    "rows": 29200
+   },
+   "running_total/self_join": {
+    "ms": 2201.4,
+    "rows": 29200
+   },
+   "top3/window": {
+    "ms": 3.9,
+    "rows": 120
+   },
+   "top3/correlated": {
+    "ms": 391.7,
+    "rows": 120
+   },
+   "moving_avg/window": {
+    "ms": 10.0,
+    "rows": 29200
+   },
+   "moving_avg/correlated": {
+    "ms": 124.8,
+    "rows": 29200
+   }
+  },
+  "mine": {
+   "day_over_day": {
+    "ms": 24.0,
+    "rows": 29200
+   },
+   "moving_avg_7": {
+    "ms": 19.1,
+    "rows": 29200
+   },
+   "top3_products": {
+    "ms": 4.0,
+    "rows": 120
+   },
+   "abc": {
+    "ms": 1.4,
+    "rows": 300
+   },
+   "chain": {
+    "ms": 2.7,
+    "rows": 3000
+   }
+  },
+  "peers": {
+   "rows_on_day": 169,
+   "distinct_range_sums": 1,
+   "distinct_rows_sums": 169
+  },
+  "version": "18.7 (Debian 18.7-1.pgdg13+5)",
+  "window_plan": [
+   "WindowAgg  (cost=0.36..2045.08 rows=29200 width=16)",
+   "  Window: w1 AS (PARTITION BY store_id ORDER BY day)",
+   "  ->  Index Scan using daily_sales_pkey on daily_sales  (cost=0.29..1534.08 rows=29200 width=12)"
+  ]
+ }
+}

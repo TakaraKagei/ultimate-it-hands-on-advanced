@@ -1,0 +1,1558 @@
+{
+ "terraform": "Terraform v1.17.1",
+ "plans": {
+  "nomoved/dev": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-dev-db",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-dev-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "cidr": "10.10.0.0/16",
+      "name": "komorebi-dev-vpc",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-dev-web-0",
+      "network": "komorebi-dev-vpc",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "module.service.terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-dev-db",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-dev-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "cidr": "10.10.0.0/16",
+      "name": "komorebi-dev-vpc",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-dev-web-0",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "moved/dev": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "module.service.terraform_data.db",
+     "previous_address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-dev-db",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-dev-db",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "previous_address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-dev-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-dev-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "previous_address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "cidr": "10.10.0.0/16",
+      "name": "komorebi-dev-vpc",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "cidr": "10.10.0.0/16",
+      "name": "komorebi-dev-vpc",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "previous_address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-dev-web-0",
+      "network": "komorebi-dev-vpc",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-dev-web-0",
+      "network": "komorebi-dev-vpc",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "fixed/dev": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "module.service.terraform_data.db",
+     "previous_address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-dev-db",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-dev-db",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "previous_address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "name": "komorebi-dev-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-dev-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "dev",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "previous_address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "cidr": "10.10.0.0/16",
+      "name": "komorebi-dev-vpc",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "cidr": "10.10.0.0/16",
+      "name": "komorebi-dev-vpc",
+      "tags": {
+       "env": "dev",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "previous_address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "name": "komorebi-dev-web-0",
+      "network": "komorebi-dev-vpc",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-dev-web-0",
+      "size": "small",
+      "tags": {
+       "env": "dev",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "nomoved/stg": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-stg-db",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-stg-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "cidr": "10.20.0.0/16",
+      "name": "komorebi-stg-vpc",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-stg-web-0",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-stg-web-1",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "module.service.terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-stg-db",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-stg-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "cidr": "10.20.0.0/16",
+      "name": "komorebi-stg-vpc",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-stg-web-0",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-stg-web-1",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "moved/stg": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "module.service.terraform_data.db",
+     "previous_address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-stg-db",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-stg-db",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "previous_address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-stg-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-stg-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "previous_address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "cidr": "10.20.0.0/16",
+      "name": "komorebi-stg-vpc",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "cidr": "10.20.0.0/16",
+      "name": "komorebi-stg-vpc",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "previous_address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-stg-web-0",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-stg-web-0",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[1]",
+     "previous_address": "terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-stg-web-1",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-stg-web-1",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "fixed/stg": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "module.service.terraform_data.db",
+     "previous_address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "action_reason": "replace_because_cannot_update",
+     "actions": [
+      "delete",
+      "create"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-stg-db",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-stg-db",
+      "size": "medium",
+      "tags": {
+       "env": "stg",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "previous_address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "name": "komorebi-stg-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-stg-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "stg",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "previous_address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "cidr": "10.20.0.0/16",
+      "name": "komorebi-stg-vpc",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "cidr": "10.20.0.0/16",
+      "name": "komorebi-stg-vpc",
+      "tags": {
+       "env": "stg",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "previous_address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "name": "komorebi-stg-web-0",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-stg-web-0",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[1]",
+     "previous_address": "terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "name": "komorebi-stg-web-1",
+      "network": "komorebi-stg-vpc",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-stg-web-1",
+      "size": "small",
+      "tags": {
+       "env": "stg",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "nomoved/prod": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "terraform_data.alarm",
+     "type": "terraform_data",
+     "name": "alarm",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-prod-5xx",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      },
+      "threshold": 5
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-prod-db",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-prod-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "cidr": "10.30.0.0/16",
+      "name": "komorebi-prod-vpc",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-0",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-1",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "terraform_data.web[2]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 2,
+     "action_reason": "delete_because_no_resource_config",
+     "actions": [
+      "delete"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-2",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": null
+    },
+    {
+     "address": "module.service.terraform_data.alarm[0]",
+     "type": "terraform_data",
+     "name": "alarm",
+     "index": 0,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-prod-5xx",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      },
+      "threshold": 5
+     }
+    },
+    {
+     "address": "module.service.terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-prod-db",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-prod-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "cidr": "10.30.0.0/16",
+      "name": "komorebi-prod-vpc",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-prod-web-0",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-prod-web-1",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[2]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 2,
+     "actions": [
+      "create"
+     ],
+     "before": null,
+     "after": {
+      "name": "komorebi-prod-web-2",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "moved/prod": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "module.service.terraform_data.alarm[0]",
+     "previous_address": "terraform_data.alarm",
+     "type": "terraform_data",
+     "name": "alarm",
+     "index": 0,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-5xx",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      },
+      "threshold": 5
+     },
+     "after": {
+      "name": "komorebi-prod-5xx",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      },
+      "threshold": 5
+     }
+    },
+    {
+     "address": "module.service.terraform_data.db",
+     "previous_address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-prod-db",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "backup_days": 1,
+      "name": "komorebi-prod-db",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "previous_address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "previous_address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "cidr": "10.30.0.0/16",
+      "name": "komorebi-prod-vpc",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "cidr": "10.30.0.0/16",
+      "name": "komorebi-prod-vpc",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "previous_address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-0",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-web-0",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[1]",
+     "previous_address": "terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-1",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-web-1",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[2]",
+     "previous_address": "terraform_data.web[2]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 2,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-2",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-web-2",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  },
+  "fixed/prod": {
+   "format_version": "1.2",
+   "terraform_version": "1.17.1",
+   "resource_changes": [
+    {
+     "address": "module.service.terraform_data.alarm[0]",
+     "previous_address": "terraform_data.alarm",
+     "type": "terraform_data",
+     "name": "alarm",
+     "index": 0,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-5xx",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      },
+      "threshold": 5
+     },
+     "after": {
+      "name": "komorebi-prod-5xx",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      },
+      "threshold": 5
+     }
+    },
+    {
+     "address": "module.service.terraform_data.db",
+     "previous_address": "terraform_data.db",
+     "type": "terraform_data",
+     "name": "db",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "backup_days": 1,
+      "name": "komorebi-prod-db",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "backup_days": 14,
+      "name": "komorebi-prod-db",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.logs",
+     "previous_address": "terraform_data.logs",
+     "type": "terraform_data",
+     "name": "logs",
+     "actions": [
+      "update"
+     ],
+     "before": {
+      "name": "komorebi-prod-logs",
+      "retention_days": 7,
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-logs",
+      "retention_days": 30,
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.network",
+     "previous_address": "terraform_data.network",
+     "type": "terraform_data",
+     "name": "network",
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "cidr": "10.30.0.0/16",
+      "name": "komorebi-prod-vpc",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "cidr": "10.30.0.0/16",
+      "name": "komorebi-prod-vpc",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[0]",
+     "previous_address": "terraform_data.web[0]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 0,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-0",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-web-0",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[1]",
+     "previous_address": "terraform_data.web[1]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 1,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-1",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-web-1",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    },
+    {
+     "address": "module.service.terraform_data.web[2]",
+     "previous_address": "terraform_data.web[2]",
+     "type": "terraform_data",
+     "name": "web",
+     "index": 2,
+     "actions": [
+      "no-op"
+     ],
+     "before": {
+      "name": "komorebi-prod-web-2",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     },
+     "after": {
+      "name": "komorebi-prod-web-2",
+      "network": "komorebi-prod-vpc",
+      "size": "large",
+      "tags": {
+       "env": "prod",
+       "owner": "web",
+       "project": "komorebi"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "exitcodes": {
+  "nomoved/dev": 2,
+  "moved/dev": 2,
+  "fixed/dev": 2,
+  "after_apply/dev": 0,
+  "nomoved/stg": 2,
+  "moved/stg": 2,
+  "fixed/stg": 2,
+  "after_apply/stg": 0,
+  "nomoved/prod": 2,
+  "moved/prod": 2,
+  "fixed/prod": 2,
+  "after_apply/prod": 0
+ }
+}

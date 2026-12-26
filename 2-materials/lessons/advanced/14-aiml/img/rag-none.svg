@@ -1,0 +1,945 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="707.041875pt" height="508.51875pt" viewBox="0 0 707.041875 508.51875" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 508.51875 
+L 707.041875 508.51875 
+L 707.041875 0 
+L 0 0 
+z
+" style="fill: #fbf8f1"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 235.826875 468.31875 
+L 699.841875 468.31875 
+L 699.841875 22.44 
+L 235.826875 22.44 
+z
+" style="fill: #fbf8f1"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 235.826875 464.627701 
+L 274.15186 464.627701 
+L 274.15186 454.292763 
+L 235.826875 454.292763 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #e07a5f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 235.826875 449.863504 
+L 280.830471 449.863504 
+L 280.830471 439.528566 
+L 235.826875 439.528566 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #f2b134"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 235.826875 435.099307 
+L 280.830471 435.099307 
+L 280.830471 424.764369 
+L 235.826875 424.764369 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #e07a5f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 235.826875 420.33511 
+L 293.432145 420.33511 
+L 293.432145 410.000172 
+L 235.826875 410.000172 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #f2b134"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 235.826875 405.570913 
+L 296.41461 405.570913 
+L 296.41461 395.235975 
+L 235.826875 395.235975 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #f2b134"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 235.826875 390.806716 
+L 296.901563 390.806716 
+L 296.901563 380.471778 
+L 235.826875 380.471778 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #f2b134"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 235.826875 376.042519 
+L 308.26413 376.042519 
+L 308.26413 365.707581 
+L 235.826875 365.707581 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #f2b134"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 235.826875 361.278322 
+L 316.609262 361.278322 
+L 316.609262 350.943384 
+L 235.826875 350.943384 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #f2b134"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 235.826875 346.514125 
+L 325.381685 346.514125 
+L 325.381685 336.179187 
+L 235.826875 336.179187 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #e07a5f"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 235.826875 331.749928 
+L 336.872817 331.749928 
+L 336.872817 321.41499 
+L 235.826875 321.41499 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 235.826875 316.985731 
+L 345.834859 316.985731 
+L 345.834859 306.650793 
+L 235.826875 306.650793 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 235.826875 302.221534 
+L 352.055356 302.221534 
+L 352.055356 291.886596 
+L 235.826875 291.886596 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 235.826875 287.457337 
+L 358.177346 287.457337 
+L 358.177346 277.122399 
+L 235.826875 277.122399 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 235.826875 272.693139 
+L 399.278304 272.693139 
+L 399.278304 262.358202 
+L 235.826875 262.358202 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 235.826875 257.928942 
+L 403.821644 257.928942 
+L 403.821644 247.594005 
+L 235.826875 247.594005 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 235.826875 243.164745 
+L 411.903184 243.164745 
+L 411.903184 232.829808 
+L 235.826875 232.829808 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 235.826875 228.400548 
+L 432.647879 228.400548 
+L 432.647879 218.065611 
+L 235.826875 218.065611 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 235.826875 213.636351 
+L 471.789672 213.636351 
+L 471.789672 203.301413 
+L 235.826875 203.301413 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 235.826875 198.872154 
+L 478.033511 198.872154 
+L 478.033511 188.537216 
+L 235.826875 188.537216 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 235.826875 184.107957 
+L 490.183484 184.107957 
+L 490.183484 173.773019 
+L 235.826875 173.773019 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 235.826875 169.34376 
+L 502.913638 169.34376 
+L 502.913638 159.008822 
+L 235.826875 159.008822 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 235.826875 154.579563 
+L 531.723131 154.579563 
+L 531.723131 144.244625 
+L 235.826875 144.244625 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 235.826875 139.815366 
+L 534.286179 139.815366 
+L 534.286179 129.480428 
+L 235.826875 129.480428 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 235.826875 125.051169 
+L 539.163176 125.051169 
+L 539.163176 114.716231 
+L 235.826875 114.716231 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 235.826875 110.286972 
+L 543.625601 110.286972 
+L 543.625601 99.952034 
+L 235.826875 99.952034 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 235.826875 95.522775 
+L 603.943685 95.522775 
+L 603.943685 85.187837 
+L 235.826875 85.187837 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 235.826875 80.758578 
+L 632.862719 80.758578 
+L 632.862719 70.42364 
+L 235.826875 70.42364 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 235.826875 65.994381 
+L 640.173282 65.994381 
+L 640.173282 55.659443 
+L 235.826875 55.659443 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 235.826875 51.230184 
+L 646.293809 51.230184 
+L 646.293809 40.895246 
+L 235.826875 40.895246 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 235.826875 36.465987 
+L 677.745923 36.465987 
+L 677.745923 26.131049 
+L 235.826875 26.131049 
+z
+" clip-path="url(#p4e91291ba0)" style="fill: #1f6f78"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 235.826875 468.31875 
+L 235.826875 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m882d06dbd9" d="M 0 0 
+L 0 3.5 
+" style="stroke: #33363b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m882d06dbd9" x="235.826875" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="235.826875" y="484.99875" transform="rotate(-0 235.826875 484.99875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 292.871116 468.31875 
+L 292.871116 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="292.871116" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="292.871116" y="484.99875" transform="rotate(-0 292.871116 484.99875)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 349.915356 468.31875 
+L 349.915356 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="349.915356" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="349.915356" y="484.99875" transform="rotate(-0 349.915356 484.99875)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 406.959597 468.31875 
+L 406.959597 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="406.959597" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="406.959597" y="484.99875" transform="rotate(-0 406.959597 484.99875)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 464.003837 468.31875 
+L 464.003837 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="464.003837" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="464.003837" y="484.99875" transform="rotate(-0 464.003837 484.99875)">20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 521.048078 468.31875 
+L 521.048078 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="521.048078" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="521.048078" y="484.99875" transform="rotate(-0 521.048078 484.99875)">25</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 578.092319 468.31875 
+L 578.092319 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="578.092319" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="578.092319" y="484.99875" transform="rotate(-0 578.092319 484.99875)">30</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 635.136559 468.31875 
+L 635.136559 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="635.136559" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="635.136559" y="484.99875" transform="rotate(-0 635.136559 484.99875)">35</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 692.1808 468.31875 
+L 692.1808 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m882d06dbd9" x="692.1808" y="468.31875" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="692.1808" y="484.99875" transform="rotate(-0 692.1808 484.99875)">40</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 11px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #33363b" x="467.834375" y="499.99875" transform="rotate(-0 467.834375 499.99875)">いちばん上の切れ端の BM25 の点数</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19">
+      <path d="M 235.826875 459.460232 
+L 699.841875 459.460232 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <defs>
+       <path id="m7baf260641" d="M 0 0 
+L -3.5 0 
+" style="stroke: #33363b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="459.460232" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="463.200232" transform="rotate(-0 228.826875 463.200232)">お酒は置いていますか？</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_21">
+      <path d="M 235.826875 444.696035 
+L 699.841875 444.696035 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="444.696035" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="448.436035" transform="rotate(-0 228.826875 448.436035)">赤ちゃん用の椅子はありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_23">
+      <path d="M 235.826875 429.931838 
+L 699.841875 429.931838 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="429.931838" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="433.671838" transform="rotate(-0 228.826875 433.671838)">株主優待はありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_25">
+      <path d="M 235.826875 415.167641 
+L 699.841875 415.167641 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="415.167641" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="418.907641" transform="rotate(-0 228.826875 418.907641)">車で行っても大丈夫ですか？</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_27">
+      <path d="M 235.826875 400.403444 
+L 699.841875 400.403444 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="400.403444" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="404.143444" transform="rotate(-0 228.826875 404.143444)">大人数で集まれる部屋はありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_29">
+      <path d="M 235.826875 385.639247 
+L 699.841875 385.639247 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="385.639247" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="389.379247" transform="rotate(-0 228.826875 389.379247)">サブスクをやめたいときは、どうすればいいですか？</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_31">
+      <path d="M 235.826875 370.87505 
+L 699.841875 370.87505 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="370.87505" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="374.61505" transform="rotate(-0 228.826875 374.61505)">牛乳が飲めない人向けの飲み物はありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_33">
+      <path d="M 235.826875 356.110853 
+L 699.841875 356.110853 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="356.110853" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="359.850853" transform="rotate(-0 228.826875 359.850853)">お正月は開いていますか？</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_35">
+      <path d="M 235.826875 341.346656 
+L 699.841875 341.346656 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="341.346656" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="345.086656" transform="rotate(-0 228.826875 345.086656)">宅配便の追跡番号はどこで見られますか？</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_37">
+      <path d="M 235.826875 326.582459 
+L 699.841875 326.582459 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="326.582459" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="330.322459" transform="rotate(-0 228.826875 330.322459)">ネットで買った豆を返したいです。</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_39">
+      <path d="M 235.826875 311.818262 
+L 699.841875 311.818262 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="311.818262" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="315.558262" transform="rotate(-0 228.826875 315.558262)">店で使っている豆は新しいですか？</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_41">
+      <path d="M 235.826875 297.054065 
+L 699.841875 297.054065 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="297.054065" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="300.794065" transform="rotate(-0 228.826875 300.794065)">クレカは使えますか？</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_43">
+      <path d="M 235.826875 282.289868 
+L 699.841875 282.289868 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="282.289868" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="286.029868" transform="rotate(-0 228.826875 286.029868)">パソコンを充電できる席はありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_45">
+      <path d="M 235.826875 267.525671 
+L 699.841875 267.525671 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="267.525671" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="271.265671" transform="rotate(-0 228.826875 271.265671)">朝ごはんのセットは何時までですか？</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_47">
+      <path d="M 235.826875 252.761474 
+L 699.841875 252.761474 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="252.761474" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="256.501474" transform="rotate(-0 228.826875 256.501474)">カフェインが入っていない豆はありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_49">
+      <path d="M 235.826875 237.997276 
+L 699.841875 237.997276 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="237.997276" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="241.737276" transform="rotate(-0 228.826875 241.737276)">アプリをやめるとポイントはどうなりますか？</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_51">
+      <path d="M 235.826875 223.233079 
+L 699.841875 223.233079 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="223.233079" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="226.973079" transform="rotate(-0 228.826875 226.973079)">オンラインショップの送料はいくらですか？</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_53">
+      <path d="M 235.826875 208.468882 
+L 699.841875 208.468882 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="208.468882" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="212.208882" transform="rotate(-0 228.826875 212.208882)">KB-204 はどんな味ですか？</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_55">
+      <path d="M 235.826875 193.704685 
+L 699.841875 193.704685 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="193.704685" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="197.444685" transform="rotate(-0 228.826875 197.444685)">KB-102 の値段はいくらですか？</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_57">
+      <path d="M 235.826875 178.940488 
+L 699.841875 178.940488 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="178.940488" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="182.680488" transform="rotate(-0 228.826875 182.680488)">わんちゃんと一緒に入れますか？</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_59">
+      <path d="M 235.826875 164.176291 
+L 699.841875 164.176291 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="164.176291" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="167.916291" transform="rotate(-0 228.826875 167.916291)">配達の最低注文金額はいくらですか？</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_61">
+      <path d="M 235.826875 149.412094 
+L 699.841875 149.412094 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="149.412094" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="153.152094" transform="rotate(-0 228.826875 153.152094)">アルバイトの時給はいくらですか？</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_63">
+      <path d="M 235.826875 134.647897 
+L 699.841875 134.647897 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="134.647897" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="138.387897" transform="rotate(-0 228.826875 138.387897)">忘れ物はどのくらい保管しますか？</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_65">
+      <path d="M 235.826875 119.8837 
+L 699.841875 119.8837 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="119.8837" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="123.6237" transform="rotate(-0 228.826875 123.6237)">ギフトの包装は有料ですか？</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_67">
+      <path d="M 235.826875 105.119503 
+L 699.841875 105.119503 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="105.119503" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="108.859503" transform="rotate(-0 228.826875 108.859503)">本店の定休日は何曜日ですか？</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_69">
+      <path d="M 235.826875 90.355306 
+L 699.841875 90.355306 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_70">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="90.355306" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="94.095306" transform="rotate(-0 228.826875 94.095306)">マイボトルを持っていくと、いくら引きになりますか？</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_71">
+      <path d="M 235.826875 75.591109 
+L 699.841875 75.591109 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_72">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="75.591109" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="79.331109" transform="rotate(-0 228.826875 79.331109)">Wi-Fiのパスワードはどこに書いてありますか？</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_73">
+      <path d="M 235.826875 60.826912 
+L 699.841875 60.826912 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_74">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="60.826912" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="64.566912" transform="rotate(-0 228.826875 64.566912)">ラテアート教室の参加費はいくらですか？</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_75">
+      <path d="M 235.826875 46.062715 
+L 699.841875 46.062715 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_76">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="46.062715" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="49.802715" transform="rotate(-0 228.826875 49.802715)">ポイントの有効期限はいつまでですか？</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_77">
+      <path d="M 235.826875 31.298518 
+L 699.841875 31.298518 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke: #d9d6cf; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_78">
+      <g>
+       <use xlink:href="#m7baf260641" x="235.826875" y="31.298518" style="fill: #33363b; stroke: #33363b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 8.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #33363b" x="228.826875" y="35.038518" transform="rotate(-0 228.826875 35.038518)">KB-301 はカフェインをどのくらい取り除いていますか？</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_79">
+    <path d="M 338.506508 468.31875 
+L 338.506508 22.44 
+" clip-path="url(#p4e91291ba0)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #e07a5f; stroke-width: 1.2"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 235.826875 468.31875 
+L 235.826875 22.44 
+" style="fill: none; stroke: #8a867e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 235.826875 468.31875 
+L 699.841875 468.31875 
+" style="fill: none; stroke: #8a867e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #e07a5f" transform="translate(343.070047 433.983936)">ここより低ければ</text>
+    <text style="font-size: 9px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #e07a5f" transform="translate(343.070047 447.483936)">「資料に答えがないかも」？</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10.5px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="235.826875" y="16.44" transform="rotate(-0 235.826875 16.44)">答えのない質問にも、何かしらの切れ端が返ってくる。点数で見分けられるか（30問）</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_35">
+     <path d="M 540.541875 432.13875 
+L 558.541875 432.13875 
+L 558.541875 425.83875 
+L 540.541875 425.83875 
+z
+" style="fill: #1f6f78; stroke: #1f6f78; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 9px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="565.741875" y="432.13875" transform="rotate(-0 565.741875 432.13875)">上位3件に答えがあった</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 540.541875 445.63875 
+L 558.541875 445.63875 
+L 558.541875 439.33875 
+L 540.541875 439.33875 
+z
+" style="fill: #f2b134; stroke: #f2b134; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 9px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="565.741875" y="445.63875" transform="rotate(-0 565.741875 445.63875)">外した（資料には答えがある）</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 540.541875 459.13875 
+L 558.541875 459.13875 
+L 558.541875 452.83875 
+L 540.541875 452.83875 
+z
+" style="fill: #e07a5f; stroke: #e07a5f; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 9px; font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="565.741875" y="459.13875" transform="rotate(-0 565.741875 459.13875)">資料に答えがない</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4e91291ba0">
+   <rect x="235.826875" y="22.44" width="464.015" height="445.87875"/>
+  </clipPath>
+ </defs>
+</svg>

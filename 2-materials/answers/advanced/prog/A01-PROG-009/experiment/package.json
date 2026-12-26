@@ -1,0 +1,113 @@
+{
+ "python": "3.14.6",
+ "wheel": {
+  "name": "uitho_points-2.1.0-py3-none-any.whl",
+  "same_twice": true,
+  "files": [
+   [
+    "uitho_points/__init__.py",
+    143
+   ],
+   [
+    "uitho_points/cli.py",
+    484
+   ],
+   [
+    "uitho_points/core.py",
+    324
+   ],
+   [
+    "uitho_points-2.1.0.dist-info/METADATA",
+    153
+   ],
+   [
+    "uitho_points-2.1.0.dist-info/WHEEL",
+    84
+   ],
+   [
+    "uitho_points-2.1.0.dist-info/entry_points.txt",
+    55
+   ],
+   [
+    "uitho_points-2.1.0.dist-info/RECORD",
+    551
+   ]
+  ],
+  "record": [
+   "uitho_points/__init__.py,sha256=TiWcqnNEwiseynLFJnSv_oBCYakgfDyVlqPxRlqutsQ,143",
+   "uitho_points/cli.py,sha256=molZjDUN5mqMQxtyoruNo7R9urp8S8UVO7legJEuSkc,484",
+   "uitho_points/core.py,sha256=FLS_TRwRmHkhQ6LslIA7iH4Mp4fVnFpv9oRujjbHOAs,324",
+   "uitho_points-2.1.0.dist-info/METADATA,sha256=mLqcOKdesUgz4CCWcSXQqHlMZqowWvPIYM2rbYvGObs,153",
+   "uitho_points-2.1.0.dist-info/WHEEL,sha256=LEYXP5k96GSUp1Oro_GcLVHqBQL6o9BuFC8GMtCo8mo,84",
+   "uitho_points-2.1.0.dist-info/entry_points.txt,sha256=l9tuEKLHHVWlJ8CUnaq21ek79GRiu9IKDKwOxkcr3iU,55",
+   "uitho_points-2.1.0.dist-info/RECORD,,"
+  ]
+ },
+ "install": {
+  "ok": true,
+  "last": [
+   "Successfully built uitho-points",
+   "Installing collected packages: uitho-points",
+   "Successfully installed uitho-points-2.1.0"
+  ]
+ },
+ "cli": {
+  "campaign": "400",
+  "version": "2.1.0",
+  "metadata": "uitho-points 2.1.0 >=3.12"
+ },
+ "requires_python_315": {
+  "ok": false,
+  "last": [
+   "  Preparing metadata (pyproject.toml): finished with status 'done'",
+   "INFO: pip is looking at multiple versions of uitho-points to determine which version is compatible with other requirements. This could take a while.",
+   "ERROR: Package 'uitho-points' requires a different Python: 3.14.6 not in '>=3.15'"
+  ]
+ },
+ "tampered_record": {
+  "ok": true,
+  "last": [
+   "    Uninstalling uitho-points-2.1.0:",
+   "      Successfully uninstalled uitho-points-2.1.0",
+   "Successfully installed uitho-points-2.1.0"
+  ],
+  "earn_100000_gold": "900"
+ },
+ "yamada": {
+  "wheel": "uitho_points-2.1.1-py3-none-any.whl",
+  "files": [
+   "uitho_points/__init__.py",
+   "uitho_points/cli.py",
+   "uitho_points/core.py",
+   "tests/__init__.py",
+   "tests/test_core.py",
+   "uitho_points-2.1.1.dist-info/METADATA",
+   "uitho_points-2.1.1.dist-info/WHEEL",
+   "uitho_points-2.1.1.dist-info/entry_points.txt"
+  ],
+  "install": {
+   "ok": false,
+   "last": [
+    "INFO: pip is looking at multiple versions of uitho-points to determine which version is compatible with other requirements. This could take a while.",
+    "ERROR: Could not find a version that satisfies the requirement packaging==24.0 (from uitho-points) (from versions: none)",
+    "ERROR: No matching distribution found for packaging==24.0"
+   ]
+  },
+  "check_python": [
+   "requires-python = '>=3.8' → 3.8 の文法で読む",
+   "  読める　：tests/__init__.py",
+   "  読める　：tests/test_core.py",
+   "  読める　：uitho_points/__init__.py",
+   "  読める　：uitho_points/cli.py",
+   "  読めない：uitho_points/core.py:3  Type statement is only supported in Python 3.12 and greater"
+  ],
+  "old_call": "TypeError earn() got an unexpected keyword argument 'campaign'"
+ },
+ "vs_packaging": {
+  "pairs": 5000,
+  "order_agree": 5000,
+  "spec_checks": 10000,
+  "spec_agree": 10000,
+  "diffs": []
+ }
+}

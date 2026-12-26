@@ -1,0 +1,36 @@
+{
+ "level": {
+  "start_0_to_3_s": 0.36,
+  "heal_after_kill_s": 0.65,
+  "scale_3_to_5_s": 0.85,
+  "scale_5_to_2_s": 0.78
+ },
+ "edge_vs_level": {
+  "edge_first": {
+   "running": 3,
+   "heal_s": 0.36
+  },
+  "edge_missed": {
+   "running_after_5s": 2,
+   "level_heal_s": 0.21
+  }
+ },
+ "rolling": {
+  "took_s": 5.97,
+  "seen": {
+   "v1": 96,
+   "v2": 113
+  },
+  "errors": 0,
+  "switches": 21
+ },
+ "recreate": {
+  "took_s": 2.28,
+  "seen": {
+   "v1": 36,
+   "v2": 172
+  },
+  "errors": 14,
+  "switches": 2
+ }
+}

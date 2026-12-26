@@ -1,0 +1,58 @@
+{
+ "history": {
+  "commits": 198,
+  "between": 197,
+  "first_parent_between": 36,
+  "log2": 7.6,
+  "slow": "8d51eb0",
+  "broken_commits": 4
+ },
+ "speed_ms": {
+  "v1.0_min": 0.59,
+  "v2.0_min": 22.15
+ },
+ "git_bisect_run": {
+  "found": true,
+  "steps": 8,
+  "skips": 1,
+  "sec": 0.9
+ },
+ "mybisect": {
+  "found": true,
+  "tests": 7,
+  "first_parent": {
+   "merge": "Merge feature/menu-21",
+   "tests": 5,
+   "then_inside": {
+    "found": true,
+    "tests": 3
+   }
+  }
+ },
+ "noise": {
+  "p": 0.3,
+  "trials": 20,
+  "once": {
+   "correct": 6,
+   "sec_per_run": 0.67
+  },
+  "median5": {
+   "correct": 14,
+   "sec_per_run": 2.12
+  },
+  "min5": {
+   "correct": 19,
+   "sec_per_run": 2.06
+  }
+ },
+ "squash": {
+  "commits": 37,
+  "steps": 5,
+  "skips": 0,
+  "found_subject": "feature/menu-21 をまとめて入れる（7個の変更）",
+  "found_stat": "4 files changed, 8 insertions(+), 2 deletions(-)",
+  "normal_subject": "search: 重なりの確かめ方を見直す",
+  "normal_stat": "1 file changed, 2 insertions(+), 2 deletions(-)",
+  "same_final_tree": true
+ }
+}

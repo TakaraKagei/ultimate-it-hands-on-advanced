@@ -1,0 +1,18 @@
+# こもれびの AWS の組織の案（練習用。アカウントの番号は架空）
+nodes:
+  - {name: Root, parent: null, scps: [FullAWSAccess]}
+  - {name: Security, parent: Root, scps: [DenyLeaveOrg, ProtectLogs]}
+  - {name: Infrastructure, parent: Root, scps: [DenyLeaveOrg]}
+  - {name: Workloads, parent: Root, scps: [DenyLeaveOrg, OnlyTokyoAndVirginia]}
+  - {name: Prod, parent: Workloads, scps: [ProtectLogs, DenyIamUserKeys]}
+  - {name: NonProd, parent: Workloads, scps: []}
+  - {name: Sandbox, parent: Root, scps: [DenyLeaveOrg, SandboxBudget]}
+accounts:
+  log-archive: Security
+  security-tools: Security
+  network: Infrastructure
+  shared-services: Infrastructure
+  orders-prod: Prod
+  orders-stg: NonProd
+  orders-dev: NonProd
+  yamada-sandbox: Sandbox

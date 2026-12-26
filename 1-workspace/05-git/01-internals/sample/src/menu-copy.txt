@@ -1,0 +1,3 @@
+coffee,450
+latte,520
+cake,480

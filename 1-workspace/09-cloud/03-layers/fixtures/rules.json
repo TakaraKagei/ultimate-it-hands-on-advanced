@@ -1,0 +1,52 @@
+{
+ "local": "10.0.1.10",
+ "sg_web": {
+  "inbound": [
+   {"proto": 6, "from": 80, "to": 80, "cidr": "0.0.0.0/0"},
+   {"proto": 1, "cidr": "198.51.100.0/24"}
+  ],
+  "outbound": [{"proto": -1, "cidr": "0.0.0.0/0"}]
+ },
+ "nacl_yamada": {
+  "inbound": [
+   {"rule": 100, "proto": 6, "from": 80, "to": 80, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 110, "proto": 1, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 200, "proto": -1, "cidr": "203.0.113.66/32", "action": "deny"}
+  ],
+  "outbound": [
+   {"rule": 100, "proto": 6, "from": 80, "to": 80, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 110, "proto": 6, "from": 443, "to": 443, "cidr": "0.0.0.0/0", "action": "allow"}
+  ]
+ },
+ "nacl_fixed": {
+  "inbound": [
+   {"rule": 50, "proto": -1, "cidr": "203.0.113.66/32", "action": "deny"},
+   {"rule": 100, "proto": 6, "from": 80, "to": 80, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 110, "proto": 1, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 120, "proto": 6, "from": 1024, "to": 65535, "cidr": "0.0.0.0/0", "action": "allow"}
+  ],
+  "outbound": [
+   {"rule": 100, "proto": 6, "from": 1024, "to": 65535, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 110, "proto": 1, "cidr": "0.0.0.0/0", "action": "allow"},
+   {"rule": 120, "proto": 6, "from": 443, "to": 443, "cidr": "0.0.0.0/0", "action": "allow"}
+  ]
+ },
+ "waf": {
+  "default": "Allow",
+  "rules": [
+   {"name": "BadInputs", "priority": 10, "action": "Block",
+    "statement": {"contains": {"field": "query", "values": ["' or '", "union select", "<script"]}}},
+   {"name": "LoginRate", "priority": 20, "action": "Block", "statement": {"rate": {"limit": 20, "window": 60, "path": "/login"}}},
+   {"name": "ScriptUa", "priority": 30, "action": "Count", "statement": {"contains": {"field": "ua", "values": ["python-requests"]}}}
+  ]
+ },
+ "waf_yamada": {
+  "default": "Allow",
+  "rules": [
+   {"name": "AllowTop", "priority": 0, "action": "Allow", "statement": {"contains": {"field": "path", "values": ["/"]}}},
+   {"name": "BadInputs", "priority": 10, "action": "Count",
+    "statement": {"contains": {"field": "query", "values": ["' or '", "union select", "<script"]}}},
+   {"name": "LoginRate", "priority": 20, "action": "Block", "statement": {"rate": {"limit": 20, "window": 60, "path": "/login"}}}
+  ]
+ }
+}
