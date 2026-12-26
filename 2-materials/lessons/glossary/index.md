@@ -362,6 +362,12 @@
 | ☆レベルトリガー | 出来事ではなく、今の状態を見て動くこと | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
 | ☆楽観的な排他 | 読んだときの版を付けて更新し、そのあいだに変わっていたら失敗にするやり方 | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
 | ☆CrashLoopBackOff | コンテナが落ち続け、再起動の前に待たされている状態 | [Kubernetesの中身（「宣言すると直る」の仕組み）](../advanced/08-virt/04-controller.md) |
+| <span class="term-star">★</span>HPA | Horizontal Pod Autoscaler。CPU などの値と目標から、Deployment の台数を自動で決める仕組み | [Kubernetesを使いこなす（アクセスの山に耐える）](../advanced/08-virt/05-k8s.md) |
+| <span class="term-star">★</span>Helm チャート | テンプレートと既定の値をまとめたもの。値を入れてマニフェストを作り、リビジョンとして記録して入れる | [Kubernetesを使いこなす（アクセスの山に耐える）](../advanced/08-virt/05-k8s.md) |
+| <span class="term-star">★</span>Gateway API | Ingress の後を継ぐ入口の API。Gateway（入口）と HTTPRoute（振り分けの決まり）などに分かれる | [Kubernetesを使いこなす（アクセスの山に耐える）](../advanced/08-virt/05-k8s.md) |
+| ☆requests | コンテナのために確保してもらう量。HPA の使用率の分母になる | [Kubernetesを使いこなす（アクセスの山に耐える）](../advanced/08-virt/05-k8s.md) |
+| ☆安定化の窓 | 台数を減らす前に、過去の提案を見て待つ時間。既定は減らすとき 300 秒 | [Kubernetesを使いこなす（アクセスの山に耐える）](../advanced/08-virt/05-k8s.md) |
+| ☆カナリア | 新しい版へ、全体の一部だけを流して様子を見るやり方 | [Kubernetesを使いこなす（アクセスの山に耐える）](../advanced/08-virt/05-k8s.md) |
 | <span class="term-star">★</span>ハイパーバイザ | VM を作り、CPU・メモリ・装置を VM ごとに分けて渡すソフトウェア | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
 | <span class="term-star">★</span>trap-and-emulate | 特権命令でトラップさせ、ハイパーバイザがゲストのぶんの状態でまねるやり方 | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |
 | <span class="term-star">★</span>準仮想化 | ゲストが VM の中にいると知ったうえで、ハイパーバイザと協力するやり方（virtio など） | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](../advanced/08-virt/06-vm.md) |

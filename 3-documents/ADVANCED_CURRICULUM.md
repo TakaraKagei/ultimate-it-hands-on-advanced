@@ -104,7 +104,7 @@ flowchart TD
 | | ★02 イメージを守る | 脆弱性の報告 | distroless・スキャン・署名・ビルドの秘密 | distroless・署名・BuildKit secret |
 | | ★03 Composeの環境分けと台数 | 本番と開発で設定が違う | 設定の分け方・台数を増やす | 環境分け・スケール |
 | | ★04 Kubernetesの中身 | 「宣言すると直る」の仕組み | 作る：調整のループ（コントローラ） | – |
-| | ★05 Kubernetesを使いこなす | アクセスの山に耐える | Ingress・HPA・ConfigMap/Secret・Helm | Ingress・HPA・Helm |
+| | ★05 Kubernetesを使いこなす | アクセスの山に耐える | Gateway API（Ingressの後継）・HPA・ConfigMap/Secret・Helm | Ingress・HPA・Helm |
 | | ☆06 仮想マシンとハイパーバイザ | コンテナとVMの使い分け | 仕組みを比べる | – |
 | 09 クラウド | ★01 設計をレビューする | 新しい構成の審査 | Well-Architectedの柱で評価する | – |
 | | ★02 IAMの判定を作る | 「なぜ拒否された？」 | 作る：Condition・リソースポリシー・SCPを含む判定 | Condition・SCP・ロール |

@@ -81,5 +81,6 @@ lessons:
   A01-DEVOPS-005: 2-materials/lessons/advanced/10-devops/05-supply.md
   A01-DEVOPS-006: 2-materials/lessons/advanced/10-devops/06-policy.md
   A01-DEVOPS-007: 2-materials/lessons/advanced/10-devops/07-ci-agent.md
+  A01-VIRT-005: 2-materials/lessons/advanced/08-virt/05-k8s.md
 
 renamed: {}

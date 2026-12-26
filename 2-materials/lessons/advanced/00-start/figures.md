@@ -1313,3 +1313,17 @@ Flat illustration, wordless picture. A cafe kitchen pass-through window where fi
 ```text
 Flat illustration, wordless picture. A friendly robot helper working at a small desk inside a glass room in a cafe back office. The robot reads a stack of papers; one paper has a hidden folded note tucked inside it. The glass room has no cables going out, and a locked safe sits outside the glass room, out of the robot's reach. The robot hands a finished page through a small slot to a human manager outside, who reviews it before pinning it on a board. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### virt-k8s
+
+![長い行列の前で、店長が赤に振れた目盛りを見て、奥からエプロンを結ぶ店員を呼ぶ。壁では品書きの板を掛けかえ、棚には新旧のレシピの綴りが並ぶ](../08-virt/img/k8s.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 08-virt |
+| 表している場面 | 長い行列の前で、店長が赤に振れた目盛りを見て、奥からエプロンを結ぶ店員を呼ぶ。壁では品書きの板を掛けかえ、棚には新旧のレシピの綴りが並ぶ |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat illustration, wordless picture. A busy cafe counter during a rush. A long queue of customers in front. A floor manager watches a round gauge on the wall whose needle is in the red zone, and waves more baristas in from a back room; two new baristas are tying aprons while the others are already working. On the back wall a single menu board is being swapped by a staff member, and the baristas glance at it. On a shelf there is a binder of recipe cards with a bookmark, and an older binder kept next to it. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

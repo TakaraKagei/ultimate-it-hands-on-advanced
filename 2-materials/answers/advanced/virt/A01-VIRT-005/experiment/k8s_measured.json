@@ -1,0 +1,1788 @@
+{
+ "secret": {
+  "stored": "dWl0aG8tZmFrZS1kYi1wYXNzd29yZC1ub3QtcmVhbA==",
+  "decoded": "uitho-fake-db-password-not-real",
+  "type": "Opaque"
+ },
+ "rollback": {
+  "upgrade_exit": 1,
+  "upgrade_error": "tus: InProgress, message: Updated: 1/2\\ncontext deadline exceeded\"\nError: UPGRADE FAILED: resource Deployment/default/web not ready. status: InProgress, message: Updated: 1/2\ncontext deadline exceeded",
+  "waiting_reasons": [
+   "ImagePullBackOff"
+  ],
+  "ready_during_bad": 2,
+  "rollback_sec": 0.1,
+  "history": [
+   {
+    "revision": 1,
+    "status": "superseded",
+    "description": "Install complete"
+   },
+   {
+    "revision": 2,
+    "status": "superseded",
+    "description": "Upgrade complete"
+   },
+   {
+    "revision": 3,
+    "status": "failed",
+    "description": "Upgrade \"web\" failed: resource Deployment/default/web not ready. status: InProgress, message: Updated: 1/2\ncontext deadline exceeded"
+   },
+   {
+    "revision": 4,
+    "status": "deployed",
+    "description": "Rollback to 2"
+   }
+  ]
+ },
+ "config": {
+  "no_checksum": [
+   {
+    "t": 0.7,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "いらっしゃいませ"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "いらっしゃいませ"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 4.3,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 7.9,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 11.5,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 15.1,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 18.7,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 22.2,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 25.7,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 29.2,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 32.7,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 36.2,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 39.8,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 43.3,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 46.9,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 50.4,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 54.0,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 57.6,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 61.2,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 64.8,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 68.4,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 71.9,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 75.5,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 79.0,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 82.6,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 86.1,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 89.7,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 93.2,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 96.8,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 100.4,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 103.9,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 107.4,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 110.9,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 114.5,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 118.1,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 121.7,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 125.2,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 128.8,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 132.3,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 135.8,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 139.3,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 142.9,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 146.4,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 150.0,
+    "pods": [
+     {
+      "pod": "web-669bb75c57-7cz8w",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-669bb75c57-h8kvm",
+      "env": "いらっしゃいませ",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": true
+   }
+  ],
+  "checksum": [
+   {
+    "t": 0.7,
+    "pods": [
+     {
+      "pod": "web-59955c657d-5vrlw",
+      "env": "いらっしゃいませ",
+      "file": "いらっしゃいませ"
+     },
+     {
+      "pod": "web-59955c657d-vc4nk",
+      "env": "いらっしゃいませ",
+      "file": "いらっしゃいませ"
+     }
+    ],
+    "same_pods": true
+   },
+   {
+    "t": 4.3,
+    "pods": [
+     {
+      "pod": "web-686fdc44f5-75gt2",
+      "env": "本日のおすすめはブレンドです",
+      "file": "本日のおすすめはブレンドです"
+     },
+     {
+      "pod": "web-686fdc44f5-gth6n",
+      "env": "本日のおすすめはブレンドです",
+      "file": "本日のおすすめはブレンドです"
+     }
+    ],
+    "same_pods": false
+   }
+  ]
+ },
+ "norequests": {
+  "rows": [
+   {
+    "t": 20,
+    "cpu": null,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededGetScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "False",
+      "FailedGetResourceMetric"
+     ]
+    }
+   },
+   {
+    "t": 40,
+    "cpu": null,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededGetScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "False",
+      "FailedGetResourceMetric"
+     ]
+    }
+   },
+   {
+    "t": 60,
+    "cpu": null,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededGetScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "False",
+      "FailedGetResourceMetric"
+     ]
+    }
+   },
+   {
+    "t": 81,
+    "cpu": null,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededGetScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "False",
+      "FailedGetResourceMetric"
+     ]
+    }
+   },
+   {
+    "t": 101,
+    "cpu": null,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededGetScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "False",
+      "FailedGetResourceMetric"
+     ]
+    }
+   },
+   {
+    "t": 121,
+    "cpu": null,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededGetScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "False",
+      "FailedGetResourceMetric"
+     ]
+    }
+   }
+  ],
+  "messages": {
+   "AbleToScale": "the HPA controller was able to get the target's current scale",
+   "ScaledToZero": "the HPA controller did not scale the workload to zero",
+   "ScalingActive": "the HPA was unable to compute the replica count: failed to get cpu utilization: missing request for cpu in container api of Pod web-fb4b47ff9-dx6rd"
+  }
+ },
+ "hpa": {
+  "plan": "12:180,4:150,0:150",
+  "work_ms": 20,
+  "request_cpu_m": 100,
+  "target": 50,
+  "min": 2,
+  "max": 8,
+  "scale_down_window": 60,
+  "rows": [
+   {
+    "t": 0,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 15,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 30,
+    "cpu": 80,
+    "current": 2,
+    "desired": 4,
+    "ready": 4,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededRescale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 46,
+    "cpu": 129,
+    "current": 4,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededRescale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 61,
+    "cpu": 63,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 76,
+    "cpu": 45,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 91,
+    "cpu": 41,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 106,
+    "cpu": 42,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 121,
+    "cpu": 42,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 136,
+    "cpu": 43,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 151,
+    "cpu": 43,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 166,
+    "cpu": 42,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 181,
+    "cpu": 42,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 197,
+    "cpu": 44,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 212,
+    "cpu": 28,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 227,
+    "cpu": 13,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 242,
+    "cpu": 15,
+    "current": 6,
+    "desired": 6,
+    "ready": 6,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 257,
+    "cpu": 15,
+    "current": 6,
+    "desired": 4,
+    "ready": 4,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededRescale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 272,
+    "cpu": 15,
+    "current": 4,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "SucceededRescale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 287,
+    "cpu": 26,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 302,
+    "cpu": 43,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 318,
+    "cpu": 48,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 333,
+    "cpu": 40,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 348,
+    "cpu": 43,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 363,
+    "cpu": 10,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 378,
+    "cpu": 5,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 393,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ScaleDownStabilized"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "False",
+      "DesiredWithinRange"
+     ]
+    }
+   },
+   {
+    "t": 408,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 423,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 439,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 454,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 469,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 484,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   },
+   {
+    "t": 499,
+    "cpu": 1,
+    "current": 2,
+    "desired": 2,
+    "ready": 2,
+    "conditions": {
+     "AbleToScale": [
+      "True",
+      "ReadyForNewScale"
+     ],
+     "ScaledToZero": [
+      "False",
+      "NotScaledToZero"
+     ],
+     "ScalingActive": [
+      "True",
+      "ValidMetricFound"
+     ],
+     "ScalingLimited": [
+      "True",
+      "TooFewReplicas"
+     ]
+    }
+   }
+  ]
+ },
+ "gateway": {
+  "address_kind": "LoadBalancer の IP（kind のネットワークの中だけで届く）",
+  "all_v1": {
+   "versions": {
+    "1": 400
+   },
+   "errors": 0
+  },
+  "canary_90_10": {
+   "versions": {
+    "1": 363,
+    "2": 37
+   },
+   "errors": 0
+  },
+  "route_status": [
+   {
+    "type": "Accepted",
+    "status": "True",
+    "reason": "Accepted"
+   },
+   {
+    "type": "ResolvedRefs",
+    "status": "True",
+    "reason": "ResolvedRefs"
+   }
+  ]
+ }
+}

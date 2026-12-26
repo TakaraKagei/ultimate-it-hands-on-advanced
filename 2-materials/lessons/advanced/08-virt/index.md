@@ -29,8 +29,5 @@ docker run --rm -it --privileged -v "$PWD/1-workspace:/work" uitho-lab
 | `A01-VIRT-002` | [イメージを守る（消したはずの秘密と、脆弱性の件数）](02-image.md) | 必須 | 180分 |
 | `A01-VIRT-003` | [Composeの環境分けと台数（本番と開発で設定が違う）](03-compose.md) | 必須 | 150分 |
 | `A01-VIRT-004` | [Kubernetesの中身（「宣言すると直る」の仕組み）](04-controller.md) | 必須 | 180分 |
+| `A01-VIRT-005` | [Kubernetesを使いこなす（アクセスの山に耐える）](05-k8s.md) | 必須 | 180分 |
 | `A01-VIRT-006` | [仮想マシンとハイパーバイザ（コンテナとVMの使い分け）](06-vm.md) | 任意 | 120分 |
-
-!!! info "制作中"
-
-    ほかのレッスンは、順に公開します。

@@ -405,6 +405,157 @@ def l006():
            "データそのものを除くと、合わせて24回メモリを読む")
 
 
+# ---------------------------------------------------------------- 005 Kubernetesを使いこなす
+def l005():
+    d = json.loads((ANS / "A01-VIRT-005/experiment/k8s_measured.json").read_text(encoding="utf-8"))
+
+    # 1. 部品のつながり
+    f = Fig(1000, 470, "アクセスの山に耐える部品：入口・台数・設定・配り方")
+    f.rect(30, 70, 150, 70, fill=C.WHITE, stroke=C.GRAY_D)
+    f.text(105, 100, "お客さん", size=13, weight="bold")
+    f.text(105, 122, "（アクセス）", size=10, color=C.GRAY_D)
+    f.rect(230, 60, 190, 90, fill=C.TEAL_L, stroke=C.TEAL)
+    f.text(325, 92, "Gateway", size=13, weight="bold")
+    f.text(325, 114, "＋ HTTPRoute", size=11)
+    f.text(325, 134, "入口と、振り分けの決まり", size=9.5, color=C.GRAY_D)
+    f.arrow(182, 105, 228, 105)
+    f.rect(480, 40, 170, 60, fill=C.WHITE, stroke=C.GRAY_D)
+    f.text(565, 66, "Service web", size=12, weight="bold")
+    f.text(565, 86, "重み 90", size=10, color=C.GRAY_D)
+    f.rect(480, 120, 170, 60, fill=C.WHITE, stroke=C.GRAY_D, dash="5,4")
+    f.text(565, 146, "Service web2", size=12, weight="bold")
+    f.text(565, 166, "重み 10（新しい版）", size=10, color=C.GRAY_D)
+    f.arrow(422, 92, 478, 72)
+    f.arrow(422, 118, 478, 148)
+    f.rect(710, 30, 260, 160, fill=C.MUSTARD_L, stroke=C.GRAY_D)
+    f.text(840, 55, "Deployment（Pod の集まり）", size=12, weight="bold")
+    for i in range(6):
+        x = 730 + (i % 3) * 78
+        y = 70 + (i // 3) * 55
+        f.rect(x, y, 64, 42, fill=C.WHITE if i < 2 else C.TEAL_L, stroke=C.GRAY_D, rx=6)
+        f.text(x + 32, y + 26, "Pod", size=10.5)
+    f.text(840, 182, "白：いつもの2台　緑：HPA が足した台", size=9.5, color=C.GRAY_D)
+    f.arrow(652, 72, 708, 90)
+    f.rect(710, 250, 260, 80, fill=C.CORAL_L, stroke=C.CORAL)
+    f.text(840, 278, "HPA（台数を決める）", size=12.5, weight="bold")
+    f.text(840, 300, "CPU の使用率 ÷ 目標 × 今の台数", size=10)
+    f.text(840, 318, "使用率は requests に対する割合", size=9.5, color=C.GRAY_D)
+    f.arrow(840, 248, 840, 194)
+    f.text(852, 226, "replicas を変える", size=10, anchor="start", color=C.GRAY_D)
+    f.rect(710, 370, 260, 60, fill=C.WHITE, stroke=C.GRAY_D)
+    f.text(840, 396, "metrics-server", size=12, weight="bold")
+    f.text(840, 416, "各 Pod の CPU を集める", size=9.5, color=C.GRAY_D)
+    f.arrow(840, 368, 840, 333)
+    f.rect(400, 250, 240, 80, fill=C.WHITE, stroke=C.GRAY_D)
+    f.text(520, 278, "ConfigMap と Secret", size=12.5, weight="bold")
+    f.text(520, 300, "ファイル：あとから変わる", size=10)
+    f.text(520, 318, "環境変数：入れかえるまで古い", size=10, color=C.CORAL)
+    f.arrow(642, 270, 726, 160)
+    f.rect(40, 250, 300, 180, fill=C.WHITE, stroke=C.GRAY_D)
+    f.text(190, 278, "Helm（配り方）", size=12.5, weight="bold")
+    f.text(190, 304, "values.yaml ＋ テンプレート", size=10.5)
+    f.text(190, 326, "↓ helm template で中身を見る", size=10.5)
+    f.text(190, 348, "↓ helm upgrade で版を作る", size=10.5)
+    f.text(190, 370, "↓ 失敗したら helm rollback", size=10.5)
+    f.text(190, 400, "ここに書いたものが、全部の部品になる", size=9.5, color=C.GRAY_D)
+    f.arrow(342, 300, 398, 290)
+    f.save(OUT / "k8s-parts.svg", "お客さんのアクセスはGatewayとHTTPRouteから重み90と10で2つのServiceへ流れ、Podの集まりに届く。"
+           "HPAはmetrics-serverのCPUを見て台数を変え、ConfigMapとSecretがPodに設定を渡す。全部をHelmが値とテンプレートから作る")
+
+    # 2. HPA の動き（本物の記録）
+    h = d["hpa"]
+    rows = h["rows"]
+    t = [r["t"] for r in rows]
+    plt = mpl_setup()
+    fig, axes = plt.subplots(2, 1, figsize=(10, 4.6), sharex=True, gridspec_kw={"height_ratios": [1.2, 1]})
+    stages = [(0, 180, 12), (180, 330, 4), (330, 480, 0)]
+    for a, b, rate in stages:
+        for ax in axes:
+            ax.axvspan(a, b, color=C.MUSTARD_L if rate == 12 else (C.GRAY if rate == 4 else C.WHITE), alpha=0.35 if rate else 0, lw=0)
+        axes[0].text((a + b) / 2, 8.4, f"1秒に{rate}回" if rate else "アクセスなし", ha="center", fontsize=9, color=C.GRAY_D)
+    axes[0].step(t, [r["current"] for r in rows], where="post", color=C.TEAL, lw=2.2, label="今の台数（記録）")
+    import importlib.util as _iu
+    _sp = _iu.spec_from_file_location("hs", ANS / "A01-VIRT-005/hpa_sim.py")
+    hs = _iu.module_from_spec(_sp)
+    _sp.loader.exec_module(hs)
+    rp = hs.replay(rows, h["target"], h["min"], h["max"])
+    axes[0].plot(t, [r["desired"] for r in rows], "o", ms=3.5, color=C.INK, label="HPA が決めた台数（記録）")
+    axes[0].plot([x[0] for x in rp], [x[1] for x in rp], "x", ms=5, color=C.CORAL, label="計算だけの提案（自分の replay）")
+    axes[0].set_ylim(0, 9)
+    axes[0].set_ylabel("台数", fontsize=9)
+    axes[0].legend(fontsize=8.5, loc="center right")
+    axes[0].annotate("計算だけなら 2 台。でも\n60 秒の窓のあいだは減らさない", xy=(227, 2), xytext=(300, 2.9), fontsize=8.5,
+                     arrowprops={"arrowstyle": "->", "color": C.GRAY_D})
+    axes[1].plot(t, [r["cpu"] if r["cpu"] is not None else float("nan") for r in rows], color=C.INK, lw=1.8)
+    axes[1].axhline(h["target"], color=C.CORAL, ls="--", lw=1.2)
+    axes[1].text(470, h["target"] + 6, f"目標 {h['target']}%", ha="right", fontsize=8.5, color=C.CORAL)
+    axes[1].set_ylabel("CPU 使用率（%）", fontsize=9)
+    axes[1].set_xlabel("負荷を始めてからの秒数（15 秒ごとに記録）", fontsize=9)
+    axes[1].annotate("129%（増やしている途中）", xy=(46, 129), xytext=(90, 110), fontsize=8.5, arrowprops={"arrowstyle": "->", "color": C.GRAY_D})
+    for ax in axes:
+        ax.tick_params(labelsize=8.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "k8s-hpa.svg")
+
+    # 3. 設定の反映
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("cl", ANS / "A01-VIRT-005/chart_lint.py")
+    cl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cl)
+    a = cl.config_timeline(d["config"]["no_checksum"])
+    b = cl.config_timeline(d["config"]["checksum"])
+    end = d["config"]["no_checksum"][-1]["t"]
+    f = Fig(1000, 330, "ConfigMap を書きかえてから、Pod の中の値が新しくなるまで（2台とも）")
+    x0, x1 = 300, 940
+    sx = (x1 - x0) / 160
+
+    def bar(y, label, sub, until, ok, note):
+        f.text(x0 - 15, y + 15, label, size=12, anchor="end", weight="bold")
+        f.text(x0 - 15, y + 33, sub, size=9.5, anchor="end", color=C.GRAY_D)
+        w = (until if until is not None else end) * sx
+        f.rect(x0, y, max(w, 6), 30, fill=C.TEAL if ok else C.CORAL_L, stroke=C.TEAL if ok else C.CORAL, rx=4)
+        f.text(x0 + max(w, 6) + 10, y + 20, note, size=10.5, anchor="start")
+    bar(70, "ファイル（volume）", "注釈なし", a["file_all_new"], True, f"{a['file_all_new']} 秒で新しく")
+    bar(130, "環境変数", "注釈なし", None, False, "")
+    f.text(x0 + end * sx - 10, 150, f"{end:.0f} 秒たっても古いまま", size=10.5, anchor="end")
+    bar(190, "環境変数", "checksum の注釈あり", b["env_all_new"], True, f"{b['env_all_new']} 秒で新しく（Pod を入れかえた）")
+    for s_ in range(0, 161, 30):
+        f.line(x0 + s_ * sx, 250, x0 + s_ * sx, 256, color=C.GRAY_D)
+        f.text(x0 + s_ * sx, 272, f"{s_}秒", size=9.5, color=C.GRAY_D)
+    f.note(40, 290, 920, 30, "ファイルの速さは kubelet の同期とキャッシュしだいで、決まった秒数はない。subPath で置いたファイルは変わらない", size=10.5)
+    f.save(OUT / "k8s-config.svg", f"注釈なしでは、ファイルは{a['file_all_new']}秒で新しくなったが、環境変数は{end:.0f}秒たっても古いままだった。"
+           f"checksumの注釈ありでは、Podが入れかわり、{b['env_all_new']}秒で環境変数も新しくなった")
+
+    # 4. Helm の版と、重みの振り分け
+    r = d["rollback"]
+    g = d["gateway"]["canary_90_10"]["versions"]
+    f = Fig(1000, 330, "Helm の版の記録と、Gateway の重みで分けた結果")
+    cols = {"superseded": C.WHITE, "failed": C.CORAL_L, "deployed": C.TEAL_L}
+    label = {1: "最初に入れた", 2: "版 2 に上げた", 3: "無いイメージ（失敗）", 4: "版 2 に戻した"}
+    for i, rev in enumerate(r["history"]):
+        x = 30 + i * 150
+        f.rect(x, 80, 135, 90, fill=cols.get(rev["status"], C.WHITE), stroke=C.GRAY_D)
+        f.text(x + 67, 106, f"リビジョン {rev['revision']}", size=12, weight="bold")
+        f.text(x + 67, 128, label.get(rev["revision"], ""), size=10)
+        f.text(x + 67, 150, rev["status"], size=10, mono=True, color=C.GRAY_D)
+        if i:
+            f.arrow(x - 13, 125, x - 2, 125)
+    f.text(330, 200, f"失敗中も、古い Pod {r['ready_during_bad']} 台が動き続けた（新しい Pod は {', '.join(r['waiting_reasons'])}）",
+           size=10.5)
+    f.text(330, 222, "戻すと、新しいリビジョン 4 ができる（3 を消すのではない）", size=10.5, color=C.GRAY_D)
+    total = sum(g.values())
+    bx, bw = 660, 300
+    f.text(bx + bw / 2, 80, "重み 90 : 10 で 400 回", size=12, weight="bold")
+    w1 = bw * g["1"] / total
+    f.rect(bx, 100, w1, 50, fill=C.TEAL_L, stroke=C.TEAL, rx=4)
+    f.rect(bx + w1, 100, bw - w1, 50, fill=C.CORAL_L, stroke=C.CORAL, rx=4)
+    f.text(bx + w1 / 2, 131, f"版 1：{g['1']} 回", size=11)
+    f.text(bx + bw - 5, 175, f"版 2：{g['2']} 回", size=11, anchor="end", color=C.CORAL)
+    f.note(30, 260, 940, 36, "重みは「回数の割合」で、ちょうど 10% にはならない。同じお客さんが、毎回同じ版に当たるとも限らない", size=10.5)
+    f.save(OUT / "k8s-release.svg", f"Helmの版はリビジョン1から4まで記録され、3は失敗、4で版2に戻した。失敗中も古いPod{r['ready_during_bad']}台が動いた。"
+           f"重み90対10で400回送ると、版1が{g['1']}回、版2が{g['2']}回だった")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

@@ -1,0 +1,20 @@
+# 山田さんの値（教材用）
+image: uitho-k8s-app:latest
+replicas: 3
+fixedReplicas: 3        # HPA も使うが、台数も書いておく（安心なので）
+version: "1"
+greeting: いらっしゃいませ
+resources: null         # 決めるのが難しいので消す（既定の値も使わない）
+hpa:
+  enabled: true
+  min: 2
+  max: 8
+  cpu: 50
+  scaleDownWindow: 60
+rolloutOnConfigChange: false
+secret:
+  existing: ""
+  password: uitho-fake-db-password-not-real   # 本番の DB のパスワード（values に書くと楽。教材では練習用の値）
+noProbe: true
+gateway:
+  enabled: false

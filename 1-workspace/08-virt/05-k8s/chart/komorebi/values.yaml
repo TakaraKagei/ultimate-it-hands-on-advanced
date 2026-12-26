@@ -1,0 +1,21 @@
+# こもれびの注文の API の値（直した版）
+image: uitho-k8s-app:1
+replicas: 2            # hpa.enabled が true のときは使わない（HPA に任せる）
+version: "1"
+greeting: いらっしゃいませ
+resources:
+  requests: {cpu: 100m, memory: 64Mi}
+  limits: {cpu: 500m, memory: 128Mi}
+hpa:
+  enabled: true
+  min: 2
+  max: 8
+  cpu: 50              # requests に対する CPU の使用率（%）
+  scaleDownWindow: 60  # 実験を短くするため 60 秒（既定は 300 秒）
+rolloutOnConfigChange: true   # ConfigMap が変わったら、Pod を入れかえる（checksum の注釈）
+secret:
+  existing: komorebi-db       # Secret は別に作る（values には書かない）
+gateway:
+  enabled: false
+  className: cloud-provider-kind   # 手元の kind では cloud-provider-kind が Gateway を受け持つ
+  # canary: {service: web2, weight: 10}   # 新しい版へ一部だけ流すとき（weight は本体の 100 に対する比）

@@ -1,0 +1,53 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}
+spec:
+  {{- if not .Values.hpa.enabled }}
+  replicas: {{ .Values.replicas }}
+  {{- else if .Values.fixedReplicas }}
+  replicas: {{ .Values.fixedReplicas }}
+  {{- end }}
+  selector:
+    matchLabels: {app: {{ .Release.Name }}}
+  template:
+    metadata:
+      labels: {app: {{ .Release.Name }}}
+      {{- if .Values.rolloutOnConfigChange }}
+      annotations:
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+      {{- end }}
+    spec:
+      containers:
+        - name: api
+          image: {{ .Values.image }}
+          imagePullPolicy: IfNotPresent
+          ports: [{containerPort: 8080}]
+          env:
+            - name: APP_VERSION
+              value: {{ .Values.version | quote }}
+            - name: GREETING
+              valueFrom:
+                configMapKeyRef: {name: {{ .Release.Name }}-config, key: greeting}
+            {{- if .Values.secret.existing }}
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: {{ .Values.secret.existing }}, key: password}
+            {{- else if .Values.secret.password }}
+            - name: DB_PASSWORD
+              value: {{ .Values.secret.password | quote }}
+            {{- end }}
+          volumeMounts:
+            - name: config
+              mountPath: /config
+          {{- with .Values.resources }}
+          resources: {{- toYaml . | nindent 12 }}
+          {{- end }}
+          {{- if not .Values.noProbe }}
+          readinessProbe:
+            httpGet: {path: /healthz, port: 8080}
+            periodSeconds: 2
+          {{- end }}
+      volumes:
+        - name: config
+          configMap: {name: {{ .Release.Name }}-config}
