@@ -1,0 +1,10 @@
+{
+ "slo": 0.999,
+ "rules": {
+  "naive_10m": {"long": 10, "factor": 1, "kind": "page", "note": "10 分の失敗の割合が SLO の境目（0.1%）を超えたら"},
+  "burn_1h": {"long": 60, "factor": 14.4, "kind": "page", "note": "1 時間のバーンレートが 14.4 以上"},
+  "mw_page_1h": {"long": 60, "short": 5, "factor": 14.4, "kind": "page", "note": "1 時間と 5 分の両方が 14.4 以上"},
+  "mw_page_6h": {"long": 360, "short": 30, "factor": 6, "kind": "page", "note": "6 時間と 30 分の両方が 6 以上"},
+  "mw_ticket_3d": {"long": 4320, "short": 360, "factor": 1, "kind": "ticket", "note": "3 日と 6 時間の両方が 1 以上"}
+ }
+}

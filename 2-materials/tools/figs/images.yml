@@ -712,3 +712,17 @@
   prompt: Flat illustration, wordless picture. Left side, a small shop building at night where a worker proudly changes the lock on the front door, while a hooded intruder still slips in through an open side window, a back door left ajar, and a hidden pipe carrying envelopes out of the roof. Right side, the same building in the morning where a calm team works together, one person closing every window and door, one person sealing a box of papers with a tamper-proof seal and a magnifying glass nearby, and one person pinning colored cards along a horizontal line on a wall board with arrows and clock icons. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-26'
+- id: ops-hero
+  file: 2-materials/lessons/advanced/12-ops/img/hero.webp
+  aspect: '16:9'
+  alt: 上の部屋で、時間を測る人・ビー玉のびんの横でプラグを抜く人・手で合図する指揮役が働き、下の厨房では朝の注文をさばいている
+  prompt: Flat illustration, wordless picture. A busy cafe kitchen at the morning rush seen from the side, with a calm operations team in the back room watching a wall of simple gauges and line charts drawn as abstract shapes, one person holding a stopwatch next to a big glass jar of marbles that is partly empty, another person gently pulling a single plug on a test machine to see what happens, and a captain-like figure with a headset coordinating with hand signals. Warm, friendly, clean composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: ops-slo
+  file: 2-materials/lessons/advanced/12-ops/img/slo.webp
+  aspect: '16:9'
+  alt: 店長の横の大きなびんから、ひびを通ってビー玉が一気にこぼれる。上の2つの砂時計が赤く光り、寝ている人の電話だけが光る
+  prompt: Flat illustration, wordless picture. A cafe manager stands beside a large glass jar labeled only with a small coffee bean icon, filled with marbles that represent allowed mistakes for the month; a few marbles are rolling out from a small crack on one side at a slow steady pace, while on the other side a sudden handful spills out quickly. Above the jar, two small hourglasses of different sizes, one large and one small, both turning red only when the marbles fall fast. On the right, a staff member sleeps peacefully at home while a quiet phone stays dark, and a second phone lights up softly only for the big spill. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
