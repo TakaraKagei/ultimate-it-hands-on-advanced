@@ -1,0 +1,22 @@
+{
+ "collected_at": "2026-12-26T13:08:01Z",
+ "collected_by": "（自分の名前）",
+ "source": "logs/",
+ "files": [
+  {
+   "file": "access.log",
+   "bytes": 402945,
+   "sha256": "0e03b82bcc1228d440f1fd83ac600e83679fc44835e9da9423eef98f6a5766a4"
+  },
+  {
+   "file": "admin_audit.jsonl",
+   "bytes": 1372,
+   "sha256": "0bf7ba25d194050ab6b02291a37a90500c0c620d8cf44deeaedb21c473da925f"
+  },
+  {
+   "file": "auth.jsonl",
+   "bytes": 164897,
+   "sha256": "e8ac5f4144a1a18a416d7b53aa57c86f2ebfab4435e081a8a2838a4c0f9c4d96"
+  }
+ ]
+}

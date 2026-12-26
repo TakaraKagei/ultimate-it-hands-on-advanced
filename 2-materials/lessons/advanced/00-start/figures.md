@@ -1439,3 +1439,17 @@ Flat vector illustration in warm muted colors (teal, coral, mustard, cream backg
 ```text
 Flat illustration, wordless picture. Left side, a friendly round robot clerk at a cafe counter reads a pile of customer note cards; one card has a thin fishing line tied to it that leads to the robot's hand, pulling it toward an open drawer full of customer files and an envelope flying out of a window toward a hooded figure outside. Right side, the same robot sits inside a glass booth with only a few small tools on a short leash; a drawer is locked, an envelope can only go into a mailbox marked with the customer's own face icon, and a human staff member holds an approval stamp before a big lever can be pulled. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### sec-incident
+
+![左は玄関の鍵だけを替える間に、窓や屋根の管から侵入者と封筒が出入りする。右は窓を閉め、証拠を調べ、時刻の板にカードを並べるチーム](../11-sec/img/incident.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 11-sec |
+| 表している場面 | 左は玄関の鍵だけを替える間に、窓や屋根の管から侵入者と封筒が出入りする。右は窓を閉め、証拠を調べ、時刻の板にカードを並べるチーム |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat illustration, wordless picture. Left side, a small shop building at night where a worker proudly changes the lock on the front door, while a hooded intruder still slips in through an open side window, a back door left ajar, and a hidden pipe carrying envelopes out of the roof. Right side, the same building in the morning where a calm team works together, one person closing every window and door, one person sealing a box of papers with a tamper-proof seal and a magnifying glass nearby, and one person pinning colored cards along a horizontal line on a wall board with arrows and clock icons. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

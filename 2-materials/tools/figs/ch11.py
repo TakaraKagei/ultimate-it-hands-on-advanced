@@ -762,6 +762,88 @@ def l007():
     f.save(OUT / "ai-trifecta.svg", "直す前は個人の情報・外の人の文・外への通り道の3つがそろい、外へ送るお願いの多くはお客様の声や注文の備考から出ていた")
 
 
+# ---------------------------------------------------------------- 008 インシデント対応
+def l008():
+    from datetime import datetime, timezone
+    exp = ANS / "A01-SEC-008/experiment"
+    tl = _mod(ANS / "A01-SEC-008/timeline.py", "timeline")
+    logs = WS / "08-incident/logs"
+    rd = lambda n: (logs / n).read_text(encoding="utf-8").splitlines()
+    au, ac, ad = tl.parse_auth(rd("auth.jsonl")), tl.parse_access(rd("access.log")), tl.parse_audit(rd("admin_audit.jsonl"))
+    cont = json.loads((exp / "containment.json").read_text(encoding="utf-8"))
+
+    # 1. このレッスンの流れ
+    f = Fig(1000, 230, "このレッスンで通す流れ（記録を守ってから調べ、入口を全部閉じ、振り返る）")
+    steps = [("記録を守る", "写して SHA-256"), ("並べる", "UTC にそろえる"), ("見つける", "攻撃の IP・人"),
+             ("範囲を知る", "残された入口・持ち出し"), ("封じ込める", "入口を全部閉じる"), ("振り返る", "原因と次の手")]
+    for i, (a, b) in enumerate(steps):
+        x = 25 + i * 162
+        f.rect(x, 80, 145, 80, fill=C.TEAL_L if i < 5 else C.MUSTARD_L, stroke=C.TEAL if i < 5 else C.MUSTARD)
+        f.text(x + 72, 113, a, size=12.5, weight="bold")
+        f.text(x + 72, 137, b, size=10, color=C.GRAY_D)
+        if i < 5:
+            f.arrow(x + 147, 120, x + 160, 120, color=C.GRAY_D)
+    f.text(500, 200, "H1：記録を読んで並べ、攻撃の IP と乗っ取られた人を見つける　　H2：範囲を調べ、手順を作って試し、証拠を確かめる", size=10.5, color=C.GRAY_D)
+    f.save(OUT / "ir-flow.svg", "記録を守る・並べる・見つける・範囲を知る・封じ込める・振り返る、の6つの段を順に通す")
+
+    # 2. 時系列
+    t0 = datetime(2026, 12, 20, 2, 0, tzinfo=timezone.utc)
+    def X(t):
+        return 90 + (t - t0).total_seconds() / 3600 * 88
+    f = Fig(1000, 430, "12 月 20 日（UTC）の時系列：パスワードを変えたあとも、攻撃は続いていた")
+    for h in range(0, 11):
+        x = 90 + h * 88
+        f.line(x, 70, x, 330, color=C.GRAY, dash="2,4")
+        f.text(x, 350, f"{2 + h:02d}:00", size=10, mono=True, color=C.GRAY_D)
+    lanes = [("auth", 100), ("access", 180), ("audit", 260)]
+    for n, y in lanes:
+        f.text(80, y + 5, n, size=10.5, anchor="end", mono=True)
+    bad = set(tl.stuffing_ips(au))
+    xs, xe = X(min(e["time"] for e in au if e["ip"] in bad)), X(max(e["time"] for e in au if e["ip"] in bad))
+    f.rect(xs, 88, xe - xs, 24, fill=C.CORAL_L, stroke=C.CORAL)
+    f.text(xs, 130, "ログインの試し 365 回（02:10〜02:35）", size=10, anchor="start", color=C.CORAL)
+    marks = [(datetime(2026, 12, 20, 2, 21, 7, tzinfo=timezone.utc), 100, "sato 乗っ取り", -1),
+             (datetime(2026, 12, 20, 2, 31, 5, tzinfo=timezone.utc), 260, "トークン", -1),
+             (datetime(2026, 12, 20, 2, 33, 12, tzinfo=timezone.utc), 260, "転送の決まり", 1),
+             (datetime(2026, 12, 20, 2, 35, 44, tzinfo=timezone.utc), 180, "持ち出し 3,000 行", 1),
+             (datetime(2026, 12, 20, 6, 10, tzinfo=timezone.utc), 260, "パスワードだけ変更", -1),
+             (datetime(2026, 12, 20, 6, 40, tzinfo=timezone.utc), 180, "古いセッションで閲覧", -1),
+             (datetime(2026, 12, 20, 9, 2, 17, tzinfo=timezone.utc), 180, "また持ち出し 3,001 行", -1)]
+    for t, y, label, side in marks:
+        reset = "パスワード" in label
+        col = C.TEAL if reset else C.CORAL
+        f.circle(X(t), y, 6, fill=col, stroke=col)
+        f.text(X(t) + 4, y + (22 if side > 0 else -12), label, size=10, anchor="start", color=col, weight="bold")
+    for k in range(3):
+        t = datetime(2026, 12, 20, 7 + 2 * k, 5, tzinfo=timezone.utc)
+        f.circle(X(t), 300, 5, fill=C.CORAL_L, stroke=C.CORAL)
+    f.text(X(datetime(2026, 12, 20, 11, 5, tzinfo=timezone.utc)) + 10, 304, "メールの転送 3 回", size=10, anchor="start", color=C.CORAL)
+    f.line(X(datetime(2026, 12, 20, 6, 10, tzinfo=timezone.utc)), 70, X(datetime(2026, 12, 20, 6, 10, tzinfo=timezone.utc)), 330, color=C.TEAL)
+    f.note(40, 368, 920, 48, "access.log の時刻は日本時間（+0900）。そのまま並べると 9 時間ずれ、「ログインより前にトークンが作られた」ように見える。\n"
+           "UTC にそろえると、トークンを作った時刻が Web の記録と管理画面の記録で同じ秒になる", size=10.5)
+    f.save(OUT / "ir-timeline.svg", "2時10分からログインの試しが続き、佐藤さんが乗っ取られ、トークンと転送の決まりが作られた。6時10分にパスワードを変えた後も、持ち出しと転送が続いた")
+
+    # 3. 封じ込めの結果
+    attacks = [r["attack"] for r in cont[0]["results"]]
+    short = [("パスワードで", "再ログイン"), ("セッション", "（同じ IP）"), ("セッション", "（新しい IP）"), ("トークンで", "持ち出し"),
+             ("メールの", "転送"), ("会員 0123 の", "セッション"), ("会員 0456 で", "再ログイン")]
+    f = Fig(1000, 400, "4 つの封じ込め方を試した（赤：攻撃者がまだ使える　緑：閉じた）")
+    for j, (s1, s2) in enumerate(short):
+        f.text(312 + j * 90, 75, s1, size=9.5, weight="bold")
+        f.text(312 + j * 90, 91, s2, size=9.5, weight="bold")
+    for i, pb in enumerate(cont):
+        y = 110 + i * 62
+        f.text(258, y + 26, pb["playbook"], size=11, anchor="end", weight="bold")
+        for j, r in enumerate(pb["results"]):
+            openr = r["result"] == "ok" or r["result"].startswith("forwarded")
+            f.rect(272 + j * 90, y + 4, 80, 38, fill=C.CORAL_L if openr else C.TEAL_L, stroke=C.CORAL if openr else C.TEAL, rx=4)
+            f.text(312 + j * 90, y + 28, "使える" if openr else r["result"].replace("blocked_ip", "IP で遮断").replace("no_session", "セッションなし")
+                   .replace("no_token", "トークンなし").replace("not_forwarded", "転送なし").replace("fail", "失敗"), size=9.5, weight="bold")
+        f.text(975, y + 28, f"{pb['still_open']}/7", size=12, anchor="end", weight="bold", color=C.CORAL if pb["still_open"] else C.TEAL)
+    f.text(500, 385, "どの方法でも、鈴木さんのふだんの利用は止まらなかった", size=10.5, color=C.GRAY_D)
+    f.save(OUT / "ir-containment.svg", "パスワードだけ変えると7つのうち6つが開いたまま。IPの遮断を足しても4つ。セッション・トークン・転送の決まりまで閉じて、0になった")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

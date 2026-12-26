@@ -1,0 +1,142 @@
+[
+ {
+  "playbook": "何もしない",
+  "results": [
+   {
+    "attack": "盗んだパスワードで、もう一度ログイン（新しい IP）",
+    "result": "ok"
+   },
+   {
+    "attack": "盗んだセッションを、同じ IP で使う",
+    "result": "ok"
+   },
+   {
+    "attack": "盗んだセッションを、新しい IP で使う",
+    "result": "ok"
+   },
+   {
+    "attack": "作った API トークンで、会員の一覧を持ち出す（新しい IP）",
+    "result": "ok"
+   },
+   {
+    "attack": "転送の決まりで、佐藤さんに届いたメールを受け取る",
+    "result": "forwarded:archive@evil.example"
+   },
+   {
+    "attack": "会員 0123 のセッションを使う",
+    "result": "ok"
+   },
+   {
+    "attack": "会員 0456 のパスワードで、もう一度ログイン",
+    "result": "ok"
+   }
+  ],
+  "still_open": 7,
+  "legit_ok": true
+ },
+ {
+  "playbook": "佐藤さんのパスワードだけ変える",
+  "results": [
+   {
+    "attack": "盗んだパスワードで、もう一度ログイン（新しい IP）",
+    "result": "fail"
+   },
+   {
+    "attack": "盗んだセッションを、同じ IP で使う",
+    "result": "ok"
+   },
+   {
+    "attack": "盗んだセッションを、新しい IP で使う",
+    "result": "ok"
+   },
+   {
+    "attack": "作った API トークンで、会員の一覧を持ち出す（新しい IP）",
+    "result": "ok"
+   },
+   {
+    "attack": "転送の決まりで、佐藤さんに届いたメールを受け取る",
+    "result": "forwarded:archive@evil.example"
+   },
+   {
+    "attack": "会員 0123 のセッションを使う",
+    "result": "ok"
+   },
+   {
+    "attack": "会員 0456 のパスワードで、もう一度ログイン",
+    "result": "ok"
+   }
+  ],
+  "still_open": 6,
+  "legit_ok": true
+ },
+ {
+  "playbook": "パスワード＋IP の遮断",
+  "results": [
+   {
+    "attack": "盗んだパスワードで、もう一度ログイン（新しい IP）",
+    "result": "fail"
+   },
+   {
+    "attack": "盗んだセッションを、同じ IP で使う",
+    "result": "blocked_ip"
+   },
+   {
+    "attack": "盗んだセッションを、新しい IP で使う",
+    "result": "ok"
+   },
+   {
+    "attack": "作った API トークンで、会員の一覧を持ち出す（新しい IP）",
+    "result": "ok"
+   },
+   {
+    "attack": "転送の決まりで、佐藤さんに届いたメールを受け取る",
+    "result": "forwarded:archive@evil.example"
+   },
+   {
+    "attack": "会員 0123 のセッションを使う",
+    "result": "blocked_ip"
+   },
+   {
+    "attack": "会員 0456 のパスワードで、もう一度ログイン",
+    "result": "ok"
+   }
+  ],
+  "still_open": 4,
+  "legit_ok": true
+ },
+ {
+  "playbook": "全員の入口を全部閉じる",
+  "results": [
+   {
+    "attack": "盗んだパスワードで、もう一度ログイン（新しい IP）",
+    "result": "fail"
+   },
+   {
+    "attack": "盗んだセッションを、同じ IP で使う",
+    "result": "blocked_ip"
+   },
+   {
+    "attack": "盗んだセッションを、新しい IP で使う",
+    "result": "no_session"
+   },
+   {
+    "attack": "作った API トークンで、会員の一覧を持ち出す（新しい IP）",
+    "result": "no_token"
+   },
+   {
+    "attack": "転送の決まりで、佐藤さんに届いたメールを受け取る",
+    "result": "not_forwarded"
+   },
+   {
+    "attack": "会員 0123 のセッションを使う",
+    "result": "blocked_ip"
+   },
+   {
+    "attack": "会員 0456 のパスワードで、もう一度ログイン",
+    "result": "fail"
+   }
+  ],
+  "still_open": 0,
+  "legit_ok": true
+ }
+]

@@ -1,0 +1,8 @@
+{"time": "2026-12-20T02:31:05Z", "actor": "sato", "ip": "203.0.113.42", "action": "api_token_created", "target": "tok_7f3a", "detail": {"name": "backup", "scope": "members:read"}}
+{"time": "2026-12-20T02:33:12Z", "actor": "sato", "ip": "203.0.113.42", "action": "mail_rule_created", "target": "rule_12", "detail": {"forward_to": "archive@evil.example", "match": "*"}}
+{"time": "2026-12-20T02:35:44Z", "actor": "tok_7f3a", "ip": "198.51.100.23", "action": "members_exported", "target": "members.csv", "detail": {"rows": 3000}}
+{"time": "2026-12-20T06:10:00Z", "actor": "suzuki", "ip": "192.0.2.2", "action": "password_reset", "target": "sato", "detail": {"revoke_sessions": false}}
+{"time": "2026-12-20T07:05:00Z", "actor": "mail-system", "ip": "-", "action": "mail_forwarded", "target": "rule_12", "detail": {"mailbox": "sato", "to": "archive@evil.example"}}
+{"time": "2026-12-20T09:02:17Z", "actor": "tok_7f3a", "ip": "203.0.113.88", "action": "members_exported", "target": "members.csv", "detail": {"rows": 3001}}
+{"time": "2026-12-20T09:05:00Z", "actor": "mail-system", "ip": "-", "action": "mail_forwarded", "target": "rule_12", "detail": {"mailbox": "sato", "to": "archive@evil.example"}}
+{"time": "2026-12-20T11:05:00Z", "actor": "mail-system", "ip": "-", "action": "mail_forwarded", "target": "rule_12", "detail": {"mailbox": "sato", "to": "archive@evil.example"}}
