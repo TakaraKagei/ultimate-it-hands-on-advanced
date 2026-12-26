@@ -117,6 +117,10 @@ nav = [
       "advanced/10-devops/06-policy.md",
       "advanced/10-devops/07-ci-agent.md",
     ] },
+    { "11 セキュリティ" = [
+      "advanced/11-sec/index.md",
+      "advanced/11-sec/01-threat.md",
+    ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",
       "advanced/14-aiml/01-boosting.md",

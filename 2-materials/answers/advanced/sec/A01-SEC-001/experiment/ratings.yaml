@@ -1,0 +1,17 @@
+# 白石さんと黒田さんで付けた点（likelihood：起こりやすさ、impact：影響。どちらも 1〜3）。ここにない脅威は 1 × 1
+provider-S: {likelihood: 3, impact: 3}    # webhook の URL はアプリの通信やログから分かる。偽の「支払い済み」でギフトがただになる
+f3-T: {likelihood: 2, impact: 3}
+f1-T: {likelihood: 3, impact: 3}          # アプリの通信は客が自由に書きかえられる
+recipient-S: {likelihood: 3, impact: 2}
+api-E: {likelihood: 2, impact: 3}
+api-I: {likelihood: 3, impact: 2}
+f5-I: {likelihood: 2, impact: 2}
+db-I: {likelihood: 1, impact: 3}
+db-T: {likelihood: 1, impact: 3}
+api-D: {likelihood: 2, impact: 2}
+recipient-R: {likelihood: 2, impact: 2}
+api-R: {likelihood: 2, impact: 2}
+staff-S: {likelihood: 2, impact: 3}
+audit-T: {likelihood: 1, impact: 2}
+f11-I: {likelihood: 2, impact: 2}         # コードのメールが別の人に届く・転送される
+mailer-S: {likelihood: 1, impact: 2}

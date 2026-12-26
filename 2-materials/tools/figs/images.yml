@@ -649,3 +649,17 @@
   prompt: Flat illustration, wordless picture. A busy cafe counter during a rush. A long queue of customers in front. A floor manager watches a round gauge on the wall whose needle is in the red zone, and waves more baristas in from a back room; two new baristas are tying aprons while the others are already working. On the back wall a single menu board is being swapped by a staff member, and the baristas glance at it. On a shelf there is a binder of recipe cards with a bookmark, and an older binder kept next to it. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-26'
+- id: sec-threat
+  file: 2-materials/lessons/advanced/11-sec/img/threat.webp
+  aspect: '16:9'
+  alt: 配達の道を描いた地図を3人で囲む。1人は柵をまたぐ矢印を虫めがねで見て、1人はピンを立て、1人は店の模型の扉を押して確かめる
+  prompt: Flat illustration, wordless picture. A small team gathered around a large table covered with a hand-drawn map of a cafe's gift-card delivery route, drawn with arrows between little boxes and dashed fence lines. One person points at an arrow crossing a dashed fence line and holds a magnifying glass over it; another person places small colored pins on several spots of the map; a third person stands at a small model shop on the side, gently pushing on its door to test whether it is locked. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'
+- id: sec-hero
+  file: 2-materials/lessons/advanced/11-sec/img/hero.webp
+  aspect: '16:9'
+  alt: 夜のカフェで、店員が鍵の引き出し・2枚の伝票・監視の画面・裏口の錠を確かめる。錠のかかった扉の外に、フードの人影がいる
+  prompt: Flat illustration, wordless picture. A cozy cafe at night seen in cross-section. Inside, staff calmly check several things at once, one checks a locked drawer with a key card, one compares two receipts side by side, one looks at a security camera monitor showing simple shapes, one tests the back door. Outside the window, a shadowy figure in a hood is trying a side door that is firmly locked. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'

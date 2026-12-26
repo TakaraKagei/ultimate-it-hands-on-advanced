@@ -1,0 +1,6 @@
+# 山田さんの「ギフトを贈る」脅威の一覧（element と stride は、山田さんが付けたもの）
+- {title: SQL インジェクションで DB を書きかえられる, element: db, stride: T}
+- {title: DDoS で API が止まる, element: api, stride: D}
+- {title: お客さんのパスワードが漏れる, element: customer, stride: I}
+- {title: ウイルスに感染する, element: null, stride: null}
+- {title: 通信を盗み見られる, element: f1, stride: I}

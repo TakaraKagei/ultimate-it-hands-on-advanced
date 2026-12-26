@@ -1,0 +1,158 @@
+{
+ "original": [
+  {
+   "probe": "forged_webhook",
+   "threats": [
+    "provider-S",
+    "f3-T"
+   ],
+   "attack_worked": true,
+   "evidence": "署名なしの webhook は 200。ギフトの状態は paid"
+  },
+  {
+   "probe": "price_tamper",
+   "threats": [
+    "f1-T"
+   ],
+   "attack_worked": true,
+   "evidence": "金額 10000 円のギフトで、支払う額は 100 円"
+  },
+  {
+   "probe": "guess_code",
+   "threats": [
+    "recipient-S",
+    "api-D"
+   ],
+   "attack_worked": true,
+   "evidence": "2135 回目で 受け取れた。0.36 秒"
+  },
+  {
+   "probe": "enumerate_ids",
+   "threats": [
+    "api-I",
+    "f5-I"
+   ],
+   "attack_worked": true,
+   "evidence": "ログインなしで、ほかの人のギフト 3 件の宛先が見えた"
+  },
+  {
+   "probe": "error_detail",
+   "threats": [
+    "api-I"
+   ],
+   "attack_worked": true,
+   "evidence": "500：内部のファイルの場所と行が返った"
+  },
+  {
+   "probe": "huge_body",
+   "threats": [
+    "api-D"
+   ],
+   "attack_worked": true,
+   "evidence": "約 2 MB の本文は 201"
+  },
+  {
+   "probe": "fake_admin",
+   "threats": [
+    "api-E"
+   ],
+   "attack_worked": true,
+   "evidence": "客のログインと X-Role: admin で 200。7 件の一覧"
+  },
+  {
+   "probe": "no_audit",
+   "threats": [
+    "recipient-R",
+    "api-R"
+   ],
+   "attack_worked": true,
+   "evidence": "記録 0 行。受け取り（失敗を含む）の記録 0 行"
+  },
+  {
+   "probe": "sql_injection",
+   "threats": [
+    "db-T"
+   ],
+   "attack_worked": false,
+   "evidence": "コードに ' OR '1'='1 を入れると 403（どちらの版も、SQL は ? で値を渡している）"
+  }
+ ],
+ "fixed": [
+  {
+   "probe": "forged_webhook",
+   "threats": [
+    "provider-S",
+    "f3-T"
+   ],
+   "attack_worked": false,
+   "evidence": "署名なしの webhook は 401。ギフトの状態は unpaid"
+  },
+  {
+   "probe": "price_tamper",
+   "threats": [
+    "f1-T"
+   ],
+   "attack_worked": false,
+   "evidence": "金額 10000 円のギフトで、支払う額は 10000 円"
+  },
+  {
+   "probe": "guess_code",
+   "threats": [
+    "recipient-S",
+    "api-D"
+   ],
+   "attack_worked": false,
+   "evidence": "6 回目で 止まった（429）。0.00 秒"
+  },
+  {
+   "probe": "enumerate_ids",
+   "threats": [
+    "api-I",
+    "f5-I"
+   ],
+   "attack_worked": false,
+   "evidence": "ログインなしで、ほかの人のギフト 0 件の宛先が見えた"
+  },
+  {
+   "probe": "error_detail",
+   "threats": [
+    "api-I"
+   ],
+   "attack_worked": false,
+   "evidence": "400：中身のない失敗のメッセージ"
+  },
+  {
+   "probe": "huge_body",
+   "threats": [
+    "api-D"
+   ],
+   "attack_worked": false,
+   "evidence": "約 2 MB の本文は、送りきる前に接続を切られた（読まずに 413 で閉じた）"
+  },
+  {
+   "probe": "fake_admin",
+   "threats": [
+    "api-E"
+   ],
+   "attack_worked": false,
+   "evidence": "客のログインと X-Role: admin で 403"
+  },
+  {
+   "probe": "no_audit",
+   "threats": [
+    "recipient-R",
+    "api-R"
+   ],
+   "attack_worked": false,
+   "evidence": "記録 10 行。受け取り（失敗を含む）の記録 5 行"
+  },
+  {
+   "probe": "sql_injection",
+   "threats": [
+    "db-T"
+   ],
+   "attack_worked": false,
+   "evidence": "コードに ' OR '1'='1 を入れると 403（どちらの版も、SQL は ? で値を渡している）"
+  }
+ ]
+}

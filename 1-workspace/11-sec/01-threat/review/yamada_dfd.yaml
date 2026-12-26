@@ -1,0 +1,17 @@
+# 山田さんが最初に書いたデータの流れ図
+elements:
+  - {id: customer, kind: external, name: お客さん}
+  - {id: recipient, kind: external, name: 受け取る人}
+  - {id: api, kind: process, name: API}
+  - {id: mailer, kind: process, name: メール}
+  - {id: db, kind: store, name: DB}
+boundaries:
+  - {id: shop, name: 社内, members: [api, db]}
+flows:
+  - {id: f1, from: customer, to: api, data: ギフトの注文}
+  - {id: f2, from: api, to: payment, data: 支払い}
+  - {id: f3, from: recipient, to: db, data: 受け取ったことを書く}
+  - {id: f4, from: api, to: db, data: 保存}
+  - {id: f5, from: db, to: customer, data: 一覧を見せる}
+  - {id: f6, from: api, to: mailer, data: メールの依頼}
+  - {id: f1, from: db, to: api, data: 読み出し}

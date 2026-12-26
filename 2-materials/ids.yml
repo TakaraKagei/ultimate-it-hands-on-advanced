@@ -82,5 +82,6 @@ lessons:
   A01-DEVOPS-006: 2-materials/lessons/advanced/10-devops/06-policy.md
   A01-DEVOPS-007: 2-materials/lessons/advanced/10-devops/07-ci-agent.md
   A01-VIRT-005: 2-materials/lessons/advanced/08-virt/05-k8s.md
+  A01-SEC-001: 2-materials/lessons/advanced/11-sec/01-threat.md
 
 renamed: {}

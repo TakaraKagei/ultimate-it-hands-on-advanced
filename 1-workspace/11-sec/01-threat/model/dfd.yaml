@@ -1,0 +1,29 @@
+# 「ギフトを贈る」機能のデータの流れ図（DFD）。白石さんと一緒に書いた版
+# kind：external（外の人・会社）・process（処理）・store（データを置く所）
+elements:
+  - {id: customer, kind: external, name: 贈る人（アプリ）}
+  - {id: recipient, kind: external, name: 受け取る人}
+  - {id: provider, kind: external, name: 決済会社}
+  - {id: staff, kind: external, name: 店の管理者}
+  - {id: api, kind: process, name: ギフトの API}
+  - {id: mailer, kind: process, name: メールを送る処理}
+  - {id: db, kind: store, name: ギフトの DB}
+  - {id: audit, kind: store, name: 操作の記録, log: true}
+
+# 信頼の境界：中にある要素は、外より信頼できる。境界は入れ子にできる
+boundaries:
+  - {id: shop, name: こもれびのシステム, members: [api, mailer, db, audit]}
+  - {id: data, name: データの区画, members: [db, audit]}
+
+flows:
+  - {id: f1, from: customer, to: api, data: 贈る内容（金額・宛先・メッセージ・支払う額）}
+  - {id: f2, from: api, to: provider, data: 支払いの依頼}
+  - {id: f3, from: provider, to: api, data: 支払いの結果（webhook）}
+  - {id: f4, from: recipient, to: api, data: 受け取りのコード}
+  - {id: f5, from: api, to: recipient, data: ギフトの中身}
+  - {id: f6, from: staff, to: api, data: 管理の一覧の要求}
+  - {id: f7, from: api, to: db, data: ギフトの保存}
+  - {id: f8, from: db, to: api, data: ギフトの読み出し}
+  - {id: f9, from: api, to: audit, data: 操作の記録}
+  - {id: f10, from: api, to: mailer, data: メールを送る依頼}
+  - {id: f11, from: mailer, to: recipient, data: 受け取りのコードのメール}
