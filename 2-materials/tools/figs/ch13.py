@@ -299,6 +299,83 @@ def l004():
     f.save(OUT / "ab-power.svg", "0.8ポイントを見つけるには1組22855人が要る。4日目以降の人数では足りない")
 
 
+# ---------------------------------------------------------------- 005 時系列の分析
+def l005():
+    from datetime import date as _d
+    D = _mod(ANS / "A01-DATA-005/decompose.py", "decompose")
+    F = _mod(ANS / "A01-DATA-005/forecast.py", "forecast_ts")
+    ds, xs = D.load(ANS / "A01-DATA-005/experiment/daily_orders.csv")
+    r = D.decompose(xs, 7, "multiplicative")
+    a, b = ds.index(_d(2026, 2, 1)), ds.index(_d(2026, 4, 15))
+
+    # 1. 分解
+    f = Fig(1000, 610, "注文数を 3 つに分ける（2026 年 2〜4 月、かけ算の分解、周期 7 日）")
+    panels = [("注文数", xs, C.INK), ("伸び（7 日の移動平均）", r["trend"], C.TEAL),
+              ("曜日の波", r["seasonal"], C.MUSTARD), ("残り", r["remainder"], C.CORAL)]
+    X = lambda i: 200 + (i - a) / (b - a) * 760
+    for k, (lab, ys, col) in enumerate(panels):
+        top = 60 + k * 122
+        vs = [ys[i] for i in range(a, b + 1) if ys[i] is not None]
+        lo, hi = min(vs), max(vs)
+        if k == 1:
+            lo, hi = min(x for x in xs[a:b + 1] if x > 8000), max(xs[a:b + 1])
+        Y = lambda v: top + 96 - (v - lo) / (hi - lo) * 90
+        f.rect(190, top, 780, 104, fill=C.WHITE, stroke=C.GRAY, rx=3)
+        f.text(180, top + 56, lab, size=11, anchor="end", weight="bold")
+        pts = [f"{X(i):.1f},{Y(ys[i]):.1f}" for i in range(a, b + 1) if ys[i] is not None]
+        f.path("M" + " L".join(pts), stroke=col, sw=1.8)
+    o = ds.index(_d(2026, 3, 14))
+    f.line(X(o), 56, X(o), 545, color=C.CORAL, dash="4,4")
+    f.text(X(o) + 6, 74, "3/14 障害", size=10, anchor="start", color=C.CORAL)
+    f.note(260, 556, 640, 34, "障害の 1 日が、前後 7 日の移動平均を下げる。そのせいで、まわりの日の「残り」が高く見える", size=10)
+    f.save(OUT / "ts-decompose.svg", "注文数を伸び・曜日の波・残りに分けた。3月14日の障害で移動平均が下がり、前後の日の残りが高く見える")
+
+    # 2. キャンペーンの効果
+    dec, nov = (_d(2026, 12, 1), _d(2026, 12, 25)), (_d(2026, 11, 1), _d(2026, 11, 25))
+    adj = D.seasonally_adjust(xs, r["seasonal"], "multiplicative")
+    ratio = lambda y, s: D.window_sum(ds, s, _d(y, 12, 1), _d(y, 12, 25)) / D.window_sum(ds, s, _d(y, 11, 1), _d(y, 11, 25)) - 1
+    prev = (ratio(2024, adj) + ratio(2025, adj)) / 2
+    items = [("12 月 ÷ 11 月（そのまま）", ratio(2026, xs), C.CORAL),
+             ("曜日を外し、前の 2 年の比で割る", (1 + ratio(2026, adj)) / (1 + prev) - 1, C.MUSTARD),
+             ("前の年（365 日前）と比べた伸びの差", F.campaign_effect(ds, xs, dec, nov, lag=365), C.MUSTARD),
+             ("前の年（364 日前）と比べた伸びの差", F.campaign_effect(ds, xs, dec, nov), C.TEAL),
+             ("同じ計算を、キャンペーンのない 2025 年で", F.campaign_effect(ds, xs, (_d(2025, 12, 1), _d(2025, 12, 25)), (_d(2025, 11, 1), _d(2025, 11, 25))), C.GRAY_D)]
+    f = Fig(1000, 340, "12 月のキャンペーンの効果を、どう見積もるか（作ったときの本当の効果は +4%）")
+    for i, (lab, v, col) in enumerate(items):
+        y = 66 + i * 46
+        f.text(400, y + 20, lab, size=11.5, anchor="end")
+        w = max(v, 0.002) * 3500
+        f.rect(410, y + 4, w, 26, fill=col, stroke=col, rx=3)
+        f.text(418 + w, y + 22, f"{v:+.1%}", size=12, anchor="start", weight="bold")
+    xt = 410 + 0.04 * 3500
+    f.line(xt, 56, xt, 300, color=C.INK, dash="4,4")
+    f.text(xt + 4, 318, "本当の効果 +4%", size=10, anchor="start")
+    f.save(OUT / "ts-campaign.svg", "12月と11月をそのまま比べると14.1%、曜日と季節を外すと4%台、365日前と比べると5.9%、364日前なら4.8%、キャンペーンのない年は0.2%")
+
+    # 3. 予測を確かめる
+    n = ds.index(_d(2026, 11, 30)) + 1
+    origins = list(range(n - 7 * 20, n - 13, 7))
+    f = Fig(1000, 330, f"予測の確かめ方：起点をずらしながら、その日より前だけで 14 日先を予測する（{len(origins)} 回）")
+    for k in range(5):
+        y = 64 + k * 22
+        x0 = 80 + k * 36
+        f.rect(60, y, x0 - 60, 14, fill=C.TEAL_L, stroke=C.TEAL, rx=2)
+        f.rect(x0, y, 60, 14, fill=C.CORAL_L, stroke=C.CORAL, rx=2)
+    f.text(60, 190, "青：予測に使う過去　赤：確かめる 14 日", size=10, anchor="start", color=C.GRAY_D)
+    meths = [("最後の値のまま", F.naive), ("364 日前の同じ曜日", lambda x, h: F.seasonal_naive(x, 364, h)),
+             ("1 週前の同じ曜日", lambda x, h: F.seasonal_naive(x, 7, h)), ("曜日の波 ＋ 直線", F.weekday_trend)]
+    for i, (lab, fn) in enumerate(meths):
+        mae, mape = F.backtest(xs, fn, 14, origins)
+        y = 62 + i * 58
+        f.text(560, y + 20, lab, size=11.5, anchor="end")
+        w = mape * 2800
+        col = C.TEAL if i == 3 else (C.MUSTARD if i == 2 else C.GRAY_D)
+        f.rect(570, y + 4, w, 26, fill=col, stroke=col, rx=3)
+        f.text(578 + w, y + 22, f"{mape:.1%}（{mae:,.0f} 件）", size=11, anchor="start")
+    f.text(760, 300, "平均の誤差（14 日先まで）", size=10, color=C.GRAY_D)
+    f.save(OUT / "ts-backtest.svg", "起点をずらして19回確かめると、誤差は最後の値のまま9.7%、364日前8.2%、1週前2.8%、曜日の波と直線2.4%")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

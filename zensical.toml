@@ -144,6 +144,7 @@ nav = [
       "advanced/13-data/02-quality.md",
       "advanced/13-data/03-workflow.md",
       "advanced/13-data/04-abtest.md",
+      "advanced/13-data/05-timeseries.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",

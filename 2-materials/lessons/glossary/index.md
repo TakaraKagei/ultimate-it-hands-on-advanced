@@ -587,6 +587,12 @@
 | ☆SRM | 割り当ての比が、決めた比とずれていること。実験の仕組みの不具合を示す | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
 | ☆多重比較 | たくさん検定すると、偶然の「有意」が増えること。Holm の方法などで直す | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
 | ☆目新しさの効果 | 新しいものが珍しいうちだけ、効果が大きく見えること | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
+| <span class="term-star">★</span>季節調整 | 季節の波を外して、ほかの動きを見えるようにすること | [時系列の分析](../advanced/13-data/05-timeseries.md) |
+| <span class="term-star">★</span>トレンド | ゆっくりした伸びや減り。移動平均などで求める | [時系列の分析](../advanced/13-data/05-timeseries.md) |
+| <span class="term-star">★</span>季節ナイーブ | 1 つ前の季節の同じ位置の値を、予測にする方法。予測の比べる相手にする | [時系列の分析](../advanced/13-data/05-timeseries.md) |
+| ☆自己相関 | 自分をずらしたものとの相関。周期を見つけるのに使う | [時系列の分析](../advanced/13-data/05-timeseries.md) |
+| ☆バックテスト | 過去のある日を「今日」とみなし、それより前だけで予測して、答えと比べること | [時系列の分析](../advanced/13-data/05-timeseries.md) |
+| ☆MAD | 中央値からの離れの中央値。外れた値に強い、ばらつきの目安 | [時系列の分析](../advanced/13-data/05-timeseries.md) |
 
 ## 14 AI・機械学習
 

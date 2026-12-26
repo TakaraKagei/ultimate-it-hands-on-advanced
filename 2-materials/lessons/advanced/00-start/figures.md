@@ -1635,3 +1635,17 @@ Flat illustration, wordless picture. A cafe kitchen at night seen from above, wi
 ```text
 Flat illustration, wordless picture. A cafe entrance where arriving customers are gently split by a small coin-toss device into two identical doors, each leading to a counter with a slightly different menu board drawn only as colored shapes. Behind, an analyst stands next to a large balance scale with two piles of tiny paper cups, the scale tipping only very slightly, and holds a magnifying glass and a small calendar with many days crossed out by simple strokes. A second person in the corner is impatiently pointing at the scale on the first day, drawn smaller and faded. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### data-timeseries
+
+![ゆっくり上がる波打つ帯の前で、店員が3枚の色付きの透明な板をかざす。なめらかな線、くり返す小さな山、散らばる点に分けて見え、横のツリーは高い山の日を示す](../13-data/img/timeseries.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 13-data |
+| 表している場面 | ゆっくり上がる波打つ帯の前で、店員が3枚の色付きの透明な板をかざす。なめらかな線、くり返す小さな山、散らばる点に分けて見え、横のツリーは高い山の日を示す |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A long wavy ribbon representing daily sales flows across a cafe wall from left to right, rising slowly overall. A barista uses three transparent colored sheets, holding them up in front of the ribbon; one sheet shows only a smooth gently rising line, another shows only small repeating weekly bumps, and the third shows only scattered little dots with one deep dip. On a calendar shelf, a small festive tree marks one tall spike on the ribbon. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
