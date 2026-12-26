@@ -521,6 +521,12 @@
 | ☆SLA | 利用者との約束。守れないときの返金などを含む | [SLOとエラーバジェット](../advanced/12-ops/01-slo.md) |
 | ☆適合率と再現率 | 鳴った知らせのうち本物の割合と、本物のうち鳴った割合 | [SLOとエラーバジェット](../advanced/12-ops/01-slo.md) |
 | ☆リセットの時間 | 直ってから、知らせが鳴りやむまでの時間 | [SLOとエラーバジェット](../advanced/12-ops/01-slo.md) |
+| <span class="term-star">★</span>スパン | 1 つの作業の記録。始まり・終わり・親のスパンを持つ | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
+| <span class="term-star">★</span>トレース | 1 回のリクエストの、全部のスパンの集まり。同じ trace-id でつながる | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
+| <span class="term-star">★</span>伝搬 | コンテキスト（trace-id など）を、サービスの間で渡すこと | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
+| ☆traceparent | W3C Trace Context のヘッダー。version・trace-id・parent-id・flags | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
+| ☆自分だけの時間 | スパンの時間から、子のスパンが動いていた時間を引いたもの | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
+| ☆滝の図 | スパンを時間の横棒で並べた図。どこで時間を使ったかが見える | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
 
 ## 14 AI・機械学習
 

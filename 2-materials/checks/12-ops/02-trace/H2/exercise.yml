@@ -1,0 +1,10 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-OPS-002-H2
+lesson: A01-OPS-002
+target: 12-ops/02-trace    # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/ops/A01-OPS-002
+files:                     # 学習者が作るファイル
+  - sampling.py
+needs:
+  - file: trace.py
+    from: A01-OPS-002-H1

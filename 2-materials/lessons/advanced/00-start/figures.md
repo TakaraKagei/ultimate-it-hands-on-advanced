@@ -1481,3 +1481,17 @@ Flat illustration, wordless picture. A busy cafe kitchen at the morning rush see
 ```text
 Flat illustration, wordless picture. A cafe manager stands beside a large glass jar labeled only with a small coffee bean icon, filled with marbles that represent allowed mistakes for the month; a few marbles are rolling out from a small crack on one side at a slow steady pace, while on the other side a sudden handful spills out quickly. Above the jar, two small hourglasses of different sizes, one large and one small, both turning red only when the marbles fall fast. On the right, a staff member sleeps peacefully at home while a quiet phone stays dark, and a second phone lights up softly only for the big spill. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### ops-trace
+
+![5つの持ち場を伝票が回り、それぞれが時計の印の半券を足していく。はかりの人は伝票を受け取れず首をかしげ、別の伝票を始めている](../12-ops/img/trace.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 12-ops |
+| 表している場面 | 5つの持ち場を伝票が回り、それぞれが時計の印の半券を足していく。はかりの人は伝票を受け取れず首をかしげ、別の伝票を始めている |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat illustration, wordless picture. A cafe kitchen arranged as a line of five small stations from left to right (counter, order desk, pantry shelf, pricing scale, cash register). A single colored ticket clipped to a tray travels along the line, and each station worker staples a small stub of the same color to it with a tiny stopwatch icon, so the ticket grows a neat chain of stubs. At the pantry station the worker hands a box to the scale station but forgets the ticket, and the scale worker starts a separate ticket of a different color, looking puzzled. At the far right, a manager unrolls the long ticket chain like a timeline with bars of different lengths, one bar much longer than the others. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

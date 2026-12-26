@@ -132,6 +132,91 @@ def l001():
     f.save(OUT / "slo-rules.svg", "10分の単純な決まりはうその知らせが154回。窓を2つ組み合わせたバーンレートの決まりは、うその知らせ0で、人を呼ぶべき3つの障害に気づいた")
 
 
+# ---------------------------------------------------------------- 002 OpenTelemetryと分散トレーシング
+def l002():
+    exp = ANS / "A01-OPS-002/experiment"
+    T = _mod(ANS / "A01-OPS-002/trace.py", "trace_sol")
+    Sm = _mod(ANS / "A01-OPS-002/sampling.py", "sampling_sol")
+    sp = T.load(exp / "spans.jsonl")
+    tr = T.traces(sp)
+
+    # 1. つながり方
+    f = Fig(1000, 380, "traceparent ヘッダーで、5 つのサービスのスパンを 1 本のトレースにつなぐ")
+    pos = {"gateway": (40, 120), "order": (250, 120), "inventory": (460, 75), "payment": (460, 205), "pricing": (720, 75)}
+    for name, (x, y) in pos.items():
+        fill = C.CORAL_L if name == "pricing" else (C.MUSTARD_L if name == "payment" else C.TEAL_L)
+        st = C.CORAL if name == "pricing" else (C.MUSTARD if name == "payment" else C.TEAL)
+        f.rect(x, y, 170, 70, fill=fill, stroke=st)
+        f.text(x + 85, y + 30, name, size=14, weight="bold", mono=True)
+        f.text(x + 85, y + 52, {"payment": "本物の OpenTelemetry SDK", "pricing": "別のトレースになる"}.get(name, "手作りのトレーサー"), size=10, color=C.GRAY_D)
+    f.arrow(212, 155, 248, 155, color=C.TEAL)
+    f.arrow(422, 145, 458, 115, color=C.TEAL)
+    f.arrow(422, 165, 458, 235, color=C.TEAL)
+    f.arrow(632, 110, 718, 110, color=C.CORAL, dash="5,4", label="付け忘れ", label_size=10)
+    f.text(40, 305, "traceparent:  00-4bf92f35…（trace-id 32 桁）-00f067aa…（親の span-id 16 桁）-01（記録する印）", size=11.5, anchor="start", mono=True)
+    f.note(40, 325, 920, 30, "同じ trace-id を受け取ったスパンだけが 1 本につながる。1 か所でも渡し忘れると、その先は別のトレースになる（pricing が 300 本）", size=10.5)
+    f.save(OUT / "trace-propagation.svg", "gatewayからorder、inventoryとpaymentへtraceparentで渡るが、inventoryがpricingに渡し忘れ、pricingは別のトレースになる")
+
+    # 2. いちばん遅いトレースの滝の図
+    tid, total = T.slowest(sp, 1)[0]
+    t = sorted(tr[tid], key=lambda s: s["start_ns"])
+    kids = T.children(t)
+    order_ = []
+
+    def walk(s, d):
+        order_.append((s, d))
+        for c in sorted(kids[s["span_id"]], key=lambda c: c["start_ns"]):
+            walk(c, d + 1)
+    walk(T.root(t), 0)
+    shown = [(s, d) for s, d in order_ if not (s["name"] == "db: select stock" and s["attrs"].get("item", 0) not in (0, 1, 11))]
+    t0 = T.root(t)["start_ns"]
+    rowh = 22
+    H = 90 + rowh * (len(shown) + 1) + 60
+    f = Fig(1000, H, f"いちばん遅かった注文（{total:.0f}ms）の滝の図：どこで時間を使ったか")
+    X = lambda ns: 380 + (ns - t0) / 1e6 / total * 530
+    cols = {"gateway": C.GRAY_D, "order": C.TEAL, "inventory": C.TEAL, "payment": C.MUSTARD, "pricing": C.CORAL}
+    y = 70
+    for s, d in shown:
+        label = f"{s['service']}: {s['name']}"
+        f.text(30 + d * 14, y + 14, label, size=10, anchor="start", mono=True)
+        w = max(1.5, X(s["end_ns"]) - X(s["start_ns"]))
+        f.rect(X(s["start_ns"]), y + 3, w, 15, fill=cols[s["service"]], stroke="none", rx=2)
+        if s["name"] in ("fraud check",) or (s["name"] == "GET /order"):
+            f.text(X(s["end_ns"]) + 5, y + 15, f"{T.ms(s):.0f}ms", size=10, anchor="start")
+        y += rowh
+        if s["name"] == "db: select stock" and s["attrs"].get("item") == 1:
+            f.text(30 + d * 14, y + 14, "…（同じ問い合わせがあと 9 回）", size=10, anchor="start", color=C.GRAY_D)
+            y += rowh
+    f.note(30, y + 10, 940, 36, "不正チェック（fraud check）が 507ms でほとんど。在庫は品物 12 個を 1 つずつ DB に聞いている（N+1）。\n"
+           "call pricing の中身は見えない（pricing が別のトレースになっているため）", size=10.5)
+    f.save(OUT / "trace-waterfall.svg", "いちばん遅い注文は655ms。うち不正チェックが507ms。在庫は12回DBに問い合わせていた。pricingの中身はつながっていない")
+
+    # 3. サンプリング
+    rows = []
+    for r in (0.1, 0.01):
+        for kind, kept in (("始まりで決める", Sm.head_sample(tr, r)), ("後で決める", Sm.tail_sample(tr, r, 300))):
+            rows.append((f"{kind}（{int(r * 100)}%）", Sm.evaluate(kept, tr, 300)))
+    f = Fig(1000, 330, "同じくらいの割合で残しても、残るトレースの中身が違う")
+    heads = [("残したスパン", "spans_pct", None), ("失敗のトレース", "errors", 9), ("遅い（300ms 以上）", "slow", 32)]
+    for j, (h, _, _) in enumerate(heads):
+        f.text(400 + j * 200, 70, h, size=11.5, weight="bold")
+    for i, (label, ev) in enumerate(rows):
+        y = 90 + i * 50
+        f.text(280, y + 24, label, size=11.5, anchor="end")
+        for j, (h, key, tot) in enumerate(heads):
+            x = 310 + j * 200
+            if key == "spans_pct":
+                frac, txt = ev[key] / 100, f"{ev[key]}%"
+            else:
+                frac, txt = ev[key][0] / ev[key][1], f"{ev[key][0]} / {ev[key][1]}"
+            f.rect(x, y + 8, 180, 26, fill=C.WHITE, stroke=C.GRAY, rx=3)
+            col = C.TEAL if (key == "spans_pct" or frac == 1) else C.CORAL
+            f.rect(x, y + 8, max(2, 180 * frac), 26, fill=col, stroke="none", rx=3, opacity=0.55)
+            f.text(x + 90, y + 26, txt, size=11, weight="bold")
+    f.note(40, 296, 920, 28, "後で決める方法は、トレースが全部そろうまでスパンを持っておく必要がある（この実験では、2 秒待つと最大 1,362 個）", size=10.5)
+    f.save(OUT / "trace-sampling.svg", "始まりで決めると、10%で失敗9本中2本、1%で0本しか残らない。後で決めると、失敗も遅いものも全部残る")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

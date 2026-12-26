@@ -131,6 +131,7 @@ nav = [
     { "12 運用" = [
       "advanced/12-ops/index.md",
       "advanced/12-ops/01-slo.md",
+      "advanced/12-ops/02-trace.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",
