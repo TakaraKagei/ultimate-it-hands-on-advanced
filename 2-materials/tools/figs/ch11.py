@@ -561,6 +561,102 @@ def l005():
     f.save(OUT / "ssh-audit.svg", "記録で入った回数を数えると、suzuki@komoreviが6回、tanaka@komoreviが2回、だれか分からない鍵が4回だった".replace("komorevi", "komorebi"))
 
 
+# ---------------------------------------------------------------- 006 ゼロトラスト
+def l006():
+    exp = ANS / "A01-SEC-006/experiment"
+    res = json.loads((exp / "results.json").read_text(encoding="utf-8"))
+    seg = _mod(ANS / "A01-SEC-006/segments.py", "segments")
+    T = res["topology"]
+
+    # 1. 2つの形のネットワーク
+    f = Fig(1000, 470, "同じ会社を2つの形で作った。乗っ取られた alice のパソコンから、何に届くか")
+    def box(x, y, w, h, label, fill, stroke, sub=None):
+        f.rect(x, y, w, h, fill=fill, stroke=stroke)
+        f.text(x + w / 2, y + h / 2 + (0 if sub else 5), label, size=11.5, weight="bold")
+        if sub:
+            f.text(x + w / 2, y + h / 2 + 18, sub, size=9.5, color=C.GRAY_D)
+    # 左：平ら
+    f.text(240, 62, "平ら（社内なら信じる）", size=13, weight="bold")
+    f.rect(30, 80, 420, 300, fill="none", stroke=C.GRAY_D, dash="6,4")
+    f.text(440, 98, "office（1つのネットワーク）", size=10, anchor="end", color=C.GRAY_D)
+    box(50, 120, 120, 56, "alice", C.CORAL_L, C.CORAL, "乗っ取られた")
+    box(50, 300, 120, 56, "bob", C.WHITE, C.GRAY_D)
+    for i, n in enumerate(["wiki", "payroll", "db"]):
+        box(300, 120 + i * 90, 130, 56, n, C.CORAL_L, C.CORAL, "届いて、中身が出た")
+        f.arrow(172, 148, 298, 148 + i * 90, color=C.CORAL)
+    # 右：ゼロトラスト
+    f.text(740, 62, "ゼロトラスト", size=13, weight="bold")
+    f.rect(520, 80, 150, 300, fill="none", stroke=C.GRAY_D, dash="6,4")
+    f.text(595, 98, "office", size=10, color=C.GRAY_D)
+    box(535, 120, 120, 56, "alice", C.CORAL_L, C.CORAL, "乗っ取られた")
+    box(535, 300, 120, 56, "bob", C.WHITE, C.GRAY_D)
+    box(700, 195, 110, 80, "入口", C.MUSTARD_L, C.MUSTARD, "毎回、確かめる")
+    for i, n in enumerate(["wiki", "payroll", "db"]):
+        y = 110 + i * 95
+        f.rect(840, y, 140, 70, fill="none", stroke=C.GRAY, dash="4,3")
+        box(850, y + 8, 120, 54, n, C.TEAL_L, C.TEAL, "名前も引けない")
+    f.arrow(657, 160, 698, 220, color=C.INK)
+    f.line(812, 228, 848, 145, color=C.TEAL)
+    f.line(812, 236, 848, 240, color=C.TEAL)
+    f.line(880, 270 , 880, 300, color=C.GRAY_D, dash="3,3")
+    f.text(985, 395, "db は payroll とだけつながる", size=10, anchor="end", color=C.GRAY_D)
+    rf = seg.reachable(T["flat"], "laptop-alice"); rz = seg.reachable(T["zt"], "laptop-alice")
+    f.note(30, 405, 940, 50, f"alice から届く相手：平らは {len(rf)} つ（{'・'.join(rf)}）。ゼロトラストは {len(rz)} つ（{'・'.join(rz)}）。"
+           "\n実験の「つながるか」の結果と、ネットワークの図からの予想は、両方の形ですべて合った", size=11)
+    f.save(OUT / "zt-topology.svg", "平らな形では、乗っ取られたaliceからwiki・payroll・dbに届き、中身が出た。ゼロトラストでは入口とbobにしか届かない")
+
+    # 2. 入口が毎回確かめる順番と、実験の結果
+    steps = [("トークンがあるか", "no_token", "wiki_no_token"),
+             ("署名が正しいか・期限の中か", "token_bad_signature / token_expired", "forged_token"),
+             ("端末がトークンと同じか", "device_mismatch", "payroll_stolen_bob_token"),
+             ("端末の鍵で証明できるか", "bad_device_proof", "payroll_stolen_bob_token_own_device_name"),
+             ("端末の状態（OS・暗号化）", "device_posture", "wiki_alice_old_os"),
+             ("資源の決まりがあるか", "no_policy", "db_bob"),
+             ("グループが決まりに合うか", "group", "payroll_alice")]
+    f = Fig(1000, 520, "入口（PEP）は、要求のたびに7つを順に確かめる。1つでも外れたら断る")
+    for i, (q, code, key) in enumerate(steps):
+        y = 60 + i * 58
+        f.rect(40, y, 300, 44, fill=C.MUSTARD_L, stroke=C.MUSTARD, rx=6)
+        f.text(190, y + 27, f"{i + 1}. {q}", size=11.5, weight="bold")
+        if i < len(steps) - 1:
+            f.arrow(190, y + 45, 190, y + 57, color=C.GRAY_D)
+        r = res["zt"][key]
+        f.arrow(342, y + 22, 400, y + 22, color=C.CORAL)
+        f.rect(405, y + 4, 70, 36, fill=C.CORAL_L, stroke=C.CORAL, rx=4)
+        f.text(440, y + 27, str(r["status"]), size=12, weight="bold", mono=True)
+        f.text(490, y + 19, code, size=10, anchor="start", mono=True, color=C.GRAY_D)
+    labels = {"wiki_no_token": "トークンなしで wiki", "forged_token": "トークンを書きかえた",
+              "payroll_stolen_bob_token": "bob のトークンを盗んで、alice の端末で",
+              "payroll_stolen_bob_token_own_device_name": "端末の名前だけ dev-bob とまねた",
+              "wiki_alice_old_os": "alice の OS が古いと登録された", "db_bob": "bob が db へ（入口に出していない）",
+              "payroll_alice": "alice（eng）が給料の一覧へ"}
+    for i, (_, _, key) in enumerate(steps):
+        f.text(490, 60 + i * 58 + 35, labels[key], size=10.5, anchor="start")
+    f.rect(40, 470, 300, 40, fill=C.TEAL_L, stroke=C.TEAL, rx=6)
+    f.text(190, 495, "全部通れば 200（中身を渡す）", size=11.5, weight="bold")
+    f.text(360, 495, f"bob（hr）の給料の一覧：{res['zt']['payroll_bob']['status']}　"
+           f"8 秒のトークン：すぐ {res['zt']['payroll_bob_short_token']['status']}、9 秒後 {res['zt']['payroll_bob_short_token_after_9s']['status']}　"
+           f"OS を直した alice：{res['zt']['wiki_alice_updated']['status']}", size=10.5, anchor="start")
+    f.save(OUT / "zt-checks.svg", "入口はトークン・署名と期限・端末の一致・端末の鍵・端末の状態・決まり・グループを順に確かめ、実験の攻撃はそれぞれの段で401か403で断られた")
+
+    # 3. 乗っ取られたときの広がり
+    cases = [("平ら・全部が「届けば信じる」", T["flat"], "laptop-alice", {"wiki": "network", "payroll": "network", "db": "network"}),
+             ("ゼロトラスト・全部が毎回確かめる", T["zt"], "laptop-alice", {k: "identity" for k in ("wiki", "payroll", "db", "proxy")}),
+             ("ゼロトラスト・でも入口が破られ、奥は信じる", T["zt"], "laptop-alice", {"proxy": "network", "payroll": "network", "db": "network"}),
+             ("payroll が破られ、db は届けば信じる", T["zt"], "payroll", {"db": "network"})]
+    f = Fig(1000, 330, "1台が乗っ取られたとき、横にどこまで広がるか（blast_radius の結果）")
+    for i, (label, topo, start, trusts) in enumerate(cases):
+        y = 60 + i * 62
+        got = seg.blast_radius(topo, start, trusts)
+        f.text(360, y + 26, label, size=11.5, anchor="end")
+        for j, n in enumerate(got):
+            isstart = n == start
+            f.rect(375 + j * 120, y + 6, 110, 32, fill=C.CORAL if isstart else C.CORAL_L, stroke=C.CORAL, rx=4)
+            f.text(430 + j * 120, y + 27, n.replace("laptop-", ""), size=11, weight="bold", color=C.WHITE if isstart else C.INK, mono=True)
+    f.text(40, 315, "濃い色：最初に乗っ取られた所。　ゼロトラストでも、どこかで「届けば信じる」を残すと、そこから先に広がる", size=10.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "zt-blast.svg", "平らな形では4台に広がり、毎回確かめる形では1台で止まる。入口や奥で届けば信じるを残すと、そこから広がる")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

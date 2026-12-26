@@ -1,0 +1,123 @@
+{
+ "flat": {
+  "scan": {
+   "wiki": "open",
+   "payroll": "open",
+   "db": "open",
+   "proxy": "no_name"
+  },
+  "wiki_no_credentials": {
+   "status": 200,
+   "detail": "社内のアドレスなので信じた",
+   "leaked": true
+  },
+  "payroll_no_credentials": {
+   "status": 200,
+   "detail": "社内のアドレスなので信じた",
+   "leaked": true
+  },
+  "db_no_credentials": {
+   "status": 200,
+   "detail": "社内のアドレスなので信じた",
+   "leaked": true
+  }
+ },
+ "zt": {
+  "scan": {
+   "wiki": "no_name",
+   "payroll": "no_name",
+   "db": "no_name",
+   "proxy": "open"
+  },
+  "wiki_no_token": {
+   "status": 401,
+   "detail": "no_token"
+  },
+  "wiki_alice": {
+   "status": 200,
+   "detail": "入口が確かめた alice"
+  },
+  "payroll_alice": {
+   "status": 403,
+   "detail": "group"
+  },
+  "payroll_stolen_bob_token": {
+   "status": 403,
+   "detail": "device_mismatch"
+  },
+  "payroll_stolen_bob_token_own_device_name": {
+   "status": 403,
+   "detail": "bad_device_proof"
+  },
+  "payroll_bob": {
+   "status": 200,
+   "detail": "入口が確かめた bob"
+  },
+  "db_bob": {
+   "status": 403,
+   "detail": "no_policy"
+  },
+  "forged_token": {
+   "status": 401,
+   "detail": "token_bad_signature"
+  },
+  "payroll_bob_short_token": {
+   "status": 200,
+   "detail": "入口が確かめた bob"
+  },
+  "payroll_bob_short_token_after_9s": {
+   "status": 401,
+   "detail": "token_expired"
+  },
+  "wiki_alice_old_os": {
+   "status": 403,
+   "detail": "device_posture"
+  },
+  "wiki_alice_updated": {
+   "status": 200,
+   "detail": "入口が確かめた alice"
+  }
+ },
+ "topology": {
+  "flat": {
+   "laptop-alice": [
+    "office"
+   ],
+   "laptop-bob": [
+    "office"
+   ],
+   "wiki": [
+    "office"
+   ],
+   "payroll": [
+    "office"
+   ],
+   "db": [
+    "office"
+   ]
+  },
+  "zt": {
+   "laptop-alice": [
+    "office"
+   ],
+   "laptop-bob": [
+    "office"
+   ],
+   "proxy": [
+    "office",
+    "seg-wiki",
+    "seg-payroll"
+   ],
+   "wiki": [
+    "seg-wiki"
+   ],
+   "payroll": [
+    "seg-payroll",
+    "seg-db"
+   ],
+   "db": [
+    "seg-db"
+   ]
+  }
+ }
+}

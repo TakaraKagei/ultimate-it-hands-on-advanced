@@ -1,0 +1,12 @@
+{"time": 0.0, "user": null, "device": null, "resource": "wiki", "status": 401, "reason": "no_token"}
+{"time": 0.07, "user": "alice", "device": "dev-alice", "resource": "wiki", "status": 200, "reason": "ok"}
+{"time": 0.14, "user": "alice", "device": "dev-alice", "resource": "payroll", "status": 403, "reason": "group"}
+{"time": 0.21, "user": "bob", "device": "dev-alice", "resource": "payroll", "status": 403, "reason": "device_mismatch"}
+{"time": 0.27, "user": "bob", "device": "dev-bob", "resource": "payroll", "status": 403, "reason": "bad_device_proof"}
+{"time": 0.45, "user": "bob", "device": "dev-bob", "resource": "payroll", "status": 200, "reason": "ok"}
+{"time": 0.53, "user": "bob", "device": "dev-bob", "resource": "db", "status": 403, "reason": "no_policy"}
+{"time": 0.59, "user": null, "device": null, "resource": "payroll", "status": 401, "reason": "token_bad_signature"}
+{"time": 0.65, "user": "bob", "device": "dev-bob", "resource": "payroll", "status": 200, "reason": "ok"}
+{"time": 9.7, "user": null, "device": null, "resource": "payroll", "status": 401, "reason": "token_expired"}
+{"time": 9.77, "user": "alice", "device": "dev-alice", "resource": "wiki", "status": 403, "reason": "device_posture"}
+{"time": 9.84, "user": "alice", "device": "dev-alice", "resource": "wiki", "status": 200, "reason": "ok"}

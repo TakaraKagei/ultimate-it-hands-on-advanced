@@ -488,6 +488,13 @@
 | ☆KRL | 期限より前に無効にした証明書や鍵の一覧 | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
 | ☆ホストの証明書 | サーバーの鍵に CA が署名したもの。偽のサーバーを見破る | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
 | ☆FIDO2 | 秘密鍵をセキュリティキーの中に閉じこめ、タッチや PIN を求めるしくみ | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| <span class="term-star">★</span>ゼロトラスト | ネットワークの場所で信じず、要求のたびに人・端末・決まりを確かめる考え方 | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
+| <span class="term-star">★</span>PEP | 利用者と資源の間で、決まりに従ってつなぐ・切るを行う所（入口） | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
+| <span class="term-star">★</span>マイクロセグメンテーション | ネットワークを資源ごとに細かく分け、決めた相手にしか届かないようにすること | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
+| ☆PDP | 決まりを見て、許すか断るかを決める所 | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
+| ☆端末の状態（ポスチャ） | OS のバージョン・暗号化・管理されているかなど、端末が安全かを示す情報 | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
+| ☆横の移動 | 乗っ取った機械から、同じネットワークのほかの機械へ広がること | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
+| ☆BeyondCorp | Google が社内のネットワークを特別扱いするのをやめ、アプリをインターネットに出した取り組み | [ゼロトラスト](../advanced/11-sec/06-zerotrust.md) |
 
 ## 14 AI・機械学習
 

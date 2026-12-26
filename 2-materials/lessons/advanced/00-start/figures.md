@@ -1411,3 +1411,17 @@ Flat illustration, wordless picture. A building with three cafe branches seen si
 ```text
 Flat illustration, wordless picture. Left side, an old office door with many copies of old metal keys hanging on a hook board, one dusty key belonging to someone who has left, still able to open the door. Right side, a security desk at a single gate where a staff member receives a day pass card with a small clock symbol from a trusted issuer, then walks through one corridor to an inner server room, while a fake door off to the side is ignored. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### sec-zt
+
+![左は外の壁だけで中に扉がなく、入りこんだ人が金庫やサーバーへ歩いていく。右は部屋ごとに扉と確認の台があり、入りこんだ人が止められる](../11-sec/img/zt.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 11-sec |
+| 表している場面 | 左は外の壁だけで中に扉がなく、入りこんだ人が金庫やサーバーへ歩いていく。右は部屋ごとに扉と確認の台があり、入りこんだ人が止められる |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat vector illustration in warm muted colors (teal, coral, mustard, cream background), split into two halves. Left half, an office building drawn as a cutaway where one tall outer wall with a single guard surrounds open-plan rooms with no inner doors; a sneaky figure with a laptop who already got inside walks freely toward a safe, a filing cabinet and a server rack. Right half, the same rooms but each room is its own small locked capsule with a glass door, and in front of every door a small kiosk checks a person's badge and a laptop with a green check shield each time they try to enter; the sneaky figure is stopped at a door. Clean, friendly, educational style, simple shapes, soft shadows. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
