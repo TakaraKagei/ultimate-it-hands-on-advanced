@@ -86,6 +86,84 @@ def l001():
     f.save(OUT / "fast-columns.svg", "列ごとの大きさは会員番号が34%で最大。日付は並んでいるので7KB。店舗名は文字でも店舗IDとほぼ同じ")
 
 
+# ---------------------------------------------------------------- 002 データの品質を守る
+def l002():
+    exp = ANS / "A01-DATA-002/experiment"
+    S = _mod(ANS / "A01-DATA-002/schema.py", "schema_sol")
+    Q = _mod(ANS / "A01-DATA-002/quality.py", "quality_sol")
+    stores = {int(r["store_id"]) for r in S.read(exp / "stores.csv")[1]}
+    hist = Q.to_num(S.read(exp / "history.csv")[1])
+
+    # 1. 2 段の関所
+    f = Fig(1000, 330, "関所は 2 段：1 行ずつの検査（スキーマ）と、1 日分の全体の検査")
+    boxes = [(30, "届いたファイル", ["見出し（列の名前）"], C.WHITE, C.GRAY_D),
+             (250, "1 行ずつ", ["型・空・最小・許す値", "重複・ない店舗"], C.TEAL_L, C.TEAL),
+             (500, "1 日分の全体", ["日付・届いた店舗・欠けた品目", "1 個の値段・量（これまでと比べる）"], C.MUSTARD_L, C.MUSTARD),
+             (790, "判定", ["pass：取りこむ", "warn：取りこんで知らせる", "stop：取りこまない"], C.WHITE, C.INK)]
+    for x, t, lines, fill, st in boxes:
+        w = 200 if x != 500 else 250
+        f.rect(x, 70, w, 130, fill=fill, stroke=st)
+        f.text(x + w / 2, 98, t, size=13, weight="bold")
+        for j, line in enumerate(lines):
+            f.text(x + w / 2, 128 + j * 22, line, size=10.5)
+    for a, b in ((230, 250), (450, 500), (750, 790)):
+        f.arrow(a, 135, b, 135)
+    f.rect(250, 240, 200, 50, fill=C.CORAL_L, stroke=C.CORAL)
+    f.text(350, 270, "外した行は、別の場所へ（隔離）", size=10.5)
+    f.arrow(350, 200, 350, 240)
+    f.text(625, 270, "1 行ずつは正しくても、ここで見つかることがある", size=10.5, color=C.MUSTARD)
+    f.save(OUT / "quality-gate.svg", "届いたファイルの見出しを見て、1行ずつ型や重複を確かめ、外した行は隔離する。次に1日分の全体をこれまでと比べ、pass・warn・stopを決める")
+
+    # 2. 4 日分
+    rows_out = []
+    for d in ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"]:
+        header, rows = S.read(exp / "incoming" / f"{d}.csv")
+        h = S.check_header(header)
+        if h["missing"]:
+            rows_out.append((d, f"列が違う（{h['missing'][0]} → {h['extra'][0]}）", "―", "stop"))
+            continue
+        p = S.validate(rows, stores)
+        good, bad = S.split(rows, p)
+        res = Q.run_checks(Q.to_num(good), hist, stores, d)
+        rows_out.append((d, f"{len(p)} 件（{len(bad)} 行を隔離）" if p else "なし",
+                         "、".join(f"{n}" for n, _, _ in res) or "なし", Q.gate(res)))
+    f = Fig(1000, 300, "届いた 4 日分の判定")
+    xs, heads = [110, 380, 650, 880], ["日付", "1 行ずつの問題", "全体の検査で見つかったもの", "判定"]
+    for x, h in zip(xs, heads):
+        f.text(x, 72, h, size=11.5, weight="bold")
+    notes = {"2026-12-01": "ふつうの日", "2026-12-02": "壊れ方が 6 種類",
+             "2026-12-03": "店舗 77 が銭の単位、7 店が届かない", "2026-12-04": "qty が quantity に"}
+    for i, (d, a, b, g) in enumerate(rows_out):
+        y = 88 + i * 48
+        col = {"pass": C.TEAL_L, "warn": C.MUSTARD_L, "stop": C.CORAL_L}[g]
+        f.rect(30, y, 940, 40, fill=col, stroke=C.GRAY, rx=4)
+        f.text(xs[0], y + 18, d, size=11.5, weight="bold")
+        f.text(xs[0], y + 33, notes[d], size=8.5, color=C.GRAY_D)
+        f.text(xs[1], y + 25, a, size=11)
+        f.text(xs[2], y + 25, b, size=11)
+        f.text(xs[3], y + 25, g, size=12, weight="bold")
+    f.text(500, 290, "12/3 は、1 行ずつの検査をすべて通った。全体の検査（届いた店舗・1 個の値段）だけが見つけた", size=10.5, color=C.CORAL)
+    f.save(OUT / "quality-days.svg", "12/1はpass。12/2は行の問題23件でwarn。12/3は行の問題0件なのに、届かない店と値段でstop。12/4は列が違いstop")
+
+    # 3. 予測への影響
+    _, r3 = S.read(exp / "incoming" / "2026-12-03.csv")
+    b3 = Q.to_num(r3)
+    f0, f1 = Q.forecast(hist), Q.forecast(hist + b3)
+    f = Fig(1000, 300, "12/3 を確かめずに取りこむと、次の日の予測が狂う（直近 7 日の平均）")
+    items = [("会社全体", sum(f0.values()), sum(f1.values())), ("店舗 77", f0[77], f1[77])]
+    for i, (name, a, b) in enumerate(items):
+        y = 80 + i * 100
+        mx = max(a, b)
+        f.text(150, y + 28, name, size=13, anchor="end", weight="bold")
+        for j, (lab, v, col) in enumerate((("11 月まで", a, C.TEAL), ("12/3 も入れる", b, C.CORAL))):
+            w = v / mx * 470
+            f.rect(170, y + j * 34, w, 26, fill=col, stroke=col, rx=3)
+            f.text(178 + w, y + j * 34 + 18, f"{lab}：{v:,} 円", size=11, anchor="start")
+        f.text(950, y + 40, f"{b / a:.2f} 倍", size=14, anchor="end", weight="bold", color=C.CORAL)
+    f.text(500, 285, "店舗 77 の 1 日分の単位の間違いだけで、会社全体の予測が 1.17 倍になった", size=10.5, color=C.GRAY_D)
+    f.save(OUT / "quality-forecast.svg", "確かめずに取りこむと、会社全体の予測が1.17倍、店舗77は16.7倍になった")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

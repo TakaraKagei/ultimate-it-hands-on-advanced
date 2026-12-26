@@ -571,6 +571,12 @@
 | ☆遅延評価（lazy） | 問い全体を見てから計画を立て、まとめて計算すること | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
 | ☆パーティション | 列の値（月など）でファイルやフォルダを分けて置くこと | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
 | ☆辞書エンコード | 同じ値が何度も出る列を、番号と辞書に置きかえて小さくすること | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+| <span class="term-star">★</span>スキーマの検証 | 列の名前・型・空・範囲・許す値などを、1 行ずつ確かめること | [データの品質を守る](../advanced/13-data/02-quality.md) |
+| <span class="term-star">★</span>隔離（クアランティン） | 問題のある行を、捨てずに別の場所に分けておくこと。あとで調べ、直して戻せる | [データの品質を守る](../advanced/13-data/02-quality.md) |
+| <span class="term-star">★</span>データの関所（品質ゲート） | 確かめた結果で、取りこむ・知らせる・止めるを決める仕組み | [データの品質を守る](../advanced/13-data/02-quality.md) |
+| ☆データ契約 | 送る側と受け取る側で、データの形と中身の約束を文書にしたもの | [データの品質を守る](../advanced/13-data/02-quality.md) |
+| ☆参照の整合性 | ある列の値が、別の表に本当にあること | [データの品質を守る](../advanced/13-data/02-quality.md) |
+| ☆静かな壊れ方 | 形は正しいまま、中身が間違っていること。エラーで止まらない | [データの品質を守る](../advanced/13-data/02-quality.md) |
 
 ## 14 AI・機械学習
 

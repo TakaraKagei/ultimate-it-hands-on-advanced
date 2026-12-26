@@ -1593,3 +1593,17 @@ Flat illustration, wordless picture. A cozy cafe chain headquarters seen in cros
 ```text
 Flat illustration, wordless picture. Two warehouse workers searching for the same thing. On the left, a worker digs through a huge messy pile of cardboard boxes where every box holds a jumble of different items, sweating and slow. On the right, a worker stands in front of a tall tidy shelf where items of the same kind are stored together in separate vertical drawers, each drawer group tagged only with a color stripe, and the worker pulls out just two drawers while most stay closed. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### data-quality
+
+![店の裏口で、検査係が木の門で箱を確かめ、巨大な豆の箱を手で止める。ロープの奥に変な箱を置き、運ぶ帯には1つ分のすき間がある](../13-data/img/quality.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 13-data |
+| 表している場面 | 店の裏口で、検査係が木の門で箱を確かめ、巨大な豆の箱を手で止める。ロープの奥に変な箱を置き、運ぶ帯には1つ分のすき間がある |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. The back door receiving area of a cafe. Delivery crates arrive on a short conveyor and pass through a simple wooden gate where a calm inspector with a clipboard checks each crate. Most crates pass into a neat storeroom. One crate holds a single gigantic coffee bean many times larger than normal and is stopped with a raised hand. A crate with mismatched odd items is placed on a separate side shelf behind a rope. On the conveyor there is an obvious empty gap where a crate is missing. In the background, a baker uses the clean ingredients from the storeroom. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
