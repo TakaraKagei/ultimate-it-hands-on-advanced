@@ -461,6 +461,13 @@
 | ☆データの流れ図 | 外の人・処理・置き場・流れで、データの動きを描いた図。DFD | [脅威モデリング（新機能の審査）](../advanced/11-sec/01-threat.md) |
 | ☆否認 | したことを「していない」と言い逃れること。防ぐには、だれが・いつ、の記録が要る | [脅威モデリング（新機能の審査）](../advanced/11-sec/01-threat.md) |
 | ☆残るリスク | 対処したあとにも残る危険。受け入れるなら、だれが受け入れたかを記録する | [脅威モデリング（新機能の審査）](../advanced/11-sec/01-threat.md) |
+| <span class="term-star">★</span>SQLインジェクション | 入力が SQL の文の一部として読まれ、思わない操作をされること | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| <span class="term-star">★</span>SSRF | サーバーに、攻撃者の指した先へ要求を出させること。社内やクラウドのメタデータが狙われる | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| <span class="term-star">★</span>CSRF | 別のページが、ログイン中の利用者のブラウザに、望まない要求を送らせること | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| <span class="term-star">★</span>XSS | 攻撃者の文字が、ページの中でスクリプトとして動くこと。DOM の XSS は、ブラウザの中の JavaScript が原因のもの | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| ☆SameSite | 別のサイトからの要求に Cookie を付けるかを決める属性。Strict・Lax・None | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| ☆CSP | ページで動かしてよいスクリプトなどを、ヘッダーでブラウザに伝えるしくみ | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| ☆nonce | 1回だけ使う値。CSP では、その値を付けた `script` だけを動かす | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
 
 ## 14 AI・機械学習
 

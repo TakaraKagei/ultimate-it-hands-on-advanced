@@ -120,6 +120,7 @@ nav = [
     { "11 セキュリティ" = [
       "advanced/11-sec/index.md",
       "advanced/11-sec/01-threat.md",
+      "advanced/11-sec/02-web.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",

@@ -1,0 +1,102 @@
+{
+ "original": [
+  {
+   "probe": "sqli_union",
+   "kind": "SQL インジェクション",
+   "attack_worked": true,
+   "evidence": "200：利用者のメールとパスワードのハッシュ 2 件"
+  },
+  {
+   "probe": "sqli_error",
+   "kind": "SQL インジェクション",
+   "attack_worked": true,
+   "evidence": "500：SQL の文と失敗の中身が返った"
+  },
+  {
+   "probe": "ssrf_direct",
+   "kind": "SSRF",
+   "attack_worked": true,
+   "evidence": "200：偽の鍵が返った"
+  },
+  {
+   "probe": "ssrf_localhost",
+   "kind": "SSRF",
+   "attack_worked": true,
+   "evidence": "200：偽の鍵が返った"
+  },
+  {
+   "probe": "ssrf_decimal",
+   "kind": "SSRF",
+   "attack_worked": true,
+   "evidence": "200：偽の鍵が返った"
+  },
+  {
+   "probe": "ssrf_short",
+   "kind": "SSRF",
+   "attack_worked": true,
+   "evidence": "200：偽の鍵が返った"
+  },
+  {
+   "probe": "ssrf_redirect",
+   "kind": "SSRF",
+   "attack_worked": true,
+   "evidence": "200：偽の鍵が返った"
+  },
+  {
+   "probe": "ssrf_file",
+   "kind": "SSRF",
+   "attack_worked": true,
+   "evidence": "200：ローカルのファイルが読めた（600 文字）"
+  }
+ ],
+ "fixed": [
+  {
+   "probe": "sqli_union",
+   "kind": "SQL インジェクション",
+   "attack_worked": false,
+   "evidence": "200：利用者のメールとパスワードのハッシュ 0 件"
+  },
+  {
+   "probe": "sqli_error",
+   "kind": "SQL インジェクション",
+   "attack_worked": false,
+   "evidence": "200：中身のない結果"
+  },
+  {
+   "probe": "ssrf_direct",
+   "kind": "SSRF",
+   "attack_worked": false,
+   "evidence": "400：取りに行けない URL（https の決めたホストだけ）"
+  },
+  {
+   "probe": "ssrf_localhost",
+   "kind": "SSRF",
+   "attack_worked": false,
+   "evidence": "400：取りに行けない URL（https の決めたホストだけ）"
+  },
+  {
+   "probe": "ssrf_decimal",
+   "kind": "SSRF",
+   "attack_worked": false,
+   "evidence": "400：取りに行けない URL（https の決めたホストだけ）"
+  },
+  {
+   "probe": "ssrf_short",
+   "kind": "SSRF",
+   "attack_worked": false,
+   "evidence": "400：取りに行けない URL（https の決めたホストだけ）"
+  },
+  {
+   "probe": "ssrf_redirect",
+   "kind": "SSRF",
+   "attack_worked": false,
+   "evidence": "400：取りに行けない URL（https の決めたホストだけ）"
+  },
+  {
+   "probe": "ssrf_file",
+   "kind": "SSRF",
+   "attack_worked": false,
+   "evidence": "400：取りに行けない URL（https の決めたホストだけ）"
+  }
+ ]
+}

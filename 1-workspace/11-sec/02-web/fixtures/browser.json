@@ -1,0 +1,21 @@
+{
+ "browser": "Chrome 156 系（Claude アプリの内蔵ブラウザ。2026-12-26 に測定）",
+ "cookie": "session=…; Path=/; HttpOnly; SameSite=Lax（どちらの版も同じ）",
+ "rows": [
+  {"attack": "csrf-get", "kind": "navigate_get", "from": "http://127.0.0.1:8603", "to": "http://localhost:8601",
+   "original": {"cookie_sent": true, "changed": true, "status": 200}, "fixed": {"changed": false, "status": 405, "reason": "GET では変えない"}},
+  {"attack": "csrf-post", "kind": "form_post", "from": "http://127.0.0.1:8603", "to": "http://localhost:8601",
+   "original": {"cookie_sent": false, "changed": false, "status": 401}, "fixed": {"changed": false, "status": 403, "reason": "Cookie が来なかった"}},
+  {"attack": "csrf-img", "kind": "subresource", "from": "http://127.0.0.1:8603", "to": "http://localhost:8601",
+   "original": {"cookie_sent": false, "changed": false, "status": 401}, "fixed": {"changed": false, "status": 405, "reason": "GET では変えない"}},
+  {"attack": "csrf-post", "kind": "form_post", "from": "http://localhost:8602", "to": "http://localhost:8601",
+   "original": {"cookie_sent": true, "changed": true, "status": 200}, "fixed": {"changed": false, "status": 403, "reason": "Origin が違う"}},
+  {"attack": "csrf-img", "kind": "subresource", "from": "http://localhost:8602", "to": "http://localhost:8601",
+   "original": {"cookie_sent": true, "changed": true, "status": 200}, "fixed": {"changed": false, "status": 405, "reason": "GET では変えない"}},
+  {"attack": "dom-xss", "page": "/note", "original": {"script_ran": true, "note": "alice のログインのまま /__report に送った"},
+   "fixed": {"script_ran": false, "note": "textContent なので、文字として表示された"}},
+  {"attack": "dom-xss", "page": "/note-legacy", "fixed": {"script_ran": false,
+   "note": "innerHTML で img は入ったが、CSP がインラインのイベントハンドラを止めた"}},
+  {"attack": "legit", "page": "/settings", "fixed": {"changed": true, "status": 200, "note": "トークン付きの自分のフォームからは変えられた"}}
+ ]
+}

@@ -142,6 +142,117 @@ def l001():
            f"山田さんの一覧が当たったのは{len(hit)}個で、通った攻撃のうち挙げていたのは1個だけだった")
 
 
+# ---------------------------------------------------------------- 002 Webの脆弱性を攻めて直す
+def l002():
+    exp = ANS / "A01-SEC-002/experiment"
+    sp = json.loads((exp / "server_probes.json").read_text(encoding="utf-8"))
+    br = json.loads((exp / "browser.json").read_text(encoding="utf-8"))
+    safe = _mod(ANS / "A01-SEC-002/safe.py", "safe")
+
+    # 1. 4つの攻撃：どこで「データ」が「命令」に変わるか
+    f = Fig(1000, 470, "4つの攻撃：外から来たものを、どこで信じてしまうか")
+    lanes = [
+        ("SQL インジェクション", "検索の文字", "SQL の文に、そのままつなぐ", "利用者のメールとハッシュが出た", "値は ? で渡す"),
+        ("SSRF", "写真の URL", "サーバーが内側へ取りに行く", "社内のサービスの偽の鍵が出た", "決めたホストだけ・転送しない"),
+        ("CSRF", "別のページ", "ブラウザが Cookie を付けて送る", "メールアドレスを変えられた", "トークン・Origin を確かめる"),
+        ("DOM の XSS", "URL の # の後ろ", "innerHTML でページに入れる", "利用者として動くスクリプト", "textContent・CSP"),
+    ]
+    for i, (name, src, how, res, fix) in enumerate(lanes):
+        y = 60 + i * 100
+        f.text(20, y + 45, name, size=13, weight="bold", anchor="start")
+        f.rect(190, y + 15, 140, 56, fill=C.CORAL_L, stroke=C.CORAL)
+        f.text(260, y + 48, src, size=11)
+        f.arrow(332, y + 43, 368, y + 43)
+        f.rect(370, y + 15, 230, 56, fill=C.WHITE, stroke=C.GRAY_D)
+        f.text(485, y + 48, how, size=11)
+        f.arrow(602, y + 43, 638, y + 43)
+        f.rect(640, y + 15, 180, 56, fill=C.CORAL_L, stroke=C.CORAL)
+        f.text(730, y + 48, res, size=10.5)
+        f.rect(835, y + 15, 150, 56, fill=C.TEAL_L, stroke=C.TEAL)
+        f.text(910, y + 40, "直し方", size=9.5, color=C.GRAY_D)
+        f.text(910, y + 58, fix, size=9.5)
+    f.save(OUT / "web-attacks.svg", "4つの攻撃が、外から来た文字をどこで信じるか。SQLにつなぐ、内側へ取りに行く、Cookieを付けて送る、innerHTMLで入れる。右は直し方")
+
+    # 2. CSRF とブラウザの Cookie
+    f = Fig(1000, 400, "ブラウザが Cookie（SameSite=Lax）を付けたか、メールが変わったか（本物のブラウザで測定）")
+    cols = [("navigate_get", "ページの移動（GET）"), ("form_post", "フォームの送信（POST）"), ("subresource", "画像（GET）")]
+    rows = [("http://127.0.0.1:8603", "別のサイト\n127.0.0.1:8603"), ("http://localhost:8602", "同じサイト・別のポート\nlocalhost:8602")]
+    data = {(r["from"], r["kind"]): r for r in br["rows"] if "kind" in r}
+    x0, y0, cw, rh = 240, 80, 245, 110
+    for j, (_, label) in enumerate(cols):
+        f.text(x0 + j * cw + cw / 2, y0 - 12, label, size=12, weight="bold")
+    for i, (frm, label) in enumerate(rows):
+        y = y0 + i * rh
+        for k, line in enumerate(label.split("\n")):
+            f.text(x0 - 15, y + 45 + k * 20, line, size=11.5 if k == 0 else 10, anchor="end", color=C.INK if k == 0 else C.GRAY_D)
+        for j, (kind, _) in enumerate(cols):
+            r = data.get((frm, kind))
+            x = x0 + j * cw
+            if not r:
+                f.rect(x + 6, y + 8, cw - 12, rh - 16, fill=C.WHITE, stroke=C.GRAY, dash="4,4")
+                f.text(x + cw / 2, y + 60, "（試していない）", size=10, color=C.GRAY_D)
+                continue
+            o, fx = r["original"], r["fixed"]
+            f.rect(x + 6, y + 8, cw - 12, rh - 16, fill=C.CORAL_L if o["changed"] else C.WHITE, stroke=C.CORAL if o["changed"] else C.GRAY_D)
+            f.text(x + cw / 2, y + 34, f"Cookie：{'付いた' if o['cookie_sent'] else '付かない'}", size=11.5)
+            f.text(x + cw / 2, y + 56, "穴のある版：" + ("変えられた" if o["changed"] else f"変わらない（{o['status']}）"), size=11,
+                   weight="bold" if o["changed"] else "normal", color=C.CORAL if o["changed"] else C.INK)
+            f.text(x + cw / 2, y + 80, f"直した版：{fx['status']}（{fx['reason']}）", size=10, color=C.TEAL)
+    f.note(40, 320, 920, 50, "Lax は、別のサイトからの POST と画像には Cookie を付けないが、ページの移動（GET）には付ける。"
+           "同じサイトなら、ポートが違っても全部に付ける", size=11.5)
+    f.save(OUT / "web-samesite.svg", "別のサイトからは、GETの移動だけCookieが付いて変えられた。同じサイトの別のポートからは、POSTも画像も変えられた。直した版は全部拒否した")
+
+    # 3. SSRF の URL の書き方
+    o = {r["probe"]: r for r in sp["original"]}
+    fx = {r["probe"]: r for r in sp["fixed"]}
+    rows = [("ssrf_direct", "http://127.0.0.1:8604/…"), ("ssrf_localhost", "http://localhost:8604/…"),
+            ("ssrf_decimal", "http://2130706433:8604/…"), ("ssrf_short", "http://127.1:8604/…"),
+            ("ssrf_redirect", "http://localhost:8602/redirect?to=…"), ("ssrf_file", "file:///etc/services")]
+    f = Fig(1000, 420, "写真の URL のつもりで、内側を指す書き方（サーバーが取りに行った結果）")
+    f.text(40, 72, "書き方", size=12, weight="bold", anchor="start")
+    f.text(480, 72, "取りに行く側の読み方", size=12, weight="bold")
+    f.text(700, 72, "穴のある版", size=12, weight="bold")
+    f.text(890, 72, "直した版", size=12, weight="bold")
+    how = {"ssrf_direct": "127.0.0.1", "ssrf_localhost": "127.0.0.1（名前）", "ssrf_decimal": "127.0.0.1（10進の1つの数）",
+           "ssrf_short": "127.0.0.1（省略）", "ssrf_redirect": "転送されて 127.0.0.1", "ssrf_file": "手元のファイル"}
+    for i, (k, url) in enumerate(rows):
+        y = 88 + i * 46
+        f.text(40, y + 22, url, size=11, anchor="start", mono=True)
+        host = url.split("//")[1].split("/")[0].split(":")[0]
+        ip = safe.ip_of(host)
+        f.text(480, y + 22, how[k] + ("" if ip is None or str(ip) == "127.0.0.1" and k == "ssrf_direct" else ""), size=11)
+        for x, r in [(620, o[k]), (820, fx[k])]:
+            w = r["attack_worked"]
+            f.rect(x, y + 4, 160, 30, fill=C.CORAL_L if w else C.TEAL_L, stroke=C.CORAL if w else C.TEAL, rx=4)
+            f.text(x + 80, y + 24, "偽の鍵・中身が出た" if w else "拒否（400）", size=10.5)
+    f.note(40, 370, 920, 32, "「127.0.0.1 という文字」を禁止しても、別の書き方で通る。決めたホストだけを許し、転送はたどらない", size=11.5)
+    f.save(OUT / "web-ssrf.svg", "127.0.0.1、localhost、10進の2130706433、省略の127.1、転送、file:のどれでも、穴のある版は内側の偽の鍵やファイルを返した。"
+           "直した版は全部400で拒否した")
+
+    # 4. DOM の XSS と、2つの守り
+    f = Fig(1000, 360, "DOM の XSS：# の後ろの文が、スクリプトとして動くまで（本物のブラウザで測定）")
+    steps = ["URL の # の後ろ\n<img src=x onerror=…>", "innerHTML で\nページに入れる", "img が読めず\nonerror が動く", "alice として\n/__report へ送る"]
+    for i, s in enumerate(steps):
+        x = 30 + i * 245
+        f.rect(x, 70, 210, 70, fill=C.CORAL_L if i else C.WHITE, stroke=C.CORAL if i else C.GRAY_D)
+        for k, line in enumerate(s.split("\n")):
+            f.text(x + 105, 100 + k * 20, line, size=11, mono=(i == 0 and k == 1))
+        if i:
+            f.arrow(x - 33, 105, x - 2, 105)
+    f.rect(275, 175, 210, 60, fill=C.TEAL_L, stroke=C.TEAL)
+    f.text(380, 200, "textContent にする", size=11.5, weight="bold")
+    f.text(380, 220, "文字として表示された", size=10.5)
+    f.line(380, 175, 380, 142, color=C.TEAL, sw=2.5)
+    f.rect(520, 175, 210, 60, fill=C.TEAL_L, stroke=C.TEAL)
+    f.text(625, 200, "CSP（nonce）", size=11.5, weight="bold")
+    f.text(625, 220, "img は入ったが、動かなかった", size=10.5)
+    f.line(625, 175, 625, 142, color=C.TEAL, sw=2.5)
+    f.note(30, 260, 940, 60, "HttpOnly の Cookie は document.cookie では読めないが、スクリプトはページの中から利用者として要求を送れる。"
+           "守りは、入れ方を直す（textContent）と、CSP の2つを重ねる", size=11)
+    f.save(OUT / "web-xss.svg", "#の後ろのimgの文がinnerHTMLで入り、onerrorが動いて利用者として送った。textContentでは文字として表示され、"
+           "CSPのnonceではimgは入ったが動かなかった")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()
