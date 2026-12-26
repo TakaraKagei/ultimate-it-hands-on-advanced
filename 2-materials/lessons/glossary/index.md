@@ -581,6 +581,12 @@
 | <span class="term-star">★</span>upstream_failed | 前の仕事が失敗したので、動かさなかった状態 | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
 | ☆trigger rule | 前の仕事の状態から、動かすかを決める条件 | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
 | ☆バックフィル | 過去の日の分を、まとめて動かすこと | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
+| <span class="term-star">★</span>p 値 | 本当は差がないとおいたとき、今の差かそれ以上が出る確率 | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
+| <span class="term-star">★</span>信頼区間 | 差がありそうな範囲。0 をはさむなら、差があるとは言えない | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
+| <span class="term-star">★</span>検出力・サンプルサイズ | 見つけたい差を見つける確率と、そのために要る人数 | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
+| ☆SRM | 割り当ての比が、決めた比とずれていること。実験の仕組みの不具合を示す | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
+| ☆多重比較 | たくさん検定すると、偶然の「有意」が増えること。Holm の方法などで直す | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
+| ☆目新しさの効果 | 新しいものが珍しいうちだけ、効果が大きく見えること | [A/Bテストと統計](../advanced/13-data/04-abtest.md) |
 
 ## 14 AI・機械学習
 

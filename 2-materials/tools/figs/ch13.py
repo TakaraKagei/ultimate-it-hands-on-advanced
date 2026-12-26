@@ -226,6 +226,79 @@ def l003():
     f.save(OUT / "workflow-compare.svg", "cronの1本で終わったのは2日だけで、12/2が重複し535分。ワークフローは3日終わり、12/3を止めて知らせ、重複なしで484分")
 
 
+# ---------------------------------------------------------------- 004 A/Bテストと統計
+def l004():
+    T = _mod(ANS / "A01-DATA-004/abtest.py", "abtest")
+    Pf = _mod(ANS / "A01-DATA-004/pitfalls.py", "pitfalls")
+    rows = T.load(ANS / "A01-DATA-004/experiment/ab_sessions.csv")
+
+    # 1. 日ごとの合計で
+    f = Fig(1000, 500, "その日までの合計で見た差（帯は 95% 信頼区間）と、その日だけの差（点）")
+    X = lambda d: 100 + (d - 1) / 13 * 820
+    Y = lambda v: 370 - v * 100 * 40
+    for v in (-2, 0, 2, 4, 6):
+        f.line(100, Y(v / 100), 920, Y(v / 100), color=C.GRAY if v else C.INK)
+        f.text(90, Y(v / 100) + 4, f"{v:+d} pt" if v else "0", size=10, anchor="end", color=C.GRAY_D)
+    cum = []
+    for d in range(1, 15):
+        c = T.counts(rows, lambda r, d=d: r["day"] <= d)
+        cum.append((d, T.two_prop_test(*c["A"], *c["B"])))
+    band = " L".join(f"{X(d):.1f},{Y(t['ci'][1]):.1f}" for d, t in cum) + " L" + " L".join(f"{X(d):.1f},{Y(t['ci'][0]):.1f}" for d, t in reversed(cum))
+    f.path("M" + band + " Z", fill=C.TEAL_L, stroke=C.TEAL_L)
+    f.path("M" + " L".join(f"{X(d):.1f},{Y(t['diff']):.1f}" for d, t in cum), stroke=C.TEAL, sw=2.5)
+    for d, v in Pf.daily_lift(rows):
+        f.circle(X(d), Y(v), 4.5, fill=C.MUSTARD, stroke=C.MUSTARD)
+    f.line(X(1), Y(0.008), X(14), Y(0.008), color=C.CORAL, dash="5,4")
+    f.text(X(14), Y(0.008) + 16, "本当の効果 +0.8 pt（4 日目から）", size=10, anchor="end", color=C.CORAL)
+    for d in (1, 7, 14):
+        f.text(X(d), 476, f"{d} 日目", size=10, color=C.GRAY_D)
+    f.note(560, 56, 360, 58, "1 日目で止めると「+3.3 pt」と報告していた。\n最初の 3 日は目新しさで大きく、合計の差は日ごとに縮んだ", size=10.5)
+    f.save(OUT / "ab-cumulative.svg", "合計の差は1日目の3.3ポイントから14日目の1.25ポイントへ縮んだ。本当の効果は4日目からの0.8ポイント")
+
+    # 2. のぞき見と、たくさんの組
+    fp = Pf.peeking_false_positive(n_sims=2000)
+    seg = Pf.segment_tests(rows)
+    f = Fig(1000, 380, "差がないのに「差がある」と言ってしまう 2 つの誤り")
+    f.text(220, 70, "差がない実験を 2,000 回", size=12, weight="bold")
+    for i, (lab, v, col) in enumerate((("最後にだけ検定", fp["end"], C.TEAL), ("毎日のぞいて止める", fp["peek"], C.CORAL))):
+        x = 120 + i * 200
+        h = v * 1000
+        f.rect(x, 320 - h, 90, h, fill=col, stroke=col, rx=3)
+        f.text(x + 45, 312 - h, f"{v:.1%}", size=13, weight="bold")
+        f.text(x + 45, 345, lab, size=11)
+    f.line(100, 320 - 50, 420, 320 - 50, color=C.INK, dash="4,4")
+    f.text(425, 274, "5%", size=10, anchor="start")
+    f.text(720, 70, f"{len(seg)} の組で検定した p 値", size=12, weight="bold")
+    import math as _m
+    YP = lambda p: 90 + (-_m.log10(max(p, 1e-4))) / 4 * 230
+    for i, (g, d, p) in enumerate(sorted(seg, key=lambda x: x[2])):
+        x = 500 + i * 11
+        f.circle(x, 320 - (YP(p) - 90), 4, fill=C.CORAL if p < 0.05 else C.GRAY_D, stroke=C.WHITE)
+    for p, lab in ((0.05, "p = 0.05"), (0.05 / 42, "Holm の最初の線（0.05 ÷ 42）")):
+        y = 320 - (YP(p) - 90)
+        f.line(495, y, 965, y, color=C.CORAL if p == 0.05 else C.TEAL, dash="4,4")
+        f.text(965, y - 5, lab, size=9.5, anchor="end", color=C.CORAL if p == 0.05 else C.TEAL)
+    f.text(730, 345, "赤の 2 組は偶然でも出る数（42 × 5% ≒ 2）。Holm で直すと 0 組", size=10, color=C.GRAY_D)
+    f.save(OUT / "ab-pitfalls.svg", "差がない実験で、最後にだけ検定すると5.5%、毎日のぞくと22.7%が差ありになる。42組の検定では2組がp<0.05だが、Holmで直すと0組")
+
+    # 3. 人数
+    f = Fig(1000, 330, "見つけたい差が小さいほど、たくさんの人数が要る（今の割合 10%、有意水準 5%、検出力 80%）")
+    mdes = [0.004, 0.006, 0.008, 0.012, 0.02]
+    for i, m in enumerate(mdes):
+        n = T.sample_size(0.10, m)
+        y = 70 + i * 44
+        f.text(170, y + 20, f"+{m * 100:.1f} pt", size=12, anchor="end")
+        w = n / 90000 * 620
+        f.rect(180, y + 4, w, 26, fill=C.TEAL if m == 0.008 else C.TEAL_L, stroke=C.TEAL, rx=3)
+        f.text(188 + w, y + 22, f"{n:,} 人（1 組）", size=11, anchor="start")
+    c4 = T.counts(rows, lambda r: r["day"] >= 4)["A"][1]
+    for n, lab, col in ((20937, "14 日間の A：20,937", C.INK), (c4, f"4 日目以降の A：{c4:,}", C.CORAL)):
+        x = 180 + n / 90000 * 620
+        f.line(x, 62, x, 290, color=col, dash="4,4")
+        f.text(x + 4, 305 if col == C.CORAL else 318, lab, size=10, anchor="start", color=col)
+    f.save(OUT / "ab-power.svg", "0.8ポイントを見つけるには1組22855人が要る。4日目以降の人数では足りない")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

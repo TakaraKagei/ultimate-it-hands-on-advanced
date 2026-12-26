@@ -22,6 +22,7 @@
 | `A01-DATA-001` | [大きなデータを速く（Parquet・Polars・DuckDB）](01-fast.md) | 必須 | 150分 |
 | `A01-DATA-002` | [データの品質を守る](02-quality.md) | 必須 | 150分 |
 | `A01-DATA-003` | [ワークフローの道具](03-workflow.md) | 必須 | 150分 |
+| `A01-DATA-004` | [A/Bテストと統計](04-abtest.md) | 必須 | 150分 |
 
 !!! info "制作中"
 

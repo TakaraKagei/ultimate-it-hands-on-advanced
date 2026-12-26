@@ -1621,3 +1621,17 @@ Flat illustration, wordless picture. The back door receiving area of a cafe. Del
 ```text
 Flat illustration, wordless picture. A cafe kitchen at night seen from above, with several cooking stations connected by colored strings showing which station waits for which. A calm coordinator stands at a big board of simple circles and arrows, moving small magnets. At one station a pot has boiled over and a cook raises a hand, and the strings leading from that station to the next stations are drawn loose and grey while those cooks wait with arms folded. At another station a cook is trying a second time to light a stove. At the far end, a small bell on a stand is still being rung by a helper. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### data-abtest
+
+![客は硬貨の装置で2つの同じ扉に分かれる。分析する人は少しだけ傾いたてんびんを虫めがねで見て、日付に印の付いた暦を持つ。隅で1日目の暦を指さす人は薄い](../13-data/img/abtest.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 13-data |
+| 表している場面 | 客は硬貨の装置で2つの同じ扉に分かれる。分析する人は少しだけ傾いたてんびんを虫めがねで見て、日付に印の付いた暦を持つ。隅で1日目の暦を指さす人は薄い |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe entrance where arriving customers are gently split by a small coin-toss device into two identical doors, each leading to a counter with a slightly different menu board drawn only as colored shapes. Behind, an analyst stands next to a large balance scale with two piles of tiny paper cups, the scale tipping only very slightly, and holds a magnifying glass and a small calendar with many days crossed out by simple strokes. A second person in the corner is impatiently pointing at the scale on the first day, drawn smaller and faded. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
