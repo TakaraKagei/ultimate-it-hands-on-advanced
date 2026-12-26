@@ -20,7 +20,7 @@ def test_1_判定():
 def test_2_終了コード():
     s = load("speedcheck")
     mk = load("make_history", TARGET / "tools")
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:   # git が裏で .git に書いても失敗にしない
         d = Path(tmp)
         (d / "menu_search.py").write_text(mk.BASE)
         assert s.main([], folder=d) == 0
@@ -34,7 +34,7 @@ def test_2_終了コード():
 def test_3_git_bisect_run():
     s = load("speedcheck")
     mk = load("make_history", TARGET / "tools")
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:   # git が裏で .git に書いても失敗にしない
         repo = mk.make(Path(tmp) / "h")
         slow = git("log", "--format=%H", "--grep=重なりの確かめ方", cwd=repo)
         first, steps, skips = s.run_bisect(repo, "v1.0", "v2.0")

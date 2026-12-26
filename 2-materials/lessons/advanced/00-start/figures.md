@@ -1523,3 +1523,17 @@ Flat illustration, wordless picture. A cafe back room where a worker sorts many 
 ```text
 Flat illustration, wordless picture. A small cafe counter with exactly four baristas working side by side. On the left, a doorway where customers arrive at a steady pace, guided by a staff member holding a metronome. A short waiting line forms with a rope barrier that only holds a limited number of people; a polite staff member at the end of the rope gently turns extra customers away with a small bow and a card. On the far right, a separate scene shows the same counter without a rope, with an extremely long line snaking out of the door and customers looking at their watches, frustrated. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### ops-chaos
+
+![店長が時計を手に3台のうち1台の機械を止め、店員は残りの台で注文を続ける。客は落ち着いて飲み、奥で止めるレバーの横に人が並んで見守る](../12-ops/img/chaos.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 12-ops |
+| 表している場面 | 店長が時計を手に3台のうち1台の機械を止め、店員は残りの台で注文を続ける。客は落ち着いて飲み、奥で止めるレバーの横に人が並んで見守る |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A fire drill at a cafe during calm daytime hours. A manager with a stopwatch and a clipboard calmly switches off one of three espresso machines behind the counter, while the baristas smoothly move orders to the other two machines. On the side, a small dessert display has its light turned off, and a barista simply serves coffee without dessert, still smiling. A guest at a table keeps drinking happily. A small group of staff stands behind a taped line on the floor watching carefully, one with a hand on a big friendly stop lever. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

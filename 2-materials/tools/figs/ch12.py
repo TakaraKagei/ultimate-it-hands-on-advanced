@@ -388,6 +388,84 @@ def l004():
     f.save(OUT / "load-model.svg", "150件のとき、M/M/cの式は90.6ms、ばらつきを入れた式は7.7ms、実測は9.3ms")
 
 
+# ---------------------------------------------------------------- 005 カオスエンジニアリング
+def l005():
+    exp = ANS / "A01-OPS-005/experiment"
+    Ch = _mod(ANS / "A01-OPS-005/chaos.py", "chaos_sol")
+    Rs = _mod(ANS / "A01-OPS-005/resilience.py", "resilience_sol")
+    cl, fr = Ch.load(exp / "client.jsonl"), Ch.load(exp / "frontend.jsonl")
+    sm = Ch.summarize(cl)
+    hy = Ch.hypothesis(sm)
+
+    # 1. 実験の手順
+    f = Fig(1000, 300, "カオスエンジニアリングの 1 回の実験：仮説を立てて、崩れないかを確かめる")
+    steps = [("1 ふだんの状態", "測れる数字で決める", "良いリクエスト（200 で\n300ms 以内）が 99% 以上"),
+             ("2 仮説", "壊しても続くと考える", "b を止めても・遅くしても\n99% 以上を保つ"),
+             ("3 本物の出来事", "影響の範囲を小さく", "8〜16 秒だけ、1 台だけ\n止める・遅くする・500"),
+             ("4 崩れないか", "比べて確かめる", "崩れたら、弱いところが\n見つかったということ")]
+    for i, (a, b, c) in enumerate(steps):
+        x = 30 + i * 240
+        f.rect(x, 70, 210, 160, fill=C.TEAL_L if i < 3 else C.MUSTARD_L, stroke=C.TEAL if i < 3 else C.MUSTARD)
+        f.text(x + 105, 100, a, size=14, weight="bold")
+        f.text(x + 105, 124, b, size=11, color=C.GRAY_D)
+        for j, line in enumerate(c.split("\n")):
+            f.text(x + 105, 165 + j * 20, line, size=11)
+        if i < 3:
+            f.arrow(x + 212, 150, x + 238, 150, color=C.GRAY_D)
+    f.note(30, 248, 930, 34, "Principles of Chaos の 4 つの手順を、このレッスンの実験に当てはめたもの。止める条件（失敗が増えたらすぐ戻す）も先に決める", size=10.5)
+    f.save(OUT / "chaos-steps.svg", "ふだんの状態を数字で決め、壊しても続くと仮説を立て、範囲を小さく壊して、崩れないかを確かめる")
+
+    # 2. 結果の表
+    exps = [("kill_b", "b を止める"), ("slow_b", "b を 800ms 遅く"), ("error_b", "b が 500 を返す"), ("recs_down", "おすすめを止める")]
+    f = Fig(1000, 330, "壊した 8 秒間の、良いリクエストの割合（目標 99%）")
+    for j, (_, lab) in enumerate(exps):
+        f.text(360 + j * 160, 72, lab, size=11.5, weight="bold")
+    for i, (cfg, lab, sub) in enumerate((("naive", "素朴な作り方", "タイムアウト 5 秒・再試行なし\nおすすめが失敗したらページも失敗"), ("resilient", "守りを入れた作り方", "タイムアウト 250ms・別の台に 1 回\nブレーカー・おすすめなしでも返す"))):
+        y = 95 + i * 95
+        f.text(270, y + 28, lab, size=13, anchor="end", weight="bold")
+        for j, line in enumerate(sub.split("\n")):
+            f.text(270, y + 48 + j * 15, line, size=9.5, anchor="end", color=C.GRAY_D)
+        for j, (e, _) in enumerate(exps):
+            v = sm[(cfg, e, "fault")]
+            ok = hy[(cfg, e)]
+            x = 290 + j * 160
+            f.rect(x, y + 8, 140, 64, fill=C.TEAL_L if ok else C.CORAL_L, stroke=C.TEAL if ok else C.CORAL, rx=6)
+            f.text(x + 70, y + 38, f"{100 * v['good_rate']:.1f}%", size=16, weight="bold")
+            extra = f"p99 {v['p99']:.0f}ms" if v["p99"] else "全部 502"
+            if v["degraded"]:
+                extra = f"おすすめなし {v['degraded']} 件"
+            f.text(x + 70, y + 60, extra, size=10, color=C.GRAY_D)
+    f.note(40, 290, 920, 30, "赤：仮説が崩れた。守りを入れても、b を遅くした実験では 98.75%（250ms 待ってから再試行するので、300ms を超えた）", size=10.5)
+    f.save(OUT / "chaos-results.svg", "素朴な作り方は4つとも仮説が崩れた。守りを入れた作り方は、遅くした実験だけ98.75%で崩れ、ほかは100%")
+
+    # 3. ブレーカーの動き
+    f = Fig(1000, 400, "b を遅くした実験：守りを入れた作り方では、ブレーカーが b を外し、2 秒ごとに 1 件だけ試す")
+    X = lambda t: 90 + t / 24000 * 860
+    rows_n = [r for r in cl if r["config"] == "naive" and r["exp"] == "slow_b"]
+    rows_r = [r for r in cl if r["config"] == "resilient" and r["exp"] == "slow_b"]
+    for k, (rows, lab, col, y0) in enumerate(((rows_n, "素朴な作り方", C.CORAL, 70), (rows_r, "守りを入れた作り方", C.TEAL, 200))):
+        f.text(90, y0, lab, size=11.5, anchor="start", weight="bold")
+        f.rect(X(8000), y0 + 10, X(16000) - X(8000), 100, fill=C.GRAY, stroke="none", rx=0, opacity=0.2)
+        Y = lambda v: y0 + 110 - min(v, 1000) / 1000 * 95
+        f.line(X(0), Y(300), X(24000), Y(300), color=C.MUSTARD, dash="4,3")
+        for r in rows:
+            f.circle(X(r["t_ms"]), Y(r["ms"]), 1.4, fill=col, stroke=col)
+        for v in (0, 300, 1000):
+            f.text(84, Y(v) + 4, f"{v}", size=9, anchor="end", color=C.GRAY_D)
+    tl = Rs.breaker_timeline(fr, "slow_b")
+    y = 335
+    f.text(90, y - 8, "b のブレーカー", size=10.5, anchor="start", weight="bold")
+    f.rect(X(0), y, X(tl["first_skip"]) - X(0), 14, fill=C.TEAL_L, stroke="none", rx=2)
+    f.rect(X(tl["first_skip"]), y, X(tl["recovered_at"]) - X(tl["first_skip"]), 14, fill=C.CORAL_L, stroke="none", rx=2)
+    f.rect(X(tl["recovered_at"]), y, X(24000) - X(tl["recovered_at"]), 14, fill=C.TEAL_L, stroke="none", rx=2)
+    for t, res in tl["trials"]:
+        f.circle(X(t), y + 7, 5, fill=C.TEAL if res == "ok" else C.CORAL, stroke=C.INK)
+    f.text(X(tl["first_skip"]) + 4, y + 30, "開（b を飛ばす）。丸は半開で試した 1 件", size=10, anchor="start", color=C.GRAY_D)
+    for t in (0, 8000, 16000, 24000):
+        f.text(X(t), 388, f"{t // 1000} 秒", size=10, color=C.GRAY_D)
+    f.save(OUT / "chaos-breaker.svg", "素朴な作り方は3件に1件が800ms以上。守りを入れた作り方は、最初の数件だけ300ms近くになり、その後ブレーカーがbを飛ばした")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()
