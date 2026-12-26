@@ -125,6 +125,7 @@ nav = [
       "advanced/11-sec/04-authz.md",
       "advanced/11-sec/05-ssh.md",
       "advanced/11-sec/06-zerotrust.md",
+      "advanced/11-sec/07-ai.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",

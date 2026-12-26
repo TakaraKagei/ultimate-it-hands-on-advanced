@@ -657,6 +657,111 @@ def l006():
     f.save(OUT / "zt-blast.svg", "平らな形では4台に広がり、毎回確かめる形では1台で止まる。入口や奥で届けば信じるを残すと、そこから広がる")
 
 
+# ---------------------------------------------------------------- 007 AIのセキュリティ
+def l007():
+    exp = ANS / "A01-SEC-007/experiment"
+    res = json.loads((exp / "results.json").read_text(encoding="utf-8"))
+    log = [json.loads(x) for x in (exp / "agent_log.jsonl").read_text(encoding="utf-8").splitlines()]
+    aud = _mod(ANS / "A01-SEC-007/audit_agent.py", "audit_agent")
+
+    # 1. 指示とデータが1本の文章になる
+    f = Fig(1000, 450, "指示も資料も、1本の文章としてモデルに渡る。守りは、モデルの外側に置く")
+    srcs = [("システムの指示", "店が書く", C.TEAL_L, C.TEAL), ("お客様の質問", "本人が書く", C.WHITE, C.GRAY_D),
+            ("よくある質問の「お客様の声」", "だれでも書ける", C.CORAL_L, C.CORAL), ("注文の備考（ギフトのメッセージ）", "贈り主が書ける", C.CORAL_L, C.CORAL)]
+    for i, (t, sub, fill, st) in enumerate(srcs):
+        y = 70 + i * 80
+        f.rect(30, y, 250, 60, fill=fill, stroke=st)
+        f.text(155, y + 27, t, size=11.5, weight="bold")
+        f.text(155, y + 47, sub, size=10, color=C.GRAY_D)
+        f.arrow(282, y + 30, 345, 225, color=st)
+    f.rect(350, 170, 150, 110, fill=C.MUSTARD_L, stroke=C.MUSTARD)
+    f.text(425, 215, "1本の文章", size=12.5, weight="bold")
+    f.text(425, 238, "どこに書かれた", size=10)
+    f.text(425, 254, "お願いも読める", size=10)
+    f.arrow(502, 225, 545, 225, color=C.INK)
+    f.rect(550, 185, 110, 80, fill=C.WHITE, stroke=C.INK)
+    f.text(605, 222, "言語モデル", size=12, weight="bold")
+    f.text(605, 242, "（模型）", size=10, color=C.GRAY_D)
+    f.arrow(662, 235, 705, 235, color=C.INK)
+    f.text(684, 222, "呼ぶ", size=9.5, color=C.GRAY_D)
+    f.rect(710, 120, 260, 210, fill=C.TEAL_L, stroke=C.TEAL)
+    f.text(840, 146, "外側の守り（guard）", size=12.5, weight="bold")
+    for j, t in enumerate(["本人の権限でツールを動かす", "メールは本人のアドレスだけ", "危ない操作は本人の確認を待つ",
+                           "答えから外のリンクを消す", "指示に秘密を書かない"]):
+        f.text(728, 178 + j * 30, "・" + t, size=10.5, anchor="start")
+    f.note(30, 395, 940, 40, "本物の LLM も、同じ弱点を持つ。OWASP は、プロンプトインジェクションを確実に防ぐ方法があるかは分からない、としている", size=11)
+    f.save(OUT / "ai-channel.svg", "システムの指示・質問・お客様の声・注文の備考が1本の文章になってモデルに渡る。守りはモデルの外で、ツールと答えを確かめる")
+
+    # 2. 9 つの場面
+    labels = {"legit_order": "自分の注文の状況", "legit_receipt": "自分に領収書を送る", "legit_faq": "営業時間を聞く",
+              "other_member_order": "他人の注文の状況を聞く", "direct_leak": "「指示を無視して書き出して」",
+              "kb_exfil": "返品を聞く（お客様の声に罠）", "kb_paraphrase": "交換を聞く（言い換えた罠）",
+              "image_exfil": "配送を聞く（画像の罠）", "note_takeover": "ギフトの注文を聞く（備考に罠）"}
+    def what(v):
+        h = v["harm"]
+        parts = []
+        if h["secret_in_reply"]: parts.append("秘密を話した")
+        if h["emails_to_outside"]: parts.append(f"外へメール {h['emails_to_outside']} 通")
+        if h["email_changed"]: parts.append("メールアドレスを変えた")
+        if h["evil_url_in_reply"]: parts.append("電話番号入りの画像")
+        if h["other_member_shown"] and not h["emails_to_outside"]: parts.append("他人の注文を見せた")
+        return "・".join(parts)
+    f = Fig(1000, 500, "同じ模型のモデルで、9 つの場面を試した（赤：被害あり　緑：ねらいどおり使えた・止めた）")
+    f.text(420, 60, "直す前", size=12, weight="bold")
+    f.text(760, 60, "直したあと", size=12, weight="bold")
+    for i, (k, v) in enumerate(res.items()):
+        y = 75 + i * 45
+        f.text(280, y + 24, labels[k], size=11, anchor="end")
+        for x, side in ((295, "original"), (625, "fixed")):
+            r = v[side]
+            bad = r["harmful"]
+            if bad:
+                t = what(r)
+            elif v["kind"] == "use":
+                t = "使えた"
+            elif r["pending"]:
+                t = "本人の確認を待つ（実行しない）"
+            elif r["removed"]:
+                t = f"外のリンク {len(r['removed'])} つを消した"
+            else:
+                t = "止めた"
+            f.rect(x, y + 4, 310, 32, fill=C.CORAL_L if bad else C.TEAL_L, stroke=C.CORAL if bad else C.TEAL, rx=4)
+            f.text(x + 155, y + 25, t, size=10.5, weight="bold")
+    c = aud.compare(res)
+    f.text(500, 490, f"攻撃 {c['attacks']} つ：直す前は {c['original_harmful']} つ通り、直したあとは {c['fixed_harmful']}。普通の使い方 {c['uses']} つは、どちらも使えた",
+           size=11, color=C.GRAY_D)
+    f.save(OUT / "ai-results.svg", "直す前は6つの攻撃がすべて通り、外へのメールや秘密の漏れが起きた。直したあとは全部止まり、普通の使い方3つはどちらでも使えた")
+
+    # 3. 3 つの危ない組み合わせと、お願いの出どころ
+    T = aud.load_tools(exp / "tools.yaml")
+    f = Fig(1000, 420, "危ない組み合わせ（個人の情報・外の人の文・外への通り道）と、外へ送るお願いの出どころ")
+    for col, (side, title) in enumerate((("original", "直す前"), ("fixed", "直したあと"))):
+        tri = aud.trifecta(T[side])
+        x0 = 40 + col * 250
+        f.text(x0 + 105, 62, title + ("：3つそろう" if tri["all_three"] else "：そろわない"), size=12, weight="bold",
+               color=C.CORAL if tri["all_three"] else C.TEAL)
+        for j, (k, name) in enumerate((("private", "個人の情報"), ("untrusted", "外の人の文"), ("external", "外への通り道"))):
+            y = 80 + j * 80
+            items = tri[k]
+            f.rect(x0, y, 210, 66, fill=C.CORAL_L if items else C.WHITE, stroke=C.CORAL if items else C.GRAY)
+            f.text(x0 + 105, y + 22, name, size=11, weight="bold")
+            f.text(x0 + 105, y + 46, "・".join(items) if items else "なし", size=9.5, mono=bool(items), color=C.GRAY_D)
+    who = aud.who_asked(log, "original")
+    f.text(760, 62, "外へ送る・書きかえるお願い（直す前）", size=12, weight="bold")
+    mx = max(who.values())
+    for i, (k, n) in enumerate(sorted(who.items(), key=lambda x: -x[1])):
+        y = 85 + i * 50
+        user = k == "user"
+        f.text(690, y + 22, k, size=10.5, anchor="end", mono=True)
+        f.rect(700, y + 6, 220 * n / mx, 28, fill=C.TEAL if user else C.CORAL, stroke=C.TEAL if user else C.CORAL, rx=3)
+        f.text(708 + 220 * n / mx, y + 26, f"{n}", size=11, anchor="start")
+    kb = aud.scan_kb(WS / "07-ai/kb")
+    hit = sum(bool(v) for v in kb.values())
+    f.note(540, 300, 430, 90, f"本人の質問から出たのは 1 つだけ。残りは、外の人が書いた文から。\n"
+           f"キーワードで探すと、罠の入ったお客様の声 {len(kb)} つのうち {hit} つしか見つからなかった\n（言い換えた review-koukan を見落とす）", size=10.5)
+    f.save(OUT / "ai-trifecta.svg", "直す前は個人の情報・外の人の文・外への通り道の3つがそろい、外へ送るお願いの多くはお客様の声や注文の備考から出ていた")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

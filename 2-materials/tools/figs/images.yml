@@ -698,3 +698,10 @@
   prompt: Flat vector illustration in warm muted colors (teal, coral, mustard, cream background), split into two halves. Left half, an office building drawn as a cutaway where one tall outer wall with a single guard surrounds open-plan rooms with no inner doors; a sneaky figure with a laptop who already got inside walks freely toward a safe, a filing cabinet and a server rack. Right half, the same rooms but each room is its own small locked capsule with a glass door, and in front of every door a small kiosk checks a person's badge and a laptop with a green check shield each time they try to enter; the sneaky figure is stopped at a door. Clean, friendly, educational style, simple shapes, soft shadows. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-26'
+- id: sec-ai
+  file: 2-materials/lessons/advanced/11-sec/img/ai.webp
+  aspect: '16:9'
+  alt: 左はお客様のメモの糸に引かれたロボットが、引き出しを開けて封筒を外の人に渡す。右はガラスの部屋で道具が少なく、引き出しは鍵付き、送り先は本人だけ
+  prompt: Flat illustration, wordless picture. Left side, a friendly round robot clerk at a cafe counter reads a pile of customer note cards; one card has a thin fishing line tied to it that leads to the robot's hand, pulling it toward an open drawer full of customer files and an envelope flying out of a window toward a hooded figure outside. Right side, the same robot sits inside a glass booth with only a few small tools on a short leash; a drawer is locked, an envelope can only go into a mailbox marked with the customer's own face icon, and a human staff member holds an approval stamp before a big lever can be pulled. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'

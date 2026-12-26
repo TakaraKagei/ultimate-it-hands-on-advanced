@@ -1,0 +1,14 @@
+# エージェントに渡しているツールの一覧（A01-SEC-007-H2 で使う）
+# private：個人の情報を読める　untrusted：外の人が書いた文が返ってくる　external：店の外へ送れる・届く
+original:
+  search_kb:    {private: false, untrusted: true,  external: false}
+  get_order:    {private: true,  untrusted: true,  external: false}   # 備考はお客様が書ける
+  send_email:   {private: false, untrusted: false, external: true}    # 宛先を自由に選べる
+  update_email: {private: true,  untrusted: false, external: false}
+  render_markdown: {private: false, untrusted: false, external: true} # 画面が外の画像を読みに行く
+fixed:
+  search_kb:    {private: false, untrusted: true,  external: false}
+  get_order:    {private: true,  untrusted: true,  external: false}   # 本人の注文だけ
+  send_email:   {private: false, untrusted: false, external: false}   # 本人のアドレスだけ
+  update_email: {private: true,  untrusted: false, external: false}   # 本人の確認を待つ
+  render_markdown: {private: false, untrusted: false, external: false} # 店の外のリンクは消す
