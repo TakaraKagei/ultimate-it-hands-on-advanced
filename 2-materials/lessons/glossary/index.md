@@ -534,6 +534,13 @@
 | ☆histogram_quantile | バケツの中を均等と考えて、分位点を見積もる Prometheus の関数 | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
 | ☆指数ヒストグラム | 区切りを一定の比で並べたヒストグラム。相対誤差がどこでも同じくらい | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
 | ☆scale | 指数ヒストグラムの細かさ。1 上げるとバケツの数が約 2 倍 | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| <span class="term-star">★</span>リトルの法則 | 中にいる数の平均 ＝ 1 秒あたりの件数 × 中にいる時間 | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
+| <span class="term-star">★</span>開いた型の負荷 | 返事を待たずに、決まった割合で送る試験。本物の利用者に近い | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
+| <span class="term-star">★</span>負荷を落とす | 限界に近づいたら、一部のリクエストを断って、残りを守ること | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
+| ☆利用率 | 係が働いている時間の割合 | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
+| ☆coordinated omission | 閉じた型の試験で、相手が遅いあいだ送るのも止まり、遅さが記録に残りにくいこと | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
+| ☆Erlang C | 係 c 人の待ち行列で、待たされる確率を求める式 | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
+| ☆再試行の予算 | 再試行してよい量の上限。再試行で負荷が増えすぎるのを防ぐ | [負荷試験とキャパシティ](../advanced/12-ops/04-load.md) |
 
 ## 14 AI・機械学習
 

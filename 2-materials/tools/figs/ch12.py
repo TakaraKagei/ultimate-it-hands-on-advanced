@@ -300,6 +300,94 @@ def l003():
     f.save(OUT / "hist-exp.svg", "scale 1から5でバケツは14から208個、誤差の上限は17.2%から1.1%。上限160個ならscale 4で、p99は122.4ms")
 
 
+# ---------------------------------------------------------------- 004 負荷試験とキャパシティ
+def l004():
+    exp = ANS / "A01-OPS-004/experiment"
+    Lt = _mod(ANS / "A01-OPS-004/loadtest.py", "loadtest")
+    Cp = _mod(ANS / "A01-OPS-004/capacity.py", "capacity_sol")
+    rd = lambda n: Lt.load(exp / f"{n}.jsonl")
+    st = Lt.steps(rd("client-ramp"), 8)
+
+    # 1. 量を上げたとき
+    f = Fig(1000, 400, "送る量を上げても、さばける量は 1 秒に約 163 件で止まり、遅さが急に伸びる")
+    X = lambda r: 90 + (r - 0) / 320 * 360
+    for k, (x0, title) in enumerate(((0, "さばけた量（1 秒あたり）"), (500, "p99（成功したもの）"))):
+        f.text(x0 + 90, 70, title, size=11.5, anchor="start", weight="bold")
+        f.line(x0 + 90, 320, x0 + 460, 320, color=C.INK)
+        f.line(x0 + 90, 90, x0 + 90, 320, color=C.INK)
+        for r in (0, 100, 200, 300):
+            f.text(x0 + X(r), 338, str(r), size=10, color=C.GRAY_D)
+        f.text(x0 + 275, 360, "送った量（1 秒あたり）", size=10.5, color=C.GRAY_D)
+    Y1 = lambda v: 320 - v / 320 * 230
+    f.line(X(0), Y1(0), X(320), Y1(320), color=C.GRAY, dash="4,4")
+    f.text(X(300), Y1(300) - 6, "送った分すべて", size=9.5, color=C.GRAY_D, anchor="end")
+    pts = " L".join(f"{X(s['rate']):.1f},{Y1(s['throughput']):.1f}" for s in st)
+    f.path("M" + pts, stroke=C.TEAL, sw=2.4)
+    for s in st:
+        f.circle(X(s["rate"]), Y1(s["throughput"]), 3.5, fill=C.TEAL, stroke=C.TEAL)
+        if s["shed"]:
+            top = Y1(s["throughput"] + s["shed"] / 8)
+            f.rect(X(s["rate"]) - 4, top, 8, Y1(s["throughput"]) - top, fill=C.CORAL_L, stroke=C.CORAL, rx=1)
+    f.text(X(300) + 8, Y1(250), "断った", size=10, anchor="start", color=C.CORAL)
+    for v in (100, 200, 300):
+        f.text(84, Y1(v) + 4, str(v), size=9.5, anchor="end", color=C.GRAY_D)
+    Y2 = lambda v: 320 - v / 360 * 230
+    f.line(500 + X(0), Y2(300), 500 + X(320), Y2(300), color=C.CORAL, dash="5,4")
+    f.text(500 + X(5), Y2(300) - 6, "SLO 300ms", size=10, anchor="start", color=C.CORAL)
+    pts = " L".join(f"{500 + X(s['rate']):.1f},{Y2(s['p99']):.1f}" for s in st)
+    f.path("M" + pts, stroke=C.MUSTARD, sw=2.4)
+    for s in st:
+        f.circle(500 + X(s["rate"]), Y2(s["p99"]), 3.5, fill=C.MUSTARD, stroke=C.MUSTARD)
+    for v in (100, 200, 300):
+        f.text(584, Y2(v) + 4, str(v), size=9.5, anchor="end", color=C.GRAY_D)
+    f.note(90, 372 - 4, 870, 26, "150 件までは p99 約 80ms。160 件で 181ms、175 件からは待ちの上限 40 で断り始め、p99 は約 320ms で横ばい", size=10.5)
+    f.save(OUT / "load-ramp.svg", "送る量を50から300件に上げると、さばける量は約163件で止まり、p99は150件まで約80ms、175件から約320msになった")
+
+    # 2. 閉じた型と開いた型
+    f = Fig(1000, 410, "同じ止まり方でも、返事を待って送る方法（閉じた型）では、遅さが見えにくい")
+    for k, (name, label, col) in enumerate((("client-closed", "閉じた型：8 人が返事を待ってから次を送る", C.TEAL), ("client-open", "開いた型：同じ量を決まった間隔で送る", C.CORAL))):
+        y0 = 70 + k * 150
+        rows = rd(name)
+        f.text(60, y0, label, size=11.5, anchor="start", weight="bold")
+        X2 = lambda t: 110 + t / 30000 * 840
+        Y = lambda v: y0 + 120 - min(v, 1500) / 1500 * 100
+        srv = rd(name.replace("client", "server"))
+        for st0 in sorted({round(min(x["start_ms"] for x in srv if x["end_ms"] - x["start_ms"] > 300 and abs(x["start_ms"] - c) < 5000) / 100) * 100
+                           for c in [x["start_ms"] for x in srv if x["end_ms"] - x["start_ms"] > 300]}):
+            f.rect(X2(st0), y0 + 18, X2(st0 + 1000) - X2(st0), 102, fill=C.GRAY, stroke="none", rx=0, opacity=0.25)
+        for r in rows:
+            if r["status"] == 200:
+                f.circle(X2(r["intended_ms"]), Y(Lt.latency(r)), 1.3, fill=col, stroke=col)
+        for v in (0, 500, 1000):
+            f.text(100, Y(v) + 4, f"{v}ms", size=9, anchor="end", color=C.GRAY_D)
+    om = Cp.omission(rd("client-closed"), rd("client-open"))
+    f.note(60, 368, 890, 30, f"灰色：サーバーが 1 秒止まった時間。閉じた型は p99 {om['closed']['q']}ms（500ms 超え {om['closed']['slow']} 件）、"
+           f"開いた型は p99 {om['open']['q']}ms（{om['open']['slow']} 件）。止まった間、閉じた型は送るのも止めている", size=10.5)
+    f.save(OUT / "load-omission.svg", "閉じた型はp99 89.1msで遅いものは24件。開いた型は同じ量でp99 982.8ms、遅いものは282件")
+
+    # 3. 式と実測
+    s = rd("server-ramp")
+    base = [x for x in s if x["arrive_ms"] < 4 * 8000 and x["status"] == 200]
+    svc = [x["end_ms"] - x["start_ms"] for x in base]
+    cs2 = Cp.scv(svc)
+    mu = 1000 / (sum(svc) / len(svc))
+    f = Fig(1000, 330, "待つ時間の平均：式の予想と、実際に測った値")
+    heads = ["送った量", "M/M/c の式", "ばらつきを入れた式", "実測"]
+    xs = [170, 390, 610, 830]
+    for x, h in zip(xs, heads):
+        f.text(x, 72, h, size=11.5, weight="bold")
+    for i, (r, idx) in enumerate(((50, 0), (100, 1), (125, 2), (150, 3))):
+        a, b = idx * 8000 + 1000, (idx + 1) * 8000
+        y = 88 + i * 40
+        f.rect(60, y, 880, 32, fill=C.WHITE, stroke=C.GRAY, rx=4)
+        vals = [f"{r} 件/秒", f"{Cp.mmc_wait_ms(4, r, mu):.1f}ms", f"{Cp.gg_wait_ms(4, r, mu, 0, cs2):.1f}ms", f"{Cp.measured_wait_ms(s, a, b):.1f}ms"]
+        for x, t in zip(xs, vals):
+            f.text(x, y + 21, t, size=12, mono=True)
+    f.note(60, 260, 880, 48, f"M/M/c は「でたらめな間隔で着き、処理の時間も大きくばらつく」と考える式。この実験は等しい間隔で送り、処理のばらつきも小さい（{cs2:.2f}）。\n"
+           "その分を掛けて直すと、実測に近づく。本番の着き方はもっとばらつくので、等しい間隔の試験は待ちを少なく見せる", size=10.5)
+    f.save(OUT / "load-model.svg", "150件のとき、M/M/cの式は90.6ms、ばらつきを入れた式は7.7ms、実測は9.3ms")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

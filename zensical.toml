@@ -133,6 +133,7 @@ nav = [
       "advanced/12-ops/01-slo.md",
       "advanced/12-ops/02-trace.md",
       "advanced/12-ops/03-histogram.md",
+      "advanced/12-ops/04-load.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",

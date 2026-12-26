@@ -740,3 +740,10 @@
   prompt: Flat illustration, wordless picture. A cafe back room where a worker sorts many small delivery parcels of different sizes into a row of open wooden crates; the crates on the left are narrow and the crates get wider and wider toward the right, like a staircase of widths. Most parcels pile up in the left crates, and only a few large parcels sit in the wide crates on the right. A second worker counts parcels by looking only at how full each crate is, holding a simple clipboard with tally marks drawn as small dots. In the background, three identical small cafe counters stand side by side, and one of them has a sleepy barista who occasionally pauses. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-26'
+- id: ops-load
+  file: 2-materials/lessons/advanced/12-ops/img/load.webp
+  aspect: '16:9'
+  alt: 4人の店員のカウンターの前で、ロープで列の長さを区切り、あふれた客にカードを渡す人。右では、ロープのない店の列が扉の外まで続いている
+  prompt: Flat illustration, wordless picture. A small cafe counter with exactly four baristas working side by side. On the left, a doorway where customers arrive at a steady pace, guided by a staff member holding a metronome. A short waiting line forms with a rope barrier that only holds a limited number of people; a polite staff member at the end of the rope gently turns extra customers away with a small bow and a card. On the far right, a separate scene shows the same counter without a rope, with an extremely long line snaking out of the door and customers looking at their watches, frustrated. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'
