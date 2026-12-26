@@ -1,0 +1,1714 @@
+{
+ "original": {
+  "rows": [
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 403,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 403,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 403,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 403,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   }
+  ],
+  "tricks": [
+   {
+    "user": "sato",
+    "action": "order:read",
+    "resource": "o2",
+    "headers": {
+     "X-Store": "s2"
+    },
+    "status": 200,
+    "why": "自分の店だけ"
+   },
+   {
+    "user": "sato",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "headers": {},
+    "status": 200,
+    "why": "画面でボタンを隠しているので、API では確かめていない"
+   },
+   {
+    "user": "tanaka",
+    "action": "order:read",
+    "resource": "o1",
+    "headers": {},
+    "status": 200,
+    "why": "店長の仕事なら OK"
+   },
+   {
+    "user": "audit",
+    "action": "menu:update",
+    "resource": "s1",
+    "headers": {},
+    "status": 200,
+    "why": "本部の人は全部できる（監査役も本部の所属）"
+   }
+  ]
+ },
+ "fixed": {
+  "rows": [
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 403,
+    "why": "条件を満たさない：resource.store == subject.store"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 403,
+    "why": "条件を満たさない：resource.store == subject.store"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "sato",
+    "role": "staff",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "条件を満たさない：resource.amount <= 5000"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "kimura",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "tanaka",
+    "role": "manager",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "area_east",
+    "role": "area_manager",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "hq",
+    "role": "hq_admin",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "sales:read",
+    "resource": "s1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "sales:read",
+    "resource": "s2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "sales:read",
+    "resource": "s3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o1",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o2",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o3",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:read",
+    "resource": "o4",
+    "status": 200,
+    "why": "決まりのとおり"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "order:refund",
+    "resource": "o4",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "employee:read_salary",
+    "resource": "e2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "employee:read_salary",
+    "resource": "e3",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "menu:update",
+    "resource": "s1",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "menu:update",
+    "resource": "s2",
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "audit",
+    "role": "auditor",
+    "action": "menu:update",
+    "resource": "s3",
+    "status": 403,
+    "why": "その役割ではできない"
+   }
+  ],
+  "tricks": [
+   {
+    "user": "sato",
+    "action": "order:read",
+    "resource": "o2",
+    "headers": {
+     "X-Store": "s2"
+    },
+    "status": 403,
+    "why": "条件を満たさない：resource.store == subject.store"
+   },
+   {
+    "user": "sato",
+    "action": "employee:read_salary",
+    "resource": "e1",
+    "headers": {},
+    "status": 403,
+    "why": "その役割ではできない"
+   },
+   {
+    "user": "tanaka",
+    "action": "order:read",
+    "resource": "o1",
+    "headers": {},
+    "status": 403,
+    "why": "条件を満たさない：relation(subject, 'can_manage', resource.store)"
+   },
+   {
+    "user": "audit",
+    "action": "menu:update",
+    "resource": "s1",
+    "headers": {},
+    "status": 403,
+    "why": "その役割ではできない"
+   }
+  ]
+ }
+}

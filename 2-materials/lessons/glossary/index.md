@@ -474,6 +474,13 @@
 | ☆AAD | 暗号化しないが、タグで確かめる関連データ | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
 | ☆ECB | ブロックを1つずつ同じ鍵で暗号化するモード。同じ平文は同じ暗号文になる | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
 | ☆ブラインドインデックス | 暗号化した値を探すための、鍵付きの HMAC の索引 | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
+| <span class="term-star">★</span>BOLA | オブジェクトのレベルの認可の穴。id を変えると、権限のないデータに届く | [認可の設計](../advanced/11-sec/04-authz.md) |
+| <span class="term-star">★</span>RBAC | 役割で、してよい操作を決める認可 | [認可の設計](../advanced/11-sec/04-authz.md) |
+| <span class="term-star">★</span>ABAC | 主体・対象・操作・環境の属性の条件で決める認可 | [認可の設計](../advanced/11-sec/04-authz.md) |
+| <span class="term-star">★</span>deny by default | 決まりに書いていないことは、すべて断ること | [認可の設計](../advanced/11-sec/04-authz.md) |
+| ☆ReBAC | 主体と対象の関係をたどって決める認可 | [認可の設計](../advanced/11-sec/04-authz.md) |
+| ☆BFLA | 機能のレベルの認可の穴。してはいけない操作を呼べる | [認可の設計](../advanced/11-sec/04-authz.md) |
+| ☆最小の権限 | 仕事に要る、いちばん少ない権限だけを渡すこと | [認可の設計](../advanced/11-sec/04-authz.md) |
 
 ## 14 AI・機械学習
 

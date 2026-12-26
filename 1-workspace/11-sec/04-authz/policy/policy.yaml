@@ -1,0 +1,31 @@
+# 店舗管理の認可の決まり（北村CTO・黒田さんと決めたもの）
+# 決まりに書いていないことは、すべて断る（deny by default）
+
+roles:                      # RBAC：役割ごとに、してよい操作
+  staff: [order:read]
+  manager: [sales:read, order:read, order:refund, employee:read_salary, menu:update]
+  area_manager: [sales:read, order:read]
+  auditor: [sales:read, order:read]
+  hq_admin: ["*"]
+
+rules:                      # ABAC：役割の許可に加えて、当てはまる条件はすべて満たす
+  - roles: [staff]
+    actions: ["*"]
+    when: "resource.store == subject.store"
+  - roles: [manager, area_manager]
+    actions: ["*"]
+    when: "relation(subject, 'can_manage', resource.store)"
+  - roles: [manager]
+    actions: [order:refund]
+    when: "resource.amount <= 5000"
+
+relations:                  # 関係による認可（ReBAC）の事実：[主体, 関係, 対象]
+  - [user:kimura, manager, store:s1]
+  - [user:tanaka, manager, store:s3]
+  - [user:area_east, area_manager, region:east]
+  - [store:s1, parent, region:east]
+  - [store:s2, parent, region:east]
+  - [store:s3, parent, region:west]
+
+derived:                    # 関係から決まる関係。"関係@たどる関係" は、たどった先でその関係を持つこと
+  can_manage: [manager, area_manager@parent]

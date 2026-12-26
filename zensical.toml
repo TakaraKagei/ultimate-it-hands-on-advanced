@@ -122,6 +122,7 @@ nav = [
       "advanced/11-sec/01-threat.md",
       "advanced/11-sec/02-web.md",
       "advanced/11-sec/03-crypto.md",
+      "advanced/11-sec/04-authz.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",

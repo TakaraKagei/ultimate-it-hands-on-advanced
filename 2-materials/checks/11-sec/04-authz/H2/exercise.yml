@@ -1,0 +1,10 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-SEC-004-H2
+lesson: A01-SEC-004
+target: 11-sec/04-authz    # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/sec/A01-SEC-004
+files:                     # 学習者が作るファイル
+  - audit_matrix.py
+needs:
+  - file: policy.py
+    from: A01-SEC-004-H1

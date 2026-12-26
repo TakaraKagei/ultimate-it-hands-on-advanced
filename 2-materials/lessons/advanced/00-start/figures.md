@@ -1383,3 +1383,17 @@ Flat illustration, wordless picture. A cafe seen in cross-section with four smal
 ```text
 Flat illustration, wordless picture. On the left, a homemade wooden box closed with a piece of string, and a curious person easily peeking inside and swapping a ticket inside it. On the right, a sturdy factory-made metal lockbox with a tamper-evident wax seal, a small key placed inside a second, larger locked safe, and a staff member calmly checking that the seal is unbroken. Clean, simple composition with lots of empty space, plain blocks of color, cafe back office setting. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### sec-authz
+
+![3つの店の部屋。受付が名札と決まりの本を見て1つの棚の鍵だけを渡す。地域の担当は点線で2つの店とだけつながる](../11-sec/img/authz.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 11-sec |
+| 表している場面 | 3つの店の部屋。受付が名札と決まりの本を見て1つの棚の鍵だけを渡す。地域の担当は点線で2つの店とだけつながる |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat illustration, wordless picture. A building with three cafe branches seen side by side as separate rooms. At the entrance, a calm receptionist checks a visitor's badge and a binder of rules before handing over a single key that only fits one room's cabinet. On one side, a person wearing a manager apron tries to open the cabinet in a different room and the drawer stays shut. Thin dotted lines connect a regional supervisor figure to two of the rooms but not the third. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

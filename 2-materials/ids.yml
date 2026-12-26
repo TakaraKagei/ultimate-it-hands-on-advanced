@@ -85,5 +85,6 @@ lessons:
   A01-SEC-001: 2-materials/lessons/advanced/11-sec/01-threat.md
   A01-SEC-002: 2-materials/lessons/advanced/11-sec/02-web.md
   A01-SEC-003: 2-materials/lessons/advanced/11-sec/03-crypto.md
+  A01-SEC-004: 2-materials/lessons/advanced/11-sec/04-authz.md
 
 renamed: {}

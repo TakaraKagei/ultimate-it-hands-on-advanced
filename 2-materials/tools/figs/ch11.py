@@ -370,6 +370,124 @@ def l003():
     f.save(OUT / "crypto-envelope.svg", "KEKが会員ごとのDEKを包み、DEKが中身を暗号化する。鍵の交換では、200件で書きかえが19,200バイトの包み直しと、824,800バイトのやり直しを比べた")
 
 
+# ---------------------------------------------------------------- 004 認可の設計
+def l004():
+    sys.path.insert(0, str(WS / "04-authz/app"))
+    from data import EMPLOYEES, ORDERS, STORES, USERS, resource
+    pol_m = _mod(ANS / "A01-SEC-004/policy.py", "policy")
+    am = _mod(ANS / "A01-SEC-004/audit_matrix.py", "audit_matrix")
+    exp_dir = ANS / "A01-SEC-004/experiment"
+    po = pol_m.load(WS / "04-authz/policy/policy.yaml")
+    acts = ["sales:read", "order:read", "order:refund", "employee:read_salary", "menu:update"]
+    res = {"sales:read": [resource("store", x) for x in STORES], "order:read": [resource("order", x) for x in ORDERS],
+           "order:refund": [resource("order", x) for x in ORDERS],
+           "employee:read_salary": [resource("employee", x) for x in EMPLOYEES], "menu:update": [resource("store", x) for x in STORES]}
+    users = list(USERS.values())
+    exp = am.expected(po, pol_m.evaluate, users, res, acts)
+    mx = json.loads((exp_dir / "matrix.json").read_text(encoding="utf-8"))
+
+    # 1. 全部の組み合わせの表（今の版と直した版）
+    cols = [(a, r["id"]) for a in acts for r in res[a]]
+    names = {"sales:read": "売上を見る", "order:read": "注文を見る", "order:refund": "返金", "employee:read_salary": "給料を見る",
+             "menu:update": "メニューを変える"}
+    roles = {"staff": "店員", "manager": "店長", "area_manager": "地域の担当", "hq_admin": "本部", "auditor": "監査役"}
+    f = Fig(1000, 640, "6 人 × 17 の操作を全部試した（赤：漏れ＝決まりでは断るのに許した　黄：壊れ＝許すべきなのに断った）")
+    cw, rh, x0 = 38, 30, 250
+    for panel, (ver, title) in enumerate([("original", "今の版"), ("fixed", "直した版")]):
+        got = am.measured(mx[ver]["rows"])
+        d = am.diff(exp, got)
+        y0 = 120 + panel * 260
+        f.text(20, y0 - 50, f"{title}：漏れ {len(d['leak'])}・壊れ {len(d['broken'])}", size=13, weight="bold", anchor="start",
+               color=C.CORAL if d["leak"] else C.TEAL)
+        if panel == 0:
+            xx = x0
+            for a in acts:
+                w = cw * len(res[a])
+                f.text(xx + w / 2, y0 - 34, names[a], size=10.5)
+                xx += w + 6
+        xx = x0
+        offs = {}
+        for a in acts:
+            for r in res[a]:
+                offs[(a, r["id"])] = xx
+                xx += cw
+            xx += 6
+        for (a, rid), x in offs.items():
+            f.text(x + cw / 2, y0 - 10, rid, size=8.5, color=C.GRAY_D, mono=True)
+        for i, u in enumerate(users):
+            y = y0 + i * rh
+            f.text(x0 - 10, y + 20, f"{u['id']}（{roles[u['role']]}{'・' + u['store'] if u['store'] else ''}）", size=10, anchor="end")
+            for (a, rid), x in offs.items():
+                k = (u["id"], a, rid)
+                if got[k] and not exp[k]:
+                    fill, stroke = C.CORAL, C.CORAL
+                elif exp[k] and not got[k]:
+                    fill, stroke = C.MUSTARD, C.MUSTARD
+                elif got[k]:
+                    fill, stroke = C.TEAL_L, C.TEAL
+                else:
+                    fill, stroke = C.WHITE, C.GRAY
+                f.rect(x + 2, y + 3, cw - 4, rh - 6, fill=fill, stroke=stroke, sw=1, rx=3)
+    f.text(x0, 612, "薄い緑：正しく許した　白：正しく断った", size=10.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "authz-matrix.svg", "今の版は漏れが40、壊れが5あった。店長は他店の注文や給料が見え、監査役はメニューを変えられた。直した版は漏れも壊れも0だった")
+
+    # 2. 3つの考え方
+    f = Fig(1000, 430, "役割・属性・関係を重ねて、1つの決まりで判定する")
+    f.rect(20, 60, 300, 330, fill=C.WHITE, stroke=C.GRAY)
+    f.text(170, 88, "RBAC：役割で決める", size=13, weight="bold")
+    for i, (role, perms) in enumerate(po["roles"].items()):
+        y = 110 + i * 54
+        f.pill(36, y, roles[role], fill=C.TEAL, size=11)
+        f.text(36, y + 42, "・".join(names.get(x, "全部") for x in perms), size=8.5, anchor="start", color=C.GRAY_D)
+    f.rect(350, 60, 300, 330, fill=C.WHITE, stroke=C.GRAY)
+    f.text(500, 88, "ABAC：属性の条件", size=13, weight="bold")
+    for i, r in enumerate(po["rules"]):
+        y = 120 + i * 88
+        f.text(366, y, "・".join(roles[x] for x in r["roles"]) + "：" + ("全部の操作" if "*" in r["actions"] else names[r["actions"][0]]),
+               size=10.5, anchor="start")
+        f.rect(366, y + 10, 268, 34, fill=C.MUSTARD_L, stroke=C.MUSTARD, rx=4)
+        f.text(500, y + 32, r["when"].replace("relation(subject, 'can_manage', resource.store)", "関係：can_manage がある"), size=10, mono=True)
+    f.rect(680, 60, 300, 330, fill=C.WHITE, stroke=C.GRAY)
+    f.text(830, 88, "ReBAC：関係をたどる", size=13, weight="bold")
+    pos = {"user:kimura": (720, 150), "user:tanaka": (720, 330), "user:area_east": (720, 240), "region:east": (830, 240),
+           "region:west": (830, 330), "store:s1": (930, 150), "store:s2": (930, 240), "store:s3": (930, 330)}
+    for s_, rel, o in po["relations"]:
+        (x1, y1), (x2, y2) = pos[s_], pos[o]
+        if rel == "parent":
+            f.line(x1, y1, x2, y2, color=C.GRAY_D, sw=1.2, dash="4,3")
+        else:
+            f.arrow(x1 + 20, y1, x2 - 24, y2, color=C.TEAL)
+    for k, (x, y) in pos.items():
+        f.rect(x - 34, y - 14, 68, 28, fill=C.TEAL_L if k.startswith("user") else C.WHITE, stroke=C.TEAL if k.startswith("user") else C.GRAY_D, rx=5)
+        f.text(x, y + 5, k.split(":")[1], size=10, mono=True)
+    f.text(830, 380, "点線：店はその地域に属す", size=9.5, color=C.GRAY_D)
+    f.text(830, 116, "can_manage = 店長 か、属す地域の担当", size=9.5, color=C.GRAY_D)
+    f.save(OUT / "authz-models.svg", "RBACは役割ごとの操作、ABACは店や金額の条件、ReBACは店長と地域の担当の関係をたどってcan_manageを決める")
+
+    # 3. 使っていない権限
+    log = [json.loads(x) for x in (exp_dir / "access_log.jsonl").read_text(encoding="utf-8").splitlines()]
+    unused = set(am.unused_permissions(po, log))
+    from collections import Counter
+    cnt = Counter((e["role"], e["action"]) for e in log)
+    f = Fig(1000, 360, f"30 日の記録（{len(log)} 回）で、役割ごとに使った回数（赤：一度も使っていない権限）")
+    y = 70
+    for role, perms in po["roles"].items():
+        if "*" in perms:
+            continue
+        f.text(170, y + 22, roles[role], size=12, anchor="end", weight="bold")
+        x = 190
+        for a in perms:
+            n = cnt[(role, a)]
+            un = (role, a) in unused
+            f.rect(x, y + 4, 150, 30, fill=C.CORAL_L if un else C.TEAL_L, stroke=C.CORAL if un else C.TEAL, rx=4)
+            f.text(x + 75, y + 24, f"{names[a]} {n}回", size=10.5)
+            x += 158
+        y += 52
+    f.note(40, 290, 920, 46, "使っていない権限は、取り上げる候補。ただし、月に1回しか使わない仕事もあるので、"
+           "持ち主に確かめてから外す（最小の権限）", size=11)
+    f.save(OUT / "authz-unused.svg", "30日の記録で、地域の担当と監査役は注文を見る権限を一度も使っていなかった。ほかの権限は使われていた")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()
