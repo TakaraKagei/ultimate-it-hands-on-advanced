@@ -1,0 +1,38 @@
+{
+  "_note": "13-03 の作り物のデータ。日ごとの、店舗から届いた売上の合計（円）と、検品の結果。",
+  "2026-12-01": {
+    "files": 120,
+    "sales": 10924480,
+    "gate": "pass",
+    "flaky": [
+      "extract_sales"
+    ]
+  },
+  "2026-12-02": {
+    "files": 119,
+    "sales": 10633910,
+    "gate": "warn",
+    "flaky": [
+      "report"
+    ]
+  },
+  "2026-12-03": {
+    "files": 113,
+    "sales": 12681340,
+    "gate": "stop",
+    "flaky": [
+      "extract_weather",
+      "extract_weather"
+    ]
+  },
+  "2026-12-04": {
+    "files": 120,
+    "sales": 10987120,
+    "gate": "pass",
+    "flaky": [
+      "extract_sales",
+      "extract_weather",
+      "extract_weather"
+    ]
+  }
+}

@@ -577,6 +577,10 @@
 | ☆データ契約 | 送る側と受け取る側で、データの形と中身の約束を文書にしたもの | [データの品質を守る](../advanced/13-data/02-quality.md) |
 | ☆参照の整合性 | ある列の値が、別の表に本当にあること | [データの品質を守る](../advanced/13-data/02-quality.md) |
 | ☆静かな壊れ方 | 形は正しいまま、中身が間違っていること。エラーで止まらない | [データの品質を守る](../advanced/13-data/02-quality.md) |
+| <span class="term-star">★</span>DAG | 向きがあり、輪がないグラフ。仕事のつながりを表す | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
+| <span class="term-star">★</span>upstream_failed | 前の仕事が失敗したので、動かさなかった状態 | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
+| ☆trigger rule | 前の仕事の状態から、動かすかを決める条件 | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
+| ☆バックフィル | 過去の日の分を、まとめて動かすこと | [ワークフローの道具](../advanced/13-data/03-workflow.md) |
 
 ## 14 AI・機械学習
 

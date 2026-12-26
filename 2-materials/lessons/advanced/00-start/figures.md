@@ -1607,3 +1607,17 @@ Flat illustration, wordless picture. Two warehouse workers searching for the sam
 ```text
 Flat illustration, wordless picture. The back door receiving area of a cafe. Delivery crates arrive on a short conveyor and pass through a simple wooden gate where a calm inspector with a clipboard checks each crate. Most crates pass into a neat storeroom. One crate holds a single gigantic coffee bean many times larger than normal and is stopped with a raised hand. A crate with mismatched odd items is placed on a separate side shelf behind a rope. On the conveyor there is an obvious empty gap where a crate is missing. In the background, a baker uses the clean ingredients from the storeroom. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### data-workflow
+
+![夜の厨房で、持ち場どうしが色のひもでつながり、指揮役が丸と矢印の板を動かす。鍋がふきこぼれた先のひもは灰色でゆるみ、別の人は火をつけ直し、端では鐘が鳴る](../13-data/img/workflow.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 13-data |
+| 表している場面 | 夜の厨房で、持ち場どうしが色のひもでつながり、指揮役が丸と矢印の板を動かす。鍋がふきこぼれた先のひもは灰色でゆるみ、別の人は火をつけ直し、端では鐘が鳴る |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe kitchen at night seen from above, with several cooking stations connected by colored strings showing which station waits for which. A calm coordinator stands at a big board of simple circles and arrows, moving small magnets. At one station a pot has boiled over and a cook raises a hand, and the strings leading from that station to the next stations are drawn loose and grey while those cooks wait with arms folded. At another station a cook is trying a second time to light a stove. At the far end, a small bell on a stand is still being rung by a helper. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

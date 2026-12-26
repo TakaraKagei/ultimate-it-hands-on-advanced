@@ -142,6 +142,7 @@ nav = [
       "advanced/13-data/index.md",
       "advanced/13-data/01-fast.md",
       "advanced/13-data/02-quality.md",
+      "advanced/13-data/03-workflow.md",
     ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",

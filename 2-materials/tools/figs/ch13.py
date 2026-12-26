@@ -164,6 +164,68 @@ def l002():
     f.save(OUT / "quality-forecast.svg", "確かめずに取りこむと、会社全体の予測が1.17倍、店舗77は16.7倍になった")
 
 
+# ---------------------------------------------------------------- 003 ワークフローの道具
+def l003():
+    D = _mod(ANS / "A01-DATA-003/dag.py", "dag")
+    R = _mod(ANS / "A01-DATA-003/runner.py", "runner_sol")
+    P = _mod(WS / "03-workflow/pipeline.py", "pipeline_wf")
+    wall, path = D.critical_path(P.DEPS, P.DURATION)
+    pos = {"extract_sales": (90, 90), "extract_stores": (90, 170), "extract_weather": (90, 300), "validate": (290, 130),
+           "load": (450, 130), "aggregate": (590, 210), "forecast": (740, 210), "report": (890, 210), "notify": (890, 310)}
+
+    def draw_graph(f, color_of, label_of):
+        for t, ps in P.DEPS.items():
+            for q in ps:
+                (x1, y1), (x2, y2) = pos[q], pos[t]
+                on = q in path and t in path
+                c = C.CORAL if on else C.GRAY_D
+                if x1 == x2:
+                    f.arrow(x1, y1 + 22, x2, y2 - 22, color=c)
+                else:
+                    f.arrow(x1 + 62, y1, x2 - 62, y2, color=c)
+        for t, (x, y) in pos.items():
+            fill, st = color_of(t)
+            f.rect(x - 62, y - 22, 124, 44, fill=fill, stroke=st, rx=6)
+            f.text(x, y - 3, t, size=10.5, weight="bold")
+            f.text(x, y + 13, label_of(t), size=9.5, color=C.GRAY_D)
+
+    # 1. つながり
+    f = Fig(1000, 380, f"夜の処理の DAG：同時に動かせば最短 {wall} 分（順に全部なら {sum(P.DURATION.values())} 分）")
+    draw_graph(f, lambda t: (C.CORAL_L, C.CORAL) if t in path else (C.TEAL_L, C.TEAL), lambda t: f"{P.DURATION[t]} 分")
+    f.note(250, 290, 480, 56, "赤い道すじ（いちばん長い道）が、全体の時間を決める。\n左の 3 つの取りこみは、同時に動かせる。notify は前が失敗しても動く（all_done）", size=10.5)
+    f.save(OUT / "workflow-dag.svg", "取りこみ3つは同時に動かせ、天気→集計→予測→報告→知らせの道が最も長く69分。順に全部なら96分")
+
+    # 2. 12/3 の状態
+    P.reset_flaky()
+    st = R.run_day("2026-12-03", P.DEPS, P.run_task, P.TRIGGER, retry_on=(P.TransientError,), no_retry=(P.DataError,))
+    col = {"success": (C.TEAL_L, C.TEAL), "failed": (C.CORAL_L, C.CORAL), "upstream_failed": (C.GRAY, C.GRAY_D)}
+    f = Fig(1000, 380, "12/3：検品（validate）で止まり、後ろの 4 つは upstream_failed。notify だけは動いて知らせた")
+    draw_graph(f, lambda t: col[st[t]["status"]], lambda t: f"{st[t]['status']}（{st[t]['attempts']} 回）")
+    f.note(250, 290, 480, 56, "天気は回線の失敗で 3 回目に成功（やり直す）。検品の stop はデータの誤りなので、\nやり直さない。送り直されたら、取りこみと、その後ろだけを動かす（64 分）", size=10.5)
+    f.save(OUT / "workflow-states.svg", "12/3は天気が3回目で成功、検品がfailed、後ろの4つがupstream_failed、知らせはsuccess")
+
+    # 3. 比べ
+    f = Fig(1000, 300, "同じ 4 日分を、cron の 1 本のスクリプトと、ワークフローで")
+    heads = ["", "終わった日", "12/4（回線が 3 回切れた）", "動いた分", "同じ日の重複", "送り直しの日"]
+    xs = [100, 240, 420, 600, 740, 880]
+    for x, h in zip(xs, heads):
+        f.text(x, 72, h, size=11, weight="bold")
+    rows = [("cron の 1 本", "2 日", "失敗（全体を 3 回やり直し）", "535 分", "12/2 が 2 回", "全部やり直し 96 分"),
+            ("ワークフロー", "3 日 ＋ 12/3 は止めて知らせた", "成功（仕事ごとにやり直し）", "484 分", "なし（上書き）", "続きから 64 分")]
+    for i, r in enumerate(rows):
+        y = 90 + i * 70
+        f.rect(30, y, 940, 58, fill=C.CORAL_L if i == 0 else C.TEAL_L, stroke=C.GRAY, rx=4)
+        for x, v in zip(xs, r):
+            if "＋" in v:
+                a, b = v.split(" ＋ ")
+                f.text(x, y + 24, a, size=11.5)
+                f.text(x, y + 42, "＋" + b, size=9.5, color=C.GRAY_D)
+            else:
+                f.text(x, y + 34, v, size=11.5, weight="bold" if x == 100 else "normal")
+    f.text(500, 270, "動いた分は、仕事の分 × 動かした回数の合計（作り物の時間）。重複は、売上を INSERT で足したために起きた", size=10, color=C.GRAY_D)
+    f.save(OUT / "workflow-compare.svg", "cronの1本で終わったのは2日だけで、12/2が重複し535分。ワークフローは3日終わり、12/3を止めて知らせ、重複なしで484分")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()
