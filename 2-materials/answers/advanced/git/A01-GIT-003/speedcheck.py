@@ -50,9 +50,9 @@ def run_bisect(repo, good, bad, script_args=(), env=None):
     git("bisect", "start", bad, good)
     r = git("bisect", "run", sys.executable, str(Path(__file__).resolve()), *script_args)
     log = git("bisect", "log").stdout
-    # 見つかったかは、出力の文（stdout か stderr か、Git の版で変わりうる）ではなく、
-    # 終わった時点の refs/bisect/bad（最初の悪いコミットを指す）で確かめる
-    found = "is the first bad commit" in (r.stdout + r.stderr)
+    # 出力の文は Git の版で変わる（新しい版は "is the first 'bad' commit" と引用符が付く）。
+    # 見つかったかは文の形をゆるく確かめ、コミットは終わった時点の refs/bisect/bad（最初の悪いコミット）から取る
+    found = re.search(r"is the first '?bad'? commit", r.stdout + r.stderr) is not None
     first = git("rev-parse", "refs/bisect/bad").stdout.strip() if found else None
     git("bisect", "reset")
     steps = len(re.findall(r"^git bisect (?:good|bad|skip) ", log, re.M))
