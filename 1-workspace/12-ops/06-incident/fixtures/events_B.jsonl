@@ -1,0 +1,17 @@
+{"t_min": 5, "who": "monitor", "kind": "alert", "text": "決済のエラーバジェットの消費が速い（1 時間で 14.4 倍を超えた）"}
+{"t_min": 6, "who": "me", "kind": "ack", "text": "知らせを受けたと返す"}
+{"t_min": 8, "who": "me", "kind": "declare", "text": "インシデントと宣言し、役割を決める（指揮：あなた、作業：佐藤、連絡：田中、記録：鈴木）", "roles": {"ic": "me", "ops": "sato", "comms": "tanaka", "scribe": "suzuki"}}
+{"t_min": 10, "who": "tanaka", "kind": "update", "text": "決済の一部が失敗しています。原因を調査中です。次は 15 分後に知らせます"}
+{"t_min": 13, "who": "sato", "kind": "finding", "text": "14:02 に、決済の不正チェックの設定を変更（新しい業者に切りかえ）", "action": "deploys"}
+{"t_min": 13, "who": "me", "kind": "chat", "text": "14:02 の変更を戻します。強い反対はありますか？ → なし"}
+{"t_min": 17, "who": "sato", "kind": "change", "text": "14:02 の設定の変更を元に戻す", "action": "rollback"}
+{"t_min": 22, "who": "sato", "kind": "observe", "text": "様子を見る"}
+{"t_min": 24, "who": "tanaka", "kind": "update", "text": "14:19 に設定を戻し、決済の失敗は止まりました。様子を見ています。次は 15 分後"}
+{"t_min": 24, "who": "kato", "kind": "chat", "text": "DB の CPU が高いが、毎日の集計なので関係なさそう。記録しておきます"}
+{"t_min": 29, "who": "sato", "kind": "escalate", "text": "新しい業者の窓口が、こちらの地域から時間切れになっている。業者が調査を始めた", "action": "vendor"}
+{"t_min": 34, "who": "sato", "kind": "observe", "text": "様子を見る"}
+{"t_min": 36, "who": "me", "kind": "handoff", "text": "鈴木さん、今から指揮をお願いします。よろしいですか → 鈴木：引き受けました", "to": "suzuki"}
+{"t_min": 38, "who": "tanaka", "kind": "update", "text": "失敗は 0 のまま。原因は新しい業者の窓口の時間切れ。業者が調査中。次は 15 分後"}
+{"t_min": 43, "who": "sato", "kind": "observe", "text": "様子を見る"}
+{"t_min": 44, "who": "suzuki", "kind": "resolve", "text": "解決したと宣言する"}
+{"t_min": 46, "who": "tanaka", "kind": "update", "text": "解決しました。振り返りを 3 日以内に共有します"}

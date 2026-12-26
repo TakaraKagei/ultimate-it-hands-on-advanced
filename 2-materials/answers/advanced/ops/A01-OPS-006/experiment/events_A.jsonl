@@ -1,0 +1,19 @@
+{"t_min": 5, "who": "monitor", "kind": "alert", "text": "決済のエラーバジェットの消費が速い（1 時間で 14.4 倍を超えた）"}
+{"t_min": 10, "who": "me", "kind": "observe", "text": "様子を見る"}
+{"t_min": 15, "who": "me", "kind": "observe", "text": "様子を見る"}
+{"t_min": 16, "who": "me", "kind": "ack", "text": "知らせを受けたと返す"}
+{"t_min": 21, "who": "me", "kind": "finding", "text": "決済の失敗は約 35%。DB の CPU は 85%（毎日の集計の時間）", "action": "dashboard"}
+{"t_min": 21, "who": "kato", "kind": "chat", "text": "DB の CPU が高い。DB が原因かも"}
+{"t_min": 31, "who": "kato", "kind": "change", "text": "DB を再起動する", "action": "restart_db"}
+{"t_min": 31, "who": "sato", "kind": "chat", "text": "決済のサーバーが足りないのでは"}
+{"t_min": 39, "who": "sato", "kind": "change", "text": "決済のサーバーを増やす", "action": "scale_payment"}
+{"t_min": 44, "who": "me", "kind": "finding", "text": "決済の失敗は約 35%。DB の CPU は 85%（毎日の集計の時間）", "action": "dashboard"}
+{"t_min": 44, "who": "tanaka", "kind": "chat", "text": "営業から問い合わせが来ています。今どうなっていますか？"}
+{"t_min": 49, "who": "me", "kind": "observe", "text": "様子を見る"}
+{"t_min": 52, "who": "sato", "kind": "finding", "text": "14:02 に、決済の不正チェックの設定を変更（新しい業者に切りかえ）", "action": "deploys"}
+{"t_min": 52, "who": "sato", "kind": "chat", "text": "14:02 の設定変更が怪しい。原因を確かめてから戻したい"}
+{"t_min": 57, "who": "sato", "kind": "escalate", "text": "新しい業者の窓口が、こちらの地域から時間切れになっている。業者が調査を始めた", "action": "vendor"}
+{"t_min": 62, "who": "sato", "kind": "observe", "text": "様子を見る"}
+{"t_min": 66, "who": "sato", "kind": "change", "text": "14:02 の設定の変更を元に戻す", "action": "rollback"}
+{"t_min": 67, "who": "me", "kind": "resolve", "text": "解決したと宣言する"}
+{"t_min": 69, "who": "tanaka", "kind": "update", "text": "決済の障害は直りました"}

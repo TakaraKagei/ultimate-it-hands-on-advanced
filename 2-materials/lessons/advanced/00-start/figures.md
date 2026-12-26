@@ -1537,3 +1537,17 @@ Flat illustration, wordless picture. A small cafe counter with exactly four bari
 ```text
 Flat illustration, wordless picture. A fire drill at a cafe during calm daytime hours. A manager with a stopwatch and a clipboard calmly switches off one of three espresso machines behind the counter, while the baristas smoothly move orders to the other two machines. On the side, a small dessert display has its light turned off, and a barista simply serves coffee without dessert, still smiling. A guest at a table keeps drinking happily. A small group of staff stands behind a taped line on the floor watching carefully, one with a hand on a big friendly stop lever. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### ops-incident
+
+![ヘッドセットの指揮役がホワイトボードの前で指示を出し、レジを直す人・電話で客に知らせる人・時計の横で記録する人が動く。隅では2人が勝手に機械をいじる](../12-ops/img/incident-command.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 12-ops |
+| 表している場面 | ヘッドセットの指揮役がホワイトボードの前で指示を出し、レジを直す人・電話で客に知らせる人・時計の横で記録する人が動く。隅では2人が勝手に機械をいじる |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A busy cafe kitchen during a sudden problem with the payment counter. In the center, a calm leader wearing a headset stands at a small table with a large whiteboard showing only simple drawn shapes and arrows, pointing and assigning tasks with hand gestures. One staff member works on the cash register machine, another holds a phone and speaks politely to a group of waiting guests, and a third writes steadily in a notebook with a clock beside them. In a corner, two staff members who are not following the leader frantically poke at unrelated equipment, drawn faded and small. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

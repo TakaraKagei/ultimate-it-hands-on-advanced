@@ -466,6 +466,84 @@ def l005():
     f.save(OUT / "chaos-breaker.svg", "素朴な作り方は3件に1件が800ms以上。守りを入れた作り方は、最初の数件だけ300ms近くになり、その後ブレーカーがbを飛ばした")
 
 
+# ---------------------------------------------------------------- 006 インシデントの指揮
+def l006():
+    exp = ANS / "A01-OPS-006/experiment"
+    I = _mod(ANS / "A01-OPS-006/incident.py", "incident_sol")
+    data = {t: (I.load(exp / f"events_{t}.jsonl"), I.load(exp / f"metrics_{t}.jsonl")) for t in "AB"}
+
+    # 1. 役割
+    f = Fig(1000, 360, "インシデントの役割：指揮をする人は、直さない。全体を持ち、決めて、任せる")
+    f.rect(370, 70, 260, 90, fill=C.MUSTARD_L, stroke=C.MUSTARD)
+    f.text(500, 102, "指揮（インシデントコマンダー）", size=13.5, weight="bold")
+    f.text(500, 126, "全体の状況を持つ・役割を決める", size=10.5)
+    f.text(500, 144, "決める・引き継ぐ。自分では直さない", size=10.5)
+    roles = [(40, "作業（ops）", "システムを変えるのは\nこの人たちだけ"), (290, "連絡（comms）", "関係者に、決まった\n間隔で状況を知らせる"),
+             (540, "記録（scribe）", "時刻と、決めたこと・\nしたことを書き残す"), (790, "専門家・業者", "呼ばれて調べる。\n作業の人に伝える")]
+    for x, a, b in roles:
+        f.rect(x, 220, 200, 100, fill=C.TEAL_L, stroke=C.TEAL)
+        f.text(x + 100, 250, a, size=13, weight="bold")
+        for j, line in enumerate(b.split("\n")):
+            f.text(x + 100, 276 + j * 18, line, size=10.5)
+        f.line(500, 160, x + 100, 220, color=C.GRAY_D)
+    f.text(500, 350, "Google の SRE の本の 4 つの役割（指揮・作業・連絡・計画）と、PagerDuty の記録・専門家の役割を合わせたもの", size=10, color=C.GRAY_D)
+    f.save(OUT / "ic-roles.svg", "指揮をする人を中心に、作業・連絡・記録・専門家の役割を分ける。システムを変えるのは作業の人だけ")
+
+    # 2. 時間の流れ
+    f = Fig(1000, 440, "同じ障害を、2 つのチームが対応した：失敗の割合と、したこと")
+    X = lambda t: 90 + t / 80 * 860
+    marks = {"ack": ("受", C.INK), "declare": ("宣", C.MUSTARD), "update": ("知", C.TEAL), "change": ("変", C.CORAL),
+             "escalate": ("呼", C.GRAY_D), "handoff": ("引", C.MUSTARD), "resolve": ("解", C.INK)}
+    for k, (t, lab) in enumerate((("A", "チーム A：宣言なし・役割なし"), ("B", "チーム B：宣言して役割を分けた"))):
+        ev, me = data[t]
+        y0 = 70 + k * 170
+        f.text(90, y0, lab, size=12, anchor="start", weight="bold")
+        Y = lambda r: y0 + 110 - r * 85
+        pts = [f"{X(m['t_min']):.1f},{Y(m['failed'] / m['requests']):.1f}" for m in me]
+        f.path("M" + f"{X(0):.1f},{Y(0):.1f} L" + " L".join(pts) + f" L{X(me[-1]['t_min']):.1f},{Y(0):.1f} Z", fill=C.CORAL_L, stroke=C.CORAL, sw=1.2)
+        f.line(X(0), Y(0), X(80), Y(0), color=C.INK)
+        f.text(84, Y(1) + 4, "100%", size=9, anchor="end", color=C.GRAY_D)
+        f.text(84, Y(0.35) + 4, "35%", size=9, anchor="end", color=C.GRAY_D)
+        lastx = {}
+        for e in ev:
+            if e["kind"] not in marks:
+                continue
+            ch, col = marks[e["kind"]]
+            x = X(e["t_min"])
+            row = 0
+            while abs(lastx.get(row, -99) - x) < 16:
+                row += 1
+            lastx[row] = x
+            f.circle(x, y0 + 128 + row * 18, 8, fill=C.WHITE, stroke=col)
+            f.text(x, y0 + 132 + row * 18, ch, size=9.5, color=col, weight="bold")
+    for t in range(0, 81, 10):
+        f.text(X(t), 425, f"{t} 分", size=9.5, color=C.GRAY_D)
+    f.text(950, 425, "", size=9)
+    f.note(560, 52, 390, 26, "受：受けた 宣：宣言 知：知らせ 変：変えた 呼：呼んだ 引：引継ぎ 解：解決", size=9.5)
+    f.save(OUT / "ic-timeline.svg", "チームAは2回むだな変更をして68分で止まり、知らせは解決のあとの1回。チームBは宣言して19分で止まり、知らせを4回出した")
+
+    # 3. 比べ
+    rows = []
+    for t in "AB":
+        ev, me = data[t]
+        kt, im, ug = I.key_times(ev, me), I.impact(me), I.update_gaps(ev)
+        rows.append((t, kt, im, ug, len(I.freelancing(ev)), len(I.ineffective(ev, me))))
+    f = Fig(1000, 260, "数字で比べる（時刻は、影響が始まった 14:02 からの分）")
+    heads = ["", "受けた", "止まった", "解決", "失敗した決済", "予算の消費", "知らせの最長の間", "勝手な変更"]
+    xs = [70, 190, 290, 380, 500, 630, 770, 900]
+    for x, h in zip(xs, heads):
+        f.text(x, 72, h, size=11, weight="bold")
+    for i, (t, kt, im, ug, fl, _) in enumerate(rows):
+        y = 90 + i * 50
+        f.rect(30, y, 940, 40, fill=C.CORAL_L if t == "A" else C.TEAL_L, stroke=C.GRAY, rx=4)
+        vals = [f"チーム {t}", f"{kt['ack']} 分", f"{kt['mitigate']} 分", f"{kt['resolve']} 分", f"{im['failed']:,} 件", f"{im['budget_pct']}%", f"{ug['max_gap']} 分", f"{fl} 回"]
+        for x, v in zip(xs, vals):
+            f.text(x, y + 26, v, size=12, weight="bold" if x == 70 else "normal")
+    f.note(30, 200, 940, 40, "予算は、30 日で 1,300 万件・SLO 99.9% のときの 13,000 件。A は止まる前（67 分）に解決と宣言した。\n"
+           "A の勝手な変更 3 回のうち 2 回（DB の再起動・サーバーを増やす）は、失敗を減らさなかった", size=10.5)
+    f.save(OUT / "ic-compare.svg", "チームAは止まるまで68分、失敗7350件で予算の56.5%。チームBは19分、1815件で14.0%")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

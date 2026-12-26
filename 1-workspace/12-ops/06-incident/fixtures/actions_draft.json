@@ -1,0 +1,9 @@
+[
+  {"id": 1, "text": "設定を変えるときは、もっと気をつける", "owner": "", "due": "", "kind": ""},
+  {"id": 2, "text": "決済の設定の変更を、少しの利用者から順に広げる仕組みにする（カナリア）", "owner": "sato", "due": "2027-01-31", "kind": "prevent"},
+  {"id": 3, "text": "業者の窓口の時間切れの割合を見張り、5% を超えたら知らせる", "owner": "kato", "due": "2027-01-15", "kind": "detect"},
+  {"id": 4, "text": "佐藤さんに、変更の手順を徹底させる", "owner": "yamada", "due": "2027-01-10", "kind": "prevent"},
+  {"id": 5, "text": "決済の設定を 1 回の操作で戻せる手順を、当番の手順書に書く", "owner": "suzuki", "due": "2027-01-20", "kind": "mitigate"},
+  {"id": 6, "text": "DB を速くする", "owner": "kato", "due": "", "kind": "prevent"},
+  {"id": 7, "text": "障害のときに宣言と役割分担をする練習を、月に 1 回行う", "owner": "tanaka", "due": "2027-02-28", "kind": "mitigate"}
+]
