@@ -92,5 +92,6 @@ lessons:
   A01-SEC-008: 2-materials/lessons/advanced/11-sec/08-incident.md
   A01-OPS-001: 2-materials/lessons/advanced/12-ops/01-slo.md
   A01-OPS-002: 2-materials/lessons/advanced/12-ops/02-trace.md
+  A01-OPS-003: 2-materials/lessons/advanced/12-ops/03-histogram.md
 
 renamed: {}

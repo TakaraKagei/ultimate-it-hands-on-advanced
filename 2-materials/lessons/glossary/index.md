@@ -527,6 +527,13 @@
 | ☆traceparent | W3C Trace Context のヘッダー。version・trace-id・parent-id・flags | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
 | ☆自分だけの時間 | スパンの時間から、子のスパンが動いていた時間を引いたもの | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
 | ☆滝の図 | スパンを時間の横棒で並べた図。どこで時間を使ったかが見える | [OpenTelemetryと分散トレーシング](../advanced/12-ops/02-trace.md) |
+| <span class="term-star">★</span>ヒストグラム | 値を区切りごとのバケツに数えた記録。足し合わせられる | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| <span class="term-star">★</span>分位点は平均できない | 各サーバーの p99 を平均しても、全体の p99 にはならない | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| <span class="term-star">★</span>区切り（バケツの境目） | 見積もりの細かさを決める。SLO の境目に置く | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| ☆サマリー | サーバーが自分で計算した分位点。足し合わせられない | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| ☆histogram_quantile | バケツの中を均等と考えて、分位点を見積もる Prometheus の関数 | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| ☆指数ヒストグラム | 区切りを一定の比で並べたヒストグラム。相対誤差がどこでも同じくらい | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
+| ☆scale | 指数ヒストグラムの細かさ。1 上げるとバケツの数が約 2 倍 | [ヒストグラムと分位点](../advanced/12-ops/03-histogram.md) |
 
 ## 14 AI・機械学習
 

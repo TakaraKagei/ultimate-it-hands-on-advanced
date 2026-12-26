@@ -217,6 +217,89 @@ def l002():
     f.save(OUT / "trace-sampling.svg", "始まりで決めると、10%で失敗9本中2本、1%で0本しか残らない。後で決めると、失敗も遅いものも全部残る")
 
 
+# ---------------------------------------------------------------- 003 ヒストグラムと分位点
+def l003():
+    import math
+    exp = ANS / "A01-OPS-003/experiment"
+    H = _mod(ANS / "A01-OPS-003/histogram.py", "histogram_sol")
+    E = _mod(ANS / "A01-OPS-003/exphist.py", "exphist_sol")
+    lat = [json.loads(x) for x in (exp / "latency.jsonl").read_text(encoding="utf-8").splitlines()]
+    v = [x["ms"] / 1000 for x in lat]
+    rd = lambda k, n: H.parse_metrics((exp / f"metrics-{k}.txt").read_text(encoding="utf-8"), n)
+    summ = {k: rd(k, "menu_request_summary_seconds")["quantiles"][0.99] for k in "abc"}
+    merged = H.merge(*[rd(k, "menu_request_seconds")["buckets"] for k in "abc"])
+    COARSE = [0.01, 0.025, 0.05, 0.1, 0.25, 0.5, 1.0, 2.5]
+    SLO = [0.01, 0.025, 0.05, 0.075, 0.1, 0.15, 0.2, 0.3, 0.45, 0.6, 1.0, 2.5]
+    eh = E.ExpHist()
+    for x in v:
+        eh.record(x)
+    true99 = H.exact_quantile(v, 0.99)
+
+    # 1. p99 の出し方の比べ
+    rows = [("本当の p99（6,000 回を並べた）", true99, C.TEAL),
+            ("3 台のサマリーの p99 を平均", sum(summ.values()) / 3, C.CORAL),
+            ("3 台のサマリーの p99 のいちばん大きいもの", max(summ.values()), C.CORAL),
+            ("ヒストグラムを足して見積もる（今の区切り）", H.quantile(0.99, merged), C.MUSTARD),
+            ("区切りを 300ms のまわりに足して見積もる", H.quantile(0.99, H.from_values(v, SLO)), C.MUSTARD),
+            ("指数ヒストグラム（scale 4、104 個）", eh.quantile(0.99), C.TEAL),
+            ("（参考）平均の時間", sum(v) / len(v), C.GRAY_D)]
+    f = Fig(1000, 440, "同じ 6,000 回の記録から「p99」を出しても、出し方でこれだけ違う")
+    for i, (label, val, col) in enumerate(rows):
+        y = 70 + i * 48
+        f.text(370, y + 24, label, size=11.5, anchor="end")
+        w = 520 * val / 0.72
+        f.rect(385, y + 8, w, 26, fill=col, stroke="none", rx=3, opacity=0.7)
+        f.text(392 + w, y + 27, f"{val * 1000:.1f}ms", size=11.5, anchor="start", weight="bold")
+    f.line(385 + 520 * true99 / 0.72, 70, 385 + 520 * true99 / 0.72, 352, color=C.TEAL, dash="4,3")
+    f.note(40, 400, 920, 30, "分位点は平均できない。足してよいのはヒストグラム（バケツの数）。見積もりの正しさは区切りの細かさで決まる", size=10.5)
+    f.save(OUT / "hist-p99.svg", "本当のp99は123.8ms。サマリーのp99の平均は303.1ms、足したヒストグラムは201.2ms、区切りを足すと137.3ms、指数ヒストグラムは122.4ms")
+
+    # 2. 区切りと直線の見積もり
+    f = Fig(1000, 400, "バケツの中は「均等」と考えて見積もる：区切りが粗いと、p99 が大きくずれる")
+    X = lambda s: 70 + (math.log10(max(s, 0.008)) - math.log10(0.008)) / (math.log10(1.2) - math.log10(0.008)) * 880
+    fine = [0.008 * (1.2 / 0.008) ** (i / 60) for i in range(61)]
+    cnt = [sum(1 for x in v if fine[i] < x <= fine[i + 1]) for i in range(60)]
+    mx = max(cnt)
+    for i, c in enumerate(cnt):
+        h = 150 * (math.log1p(c) / math.log1p(mx))
+        f.rect(X(fine[i]), 230 - h, X(fine[i + 1]) - X(fine[i]) - 1, h, fill=C.TEAL_L, stroke="none", rx=0)
+    f.line(70, 230, 950, 230, color=C.INK)
+    for t in (0.01, 0.03, 0.1, 0.3, 1.0):
+        f.text(X(t), 248, f"{t * 1000:.0f}ms", size=10, color=C.GRAY_D)
+    for b in COARSE[:-1]:
+        f.line(X(b), 75, X(b), 230, color=C.MUSTARD, sw=1.4, dash="5,3")
+    for b in SLO[:-1]:
+        f.line(X(b), 232, X(b), 262, color=C.CORAL, sw=1.4)
+    f.text(70, 72, "黄の点線：今の区切り", size=10.5, anchor="start", color=C.MUSTARD)
+    f.text(70, 280, "赤の短い線：300ms のまわりに足した区切り", size=10.5, anchor="start", color=C.CORAL)
+    f.text(X(0.6), 110, "c の止まる遅さ", size=10.5, color=C.GRAY_D)
+    for val, col, lab, yy in ((true99, C.TEAL, "本当", 300), (H.quantile(0.99, H.from_values(v, COARSE)), C.MUSTARD, "今の区切り", 322), (H.quantile(0.99, H.from_values(v, SLO)), C.CORAL, "足した区切り", 344)):
+        f.circle(X(val), yy, 5, fill=col, stroke=col)
+        f.text(X(val) + 10, yy + 4, f"p99：{lab} {val * 1000:.0f}ms", size=10.5, anchor="start")
+    f.note(40, 360, 920, 30, "100〜250ms のバケツには 85 回が入っている。その中で均等と考えるので、p99 は 204ms と見積もられる（本当は 124ms）。縦は数の対数", size=10)
+    f.save(OUT / "hist-buckets.svg", "時間の分布と区切り。今の区切りでは100〜250msが1つのバケツで、p99は204msと見積もられる。区切りを足すと137msに近づく")
+
+    # 3. 指数ヒストグラム
+    f = Fig(1000, 330, "指数ヒストグラム：scale を 1 上げると、バケツは 2 倍、誤差の上限は約半分")
+    heads = ["scale", "区切りの比", "バケツの数", "誤差の上限", "p99", "本当との差"]
+    xs = [120, 250, 390, 530, 670, 820]
+    for x, h in zip(xs, heads):
+        f.text(x, 72, h, size=11.5, weight="bold")
+    for i, sc in enumerate((1, 2, 3, 4, 5)):
+        h = E.ExpHist(max_size=10 ** 6, max_scale=sc)
+        for x in v:
+            h.record(x)
+        p = h.quantile(0.99)
+        y = 90 + i * 38
+        fill = C.TEAL_L if sc == 4 else C.WHITE
+        f.rect(60, y, 860, 32, fill=fill, stroke=C.GRAY, rx=4)
+        vals = [str(sc), f"{E.base(sc):.3f}", str(h.buckets()), f"{E.max_relative_error(sc) * 100:.1f}%", f"{p * 1000:.1f}ms", f"{(p - true99) / true99 * 100:+.1f}%"]
+        for x, t in zip(xs, vals):
+            f.text(x, y + 21, t, size=11.5, mono=True)
+    f.note(60, 285, 860, 32, "バケツの数の上限が 160（OpenTelemetry の初期値）なら、この記録では scale 4 になる。3 台を足しても scale 4・104 個で、同じ答えになった", size=10.5)
+    f.save(OUT / "hist-exp.svg", "scale 1から5でバケツは14から208個、誤差の上限は17.2%から1.1%。上限160個ならscale 4で、p99は122.4ms")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

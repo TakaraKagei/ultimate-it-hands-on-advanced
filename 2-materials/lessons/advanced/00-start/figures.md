@@ -1495,3 +1495,17 @@ Flat illustration, wordless picture. A cafe manager stands beside a large glass 
 ```text
 Flat illustration, wordless picture. A cafe kitchen arranged as a line of five small stations from left to right (counter, order desk, pantry shelf, pricing scale, cash register). A single colored ticket clipped to a tray travels along the line, and each station worker staples a small stub of the same color to it with a tiny stopwatch icon, so the ticket grows a neat chain of stubs. At the pantry station the worker hands a box to the scale station but forgets the ticket, and the scale worker starts a separate ticket of a different color, looking puzzled. At the far right, a manager unrolls the long ticket chain like a timeline with bars of different lengths, one bar much longer than the others. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### ops-histogram
+
+![左ほど幅の狭い木箱に小包を仕分ける人と、箱の数だけを記録する人。奥の3つのカウンターのうち1つで店員が休んでいる](../12-ops/img/histogram.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 12-ops |
+| 表している場面 | 左ほど幅の狭い木箱に小包を仕分ける人と、箱の数だけを記録する人。奥の3つのカウンターのうち1つで店員が休んでいる |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat illustration, wordless picture. A cafe back room where a worker sorts many small delivery parcels of different sizes into a row of open wooden crates; the crates on the left are narrow and the crates get wider and wider toward the right, like a staircase of widths. Most parcels pile up in the left crates, and only a few large parcels sit in the wide crates on the right. A second worker counts parcels by looking only at how full each crate is, holding a simple clipboard with tally marks drawn as small dots. In the background, three identical small cafe counters stand side by side, and one of them has a sleepy barista who occasionally pauses. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

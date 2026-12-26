@@ -1,0 +1,20 @@
+# HELP menu_request_seconds 処理の時間
+# TYPE menu_request_seconds histogram
+menu_request_seconds_bucket{instance="c",le="0.01"} 0
+menu_request_seconds_bucket{instance="c",le="0.025"} 71
+menu_request_seconds_bucket{instance="c",le="0.05"} 377
+menu_request_seconds_bucket{instance="c",le="0.1"} 530
+menu_request_seconds_bucket{instance="c",le="0.25"} 537
+menu_request_seconds_bucket{instance="c",le="0.5"} 549
+menu_request_seconds_bucket{instance="c",le="1.0"} 571
+menu_request_seconds_bucket{instance="c",le="2.5"} 571
+menu_request_seconds_bucket{instance="c",le="+Inf"} 571
+menu_request_seconds_sum{instance="c"} 41.795929
+menu_request_seconds_count{instance="c"} 571
+# HELP menu_request_summary_seconds 処理の時間（このサーバーだけの分位点）
+# TYPE menu_request_summary_seconds summary
+menu_request_summary_seconds{instance="c",quantile="0.5"} 0.040618
+menu_request_summary_seconds{instance="c",quantile="0.9"} 0.079006
+menu_request_summary_seconds{instance="c",quantile="0.99"} 0.699095
+menu_request_summary_seconds_sum{instance="c"} 41.795929
+menu_request_summary_seconds_count{instance="c"} 571
