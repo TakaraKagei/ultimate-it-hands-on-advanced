@@ -670,3 +670,10 @@
   prompt: Flat illustration, wordless picture. A cafe seen in cross-section with four small scenes side by side. In the first, a customer hands an order slip with an extra long scribbled tail to a cook who follows it and opens a safe. In the second, a staff member is sent by a customer to fetch a photo, and walks through a staff-only back door to a shelf of private boxes. In the third, a customer holding a membership card is led by a stranger's flyer to sign a form at the counter. In the fourth, a sticky note from a customer is pinned on the shop's chalkboard and a staff member reads it as an instruction. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-26'
+- id: sec-crypto
+  file: 2-materials/lessons/advanced/11-sec/img/crypto.webp
+  aspect: '16:9'
+  alt: 手作りの木の箱は、ひもをほどけば中の券を入れかえられる。右は封のある金属の箱と、鍵をしまう金庫
+  prompt: Flat illustration, wordless picture. On the left, a homemade wooden box closed with a piece of string, and a curious person easily peeking inside and swapping a ticket inside it. On the right, a sturdy factory-made metal lockbox with a tamper-evident wax seal, a small key placed inside a second, larger locked safe, and a staff member calmly checking that the seal is unbroken. Clean, simple composition with lots of empty space, plain blocks of color, cafe back office setting. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-26'

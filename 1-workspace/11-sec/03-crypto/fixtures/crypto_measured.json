@@ -1,0 +1,71 @@
+{
+ "xor": {
+  "members": 200,
+  "homemade_recovered": 200,
+  "recovered_key_prefix": "komorebi2026",
+  "fixed_recovered": 1
+ },
+ "coupon": {
+  "homemade_redeem": {
+   "ok": true,
+   "discount": 95
+  },
+  "homemade_others_read": 200,
+  "fixed_redeem": {
+   "ok": false,
+   "discount": 0
+  },
+  "fixed_swap_to_other_member": {
+   "ok": false,
+   "discount": 0
+  },
+  "fixed_own": {
+   "ok": true,
+   "discount": 15
+  }
+ },
+ "ecb": {
+  "ecb_distinct": 195,
+  "ecb_largest_group": 2,
+  "gcm_distinct": 200,
+  "members": 200,
+  "plain_distinct": 195
+ },
+ "password": {
+  "members": 200,
+  "words": 1000,
+  "sha256_cracked": 122,
+  "sha256_seconds": 0.0003,
+  "sha256_per_second": 4210973,
+  "same_hash_groups": 5,
+  "largest_same_hash": 2,
+  "scrypt_params": {
+   "n": 131072,
+   "r": 8,
+   "p": 1
+  },
+  "scrypt_seconds_per_hash": 0.177,
+  "scrypt_estimated_hours_all": 9.8,
+  "scrypt_verify": [
+   true,
+   false
+  ]
+ },
+ "index": {
+  "sha256_per_second": 2532874,
+  "estimated_seconds_all_090": 39,
+  "subset": "090-75xx-xxxx（100 万通り）",
+  "subset_seconds": 0.41,
+  "subset_found": 3,
+  "members_in_subset": 3,
+  "hmac_index_example": "e56470b7a610339f…（鍵がないと作れない）"
+ },
+ "rotate": {
+  "records": 200,
+  "bytes_each": 4096,
+  "rewrap_ms": 0.5,
+  "reencrypt_ms": 1.4,
+  "bytes_rewritten_rewrap": 19200,
+  "bytes_rewritten_reencrypt": 824800
+ }
+}

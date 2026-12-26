@@ -468,6 +468,12 @@
 | ☆SameSite | 別のサイトからの要求に Cookie を付けるかを決める属性。Strict・Lax・None | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
 | ☆CSP | ページで動かしてよいスクリプトなどを、ヘッダーでブラウザに伝えるしくみ | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
 | ☆nonce | 1回だけ使う値。CSP では、その値を付けた `script` だけを動かす | [Webの脆弱性を攻めて直す](../advanced/11-sec/02-web.md) |
+| <span class="term-star">★</span>認証付きの暗号（AEAD） | 中身を隠すのと同時に、書きかえや付けかえを見つける暗号。AES-GCM が代表 | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
+| <span class="term-star">★</span>salt | パスワードごとに変える乱数。同じパスワードでも違うハッシュにし、表を使い回させない | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
+| <span class="term-star">★</span>封筒暗号 | データの鍵（DEK）を、鍵を包む鍵（KEK）で暗号化して保存するやり方 | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
+| ☆AAD | 暗号化しないが、タグで確かめる関連データ | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
+| ☆ECB | ブロックを1つずつ同じ鍵で暗号化するモード。同じ平文は同じ暗号文になる | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
+| ☆ブラインドインデックス | 暗号化した値を探すための、鍵付きの HMAC の索引 | [暗号を正しく使う](../advanced/11-sec/03-crypto.md) |
 
 ## 14 AI・機械学習
 

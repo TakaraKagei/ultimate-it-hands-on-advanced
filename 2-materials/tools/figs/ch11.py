@@ -253,6 +253,123 @@ def l002():
            "CSPのnonceではimgは入ったが動かなかった")
 
 
+# ---------------------------------------------------------------- 003 暗号を正しく使う
+def l003():
+    import math
+    m = json.loads((ANS / "A01-SEC-003/experiment/crypto_measured.json").read_text(encoding="utf-8"))
+
+    # 1. 自作の暗号を、攻撃者の立場で破った結果
+    x, c, e, pw, ix = m["xor"], m["coupon"], m["ecb"], m["password"], m["index"]
+    rows = [
+        ("電話番号（XOR）", "自分の平文と暗号文から、鍵の流れを取る",
+         f"{x['homemade_recovered']} 人中 {x['members']} 人の番号が読めた", "自分の 1 件だけ（nonce が毎回違う）"),
+        ("クーポン（CTR）", "鍵なしで、割引の 15 を 95 に書きかえる",
+         f"割引 {c['homemade_redeem']['discount']}% で受け付けた。ほかの {c['homemade_others_read']} 枚も読めた", "改ざんを見つけて拒否（GCM のタグ）"),
+        ("パスワード（SHA-256・salt なし）", f"{pw['words']} 語の表を1回作って当てる",
+         f"{pw['sha256_cracked']} 人分が {pw['sha256_seconds'] * 1000:.1f} ミリ秒で戻った", f"1回 {pw['scrypt_seconds_per_hash']} 秒・1人ずつ（scrypt）"),
+        ("電話番号の索引（SHA-256）", "090 で始まる番号を全部ハッシュして比べる",
+         f"全部でも約 {ix['estimated_seconds_all_090']} 秒（推定）", "鍵付きの HMAC（鍵がないと作れない）"),
+    ]
+    f = Fig(1000, 470, "山田さんの自作の暗号を、自分で会員登録した攻撃者として破った")
+    f.text(20, 62, "対象", size=12, weight="bold", anchor="start")
+    f.text(330, 62, "攻撃", size=12, weight="bold")
+    f.text(650, 62, "自作の版", size=12, weight="bold")
+    f.text(890, 62, "直した版", size=12, weight="bold")
+    for i, (a, how, res, fx) in enumerate(rows):
+        y = 78 + i * 92
+        f.text(20, y + 40, a, size=11.5, weight="bold", anchor="start")
+        f.rect(215, y + 12, 230, 56, fill=C.WHITE, stroke=C.GRAY_D)
+        f.text(330, y + 45, how, size=9.5)
+        f.rect(460, y + 12, 380, 56, fill=C.CORAL_L, stroke=C.CORAL)
+        f.text(650, y + 45, res, size=10.5)
+        f.rect(855, y + 12, 135, 56, fill=C.TEAL_L, stroke=C.TEAL)
+        lines = fx.split("（")
+        f.text(922, y + 38, lines[0], size=9.5)
+        if len(lines) > 1:
+            f.text(922, y + 56, "（" + lines[1], size=9)
+    f.save(OUT / "crypto-attacks.svg", "XORの電話番号は200人全部が読め、クーポンは割引95%に書きかえられ、パスワードは122人分がすぐ戻り、索引は約40秒で総当たりできた。直した版では防げた")
+
+    # 2. 認証付きの暗号（AES-GCM）と、nonce の使い回し
+    f = Fig(1000, 420, "AES-GCM：中身を隠すだけでなく、書きかえと「別の行への付けかえ」を見つける")
+    f.rect(30, 70, 120, 50, fill=C.MUSTARD_L, stroke=C.MUSTARD)
+    f.text(90, 100, "nonce 12 バイト", size=11)
+    f.rect(150, 70, 330, 50, fill=C.TEAL_L, stroke=C.TEAL)
+    f.text(315, 100, "暗号文（中身と同じ長さ）", size=11)
+    f.rect(480, 70, 120, 50, fill=C.CORAL_L, stroke=C.CORAL)
+    f.text(540, 100, "タグ 16 バイト", size=11)
+    f.text(315, 150, "毎回ランダム。同じ鍵で使い回さない", size=10.5, color=C.GRAY_D)
+    f.rect(650, 60, 320, 70, fill=C.WHITE, stroke=C.GRAY_D, dash="5,4")
+    f.text(810, 88, "AAD（暗号化しないが、タグで確かめる）", size=11)
+    f.text(810, 112, "例：会員の id「m0007」", size=11, mono=True)
+    f.arrow(650, 95, 602, 95, color=C.GRAY_D)
+    cases = [("自分のクーポンを、そのまま使う", "受け付けた（割引 15%）", True),
+             ("暗号文の 1 か所を書きかえて 95% に", "タグが合わず拒否", False),
+             ("ほかの会員のクーポンを、自分の id で使う", "AAD が違うので拒否", False)]
+    for i, (a, r, ok) in enumerate(cases):
+        y = 190 + i * 52
+        f.text(40, y + 22, a, size=11.5, anchor="start")
+        f.rect(470, y, 230, 34, fill=C.TEAL_L if ok else C.CORAL_L, stroke=C.TEAL if ok else C.CORAL, rx=4)
+        f.text(585, y + 22, r, size=11)
+    f.note(40, 355, 920, 46, "CTR や GCM で nonce を使い回すと、鍵の流れが同じになる。平文を1つ知るだけで、"
+           "同じ流れのほかの暗号文が読める（自作の版のクーポンで、200 枚すべて読めた）", size=11)
+    f.save(OUT / "crypto-gcm.svg", "AES-GCMはnonce・暗号文・タグからなり、AADもタグで確かめる。自分のクーポンは通り、書きかえと他人のクーポンの付けかえは拒否された")
+
+    # 3. パスワード：攻撃の手間（対数の目盛り）
+    sha = pw["sha256_seconds"]
+    scr_one = pw["scrypt_seconds_per_hash"] * pw["words"]
+    scr_all = pw["scrypt_estimated_hours_all"] * 3600
+    bars = [("SHA-256・salt なし（測定）", sha, C.CORAL, f"{sha * 1000:.1f} ミリ秒で {pw['sha256_cracked']} 人分"),
+            ("scrypt・1人だけ狙う（推定）", scr_one, C.TEAL, f"約 {scr_one / 60:.0f} 分"),
+            ("scrypt・200 人全員（推定）", scr_all, C.TEAL, f"約 {pw['scrypt_estimated_hours_all']} 時間")]
+    f = Fig(1000, 360, f"{pw['words']} 語の表を、200 人に試すのにかかる時間（このパソコン・Python で測定）")
+    lo, hi = math.log10(1e-4), math.log10(1e5)
+    x0, x1 = 300, 940
+
+    def px(v):
+        return x0 + (math.log10(v) - lo) / (hi - lo) * (x1 - x0)
+    for k in range(-4, 6):
+        xx = px(10 ** k)
+        f.line(xx, 70, xx, 250, color=C.GRAY, sw=0.8, dash="3,4")
+        lab = {-3: "1ミリ秒", 0: "1秒", 2: "100秒", 4: "1万秒"}.get(k)
+        if lab:
+            f.text(xx, 268, lab, size=10, color=C.GRAY_D)
+    for i, (name, v, col, lab) in enumerate(bars):
+        y = 80 + i * 56
+        f.text(x0 - 12, y + 24, name, size=11.5, anchor="end")
+        f.rect(x0, y + 6, max(px(v) - x0, 4), 30, fill=col, stroke=col, rx=3)
+        f.text(min(px(v) + 8, 760), y + 26, lab, size=11, anchor="start", color=C.INK if px(v) + 8 < 760 else C.WHITE)
+    f.note(40, 290, 920, 50, "salt がないと、表を1回作れば全員に使える。同じパスワードの人は、同じハッシュになる"
+           f"（{pw['same_hash_groups']} 組）。scrypt は1回が遅く、salt が1人ずつ違うので、1人ずつやり直しになる", size=11)
+    f.save(OUT / "crypto-password.svg", "SHA-256でsaltなしなら0.3ミリ秒で122人分が戻った。scryptでは1人に約3分、200人で約10時間かかる推定")
+
+    # 4. 封筒暗号と鍵の交換
+    r = m["rotate"]
+    f = Fig(1000, 400, "封筒暗号：データの鍵（DEK）を、鍵を包む鍵（KEK）で包む")
+    f.rect(40, 70, 170, 70, fill=C.MUSTARD_L, stroke=C.MUSTARD)
+    f.text(125, 98, "KEK", size=13, weight="bold")
+    f.text(125, 120, "鍵の管理の仕組みの中", size=10)
+    for i in range(3):
+        y = 60 + i * 58
+        f.rect(300, y, 150, 44, fill=C.TEAL_L, stroke=C.TEAL)
+        f.text(375, y + 27, f"包んだ DEK（会員 {i + 1}）", size=10.5)
+        f.arrow(212, 105, 298, y + 22, color=C.MUSTARD)
+        f.rect(500, y, 230, 44, fill=C.WHITE, stroke=C.GRAY_D)
+        f.text(615, y + 27, f"中身（{r['bytes_each']} バイト）を DEK で暗号化", size=10.5)
+        f.arrow(452, y + 22, 498, y + 22, color=C.TEAL)
+    f.text(125, 160, "KEK を変えるときは", size=11, color=C.GRAY_D)
+    f.text(125, 178, "DEK を包み直すだけ", size=11, color=C.GRAY_D)
+    f.rect(760, 60, 210, 160, fill=C.WHITE, stroke=C.GRAY)
+    f.text(865, 88, f"{r['records']} 件で比べた", size=11.5, weight="bold")
+    f.text(865, 118, f"包み直す：{r['bytes_rewritten_rewrap']:,} バイト", size=11, color=C.TEAL)
+    f.text(865, 140, f"（{r['rewrap_ms']} ミリ秒）", size=10, color=C.TEAL)
+    f.text(865, 172, f"全部やり直す：{r['bytes_rewritten_reencrypt']:,} バイト", size=11, color=C.CORAL)
+    f.text(865, 194, f"（{r['reencrypt_ms']} ミリ秒）", size=10, color=C.CORAL)
+    f.note(40, 262, 920, 96, "KEK は DEK と別の所（クラウドの鍵の管理の仕組みなど）に置き、コードや Git には書かない。\n"
+           "どの KEK で包んだかを kid で残すので、古い KEK と新しい KEK が混ざっていても開ける。\n"
+           "包み直しは中身に触らないので、データが大きいほど差が開く", size=11)
+    f.save(OUT / "crypto-envelope.svg", "KEKが会員ごとのDEKを包み、DEKが中身を暗号化する。鍵の交換では、200件で書きかえが19,200バイトの包み直しと、824,800バイトのやり直しを比べた")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()
