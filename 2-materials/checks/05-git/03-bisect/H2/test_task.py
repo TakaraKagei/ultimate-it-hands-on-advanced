@@ -1,6 +1,8 @@
 """A01-GIT-003-H2 のチェック内容。"""
 
 import os
+import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -36,7 +38,14 @@ def test_3_git_bisect_run():
         repo = mk.make(Path(tmp) / "h")
         slow = git("log", "--format=%H", "--grep=重なりの確かめ方", cwd=repo)
         first, steps, skips = s.run_bisect(repo, "v1.0", "v2.0")
-        assert first == slow, "git bisect run で、最初の遅いコミットが見つからない"
+        if first != slow:
+            info = []
+            for tag in ("v1.0", "v2.0"):
+                git("checkout", "-q", tag, cwd=repo)
+                r = subprocess.run([sys.executable, str(TARGET / "speedcheck.py")], cwd=repo, capture_output=True, text=True)
+                info.append(f"{tag}：終了コード {r.returncode} {r.stderr.strip()[-120:]}")
+            git("checkout", "-q", "main", cwd=repo, check=False)
+            raise AssertionError("git bisect run で、最初の遅いコミットが見つからない（" + " ／ ".join(info) + f"、見つけたもの {first}）")
         assert 6 <= steps <= 12 and skips >= 0
         assert git("bisect", "log", cwd=repo, check=False) == "", "終わったら git bisect reset している"
         env = {**os.environ, "UITHO_NOISE": "0.2"}
