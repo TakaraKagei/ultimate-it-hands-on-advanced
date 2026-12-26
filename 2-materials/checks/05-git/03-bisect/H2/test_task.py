@@ -45,6 +45,12 @@ def test_3_git_bisect_run():
                 r = subprocess.run([sys.executable, str(TARGET / "speedcheck.py")], cwd=repo, capture_output=True, text=True)
                 info.append(f"{tag}：終了コード {r.returncode} {r.stderr.strip()[-120:]}")
             git("checkout", "-q", "main", cwd=repo, check=False)
+            run = [["git", "-C", str(repo), "bisect", "start", "v2.0", "v1.0"],
+                   ["git", "-C", str(repo), "bisect", "run", sys.executable, str(TARGET / "speedcheck.py")]]
+            for cmd in run:
+                r = subprocess.run(cmd, capture_output=True, text=True)
+                info.append(f"{cmd[3]}：{r.returncode} {(r.stdout + r.stderr).strip()[-300:]}")
+            subprocess.run(["git", "-C", str(repo), "bisect", "reset"], capture_output=True)
             raise AssertionError("git bisect run で、最初の遅いコミットが見つからない（" + " ／ ".join(info) + f"、見つけたもの {first}）")
         assert 6 <= steps <= 12 and skips >= 0
         assert git("bisect", "log", cwd=repo, check=False) == "", "終わったら git bisect reset している"
