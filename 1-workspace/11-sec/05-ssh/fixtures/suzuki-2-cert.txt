@@ -1,0 +1,17 @@
+suzuki-2-cert.pub:
+        Type: ssh-ed25519-cert-v01@openssh.com user certificate
+        Public key: ED25519-CERT SHA256:<指紋>
+        Signing CA: ED25519 SHA256:<指紋> (using ssh-ed25519)
+        Key ID: "suzuki@komorebi"
+        Serial: 2
+        Valid: from 2026-12-26T19:00:23 to 2026-12-26T20:00:23
+        Principals: 
+                jump
+                deploy
+        Critical Options: (none)
+        Extensions: 
+                permit-X11-forwarding
+                permit-agent-forwarding
+                permit-port-forwarding
+                permit-pty
+                permit-user-rc

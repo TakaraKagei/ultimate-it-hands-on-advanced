@@ -1,0 +1,41 @@
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/deploy:1
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/deploy:1
+Accepted publickey for deploy from <IP> port 36034 ssh2: ED25519 SHA256:<指紋>
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for deploy from <IP> port 36044 ssh2: ED25519-CERT SHA256:<指紋> ID suzuki@komorebi (serial 1) CA ED25519 SHA256:<指紋>
+Refusing certificate ID "tanaka@komorebi" serial=3 signed by ED25519 CA SHA256:<指紋> Certificate does not contain an authorized principal
+Accepted certificate ID "suzuki@komorebi" (serial 4) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "suzuki@komorebi" (serial 4) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for deploy from <IP> port 36058 ssh2: ED25519-CERT SHA256:<指紋> ID suzuki@komorebi (serial 4) CA ED25519 SHA256:<指紋>
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/deploy:1
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/deploy:1
+Accepted publickey for deploy from <IP> port 36062 ssh2: ED25519 SHA256:<指紋>
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/jump:1
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/jump:1
+Accepted publickey for jump from <IP> port 40644 ssh2: ED25519 SHA256:<指紋>
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for jump from <IP> port 40646 ssh2: ED25519-CERT SHA256:<指紋> ID suzuki@komorebi (serial 1) CA ED25519 SHA256:<指紋>
+Refusing certificate ID "suzuki@komorebi" serial=2 signed by ED25519 CA SHA256:<指紋> Certificate invalid: expired
+Accepted certificate ID "tanaka@komorebi" (serial 3) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "tanaka@komorebi" (serial 3) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for jump from <IP> port 40674 ssh2: ED25519-CERT SHA256:<指紋> ID tanaka@komorebi (serial 3) CA ED25519 SHA256:<指紋>
+Accepted certificate ID "tanaka@komorebi" (serial 3) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "tanaka@komorebi" (serial 3) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for jump from <IP> port 40686 ssh2: ED25519-CERT SHA256:<指紋> ID tanaka@komorebi (serial 3) CA ED25519 SHA256:<指紋>
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for jump from <IP> port 40694 ssh2: ED25519-CERT SHA256:<指紋> ID suzuki@komorebi (serial 1) CA ED25519 SHA256:<指紋>
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "suzuki@komorebi" (serial 1) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for jump from <IP> port 40702 ssh2: ED25519-CERT SHA256:<指紋> ID suzuki@komorebi (serial 1) CA ED25519 SHA256:<指紋>
+Received request from <IP> port 40702 to connect to host app port 80, but the request was denied.
+Authentication key ED25519-CERT SHA256:<指紋> revoked by file /etc/ssh/lab/revoked.krl
+Authentication key ED25519-CERT SHA256:<指紋> revoked by file /etc/ssh/lab/revoked.krl
+Accepted certificate ID "suzuki@komorebi" (serial 4) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted certificate ID "suzuki@komorebi" (serial 4) signed by ED25519 CA SHA256:<指紋> via /etc/ssh/lab/user_ca.pub
+Accepted publickey for jump from <IP> port 40744 ssh2: ED25519-CERT SHA256:<指紋> ID suzuki@komorebi (serial 4) CA ED25519 SHA256:<指紋>
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/jump:1
+Accepted key ED25519 SHA256:<指紋> found at /etc/ssh/lab/authorized_keys/jump:1
+Accepted publickey for jump from <IP> port 40746 ssh2: ED25519 SHA256:<指紋>

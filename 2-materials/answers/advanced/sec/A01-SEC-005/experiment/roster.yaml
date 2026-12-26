@@ -1,0 +1,16 @@
+# 社員の名簿と、チームごとに入ってよいアカウント（練習用。すべて架空）
+people:
+  suzuki: {team: sre, status: active}
+  tanaka: {team: support, status: active}
+  kimura: {team: dev, status: active}
+  yamada: {team: dev, status: active}
+  ishikawa: {team: sre, status: left, left_on: 2026-09-30}
+  deploy-bot: {team: ci, status: active}
+teams:
+  sre: [jump, deploy]
+  dev: [jump]
+  support: [jump, readonly]
+  ci: [deploy]
+environments:            # 証明書の長さの上限（時間）
+  prod: 8
+  staging: 24

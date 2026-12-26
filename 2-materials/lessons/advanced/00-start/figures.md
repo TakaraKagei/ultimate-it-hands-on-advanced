@@ -1397,3 +1397,17 @@ Flat illustration, wordless picture. On the left, a homemade wooden box closed w
 ```text
 Flat illustration, wordless picture. A building with three cafe branches seen side by side as separate rooms. At the entrance, a calm receptionist checks a visitor's badge and a binder of rules before handing over a single key that only fits one room's cabinet. On one side, a person wearing a manager apron tries to open the cabinet in a different room and the drawer stays shut. Thin dotted lines connect a regional supervisor figure to two of the rooms but not the third. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### sec-ssh
+
+![左は古い扉と、たくさんの合鍵。右は受付で時計の付いた通行証を受け取り、1つの通路を通ってサーバーの部屋へ向かう](../11-sec/img/ssh.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 11-sec |
+| 表している場面 | 左は古い扉と、たくさんの合鍵。右は受付で時計の付いた通行証を受け取り、1つの通路を通ってサーバーの部屋へ向かう |
+| 作った日 | 2026-12-26 |
+
+```text
+Flat illustration, wordless picture. Left side, an old office door with many copies of old metal keys hanging on a hook board, one dusty key belonging to someone who has left, still able to open the door. Right side, a security desk at a single gate where a staff member receives a day pass card with a small clock symbol from a trusted issuer, then walks through one corridor to an inner server room, while a fake door off to the side is ignored. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

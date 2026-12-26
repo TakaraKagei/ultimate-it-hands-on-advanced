@@ -1,0 +1,94 @@
+{
+ "ishikawa_legacy_key": {
+  "ok": true,
+  "rc": 0,
+  "out": "OK deploy@a6303fe727c4",
+  "err": "",
+  "seconds": 0.16
+ },
+ "suzuki_cert": {
+  "ok": true,
+  "rc": 0,
+  "out": "OK deploy@a6303fe727c4",
+  "err": "",
+  "seconds": 0.17
+ },
+ "suzuki_expired": {
+  "ok": false,
+  "rc": 255,
+  "out": "",
+  "err": "jump@<IP>: Permission denied (publickey).",
+  "seconds": 0.06
+ },
+ "tanaka_wrong_principal": {
+  "ok": false,
+  "rc": 255,
+  "out": "",
+  "err": "deploy@app: Permission denied (publickey).",
+  "seconds": 0.13
+ },
+ "tanaka_bastion_only": {
+  "ok": true,
+  "rc": 0,
+  "out": "SSH-2.0-OpenSSH_10.2",
+  "err": "",
+  "seconds": 0.08
+ },
+ "jump_shell": {
+  "ok": false,
+  "rc": 1,
+  "out": "This account is not available",
+  "err": "",
+  "seconds": 5.05
+ },
+ "jump_forward_other": {
+  "ok": false,
+  "rc": 1,
+  "out": "",
+  "err": "stdio forwarding failed",
+  "seconds": 0.11
+ },
+ "rogue_with_ca": {
+  "ok": false,
+  "rc": 255,
+  "out": "",
+  "err": "Host key verification failed.",
+  "seconds": 0.04
+ },
+ "rogue_tofu_accept_new": {
+  "ok": true,
+  "rc": 0,
+  "out": "OK deploy@dd56c5b9e15b",
+  "err": "",
+  "seconds": 0.09
+ },
+ "krl_push_seconds": 0.13,
+ "suzuki_after_revoke": {
+  "ok": false,
+  "rc": 255,
+  "out": "",
+  "err": "jump@<IP>: Permission denied (publickey).",
+  "seconds": 0.06
+ },
+ "tanaka_after_revoke": {
+  "ok": false,
+  "rc": 1,
+  "out": "",
+  "err": "jump@<IP>: Permission denied (publickey).",
+  "seconds": 0.06
+ },
+ "suzuki_new_cert": {
+  "ok": true,
+  "rc": 0,
+  "out": "OK deploy@a6303fe727c4",
+  "err": "",
+  "seconds": 0.16
+ },
+ "ishikawa_still": {
+  "ok": true,
+  "rc": 0,
+  "out": "OK deploy@a6303fe727c4",
+  "err": "",
+  "seconds": 0.12
+ }
+}

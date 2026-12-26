@@ -488,6 +488,79 @@ def l004():
     f.save(OUT / "authz-unused.svg", "30日の記録で、地域の担当と監査役は注文を見る権限を一度も使っていなかった。ほかの権限は使われていた")
 
 
+# ---------------------------------------------------------------- 005 SSHの証明書と踏み台
+def l005():
+    exp = ANS / "A01-SEC-005/experiment"
+    res = json.loads((exp / "results.json").read_text(encoding="utf-8"))
+    certs = _mod(ANS / "A01-SEC-005/certs.py", "certs")
+
+    # 1. つなぎ方
+    f = Fig(1000, 430, "外から届くのは踏み台だけ。社内のサーバーへは、踏み台の転送（ProxyJump）で入る")
+    f.rect(30, 150, 150, 80, fill=C.WHITE, stroke=C.GRAY_D)
+    f.text(105, 182, "自分のパソコン", size=12, weight="bold")
+    f.text(105, 204, "鍵＋証明書", size=10.5, color=C.GRAY_D)
+    f.rect(330, 130, 220, 120, fill=C.MUSTARD_L, stroke=C.MUSTARD)
+    f.text(440, 158, "踏み台（jump）", size=12.5, weight="bold")
+    f.text(440, 182, "127.0.0.1:2222", size=10.5, mono=True)
+    f.text(440, 204, "シェルなし（nologin）", size=10.5)
+    f.text(440, 226, "転送は app:22 だけ", size=10.5)
+    f.rect(700, 130, 260, 120, fill=C.TEAL_L, stroke=C.TEAL)
+    f.text(830, 158, "社内のサーバー（deploy）", size=12.5, weight="bold")
+    f.text(830, 182, "外にポートを出していない", size=10.5)
+    f.text(830, 204, "証明書の principals を確かめる", size=10.5)
+    f.text(830, 226, "失効の一覧（KRL）を確かめる", size=10.5)
+    f.rect(310, 105, 670, 170, fill="none", stroke=C.GRAY, dash="6,4")
+    f.text(960, 125, "Docker のネットワーク", size=10, anchor="end", color=C.GRAY_D)
+    f.arrow(182, 190, 328, 190, label="ssh", color=C.INK)
+    f.arrow(552, 190, 698, 190, label="-W app:22", color=C.TEAL)
+    f.text(625, 268, "-W app:80 は断られた", size=10.5, color=C.CORAL)
+    f.rect(330, 320, 220, 70, fill=C.CORAL_L, stroke=C.CORAL)
+    f.text(440, 348, "偽のサーバー", size=12.5, weight="bold")
+    f.text(440, 370, "127.0.0.1:2223（別の CA の印）", size=10, mono=False)
+    f.arrow(105, 232, 328, 355, color=C.CORAL, dash="5,4")
+    f.text(30, 360, "ホストの CA を信じる設定なら", size=10.5, anchor="start", color=C.CORAL)
+    f.text(30, 380, "Host key verification failed", size=10.5, anchor="start", color=C.CORAL, mono=True)
+    f.save(OUT / "ssh-paths.svg", "パソコンから踏み台へsshし、踏み台の転送で社内のサーバーへ入る。踏み台はシェルなしでapp:22だけ転送し、偽のサーバーはホストのCAで見破った")
+
+    # 2. 実験の結果
+    rows = [("石川さんの古い鍵（辞めた人）", "ishikawa_legacy_key"), ("鈴木さんの証明書（8 時間）", "suzuki_cert"),
+            ("鈴木さんの期限切れの証明書", "suzuki_expired"), ("田中さん：principals に deploy がない", "tanaka_wrong_principal"),
+            ("田中さん：踏み台を通るだけ", "tanaka_bastion_only"), ("踏み台でシェルを開く", "jump_shell"),
+            ("踏み台から app:80 へ転送", "jump_forward_other"), ("偽のサーバー（ホストの CA あり）", "rogue_with_ca"),
+            ("偽のサーバー（accept-new・初めて）", "rogue_tofu_accept_new"), ("失効させた鈴木さんの証明書", "suzuki_after_revoke"),
+            ("失効させた田中さん（id で）", "tanaka_after_revoke"), ("鈴木さんに新しい証明書", "suzuki_new_cert"),
+            ("石川さんの古い鍵（まだ）", "ishikawa_still")]
+    good = {"suzuki_cert", "tanaka_bastion_only", "suzuki_new_cert"}
+    f = Fig(1000, 600, "13 通りを試した（緑：正しく入れた　白：正しく断った　赤：入れてはいけないのに入れた）")
+    for i, (label, key) in enumerate(rows):
+        y = 60 + i * 40
+        r = res[key]
+        bad = r["ok"] and key not in good
+        fill, stroke = (C.CORAL_L, C.CORAL) if bad else ((C.TEAL_L, C.TEAL) if r["ok"] else (C.WHITE, C.GRAY_D))
+        f.text(330, y + 22, label, size=11.5, anchor="end")
+        f.rect(345, y + 4, 110, 30, fill=fill, stroke=stroke, rx=4)
+        f.text(400, y + 24, "入れた" if r["ok"] else "入れない", size=11, weight="bold")
+        f.text(470, y + 24, (r["out"] if r["ok"] else (r["err"] or r["out"]))[:58], size=10, anchor="start", mono=True, color=C.GRAY_D)
+    f.text(470, 590, f"失効の一覧（KRL）を配るのにかかった時間：{res['krl_push_seconds']} 秒。次のログインから断られた",
+           size=10.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "ssh-results.svg", "辞めた石川さんの古い鍵と、accept-newの偽のサーバーだけが、入れてはいけないのに入れた。期限切れ・principals違い・失効は断られた")
+
+    # 3. 記録で「だれが」分かるか
+    ev = certs.parse_log((exp / "sshd.log").read_text(encoding="utf-8").splitlines())
+    w = certs.who(ev)
+    f = Fig(1000, 300, "sshd の記録で、入った人を数えた（証明書なら Key ID が残る）")
+    mx = max(w.values())
+    for i, (name, n) in enumerate(sorted(w.items(), key=lambda x: -x[1])):
+        y = 70 + i * 50
+        unk = name.startswith("（")
+        f.text(300, y + 22, name, size=12, anchor="end", mono=not unk)
+        f.rect(315, y + 6, 500 * n / mx, 30, fill=C.CORAL if unk else C.TEAL, stroke=C.CORAL if unk else C.TEAL, rx=3)
+        f.text(325 + 500 * n / mx, y + 26, f"{n} 回", size=11, anchor="start")
+    f.note(40, 230, 920, 50, "ただの鍵の記録は「鍵の指紋」だけ。だれの鍵かは、別の台帳で引くしかない。"
+           "証明書の記録には Key ID と serial が残り、失効にも使える", size=11)
+    f.save(OUT / "ssh-audit.svg", "記録で入った回数を数えると、suzuki@komoreviが6回、tanaka@komoreviが2回、だれか分からない鍵が4回だった".replace("komorevi", "komorebi"))
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

@@ -1,0 +1,7 @@
+[
+ {"serial": 101, "key_id": "suzuki@komorebi", "valid_to": "2026-12-27T04:00:00"},
+ {"serial": 102, "key_id": "ishikawa@komorebi", "valid_to": "2026-12-26T23:00:00"},
+ {"serial": 103, "key_id": "ishikawa@komorebi", "valid_to": "2026-09-30T18:00:00"},
+ {"serial": 104, "key_id": "tanaka@komorebi", "valid_to": "2026-12-26T19:00:00"},
+ {"serial": 105, "key_id": "kimura@komorebi", "valid_to": "2026-12-28T09:00:00"}
+]

@@ -481,6 +481,13 @@
 | ☆ReBAC | 主体と対象の関係をたどって決める認可 | [認可の設計](../advanced/11-sec/04-authz.md) |
 | ☆BFLA | 機能のレベルの認可の穴。してはいけない操作を呼べる | [認可の設計](../advanced/11-sec/04-authz.md) |
 | ☆最小の権限 | 仕事に要る、いちばん少ない権限だけを渡すこと | [認可の設計](../advanced/11-sec/04-authz.md) |
+| <span class="term-star">★</span>SSH証明書 | CA が公開鍵に署名したもの。期限・principals・serial を持つ | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| <span class="term-star">★</span>踏み台 | 社内のサーバーへの入口を1つにするサーバー。通るだけで、作業はしない | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| <span class="term-star">★</span>ProxyJump | 踏み台を通して、目的のサーバーへつなぐ ssh の機能（`-J`） | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| ☆principals | 証明書で入ってよいアカウントや役割の名前 | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| ☆KRL | 期限より前に無効にした証明書や鍵の一覧 | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| ☆ホストの証明書 | サーバーの鍵に CA が署名したもの。偽のサーバーを見破る | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
+| ☆FIDO2 | 秘密鍵をセキュリティキーの中に閉じこめ、タッチや PIN を求めるしくみ | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
 
 ## 14 AI・機械学習
 

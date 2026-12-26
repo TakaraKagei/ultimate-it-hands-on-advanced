@@ -1,0 +1,20 @@
+# 11-05 の練習用の sshd の設定
+HostKey /etc/ssh/lab/host_ed25519
+HostCertificate /etc/ssh/lab/host_ed25519-cert.pub
+TrustedUserCAKeys /etc/ssh/lab/user_ca.pub
+AuthorizedPrincipalsFile /etc/ssh/lab/principals/%u
+AuthorizedKeysFile /etc/ssh/lab/authorized_keys/%u
+RevokedKeys /etc/ssh/lab/revoked.krl
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no
+LogLevel VERBOSE
+AllowTcpForwarding no
+X11Forwarding no
+
+# 踏み台の jump：シェルは使わせず、社内のサーバーの 22 番への転送だけを許す
+Match User jump
+    AllowTcpForwarding yes
+    PermitOpen app:22
+    PermitTTY no
+    ForceCommand /sbin/nologin
