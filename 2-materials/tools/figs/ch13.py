@@ -442,6 +442,79 @@ def l006():
     f.save(OUT / "stream-tradeoff.svg", "待ち0秒は捨てる注文293件で正しい窓1個、900秒待つと全部正しいが結果まで約15分。30秒待ち900秒受けつけなら34秒で出し、135回出し直して全部正しい")
 
 
+# ---------------------------------------------------------------- 007 ダッシュボードの見せ方
+def l007():
+    Ck = _mod(ANS / "A01-DATA-007/chartcheck.py", "chartcheck")
+    Db = _mod(ANS / "A01-DATA-007/dashboard.py", "dashboard_sol")
+    spec = Ck.load(ANS / "A01-DATA-007/experiment/yamada_dashboard.json")
+    summ = Db.load(ANS / "A01-DATA-007/experiment/summary.json")
+    bar = next(c for c in spec["charts"] if c["id"] == "region_bar")
+    data = sorted(bar["data"], key=lambda x: -x[1])
+
+    # 1. 棒の下を切ると
+    f = Fig(1000, 380, "同じ地域別の売上：棒の下を 1,500 万円で切ると（左）、0 から描くと（右）")
+    for k, (lo, title) in enumerate(((bar["y_min"], f"下を切る：北海道と関東の差が約 {Ck.lie_factor([v for _, v in data], bar['y_min']):.0f} 倍に大きく見える"),
+                                     (0, "0 から：関東は北海道の約 7.7 倍（データのとおり）"))):
+        x0 = 60 + k * 480
+        f.text(x0 + 200, 70, title, size=11, weight="bold")
+        hi = data[0][1]
+        for i, (n, v) in enumerate(data):
+            h = (v - lo) / (hi - lo) * 230
+            f.rect(x0 + 10 + i * 56, 320 - h, 40, h, fill=C.CORAL if k == 0 else C.TEAL, stroke=C.WHITE)
+            f.text(x0 + 30 + i * 56, 340, n, size=9.5)
+        f.line(x0, 320, x0 + 400, 320, color=C.INK)
+        f.text(x0 - 4, 324, f"{lo / 1e4:,.0f}万" if lo else "0", size=9.5, anchor="end", color=C.GRAY_D)
+    f.save(OUT / "dash-truncated.svg", "棒の下を1500万円で切ると北海道と関東の差が約8倍に大きく見え、0から描くとデータのとおり約7.7倍")
+
+    # 2. 山田さんのダッシュボードの見つかったもの
+    found = Ck.check_dashboard(spec)
+    ids = [c["id"] for c in spec["charts"]]
+    f = Fig(1000, 400, "山田さんの 8 つのグラフを、9 つの決まりで確かめる")
+    for j, r in enumerate(Ck.RULES):
+        f.text(240 + j * 82, 70, r, size=9.5, weight="bold")
+    for i, cid in enumerate(ids):
+        y = 84 + i * 36
+        f.rect(30, y, 940, 30, fill=C.WHITE if i % 2 else C.BOARD, stroke=C.GRAY, rx=2)
+        f.text(40, y + 20, cid, size=11, anchor="start")
+        for j, r in enumerate(Ck.RULES):
+            if r in found.get(cid, []):
+                f.circle(240 + j * 82, y + 15, 9, fill=C.CORAL, stroke=C.CORAL)
+    f.text(500, 384, f"見つかったもの：{sum(len(v) for v in found.values())} 個（8 つのグラフのうち {len(found)} つ）", size=11, color=C.GRAY_D)
+    f.save(OUT / "dash-findings.svg", "山田さんの8つのグラフのうち6つに、合わせて13個の問題が見つかった")
+
+    # 3. 直したダッシュボード
+    f = Fig(1000, 470, "直したダッシュボード：比べる相手のある数字・大きい順の棒・できごとの印")
+    for i, k in enumerate(summ["kpis"]):
+        d = Db.kpi(k)
+        x = 40 + i * 315
+        f.rect(x, 56, 295, 110, fill=C.WHITE, stroke=C.GRAY, rx=4)
+        f.text(x + 14, 80, d["label"], size=11.5, anchor="start")
+        f.text(x + 14, 116, d["value_text"], size=24, anchor="start", weight="bold")
+        f.text(x + 14, 138, d["change_text"], size=10.5, anchor="start", color=C.GRAY_D)
+        f.text(x + 14, 156, d["target_text"], size=10.5, anchor="start", color=C.TEAL if d["status"] == "ok" else C.GRAY_D)
+    regs = sorted(((r["name"], r["sales"]) for r in summ["regions"]), key=lambda x: -x[1])
+    f.text(40, 196, "地域別の売上（関東がいちばん多い）", size=11.5, anchor="start", weight="bold")
+    for i, (n, v) in enumerate(regs):
+        y = 208 + i * 34
+        w = v / regs[0][1] * 280
+        f.text(110, y + 18, n, size=11, anchor="end")
+        f.rect(118, y + 4, w, 22, fill=C.TEAL if i == 0 else C.GRAY, stroke=C.WHITE)
+        f.text(124 + w, y + 20, Db.fmt_jp(v, "円"), size=10.5, anchor="start")
+    pts = summ["daily"]
+    f.text(540, 196, "毎日の注文数", size=11.5, anchor="start", weight="bold")
+    vals = [v for _, v in pts]
+    lo, hi = min(vals) * 0.95, max(vals) * 1.03
+    X = lambda i: 560 + i / (len(pts) - 1) * 400
+    Y = lambda v: 440 - (v - lo) / (hi - lo) * 200
+    f.path("M" + " L".join(f"{X(i):.1f},{Y(v):.1f}" for i, (_, v) in enumerate(pts)), stroke=C.TEAL, sw=2)
+    days = [d for d, _ in pts]
+    for e in summ["events"]:
+        x = X(days.index(e["date"]))
+        f.line(x, 226, x, 440, color=C.GRAY_D, dash="4,3")
+        f.text(x + 4 if x < 860 else x - 4, 222, e["text"], size=10, anchor="start" if x < 860 else "end")
+    f.save(OUT / "dash-fixed.svg", "直したダッシュボードは、前年比と目標を添えた3つの数字、強調した1本の大きい順の棒、キャンペーン開始の印がある折れ線")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

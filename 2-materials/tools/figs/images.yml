@@ -817,3 +817,10 @@
   prompt: Flat illustration, wordless picture. A conveyor belt carries small order tickets from left to right into a row of open boxes, each box standing for a short slot of time. A worker at the boxes holds a long pole with a flag that slowly moves along the boxes, and closes the lids of the boxes the flag has passed. Most tickets drop into the right box, but a small bundle of tickets arrives late from a little shop whose cable was unplugged and is now plugged back in, and one ticket falls toward an already closed box while a second worker reopens its lid a little. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: data-dashboard
+  file: 2-materials/lessons/advanced/13-data/img/dashboard.webp
+  aspect: '16:9'
+  alt: 2枚の板が並ぶ。左は多くの色の小さなグラフや細かく割った円でごちゃごちゃし、前の人は困る。右は大きな3つの枠と1本だけ色の付いた棒と1本の線で、前の人はうなずく
+  prompt: Flat illustration, wordless picture. Two wall boards side by side in a cafe office. The left board is crowded with many small charts in many bright colors, a pie with many thin slices, overlapping lines, and a busy person in front of it looks confused. The right board is calm, with three simple big tiles at the top, one clean horizontal bar chart where only one bar is highlighted in a single color and the rest are light grey, and one simple line with a small marker, and a person in front of it nods with understanding. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

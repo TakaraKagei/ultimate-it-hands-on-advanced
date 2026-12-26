@@ -599,6 +599,12 @@
 | ☆遅れの受けつけ | 窓を閉じたあとも、遅れたできごとを受けつけて、結果を出し直す時間 | [ストリーム処理](../advanced/13-data/06-stream.md) |
 | ☆重複の除去 | 同じ番号の知らせを、1 回だけ数えること | [ストリーム処理](../advanced/13-data/06-stream.md) |
 | ☆状態 | 途中の集計を覚えておくこと。遅れを長く受けつけるほど大きくなる | [ストリーム処理](../advanced/13-data/06-stream.md) |
+| <span class="term-star">★</span>比例するインクの原則 | 塗った面積を、データの値に比例させること。棒は 0 から | [ダッシュボードの見せ方](../advanced/13-data/07-dashboard.md) |
+| <span class="term-star">★</span>KPI | 目的に向かっているかを見る、大事な数字。比べる相手と一緒に見せる | [ダッシュボードの見せ方](../advanced/13-data/07-dashboard.md) |
+| <span class="term-star">★</span>コントラスト比 | 文字と背景の明るさの比。1〜21。ふつうの文字は 4.5 以上 | [ダッシュボードの見せ方](../advanced/13-data/07-dashboard.md) |
+| ☆うそつき係数 | 見た目の差 ÷ データの差。1 なら正直（Tufte の考え方） | [ダッシュボードの見せ方](../advanced/13-data/07-dashboard.md) |
+| ☆直接ラベル | 凡例ではなく、線や棒の横に名前や値を書くこと | [ダッシュボードの見せ方](../advanced/13-data/07-dashboard.md) |
+| ☆強調色 | 言いたいところだけに付ける色。ほかは灰色にする | [ダッシュボードの見せ方](../advanced/13-data/07-dashboard.md) |
 
 ## 14 AI・機械学習
 
