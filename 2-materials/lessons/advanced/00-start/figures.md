@@ -1565,3 +1565,31 @@ Flat illustration, wordless picture. A busy cafe kitchen during a sudden problem
 ```text
 Flat illustration, wordless picture. Split scene of two storage rooms behind a small shop. On the left, a cramped room overflowing with endless paper receipt rolls piled to the ceiling, a worried shop worker squeezed in the corner holding a long bill, coins spilling from a small purse. On the right, a tidy room with a few neat shelves of binders, one binder glowing softly as important, a worker calmly finding a single page with a magnifying glass, and a small shredder next to a box of blacked-out strips. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### data-hero
+
+![上の階で分析する人たちが、積み木の列・てんびんのコーヒー・波の線・仕分けのベルトを使い、下の階の店から光の糸が届く](../13-data/img/hero.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 13-data |
+| 表している場面 | 上の階で分析する人たちが、積み木の列・てんびんのコーヒー・波の線・仕分けのベルトを使い、下の階の店から光の糸が届く |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cozy cafe chain headquarters seen in cross-section. On the upper floor, analysts sit at a long table with tidy stacks of colored blocks arranged in neat columns, a small scale weighing two groups of coffee cups, a wave-shaped line drawn on a large blank board, and a conveyor belt carrying small parcels that are sorted into time-labeled bins shown only as colors. On the lower floor, many small cafe storefronts in a row send glowing threads of light up to the analysts. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
+
+### data-fast
+
+![左は箱の山を汗をかいて探す人。右は同じ種類ごとに引き出しが縦に並ぶ棚から、2つだけ引き出す人](../13-data/img/fast.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 13-data |
+| 表している場面 | 左は箱の山を汗をかいて探す人。右は同じ種類ごとに引き出しが縦に並ぶ棚から、2つだけ引き出す人 |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. Two warehouse workers searching for the same thing. On the left, a worker digs through a huge messy pile of cardboard boxes where every box holds a jumble of different items, sweating and slow. On the right, a worker stands in front of a tall tidy shelf where items of the same kind are stored together in separate vertical drawers, each drawer group tagged only with a color stripe, and the worker pulls out just two drawers while most stay closed. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

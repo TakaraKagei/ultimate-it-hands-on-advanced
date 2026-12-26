@@ -1,0 +1,98 @@
+{
+ "rows": 5000000,
+ "month": "2026-08",
+ "sizes_mb": {
+  "CSV": 243.0,
+  "Parquet（zstd）": 30.8,
+  "Parquet（圧縮なし）": 41.3,
+  "Parquet（店舗順）": 22.2,
+  "月で分けた Parquet": 31.9
+ },
+ "row_groups": {
+  "sales.parquet": [
+   50,
+   43,
+   700000
+  ],
+  "sales_by_store.parquet": [
+   50,
+   0,
+   5000000
+  ]
+ },
+ "columns": {
+  "member_id": 10389550,
+  "item_id": 5507891,
+  "store_name": 4392629,
+  "store_id": 4388850,
+  "price": 3379450,
+  "category": 1797716,
+  "qty": 893171,
+  "date": 6999
+ },
+ "ways": [
+  [
+   "Python の csv",
+   3721.5,
+   0
+  ],
+  [
+   "Polars 全部読む（CSV）",
+   82.3,
+   802
+  ],
+  [
+   "Polars lazy（CSV）",
+   50.5,
+   387
+  ],
+  [
+   "DuckDB（CSV）",
+   119.5,
+   292
+  ],
+  [
+   "Polars lazy（Parquet）",
+   1.9,
+   77
+  ],
+  [
+   "DuckDB（Parquet）",
+   8.4,
+   36
+  ],
+  [
+   "DuckDB（店舗順の Parquet）",
+   9.9,
+   46
+  ],
+  [
+   "DuckDB（月で分けた Parquet）",
+   9.1,
+   50
+  ]
+ ],
+ "answer": [
+  [
+   107,
+   8365390
+  ],
+  [
+   23,
+   8012770
+  ],
+  [
+   7,
+   7578980
+  ],
+  [
+   73,
+   7468960
+  ],
+  [
+   1,
+   7464560
+  ]
+ ],
+ "machine": "Apple シリコンの Mac（Python 3.14、Polars 2.2.0、DuckDB 2.0.1）。2 回目の実行の値"
+}

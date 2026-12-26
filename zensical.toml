@@ -138,6 +138,10 @@ nav = [
       "advanced/12-ops/06-incident.md",
       "advanced/12-ops/07-logcost.md",
     ] },
+    { "13 データ" = [
+      "advanced/13-data/index.md",
+      "advanced/13-data/01-fast.md",
+    ] },
     { "14 AI・機械学習" = [
       "advanced/14-aiml/index.md",
       "advanced/14-aiml/01-boosting.md",

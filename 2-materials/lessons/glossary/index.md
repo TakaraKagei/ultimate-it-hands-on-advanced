@@ -561,6 +561,17 @@
 | ☆取り込みの量 | ログのサービスに送った量。多くのサービスで、料金のもとになる | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
 | ☆監査のログ | だれが・いつ・何をしたかの記録。決まった期間は消さない | [ログの保持と費用](../advanced/12-ops/07-logcost.md) |
 
+## 13 データ
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>列指向 | データを列ごとにまとめて置く形。要る列だけを読め、同じ型が並ぶので縮みやすい | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+| <span class="term-star">★</span>行グループ | Parquet の中の、何万行かずつの区切り。列ごとに最小・最大などの統計を持つ | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+| <span class="term-star">★</span>プッシュダウン | 条件や要る列を、ファイルを読む段階に押しこみ、読む量を減らすこと | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+| ☆遅延評価（lazy） | 問い全体を見てから計画を立て、まとめて計算すること | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+| ☆パーティション | 列の値（月など）でファイルやフォルダを分けて置くこと | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+| ☆辞書エンコード | 同じ値が何度も出る列を、番号と辞書に置きかえて小さくすること | [大きなデータを速く（Parquet・Polars・DuckDB）](../advanced/13-data/01-fast.md) |
+
 ## 14 AI・機械学習
 
 | 用語 | 意味 | 学ぶページ |
