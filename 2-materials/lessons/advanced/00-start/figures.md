@@ -1719,3 +1719,17 @@ Flat illustration, wordless picture. A night scene inside a small cafe back offi
 ```text
 Flat illustration, wordless picture. A shared office cabinet with many drawers seen from the front. Several people stand around it holding different shaped keys; one person's key opens only one small drawer, a group of three people share a matching set of keys for a big middle drawer, a stamp on the cabinet makes every new folder placed inside take the same color as the cabinet, and one drawer has a small lock that lets each person remove only their own folders. To the side, a building manager holds a small card that lists only a couple of allowed tasks instead of a giant master key. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### os-shell-python
+
+![左では管でつないだ小さな道具が紙の帯を次々に渡すが、破れた帯で詰まる。右では作業台の人が同じ帯を落ち着いて仕分ける](../02-os/img/shell-python.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 02-os |
+| 表している場面 | 左では管でつないだ小さな道具が紙の帯を次々に渡すが、破れた帯で詰まる。右では作業台の人が同じ帯を落ち着いて仕分ける |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A workshop bench with a long stack of paper strips flowing in from the left. On the left half, a row of small simple hand tools connected by pipes passes the strips quickly from one tool to the next, but one strip with a torn edge jams a tool and a strip with a gap in it is cut in two. On the right half, a calm worker at a sturdy workbench with labeled drawers and a notebook sorts the same strips carefully, setting a torn strip aside in a small tray. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

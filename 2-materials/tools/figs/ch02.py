@@ -389,6 +389,67 @@ def l005():
     f.save(OUT / "perms-sudo.svg", "山田さんの案では、別のサービスの再起動やshadowの閲覧やbashまで許される。役割ごとの決まりでは、決めた1つの命令だけが許される")
 
 
+# ---------------------------------------------------------------- 006 シェルから Python へ
+def l006():
+    b = json.loads((ANS / "A01-OS-006/experiment/bench.json").read_text(encoding="utf-8"))
+    A = b["A"]
+
+    # 1. エラーの数
+    f = Fig(1000, 400, "同じ「エラーの数」なのに、調べ方で答えが変わった（42 万行）")
+    rows = [("grep '\"level\":\"error\"'", A["grep"], C.CORAL, "空白の入った書き方の行を数えていない"),
+            ("jq（そのまま）", A["jq_strict"], C.CORAL, "途中で切れた行で止まった"),
+            ("jq -R 'fromjson? | …'", A["jq_robust"], C.TEAL, "壊れた行を飛ばして読む"),
+            ("Python（logq）", A["python"], C.TEAL, f"読めない行 {A['bad']} 行を数えて報告")]
+    for i, (lab, v, col, note) in enumerate(rows):
+        y = 70 + i * 70
+        f.text(250, y + 24, lab, size=11.5, anchor="end", mono=True)
+        w = max(3, v / 10000 * 430)
+        f.rect(262, y + 6, w, 28, fill=col, stroke=col, rx=3)
+        f.text(270 + w, y + 25, f"{v:,} 件", size=11.5, anchor="start")
+        f.text(262, y + 54, note, size=10.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "shpy-count.svg", "grepは5083件、そのままのjqは途中で止まり、壊れた行を飛ばすjqとPythonは9562件で一致した")
+
+    # 2. ファイル名の空白
+    f = Fig(1000, 330, "for f in $(ls) は、名前を空白で切ってしまう")
+    f.text(40, 70, "ファイルの名前", size=12, anchor="start", weight="bold")
+    f.rect(180, 50, 250, 32, fill=C.WHITE, stroke=C.GRAY_D, rx=4)
+    f.text(305, 72, "store 41 (old).jsonl", size=12, mono=True)
+    f.text(40, 140, "$(ls) の結果", size=12, anchor="start", weight="bold")
+    for i, part in enumerate(["store", "41", "(old).jsonl"]):
+        x = 180 + i * 140
+        f.rect(x, 120, 120, 32, fill=C.CORAL_L, stroke=C.CORAL, rx=4)
+        f.text(x + 60, 142, part, size=12, mono=True)
+    f.text(620, 142, "→ 3 つの別のファイルとして扱われ、「No such file」", size=11, anchor="start", color=C.CORAL)
+    f.text(40, 210, "-print0 と -0", size=12, anchor="start", weight="bold")
+    f.rect(180, 190, 300, 32, fill=C.TEAL_L, stroke=C.TEAL, rx=4)
+    f.text(330, 212, "store 41 (old).jsonl\\0", size=12, mono=True)
+    f.text(500, 212, "→ 区切りは NUL（名前に入らない文字）だけ", size=11, anchor="start", color=C.TEAL)
+    f.note(40, 250, 920, 50, f"実験：for f in $(ls) も、-0 なしの xargs も「No such file」が {b['D']['ls_loop_errors']} 回。"
+           f"find -print0 | xargs -0 は 42 万行を正しく数えた", size=11)
+    f.save(OUT / "shpy-names.svg", "空白とかっこのある名前は、ls の結果では3つに切れる。find -print0 と xargs -0 は NUL で区切るので切れない")
+
+    # 3. 移す判断
+    C_ = b["C"]
+    f = Fig(1000, 400, "どこでシェルから Python に移すか（このログで測った）")
+    head = ["調べること", "シェル", "Python", "向く方"]
+    rows = [("1 つの条件で数える", f"jq -R：{A['sec']['jq_robust']:.2f} 秒", f"読む {A['sec']['python_read']:.2f} 秒", "どちらでも"),
+            ("上から 3 つ", "jq・sort・uniq で 1 行", "top_n で 1 行", "どちらでも"),
+            ("道ごとの 95%", f"jq・sort・awk：{C_['sec']['shell']:.2f} 秒", f"計算 {C_['sec']['python']:.2f} 秒", "Python"),
+            ("壊れた行を数えて報告", "数えにくい", "bad を返す", "Python"),
+            ("ファイルを同時に", f"xargs -0 -P 2：{b['E']['xargs_P2']} 秒", f"スレッド 2：{b['E']['python_threads_2']} 秒", "どちらでも")]
+    xs = [40, 300, 560, 800]
+    for j, h in enumerate(head):
+        f.text(xs[j], 70, h, size=12, anchor="start", weight="bold")
+    for i, row in enumerate(rows):
+        y = 84 + i * 52
+        f.rect(30, y, 940, 44, fill=C.WHITE if i % 2 else C.BOARD, stroke=C.GRAY, rx=4)
+        for j, cell in enumerate(row):
+            col = C.TEAL if (j == 3 and cell == "Python") else C.INK
+            f.text(xs[j], y + 28, cell, size=11, anchor="start", color=col, weight="bold" if j == 3 else "normal")
+    f.text(40, 372, f"実験室の CPU は {b['cpus']} 個。同時に動かしても 2 倍ほどで止まった", size=10.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "shpy-decide.svg", "1つの条件で数えるのはどちらでもよい。百分位や壊れた行の報告はPythonが向く。ファイルを同時に動かすのは、どちらも2倍ほど速くなった")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

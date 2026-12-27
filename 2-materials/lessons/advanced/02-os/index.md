@@ -28,6 +28,7 @@ docker run --rm -it -v "$PWD/1-workspace:/work" uitho-lab
 | `A01-OS-003` | [ファイルとI/O（停電で注文が消えないように）](03-fileio.md) | 必須 | 120分 |
 | `A01-OS-004` | [systemdを使いこなす（毎晩の集計を確実に動かす）](04-systemd.md) | 必須 | 120分 |
 | `A01-OS-005` | [権限の細かい設計（共有フォルダの事故を防ぐ）](05-perms.md) | 必須 | 120分 |
+| `A01-OS-006` | [シェルからPythonへ（JSONのログを大量に調べる）](06-shell-python.md) | 任意 | 90分 |
 
 ```mermaid
 flowchart TB
@@ -41,7 +42,3 @@ flowchart TB
   end
   R1 --> R2
 ```
-
-!!! info "制作中"
-
-    06のレッスン（任意）は、あとで公開します。

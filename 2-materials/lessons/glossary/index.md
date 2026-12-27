@@ -106,6 +106,9 @@
 | ☆既定の ACL | フォルダに付ける ACL。中に新しく作ったものに引きつがれる | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
 | ☆シェルへの脱出 | less・vi・find など、許された道具から別の命令を動かし、root の力を使うこと | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
 | ☆sudoedit | ファイルの編集だけを、root の力で安全に許す仕組み | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
+| <span class="term-star">★</span>NUL 区切り | ファイル名に入らない文字（NUL）で区切ること。`-print0` と `-0` | [シェルからPythonへ（JSONのログを大量に調べる）](../advanced/02-os/06-shell-python.md) |
+| ☆百分位（nearest-rank） | 小さい順に並べた ceil(q/100 × n) 番目の値 | [シェルからPythonへ（JSONのログを大量に調べる）](../advanced/02-os/06-shell-python.md) |
+| ☆シェルインジェクション | 引用されていない値が、シェルの命令として読まれてしまうこと | [シェルからPythonへ（JSONのログを大量に調べる）](../advanced/02-os/06-shell-python.md) |
 
 ## 03 ネットワーク
 

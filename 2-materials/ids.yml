@@ -107,5 +107,6 @@ lessons:
   A01-COMP-003: 2-materials/lessons/advanced/01-comp/03-concurrency.md
   A01-OS-004: 2-materials/lessons/advanced/02-os/04-systemd.md
   A01-OS-005: 2-materials/lessons/advanced/02-os/05-perms.md
+  A01-OS-006: 2-materials/lessons/advanced/02-os/06-shell-python.md
 
 renamed: {}

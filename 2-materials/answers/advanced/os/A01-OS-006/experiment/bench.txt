@@ -1,0 +1,27 @@
+ログ：42 ファイル、CPU 2 個
+
+■ A. エラーの数
+  grep '"level":"error"'      ：5,083 件（0.04 秒）
+  jq（そのまま）               ：2 件で止まった（0.00 秒）　jq: parse error: Invalid string: control characters from U+0000 through U+001F must be esc
+  jq -R 'fromjson? | …'        ：9,562 件（0.44 秒）
+  Python（logq）               ：9,562 件（読む 0.44 秒＋数える 0.02 秒）、読めない行 445 行
+
+■ B. エラーの多い店（上から 3 つ）
+  シェル ：店 7 は 930 件、店 23 は 823 件、店 37 は 223 件
+  Python ：店 7 は 930 件、店 23 は 823 件、店 37 は 223 件
+
+■ C. 道ごとの 95% の応答時間（ミリ秒）
+  /api/menu    シェル 91.2　Python 91.2
+  /api/order   シェル 272.6　Python 272.6
+  /api/pay     シェル 678.7　Python 678.7
+  /api/points  シェル 182.1　Python 182.1
+  /api/stock   シェル 136.4　Python 136.4
+  答えは一致。シェル（jq・sort・awk をつなぐ）は 5.31 秒。Python は、読んだあとの計算が 0.05 秒（読むのに A の 0.44 秒）
+
+■ D. 空白の入ったファイル名
+  for f in $(ls …)          ：「No such file」が 6 回（名前が空白で切れた）
+  find … | xargs（-0 なし）   ：「No such file」が 6 回
+  find -print0 | xargs -0   ：420000 total
+
+■ E. ファイルごとに同時に動かす（jq で、店ごとのエラーを数える）
+  xargs_P1 0.49 秒、xargs_P2 0.26 秒、xargs_P4 0.26 秒、python_threads_1 0.5 秒、python_threads_2 0.26 秒、python_threads_4 0.26 秒
