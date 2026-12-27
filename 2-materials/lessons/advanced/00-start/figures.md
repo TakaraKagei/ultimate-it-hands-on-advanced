@@ -1845,3 +1845,17 @@ Flat illustration, wordless picture. A friendly robot helper walks toward a heav
 ```text
 Flat illustration, wordless picture. In a cafe back office, a calm manager robot sits at a tidy small desk holding only a few short note cards. Around it, four small helper robots each work at their own separate table buried in tall stacks of paper rolls, reading with magnifying glasses. One helper hands a short note card to the manager, while a second helper beside the manager holds up a magnifying glass to compare the card with an original paper roll. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### aidev-team
+
+![店長が、カウンターの前で並ぶ店員へ同じ中身の道具箱を1つずつ渡す。箱には小さな番犬の人形も入っている。上には鍵のかかった決まりの板がある](../15-aidev/img/team.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 15-aidev |
+| 表している場面 | 店長が、カウンターの前で並ぶ店員へ同じ中身の道具箱を1つずつ渡す。箱には小さな番犬の人形も入っている。上には鍵のかかった決まりの板がある |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe team kitchen where a manager hands identical neat toolboxes to several baristas lined up at a counter. Each toolbox contains the same small set of tools and a little guard dog figurine. Above the counter hangs one large calm rulebook board shown only as plain colored stripes, with a lock on its frame, and each barista also has a small personal sticky note on their own station. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

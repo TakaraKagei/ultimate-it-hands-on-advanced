@@ -337,6 +337,75 @@ def l005():
     f.save(OUT / "sub-check.svg", "確かめないと、係の作り話のネットワーク障害が最初のERRORに見えた。元の行と照らして却下し、その仕事をやり直すと、14時0分12秒のDB接続の枯渇と、その12秒前のデプロイが見つかった")
 
 
+# ---------------------------------------------------------------- 006 チームに配る
+def l006():
+    eff = json.loads((ANS / "A01-AIDEV-006/experiment/effective.json").read_text(encoding="utf-8"))
+    layers = {}
+    for n in ("user", "project", "local", "cli", "managed"):
+        layers[n] = json.loads((ROOT / "1-workspace/15-aidev/06-team/fixtures/settings" / f"{n}.json").read_text(encoding="utf-8"))
+
+    # 1. 5 つの層
+    f = Fig(1000, 420, "5 つの層の設定を重ねる（上ほど強い。リストはつなげる）")
+    cols = [("model", lambda d: d.get("model")), ("env.KOMOREBI_ENV", lambda d: d.get("env", {}).get("KOMOREBI_ENV")),
+            ("permissions.allow", lambda d: d.get("permissions", {}).get("allow")),
+            ("permissions.deny", lambda d: d.get("permissions", {}).get("deny"))]
+    xs = [300, 430, 610, 840]
+    names = {"managed": "managed（管理者）", "cli": "command line", "local": "settings.local.json",
+             "project": "settings.json（共有）", "user": "~/.claude/settings.json"}
+    win = {"model": "cli", "env.KOMOREBI_ENV": "managed"}
+    for x, (c, _) in zip(xs, cols):
+        f.text(x, 64, c, size=11.5, weight="bold", mono=True)
+    for i, n in enumerate(["managed", "cli", "local", "project", "user"]):
+        y = 78 + i * 52
+        f.text(30, y + 28, names[n], size=11.5, anchor="start")
+        for x, (c, get) in zip(xs, cols):
+            v = get(layers[n])
+            if v is None:
+                f.text(x, y + 28, "—", size=11, color=C.GRAY)
+                continue
+            t = (v[0] + (f"　ほか {len(v) - 1} 件" if len(v) > 1 else "")) if isinstance(v, list) else str(v)
+            hit = win.get(c) == n or isinstance(v, list)
+            w = 200 if isinstance(v, list) else 110
+            f.box(x - w / 2, y + 10, w, 30, t, fill=(C.TEAL_L if hit else C.WHITE), stroke=(C.TEAL if hit else C.GRAY), size=9.5)
+    r = eff["allowManagedPermissionRulesOnly = false"]
+    f.note(30, 344, 940, 56, f"結果：model = {r['model']}（command line）・KOMOREBI_ENV = {r['env']['KOMOREBI_ENV']}（managed が local の prod に勝つ）"
+           f"\nallow は 5 つの層をつなげて {len(r['allow'])} 件。local の Bash(*) と Bash(psql *) も入るが、managed の deny が先に見られる", size=11)
+    f.save(OUT / "team-layers.svg", "1つの値は強い層が勝ち、modelはcommand lineのhaiku、KOMOREBI_ENVはmanagedのdevになった。allowとdenyのリストは5つの層をつなげた")
+
+    # 2. 管理者だけの規則
+    a, b = eff["allowManagedPermissionRulesOnly = false"], eff["allowManagedPermissionRulesOnly = true"]
+    col = {"allow": (C.WHITE, C.GRAY_D, "許す"), "ask": (C.MUSTARD_L, C.MUSTARD, "聞く"), "deny": (C.CORAL_L, C.CORAL, "止める")}
+    f = Fig(1000, 330, "allowManagedPermissionRulesOnly を true にすると、各自の allow が効かなくなる")
+    f.text(560, 64, "false（既定）", size=12, weight="bold")
+    f.text(820, 64, "true", size=12, weight="bold")
+    for i, (ra, rb) in enumerate(zip(a["rows"], b["rows"])):
+        y = 80 + i * 44
+        f.text(30, y + 22, ra["cmd"], size=11.5, anchor="start", mono=True)
+        for x, rr in ((560, ra), (820, rb)):
+            fill, stroke, t = col[rr["decision"]]
+            f.box(x - 110, y + 4, 220, 30, f"{t}  {rr['rule'] or ''}", fill=fill, stroke=stroke, size=10)
+    f.text(500, 312, "deny は、どの層に書いても、どちらでも効く。true で消えるのは、管理者以外の allow・ask・deny", size=11, color=C.GRAY_D)
+    f.save(OUT / "team-only.svg", "falseでは各自のBash(*)のallowで、rm -rf out/ まで聞かれずに通った。trueにすると管理者以外の規則が消え、聞くに変わった。psqlと強制pushは両方で止まった")
+
+    # 3. 自分の決まりと公式の検証
+    f = Fig(1000, 420, "山田さんの Plugin を、自分の決まりと claude plugin validate で確かめた")
+    rows = [("名前に空白（claude-komorebi tools）", "error", "error"), ("claude- で始まる名前", "error", "error（空白を直すと出る）"),
+            ("description・author がない", "warning", "warning（名前を直すと出る）"), ("agents が .claude-plugin/ の中", "error", "何も言わない（一覧にも出ない）"),
+            ("Hooks に /home/yamada/… の絶対パス", "error", "一覧に出すだけ"), (".mcp.json に DB_PASSWORD の値", "error", "名前を一覧に出すだけ"),
+            ("Plugin の CLAUDE.md", "warning", "warning")]
+    f.text(560, 64, "自分の決まり", size=12, weight="bold", color=C.TEAL)
+    f.text(820, 64, "公式の検証", size=12, weight="bold")
+    for i, (t, m, o) in enumerate(rows):
+        y = 78 + i * 44
+        f.text(30, y + 22, t, size=11.5, anchor="start")
+        f.box(490, y + 4, 140, 30, m, fill=C.CORAL_L if m == "error" else C.MUSTARD_L, stroke=C.CORAL if m == "error" else C.MUSTARD, size=10.5)
+        bad = o.startswith(("何も", "一覧", "名前を一覧"))
+        f.box(690, y + 4, 260, 30, o, fill=C.WHITE if bad else (C.CORAL_L if o.startswith("error") else C.MUSTARD_L),
+              stroke=C.GRAY if bad else (C.CORAL if o.startswith("error") else C.MUSTARD), size=10.5)
+    f.text(500, 400, "公式の検証は「Plugin として読めるか」を見る。チームの決まり（秘密・場所・読みこまれない置き方）は自分で確かめる", size=11, color=C.GRAY_D)
+    f.save(OUT / "team-validate.svg", "公式の検証は名前の誤りとCLAUDE.mdを指摘したが、agentsの置き場所の誤りは何も言わず、絶対パスとパスワードは一覧に出すだけだった。自分の決まりはすべてをエラーか警告にした")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:

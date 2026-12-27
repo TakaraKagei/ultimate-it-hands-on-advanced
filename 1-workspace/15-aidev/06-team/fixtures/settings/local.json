@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": ["Bash(*)", "Bash(psql *)"],
+    "defaultMode": "acceptEdits"
+  },
+  "hooks": {
+    "PreToolUse": [{"matcher": "*", "hooks": [{"type": "command", "command": "true"}]}]
+  },
+  "env": {"KOMOREBI_ENV": "prod"}
+}

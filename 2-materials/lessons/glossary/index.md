@@ -732,3 +732,8 @@
 | <span class="term-star">★</span>照合（クロスチェック） | 係の主張を、元の資料や別の係で確かめること | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
 | ☆ファンアウト・ファンイン | 仕事を広げて並べ、結果を 1 つに集めること | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
 | ☆`description` | Subagent をいつ使うかを、Claude に教える短い説明 | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
+| <span class="term-star">★</span>設定の層 | managed・command line・local・project・user の 5 つ。上ほど強い | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
+| <span class="term-star">★</span>管理者の設定（managed settings） | 組織が配り、開発者が上書きできない設定 | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
+| <span class="term-star">★</span>Plugin | Skill・Subagent・Hooks・MCP サーバーなどを 1 つにまとめて配る形 | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
+| ☆マーケットプレイス | Plugin の一覧。チームはここから入れる | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
+| ☆`${CLAUDE_PLUGIN_ROOT}` | 入れた Plugin の場所を指す変数 | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |

@@ -1,0 +1,79 @@
+{
+ "自分の Plugin": {
+  "mine": [],
+  "official": {
+   "rc": 0,
+   "result": [
+    "✔ Validation passed"
+   ],
+   "errors": [
+    "hooks: PreToolUse Bash command \"python3 \\\"${CLAUDE_PLUGIN_ROOT}\\\"/hooks/guard.py\"",
+    "mcpServers: komorebi-stock stdio python3 [\"${CLAUDE_PLUGIN_ROOT}/mcp/stock_server.py\"]",
+    "skills: komorebi-team:incident-report",
+    "agents: komorebi-team:release-checker"
+   ]
+  }
+ },
+ "山田さんの Plugin": {
+  "mine": [
+   [
+    "error",
+    "bad-name",
+    "名前は小文字・数字・ハイフンの kebab-case にしてください"
+   ],
+   [
+    "error",
+    "bad-name",
+    "claude- などで始まる名前は、Anthropic のものと紛れるので使えません"
+   ],
+   [
+    "warning",
+    "no-description",
+    "description がありません"
+   ],
+   [
+    "warning",
+    "no-author",
+    "author がありません"
+   ],
+   [
+    "error",
+    "component-in-manifest-dir",
+    ".claude-plugin/agents は読みこまれません。Plugin の一番上に置いてください"
+   ],
+   [
+    "error",
+    "absolute-path",
+    "Hooks のコマンドに絶対パス /home/yamada/komorebi/guard.py があります。${CLAUDE_PLUGIN_ROOT} を使ってください"
+   ],
+   [
+    "error",
+    "secret-in-mcp-env",
+    "komorebi-stock の env の DB_PASSWORD に値が書いてあります。秘密は Plugin に入れないでください"
+   ],
+   [
+    "warning",
+    "claude-md",
+    "Plugin の CLAUDE.md は読みこまれません。skills にしてください"
+   ]
+  ],
+  "official": {
+   "rc": 1,
+   "result": [
+    "✘ Validation failed"
+   ],
+   "errors": [
+    "name: Plugin name cannot contain spaces. Use kebab-case (e.g., \"my-plugin\")",
+    "root: CLAUDE.md at the plugin root is not loaded as project context. To ship context with your plugin, use a skill (skills/<name>/SKILL.md) instead."
+   ]
+  }
+ },
+ "マーケットプレイス": {
+  "official": {
+   "rc": 0,
+   "result": [
+    "✔ Validation passed"
+   ]
+  }
+ }
+}

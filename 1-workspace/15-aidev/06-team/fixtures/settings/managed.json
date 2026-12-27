@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": ["Bash(psql *)", "Read(~/.ssh/**)", "Bash(git push --force *)"],
+    "disableBypassPermissionsMode": "disable"
+  },
+  "allowManagedPermissionRulesOnly": false,
+  "allowManagedHooksOnly": false,
+  "env": {"KOMOREBI_ENV": "dev"}
+}

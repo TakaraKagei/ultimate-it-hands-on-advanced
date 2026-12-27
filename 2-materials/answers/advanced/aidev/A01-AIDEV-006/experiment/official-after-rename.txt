@@ -1,0 +1,20 @@
+Validating plugin manifest: yamada-plugin（名前だけ komorebi-tools に直した写し）/.claude-plugin/plugin.json
+⚠ Found 2 warnings:
+  ❯ description: No description provided. Adding a description helps users understand what your plugin does
+  ❯ author: No author information provided. Consider adding author details for plugin attribution
+Validating plugin: yamada-plugin（名前だけ komorebi-tools に直した写し）/CLAUDE.md
+⚠ Found 1 warning:
+  ❯ root: CLAUDE.md at the plugin root is not loaded as project context. To ship context with your plugin, use a skill (skills/<name>/SKILL.md) instead.
+Provides:
+  ❯ hooks: PreToolUse Bash command "python3 /home/yamada/komorebi/guard.py"
+  ❯ mcpServers: komorebi-stock stdio python3 ["${CLAUDE_PLUGIN_ROOT}/mcp/stock_server.py"]
+Runs:
+  ❯ mcpServerEnv: komorebi-stock ["DB_PASSWORD"]
+Hosts not read for: hooks (1), mcpServers (1)
+Hosts not declared: list what these parts reach under "network.hosts" in plugin.json
+Plugin directory checks for yamada-plugin（名前だけ komorebi-tools に直した写し）. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+✘ Found 2 problems the plugin directory refuses a submission for:
+⚠ Found 1 plugin directory warning:
+These plugin directory checks do not change the result below. To fail on problems the directory refuses a submission for, run this command with --profile directory.
+The directory also runs a safety scan and a policy review that this command does not.
+✔ Validation passed with warnings

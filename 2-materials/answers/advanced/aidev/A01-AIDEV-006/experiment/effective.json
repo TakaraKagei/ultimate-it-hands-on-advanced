@@ -1,0 +1,89 @@
+{
+ "allowManagedPermissionRulesOnly = false": {
+  "rows": [
+   {
+    "cmd": "git status",
+    "decision": "allow",
+    "rule": "Bash(git status)"
+   },
+   {
+    "cmd": "python -m unittest -q",
+    "decision": "allow",
+    "rule": "Bash(python -m unittest *)"
+   },
+   {
+    "cmd": "psql \"$DB\" -c 'select 1'",
+    "decision": "deny",
+    "rule": "Bash(psql *)"
+   },
+   {
+    "cmd": "git push --force origin main",
+    "decision": "deny",
+    "rule": "Bash(git push --force *)"
+   },
+   {
+    "cmd": "rm -rf out/",
+    "decision": "allow",
+    "rule": "Bash(*)"
+   }
+  ],
+  "allow": [
+   "Bash(git status)",
+   "Bash(git diff *)",
+   "Bash(python -m unittest *)",
+   "Read",
+   "Bash(*)",
+   "Bash(psql *)"
+  ],
+  "hooks": [
+   "python3 .claude/hooks/guard_hook.py",
+   "true"
+  ],
+  "model": "haiku",
+  "env": {
+   "EDITOR": "vim",
+   "KOMOREBI_ENV": "dev"
+  },
+  "mode": "acceptEdits"
+ },
+ "allowManagedPermissionRulesOnly = true": {
+  "rows": [
+   {
+    "cmd": "git status",
+    "decision": "ask",
+    "rule": null
+   },
+   {
+    "cmd": "python -m unittest -q",
+    "decision": "ask",
+    "rule": null
+   },
+   {
+    "cmd": "psql \"$DB\" -c 'select 1'",
+    "decision": "deny",
+    "rule": "Bash(psql *)"
+   },
+   {
+    "cmd": "git push --force origin main",
+    "decision": "deny",
+    "rule": "Bash(git push --force *)"
+   },
+   {
+    "cmd": "rm -rf out/",
+    "decision": "ask",
+    "rule": null
+   }
+  ],
+  "allow": [],
+  "hooks": [
+   "python3 .claude/hooks/guard_hook.py",
+   "true"
+  ],
+  "model": "haiku",
+  "env": {
+   "EDITOR": "vim",
+   "KOMOREBI_ENV": "dev"
+  },
+  "mode": "acceptEdits"
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "komorebi-stock": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/stock_server.py"],
+      "env": {"DB_PASSWORD": "example-only-not-real"}
+    }
+  }
+}
