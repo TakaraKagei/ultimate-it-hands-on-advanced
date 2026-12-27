@@ -127,5 +127,6 @@ lessons:
   A01-ARCH-007: 2-materials/lessons/advanced/16-arch/07-ratelimit.md
   A01-ARCH-008: 2-materials/lessons/advanced/16-arch/08-shard.md
   A01-ARCH-009: 2-materials/lessons/advanced/16-arch/09-design.md
+  A01-CAP-001: 2-materials/lessons/advanced/17-cap/01-design.md
 
 renamed: {}

@@ -193,6 +193,10 @@ nav = [
       "advanced/16-arch/08-shard.md",
       "advanced/16-arch/09-design.md",
     ] },
+    { "17 総合プロジェクト" = [
+      "advanced/17-cap/index.md",
+      "advanced/17-cap/01-design.md",
+    ] },
   ] },
   { "用語辞典" = "glossary/index.md" },
 ]

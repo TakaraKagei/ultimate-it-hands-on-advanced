@@ -790,3 +790,13 @@
 | <span class="term-star">★</span>感度分析 | 重みや見積もりを変えたとき、結論が変わるかを確かめること | [設計を比べて選ぶ（どの案にする？）](../advanced/16-arch/09-design.md) |
 | ☆必須の要件 | 1 つでも満たさなければ、点に関係なく選べない条件 | [設計を比べて選ぶ（どの案にする？）](../advanced/16-arch/09-design.md) |
 | ☆置きかえ（supersede） | 古い判断を、新しい判断で置きかえること。古い記録は残す | [設計を比べて選ぶ（どの案にする？）](../advanced/16-arch/09-design.md) |
+
+## 17 総合プロジェクト
+
+| 用語 | 意味 | 学ぶページ |
+|---|---|---|
+| <span class="term-star">★</span>OpenAPI | HTTP の API の仕様を、JSON か YAML で書く決まり。道具が読める | [要件と設計（こもれびの日に向けて）](../advanced/17-cap/01-design.md) |
+| <span class="term-star">★</span>Idempotency-Key | 同じ注文の送り直しを見分けるために、アプリが付けるヘッダー | [要件と設計（こもれびの日に向けて）](../advanced/17-cap/01-design.md) |
+| <span class="term-star">★</span>見積もりの幅 | 前提を変えたときに答えが動く範囲。1 つの数だけで決めない | [要件と設計（こもれびの日に向けて）](../advanced/17-cap/01-design.md) |
+| ☆受け入れ条件 | 「これを満たせば完成」と合意した条件。仕様やテストにする | [要件と設計（こもれびの日に向けて）](../advanced/17-cap/01-design.md) |
+| ☆契約（コントラクト） | API の仕様を、作る側と使う側の約束として扱うこと | [要件と設計（こもれびの日に向けて）](../advanced/17-cap/01-design.md) |

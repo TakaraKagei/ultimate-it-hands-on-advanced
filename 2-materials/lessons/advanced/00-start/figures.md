@@ -2027,3 +2027,31 @@ Flat illustration, wordless picture. A large round wooden lazy-susan table seen 
 ```text
 Flat illustration, wordless picture. A small cafe team of four sits at a long table covered with five different hand-drawn blueprint sheets showing simple boxes and arrows. In the middle stands a large old-fashioned balance scale with small weights. Three of the blueprints have been gently set aside with soft red ribbons, while two remain in front of the scale being weighed. One person writes in a thick bound notebook to keep a record, and older notebooks are stacked neatly on a shelf behind them. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### cap-hero
+
+![スマートフォンを持った客が店の前に長く並び、店の中では人とロボットの助手がストップウォッチやグラフの画面を見ながら働いている。棚にはコーヒーの袋が並ぶ](../17-cap/img/hero.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | スマートフォンを持った客が店の前に長く並び、店の中では人とロボットの助手がストップウォッチやグラフの画面を見ながら働いている。棚にはコーヒーの袋が並ぶ |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A festive cafe street on a special sale day morning, with a long but orderly line of happy customers holding smartphones in front of a cozy cafe decorated with simple paper garlands. Inside the large window, a small team works together at a big control desk with simple screen shapes showing plain line graphs, one person holding a stopwatch, another checking a clipboard, and a friendly small robot assistant helping. Coffee bags are stacked on a shelf. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
+
+### cap-design
+
+![ハートで囲んだ日のあるカレンダーを指さし、電卓を持つ人と、チェックの付いたカードを掲げる人がいる。机にはコーヒーの袋、砂時計、四角と矢印でスマートフォンにつながる図がある](../17-cap/img/design.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | ハートで囲んだ日のあるカレンダーを指さし、電卓を持つ人と、チェックの付いたカードを掲げる人がいる。机にはコーヒーの袋、砂時計、四角と矢印でスマートフォンにつながる図がある |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe team gathers around a large wall calendar with one day circled by a big hand-drawn heart shape. On the table in front of them are a stack of coffee bags, a calculator, a small hourglass, and a large sheet of paper showing a simple diagram of three boxes connected by arrows to a smartphone. One person points at the diagram, another counts on a calculator, and a third holds a simple promise card with a checkmark drawn on it. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
