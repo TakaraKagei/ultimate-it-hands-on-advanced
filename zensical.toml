@@ -173,6 +173,7 @@ nav = [
     { "15 AI開発" = [
       "advanced/15-aidev/index.md",
       "advanced/15-aidev/01-agent.md",
+      "advanced/15-aidev/02-observe.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

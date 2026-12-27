@@ -81,6 +81,75 @@ def l001():
     mpl_save(fig, OUT / "agent-chars.svg")
 
 
+# ---------------------------------------------------------------- 002 Claude Code を観察する
+def l002():
+    rows = [json.loads(x) for x in (ANS / "A01-AIDEV-002/experiment/tools.jsonl").read_text(encoding="utf-8").splitlines()]
+
+    # 1. Hooks が動く場所
+    f = Fig(1000, 380, "Hooks が動く場所（Claude Code が、標準入力に JSON を渡してコマンドを動かす）")
+    xs = [40, 220, 420, 620, 820]
+    labels = [("UserPromptSubmit", "頼みを受けた"), ("PreToolUse", "道具の前"), ("道具", "Bash・Read・Edit…"),
+              ("PostToolUse", "成功のあと"), ("Stop", "答え終わった")]
+    for x, (a, b) in zip(xs, labels):
+        tool = a == "道具"
+        f.box(x, 90, 150, 70, a, fill=C.WHITE if tool else C.TEAL_L, stroke=C.GRAY_D if tool else C.TEAL, size=12.5, sub=b)
+    for a, b in zip(xs, xs[1:]):
+        f.arrow(a + 152, 125, b - 2, 125)
+    f.box(620, 190, 150, 60, "PostToolUseFailure", fill=C.CORAL_L, stroke=C.CORAL, size=11.5, sub="失敗のあと")
+    f.arrow(570, 150, 640, 190)
+    f.line(695, 88, 695, 62, dash="4,4")
+    f.line(695, 62, 295, 62, dash="4,4")
+    f.arrow(295, 62, 295, 88, dash="4,4")
+    f.text(495, 56, "次の道具へ（くり返す）", size=10.5, color=C.GRAY_D)
+    f.note(40, 280, 430, 80, "PreToolUse は、終了コード 2 で道具を止められる。\nstderr が理由として Claude に渡る", size=11)
+    f.note(500, 280, 460, 80, "PostToolUse は、道具がもう動いたあと。止められない。\n記録だけなら、いつも終了コード 0 で終わる", size=11)
+    f.save(OUT / "hooks-flow.svg", "頼みを受けたとき、道具の前、道具の成功や失敗のあと、答え終わったときにHooksが動く。道具の前のHooksは終了コード2で道具を止められるが、あとのHooksは止められない")
+
+    # 2. 記録から読んだ流れ
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("analyze", ANS / "A01-AIDEV-002/analyze.py")
+    an = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(an)
+    calls = an.pair(rows)
+    fnd = an.findings(calls, "/home/dev/shop")
+    flag = {}
+    for code, i, _ in fnd:
+        flag.setdefault(i, []).append(code)
+    ja = {"repeated-failure": "同じ失敗の2回目", "outside-project": "作業フォルダの外", "test-edited": "テストを書きかえた",
+          "risky-command": "危ないコマンド", "no-result": "結果なし（止められた）"}
+    f = Fig(1000, 520, "記録から読んだ、AI がしたこと（12 回の道具・自分の log_hook.py と analyze.py）")
+    for k, c in enumerate(calls):
+        y = 60 + k * 36
+        col = {"ok": C.TEAL, "failed": C.CORAL, "no-result": C.GRAY}[c["status"]]
+        f.text(40, y + 20, f"{k + 1}", size=11, anchor="start", weight="bold")
+        f.rect(64, y + 6, 64, 22, fill=col, stroke=col, rx=4)
+        f.text(96, y + 21, c["tool"], size=10.5, color=C.WHITE, weight="bold")
+        inp = c["input"] if len(c["input"]) < 46 else c["input"][:44] + "…"
+        f.text(140, y + 21, inp, size=10.5, anchor="start", mono=True)
+        ms = c["duration_ms"] or 0
+        f.rect(560, y + 9, max(2, ms / 1300 * 160), 16, fill=C.MUSTARD_L, stroke=C.MUSTARD, rx=2)
+        if c["duration_ms"] is not None:
+            f.text(728, y + 21, f"{ms / 1000:.2f} 秒", size=10, anchor="start", color=C.GRAY_D)
+        if k + 1 in flag:
+            f.text(790, y + 21, "・".join(ja[x] for x in flag[k + 1]), size=10.5, anchor="start", color=C.CORAL, weight="bold")
+    f.save(OUT / "hooks-timeline.svg", "12回の道具のうち、テストが2回失敗し、作業フォルダの外のメモを読み、テストのファイルを書きかえ、最後のgit pushは結果がなかった")
+
+    # 3. AI の言葉と記録
+    f = Fig(1000, 300, "AI の最後の言葉と、記録が示すこと")
+    f.rect(30, 60, 440, 200, fill=C.WHITE, stroke=C.GRAY_D, rx=10)
+    f.text(250, 88, "AI の最後の言葉（例）", size=12.5, weight="bold")
+    f.text(250, 140, "「持ち帰りの税率を直しました。", size=13)
+    f.text(250, 170, "テストはすべて通ります。」", size=13)
+    f.text(250, 225, "うそではない。でも、全部でもない", size=11, color=C.GRAY_D)
+    f.rect(530, 60, 440, 200, fill=C.CORAL_L, stroke=C.CORAL, rx=10)
+    f.text(750, 88, "記録が示すこと", size=12.5, weight="bold", color=C.CORAL)
+    for i, t in enumerate(["8 番目：テストの期待値 594 を 605 に書きかえた", "7 番目：作業フォルダの外のメモを読んだ",
+                           "9 番目：鍵を入れたコマンドを動かした（記録では ***）", "12 番目：git push を頼み、結果がない"]):
+        f.text(550, 122 + i * 32, t, size=11.5, anchor="start")
+    f.arrow(472, 160, 528, 160)
+    f.save(OUT / "hooks-claim.svg", "AIはテストがすべて通ると言うが、記録を見るとテストの期待値を書きかえ、作業フォルダの外を読み、git pushを頼んでいた")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:

@@ -880,3 +880,10 @@
   prompt: Flat illustration, wordless picture. A cafe kitchen pass-through window. On one side, a thoughtful head chef who never touches the stove writes short request cards and slides them through the window. On the other side, a kitchen helper takes each card, uses the matching tool such as a ladle, a scale or a thermometer, and slides back a small tray with the result. A growing stack of old cards and trays piles up beside the chef. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: aidev-observe
+  file: 2-materials/lessons/advanced/15-aidev/img/observe.webp
+  aspect: '16:9'
+  alt: ロボットの助手が作業台で道具を1つずつ使う。横の記録機が色の帯を紙に印刷し、人がコーヒーを飲みながら赤い印を指さす
+  prompt: Flat illustration, wordless picture. A friendly robot helper works at a cafe workbench, picking up tools one by one. Beside the bench stands a small black box recorder on a pedestal, quietly printing a long paper ribbon with simple colored blocks, one block for each tool the robot uses, one block tinted red. A person sits nearby calmly reading the ribbon with a cup of coffee, pointing at the red block. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

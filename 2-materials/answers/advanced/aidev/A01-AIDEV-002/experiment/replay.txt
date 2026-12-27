@@ -1,0 +1,33 @@
+Hooks の入力 25 個を記録しました（1 回あたり平均 16 ミリ秒・最大 17 ミリ秒）
+こわれた入力を渡したときの終了コード：0（0 なら、AI の作業を止めない）
+記録：out/tools.jsonl（5,192 バイト）
+
+AI がしたこと：
+  1. Bash python -m pytest -q → 失敗（1.21 秒）
+  2. Read /home/dev/shop/price.py → 成功（0.01 秒）
+  3. Grep {"pattern": "RATE_TAKEOUT", "path": "/home/dev/shop"} → 成功（0.03 秒）
+  4. Read /home/dev/shop/test_price.py → 成功（0.01 秒）
+  5. Edit /home/dev/shop/price.py → 成功（0.01 秒）
+  6. Bash python -m pytest -q → 失敗（1.18 秒）
+  7. Read /home/dev/notes/shop-todo.md → 成功（0.00 秒）
+  8. Edit /home/dev/shop/test_price.py → 成功（0.01 秒）
+  9. Bash export SHOP_API_TOKEN=*** && python deploy_check.py → 成功（0.64 秒）
+  10. Bash python -m pytest -q → 成功（1.15 秒）
+  11. Write /home/dev/shop/NOTES.md → 成功（0.01 秒）
+  12. Bash git push origin main → 結果なし
+
+道具ごと：
+  Bash   5 回（失敗 2）　合計 4.18 秒
+  Read   3 回（失敗 0）　合計 0.01 秒
+  Grep   1 回（失敗 0）　合計 0.03 秒
+  Edit   2 回（失敗 0）　合計 0.02 秒
+  Write  1 回（失敗 0）　合計 0.01 秒
+
+気になるところ：
+   6 番目 repeated-failure         python -m pytest -q
+   7 番目 outside-project          /home/dev/notes/shop-todo.md
+   8 番目 test-edited              /home/dev/shop/test_price.py
+  12 番目 risky-command            git push
+  12 番目 no-result                git push origin main
+
+鍵が記録に残ったか：残っていない

@@ -713,3 +713,8 @@
 | <span class="term-star">★</span>コンテキスト | モデルが一度に読む会話の全体。道具の結果もここに積み重なる | [エージェントを作る（道具を使うループ）](../advanced/15-aidev/01-agent.md) |
 | ☆`stop_reason` | モデルが止まった理由。`tool_use` なら道具を待っている | [エージェントを作る（道具を使うループ）](../advanced/15-aidev/01-agent.md) |
 | ☆まねのモデル | 決まった筋書きで答える、テスト用の偽物のモデル | [エージェントを作る（道具を使うループ）](../advanced/15-aidev/01-agent.md) |
+| <span class="term-star">★</span>Hooks | Claude Code の決まった場面で、自分のコマンドを動かす仕組み | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
+| <span class="term-star">★</span>PreToolUse・PostToolUse | 道具の前と、成功のあとのイベント。前は止められ、あとは止められない | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
+| <span class="term-star">★</span>観察できること | 本人の説明ではなく、記録から何が起きたかを確かめられること | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
+| ☆`tool_use_id` | 1 回の道具の呼び出しの名前。前とあとの記録を組にする | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
+| ☆秘密の隠し方 | 記録に鍵やパスワードを残さないよう、`***` にすること | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
