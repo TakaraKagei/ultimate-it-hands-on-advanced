@@ -136,6 +136,65 @@ def l002():
     f.save(OUT / "orders-outbox.svg", "在庫を引く、注文を書く、キーを書く、イベントを書くを1つのトランザクションで行い、送る係があとでoutboxのイベントを送る")
 
 
+# ---------------------------------------------------------------- 003 測って直す
+def l003():
+    d = json.loads((ANS / "A01-CAP-003/experiment/load.json").read_text(encoding="utf-8"))
+
+    # 1. 返事を待つ測り方の見落とし
+    plt = mpl_setup()
+    om = d["omission"]
+    names = list(om)
+    fig, ax = plt.subplots(figsize=(10, 3.4))
+    labels = ["返事を待つ（4 人）", "決めた時刻に出す（1 秒 400 件）"]
+    keys = [("p50_ms", "p50"), ("p99_ms", "p99"), ("max_ms", "最大")]
+    w = 0.25
+    for j, (k, lab) in enumerate(keys):
+        vals = [om[n][k] for n in names]
+        xs = [i + (j - 1) * w for i in range(len(names))]
+        ax.bar(xs, vals, w, label=lab, color=[C.TEAL_L, C.TEAL, C.GRAY_D][j])
+        for x, v in zip(xs, vals):
+            ax.text(x, v * 1.15, f"{v:.0f}", ha="center", fontsize=10)
+    ax.set_yscale("log")
+    ax.set_ylim(1, 5000)
+    ax.set_xticks(range(len(names)), labels)
+    ax.set_ylabel("ミリ秒（対数）")
+    ax.legend(loc="upper left", fontsize=10, ncol=3)
+    ax.set_title("同じ「1 秒止まるサーバー」を、2 つの測り方で", loc="left", fontsize=10.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "perf-omission.svg")
+
+    # 2. 件数を上げたときの p99
+    fig, ax = plt.subplots(figsize=(10, 3.8))
+    for label, col in (("AI の版", C.CORAL), ("自分の版", C.TEAL)):
+        rows = d["sweep"][label]
+        xs = [int(r) for r in rows]
+        ys = [rows[r]["p99_ms"] for r in rows]
+        ax.plot(xs, ys, marker="o", color=col, label=label + "（p99）")
+    ax.axhline(300, color=C.GRAY_D, ls="--", lw=1)
+    ax.text(605, 330, "目標 p99 300 ミリ秒", ha="right", color=C.GRAY_D, fontsize=10)
+    ax.set_yscale("log")
+    ax.set_ylim(10, 20000)
+    ax.set_xlabel("1 秒あたりの頼み（2 割が決済つきの注文）")
+    ax.set_ylabel("p99（ミリ秒・対数）")
+    ax.legend(loc="upper left", fontsize=10)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "perf-sweep.svg")
+
+    # 3. ロックを持つ時間
+    f = Fig(1000, 360, "SQLite の書きこみは 1 つずつ。外を待つ間ロックを持つと、全員が並ぶ")
+    def lane(y, title, segs, col):
+        f.text(40, y + 22, title, size=12.5, weight="bold", anchor="start")
+        for x0, x1, t, fill in segs:
+            f.box(250 + x0, y, x1 - x0, 36, t, fill=fill, stroke=col, size=11)
+    lane(80, "AI の版：注文 A", [(0, 40, "鍵", C.CORAL_L), (40, 340, "決済を待つ 15 ms（鍵を持ったまま）", C.CORAL_L), (340, 400, "書く", C.CORAL_L)], C.CORAL)
+    lane(126, "AI の版：注文 B", [(0, 400, "鍵が空くのを待つ", C.WHITE), (400, 700, "決済を待つ 15 ms", C.CORAL_L)], C.CORAL)
+    f.note(250, 172, 700, 30, "1 件 15 ms 以上鍵を持つので、注文は多くても 1 秒に約 66 件（1000 ÷ 15）。それを超えると待ち行列が伸び続ける", size=11)
+    lane(230, "自分の版：注文 A", [(0, 300, "決済を待つ（鍵なし）", C.TEAL_L), (300, 360, "鍵・書く", C.TEAL_L)], C.TEAL)
+    lane(276, "自分の版：注文 B", [(0, 300, "決済を待つ（鍵なし）", C.TEAL_L), (360, 420, "鍵・書く", C.TEAL_L)], C.TEAL)
+    f.text(970, 320, "鍵を持つのは書く数ミリ秒だけ", size=11, anchor="end", color=C.TEAL)
+    f.save(OUT / "perf-lock.svg", "AIの版は決済の15ミリ秒の間も鍵を持ち、Bは鍵が空くまで待つ。自分の版は鍵を持たずに決済を待ち、書くときだけ鍵を持つ")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

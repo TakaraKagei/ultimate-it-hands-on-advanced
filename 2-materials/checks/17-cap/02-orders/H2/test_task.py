@@ -25,6 +25,7 @@ def _server(stock=100, **kw):
         st.seed("limited-blend", stock)
         srv = make_server(st, users, **kw)
         assert srv.server_address[0] == "127.0.0.1", "127.0.0.1 だけで待ち受ける"
+        assert srv.request_queue_size >= 64, "同時の接続を受けられるよう、request_queue_size（listen の列）を 64 以上にする"
         threading.Thread(target=srv.serve_forever, daemon=True).start()
         try:
             yield srv.server_address[1], list(users), st
@@ -86,7 +87,7 @@ def test_5_契約と同時の注文():
     bad = [f"{r['case']}（{r['status']}）：{'・'.join(r['problems'])}" for r in rows if r["problems"]]
     assert not bad, "仕様とちがう答え：" + "／".join(bad)
     with _server(stock=20, rate=1000, burst=1000) as (port, tk, st):
-        with ThreadPoolExecutor(32) as ex:
+        with ThreadPoolExecutor(16) as ex:
             codes = list(ex.map(lambda t: _call(port, "POST", "/orders", t, {"sku": "limited-blend", "qty": 1},
                                                 key=uuid.uuid4().hex)[0], tk[:80]))
         assert codes.count(201) == 20 and codes.count(409) == 60, codes

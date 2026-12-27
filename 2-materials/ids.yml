@@ -129,5 +129,6 @@ lessons:
   A01-ARCH-009: 2-materials/lessons/advanced/16-arch/09-design.md
   A01-CAP-001: 2-materials/lessons/advanced/17-cap/01-design.md
   A01-CAP-002: 2-materials/lessons/advanced/17-cap/02-orders.md
+  A01-CAP-003: 2-materials/lessons/advanced/17-cap/03-perf.md
 
 renamed: {}

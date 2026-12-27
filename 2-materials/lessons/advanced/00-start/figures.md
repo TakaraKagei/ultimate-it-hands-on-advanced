@@ -2069,3 +2069,17 @@ Flat illustration, wordless picture. A cafe team gathers around a large wall cal
 ```text
 Flat illustration, wordless picture. Many hands reach at once toward a single small shelf holding the last few coffee bags. In front of the shelf stands a calm cafe clerk with a single narrow gate, letting exactly one hand through at a time, and handing each buyer a small paper ticket stub torn from a numbered-looking roll without visible numbers. Beside the clerk is a mailbox where a copy of each ticket is dropped at the same moment. One customer holds up two identical ticket stubs looking puzzled, and the clerk gently shows they are the same single ticket. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### cap-perf
+
+![左では鍵を持った店員が入口で長電話をし、外に長い列ができている。右では店員がすぐ入り、列は短い。上でストップウォッチの人が測っている](../17-cap/img/perf.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | 左では鍵を持った店員が入口で長電話をし、外に長い列ができている。右では店員がすぐ入り、列は短い。上でストップウォッチの人が測っている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. Left half, a small cafe storeroom with a single door. A clerk stands inside the doorway holding the only key and talking on a long phone call, while a long line of other clerks with order slips waits outside, looking at their watches. Right half, the same storeroom; a clerk finishes a phone call in the hallway first, then steps into the storeroom briefly, and the line beside it is short and moving. Above both scenes, a person with a stopwatch stands on a small ladder, observing at a steady pace and ticking marks on a clipboard without text. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

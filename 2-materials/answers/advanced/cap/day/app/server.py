@@ -106,11 +106,14 @@ def make_handler(store, tokens, bucket):
     return H
 
 
+class Server(ThreadingHTTPServer):
+    daemon_threads = True
+    request_queue_size = 128    # 受け付け待ちの列（listen の backlog）。初期値の 5 では、同時の接続が切られる
+
+
 def make_server(store, tokens, port=0, rate=5.0, burst=10):
     """起動はしない。server.serve_forever() を別のスレッドで呼ぶ。"""
-    srv = ThreadingHTTPServer(("127.0.0.1", port), make_handler(store, tokens, Bucket(rate, burst)))
-    srv.daemon_threads = True
-    return srv
+    return Server(("127.0.0.1", port), make_handler(store, tokens, Bucket(rate, burst)))
 
 
 if __name__ == "__main__":

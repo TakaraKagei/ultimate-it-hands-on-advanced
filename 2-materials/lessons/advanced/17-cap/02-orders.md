@@ -131,7 +131,7 @@ python check.py A01-CAP-002-H1
 <!-- design:17-cap/day/app/server.py -->
 | 作るもの | すること |
 |---|---|
-| `make_server(store, tokens, port=0, rate=5.0, burst=10)` | `ThreadingHTTPServer` を 127.0.0.1 で作って返す（起動はしない）。`tokens` は トークン → 会員 |
+| `make_server(store, tokens, port=0, rate=5.0, burst=10)` | `ThreadingHTTPServer` を 127.0.0.1 で作って返す（起動はしない）。`tokens` は トークン → 会員。受け付け待ちの列 `request_queue_size` は 128（初期値の 5 では、同時の接続が切られることがある） |
 | `POST /orders` | ログイン（401）→ 利用者ごとのトークンバケット（429 と Retry-After）→ キーと本文の確かめ（400）→ `place_order`（201・409・400） |
 | `GET /orders/{id}` | ログイン（401）。自分の注文は 200、なければ・他人のものは 404 |
 | `GET /stock/{sku}` | 200 で `level`。商品がなければ 404 |
@@ -215,6 +215,7 @@ A01-CAP-002-Q1
 | 売り切れなのに少し引かれる | 足りないときは 0 行になる条件（`qty >= ?`）にしているか |
 | 送り直しで別の注文ができる | キーを見るのと注文を書くのが、同じトランザクションの中か |
 | 失敗したあと次の注文が固まる | 例外のときに `ROLLBACK` しているか |
+| 同時に送ると `Connection reset` | `request_queue_size`（listen の列）が初期値の 5 のままではないか |
 
 !!! next "次のレベル"
 
