@@ -559,6 +559,72 @@ def l007():
     f.save(OUT / "comp-state.svg", "最後の品を先頭へ動かすと、keyありでは印がメニュー0と一緒に動く。keyなしでは印が1行目に残り、メニュー99に付いて見える")
 
 
+# ---------------------------------------------------------------- 008 E2E とアクセシビリティ
+def l008():
+    d = json.loads((ANS / "A01-WEB-008/experiment/e2e.json").read_text(encoding="utf-8"))
+
+    # 1. 画面読み上げが見る木（aria_snapshot を並べる）
+    f = Fig(1000, 470, "同じ見た目の注文画面を、画面読み上げとテストが見る木（Playwright の aria_snapshot）")
+    def tree_(x, title, rows, color):
+        f.text(x + 220, 66, title, size=12.5, weight="bold", color=color)
+        for i, (txt, bad) in enumerate(rows):
+            y = 84 + i * 34
+            f.rect(x, y, 440, 28, fill=C.CORAL_L if bad else C.WHITE, stroke=C.CORAL if bad else C.GRAY_D, rx=4)
+            f.text(x + 12, y + 19, txt, size=11, anchor="start", mono=True)
+    tree_(30, "山田さんの画面", [
+        ('heading "メニュー" [level=3]', True),
+        ("listitem: ブレンド 420円（押せない）", True),
+        ('textbox "数"（placeholder だけ）', True),
+        ("text: 注文する（ボタンではない）", True),
+        ("button:（名前なし）", True),
+        ("  img（alt なし）", True),
+        ("（結果を知らせる場所なし）", True),
+    ], C.CORAL)
+    tree_(530, "直した画面", [
+        ('heading "メニュー" [level=2]', False),
+        ('radio "ブレンド 420円"', False),
+        ('radio "カフェラテ 480円 （品切れ）" [disabled]', False),
+        ('spinbutton "数": "1"', False),
+        ('button "注文する"', False),
+        ('button "カートを見る"', False),
+        ("status（結果を読み上げる）", False),
+    ], C.TEAL)
+    f.note(30, 340, 940, 100, "画面読み上げも get_by_role も、この木の「役割と名前」で部品を探す。\n山田さんの画面では「注文する」が text になり、名前で探せない。Tab キーでも届かなかった。\n見た目が同じでも、木が違えば、使える人とテストが変わる", size=11)
+    f.save(OUT / "e2e-tree.svg", "山田さんの画面では、注文するがtextになり、カートのボタンには名前がない。直した画面では、ボタンやラジオボタンが役割と名前を持ち、結果を知らせるstatusもある")
+
+    # 2. 20 回の合格数
+    f = Fig(1000, 330, "同じ画面を 20 回テストした結果（メニューの API は 0〜1.2 秒の間で遅れる）")
+    for i, (k, lab, col, how) in enumerate((("test_yamada.py", "山田さんのテスト", C.CORAL, "0.5 秒待ってから div.btn-3 を押す"),
+                                         ("test_role.py", "役割で探すテスト", C.TEAL, "get_by_role で探し、押せるまで自動で待つ"))):
+        y = 80 + i * 100
+        r = d[k]
+        f.text(30, y + 10, lab, size=12.5, anchor="start", weight="bold", color=col)
+        f.text(30, y + 30, how, size=10.5, anchor="start", color=C.GRAY_D)
+        for j in range(r["runs"]):
+            ok = j < r["passed"]
+            f.rect(330 + j * 30, y - 6, 24, 40, fill=col if ok else C.WHITE, stroke=col, rx=3)
+        f.text(330 + 20 * 30 + 10, y + 20, f"{r['passed']}/{r['runs']}", size=13, anchor="start", weight="bold", color=col)
+    f.note(30, 270, 940, 40, "決めた秒だけ待つと、遅い回で落ちる（0.5 ÷ 1.2 ≒ 42%）。「もう一度動かせば通る」は、直したことにならない", size=11)
+    f.save(OUT / "e2e-runs.svg", "0.5秒待ってから見た目のクラスで押すテストは20回中8回だけ合格した。役割で探して自動で待つテストは20回とも合格した")
+
+    # 3. Tab の順
+    f = Fig(1000, 300, "Tab キーだけで移れる順（Playwright で Tab を押して確かめた）")
+    def row_(y, title, items, color, missing):
+        f.text(30, y + 22, title, size=12, anchor="start", weight="bold", color=color)
+        x = 200
+        for it in items:
+            w = 26 + len(it) * 13
+            f.box(x, y, w, 36, it, fill=C.WHITE, stroke=color, size=11)
+            if it is not items[-1]:
+                f.arrow(x + w + 2, y + 18, x + w + 26, y + 18)
+            x += w + 30
+        f.text(x + 10, y + 22, missing, size=11, anchor="start", color=C.CORAL)
+    row_(70, "山田さんの画面", ["数（tabindex=3）", "カート（名前なし）", "ページの外"], C.CORAL, "「注文する」と商品に届かない")
+    row_(160, "直した画面", ["ブレンド（ラジオ）", "数", "注文する", "カートを見る"], C.TEAL, "")
+    f.text(500, 270, "div に onclick を付けただけの部品は、マウスでしか押せない", size=11, color=C.GRAY_D)
+    f.save(OUT / "e2e-tab.svg", "山田さんの画面では、Tabキーで数とカートにしか移れず、注文するに届かない。直した画面では、商品・数・注文する・カートの順に移れる")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["002"]:
         globals()[f"l{w}"]()

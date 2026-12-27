@@ -1,0 +1,87 @@
+{
+ "test_yamada.py": {
+  "runs": 20,
+  "passed": 8,
+  "mean_s": 0.98
+ },
+ "test_role.py": {
+  "runs": 20,
+  "passed": 20,
+  "mean_s": 1.24
+ },
+ "tab:yamada.html": [
+  "input#qty 1",
+  "button ",
+  "body こもれび珈琲\nメニュー\n",
+  "input#qty 1",
+  "button ",
+  "body こもれび珈琲\nメニュー\n",
+  "input#qty 1",
+  "button ",
+  "body こもれび珈琲\nメニュー\n",
+  "input#qty 1",
+  "button ",
+  "body こもれび珈琲\nメニュー\n"
+ ],
+ "tab:good.html": [
+  "input c1",
+  "input#qty 1",
+  "button 注文する",
+  "button カートを見る",
+  "body こもれび珈琲\nメニュー\n",
+  "input c1",
+  "input#qty 1",
+  "button 注文する",
+  "button カートを見る",
+  "body こもれび珈琲\nメニュー\n",
+  "input c1",
+  "input#qty 1"
+ ],
+ "audit:yamada.html": [
+  [
+   "missing-lang",
+   1
+  ],
+  [
+   "heading-skip",
+   13
+  ],
+  [
+   "click-on-noninteractive",
+   14
+  ],
+  [
+   "click-on-noninteractive",
+   14
+  ],
+  [
+   "click-on-noninteractive",
+   14
+  ],
+  [
+   "placeholder-only-label",
+   15
+  ],
+  [
+   "positive-tabindex",
+   15
+  ],
+  [
+   "click-on-noninteractive",
+   17
+  ],
+  [
+   "button-no-name",
+   18
+  ],
+  [
+   "img-no-alt",
+   18
+  ],
+  [
+   "duplicate-id",
+   19
+  ]
+ ],
+ "audit:good.html": []
+}

@@ -301,6 +301,11 @@
 | <span class="term-star">★</span>key | 一覧の項目に付ける、変わらない名前。並べかえても対応が取れる | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
 | ☆差分（diff） | 前の画面と後の画面の違いを、最小の操作にすること | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
 | ☆`any` | 型の確かめを止める型。使うと、変更の知らせが消える | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
+| <span class="term-star">★</span>役割と名前 | アクセシビリティの木で、部品が何で、何と呼ぶか。画面読み上げとテストの手がかり | [E2Eテストとアクセシビリティ](../advanced/06-web/08-e2e-a11y.md) |
+| <span class="term-star">★</span>自動で待つ | 部品が操作できるまで待ってから操作すること。決めた秒だけ待つのとは違う | [E2Eテストとアクセシビリティ](../advanced/06-web/08-e2e-a11y.md) |
+| <span class="term-star">★</span>不安定なテスト | 同じコードで、通ったり落ちたりするテスト（flaky テスト） | [E2Eテストとアクセシビリティ](../advanced/06-web/08-e2e-a11y.md) |
+| ☆`aria_snapshot` | Playwright で、アクセシビリティの木を YAML で書き出す機能 | [E2Eテストとアクセシビリティ](../advanced/06-web/08-e2e-a11y.md) |
+| ☆フォーカスの順 | Tab キーで部品を移る順 | [E2Eテストとアクセシビリティ](../advanced/06-web/08-e2e-a11y.md) |
 
 ## 07 データベース
 

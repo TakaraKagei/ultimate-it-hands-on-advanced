@@ -1,0 +1,12 @@
+- heading "こもれび珈琲" [level=1]
+- heading "メニュー" [level=3]
+- list:
+  - listitem: ブレンド 420円
+  - listitem: カフェラテ 480円
+  - listitem: 季節のケーキ 550円
+- textbox "数": "1"
+- paragraph: 数を入れて、注文してください
+- text: 注文する
+- button:
+  - img
+- paragraph: 合計：0 円

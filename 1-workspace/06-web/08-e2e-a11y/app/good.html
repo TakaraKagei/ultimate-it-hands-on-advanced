@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>注文</title>
+<style>
+  body { font-family: sans-serif; }
+  button.order { padding: 8px 16px; background: #1a6b4f; color: #fff; border: 0; }
+  .sold-label { font-weight: bold; }
+  .hint { color: #555; }
+</style>
+</head>
+<body>
+<h1>こもれび珈琲</h1>
+<h2>メニュー</h2>
+<fieldset id="menu"><legend>商品を選ぶ</legend><p>読みこみ中…</p></fieldset>
+<label for="qty">数</label>
+<input id="qty" type="number" min="1" value="1" aria-describedby="qty-hint">
+<p id="qty-hint" class="hint">数を入れて、注文してください</p>
+<div id="actions"></div>
+<button type="button" aria-label="カートを見る"><img src="cart.svg" alt=""></button>
+<p id="total">合計：0 円</p>
+<div id="result" role="status"></div>
+<script>
+fetch("/api/menu").then(r => r.json()).then(items => {
+  document.getElementById("menu").innerHTML = '<legend>商品を選ぶ</legend>' + items.map(i =>
+    `<label><input type="radio" name="item" value="${i.id}" ${i.soldOut ? "disabled" : ""}> ${i.name} ${i.price}円` +
+    `${i.soldOut ? ' <span class="sold-label">（品切れ）</span>' : ""}</label>`).join("<br>");
+  document.getElementById("actions").innerHTML = '<button type="button" class="order" onclick="order()">注文する</button>';
+});
+function order() {
+  document.getElementById("result").textContent = "ご注文を受けつけました";
+}
+</script>
+</body>
+</html>

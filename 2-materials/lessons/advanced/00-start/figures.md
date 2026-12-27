@@ -1747,3 +1747,17 @@ Flat illustration, wordless picture. A workshop bench with a long stack of paper
 ```text
 Flat illustration, wordless picture. A cafe menu board being assembled from interchangeable wooden tiles on a workbench. Each tile fits into the board only through a matching notch shape, like puzzle pieces, and one tile with the wrong notch shape is held back by a small gatekeeper figure before it reaches the board. In the background, a row of tiles slides smoothly into a new order, each tile carrying a small colored tag that travels with it. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### web-e2e-a11y
+
+![ヘッドホンの人が、音を出すボタンを手がかりにカウンターの操作をする。横では、時計を持つロボットが扉の開くのを待ち、別のロボットは早く押そうとしている](../06-web/img/e2e-a11y.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 06-web |
+| 表している場面 | ヘッドホンの人が、音を出すボタンを手がかりにカウンターの操作をする。横では、時計を持つロボットが扉の開くのを待ち、別のロボットは早く押そうとしている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A small cafe counter seen from the side. On the left, a person with closed eyes and headphones reaches the counter guided only by sound waves coming from clearly shaped buttons, while one decorative painted button on the wall gives off no sound at all. On the right, a friendly robot tester waits patiently with a stopwatch until a door finishes opening before pressing a large round button, while a second robot behind it presses too early and bumps into the still closing door. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

@@ -30,7 +30,4 @@ docker run --rm -it -v "$PWD/1-workspace:/work" uitho-lab
 | `A01-WEB-005` | [パスキーと多要素認証（パスワードの使い回し）](05-passkey.md) | 必須 | 150分 |
 | `A01-WEB-006` | [リアルタイム通信（WebSocketとSSE）](06-realtime.md) | 必須 | 120分 |
 | `A01-WEB-007` | [画面を部品に分ける（APIの型を共有する）](07-components.md) | 任意 | 90分 |
-
-!!! info "制作中"
-
-    08のレッスン（E2Eテストとアクセシビリティ）は、あとで公開します。
+| `A01-WEB-008` | [E2Eテストとアクセシビリティ](08-e2e-a11y.md) | 必須 | 120分 |

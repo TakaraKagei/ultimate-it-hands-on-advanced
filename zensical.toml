@@ -82,6 +82,7 @@ nav = [
       "advanced/06-web/05-passkey.md",
       "advanced/06-web/06-realtime.md",
       "advanced/06-web/07-components.md",
+      "advanced/06-web/08-e2e-a11y.md",
     ] },
     { "07 データベース" = [
       "advanced/07-db/index.md",
