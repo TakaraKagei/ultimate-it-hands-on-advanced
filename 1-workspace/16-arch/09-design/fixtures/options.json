@@ -1,0 +1,31 @@
+{
+  "note": "設計の案。数は仮に置いた見積もり（可用性・処理できる数・p99・費用）。scores は 1〜5 で、大きいほどよい",
+  "options": {
+    "A 1台のDBにまとめる": {
+      "availability": {"series": [0.9999, {"parallel": [0.999, 0.999]}, 0.9995]},
+      "max_rps": 800, "p99_ms": 120, "oversell": false, "monthly_cost": 80000,
+      "scores": {"費用": 5, "運用の楽さ": 5, "変えやすさ": 3, "伸びしろ": 1}
+    },
+    "B キュー＋Saga＋キャッシュ": {
+      "availability": {"series": [0.9999, {"parallel": [0.999, 0.999, 0.999]}, {"parallel": [0.9995, 0.9995]}, 0.9999]},
+      "max_rps": 3000, "p99_ms": 250, "oversell": false, "monthly_cost": 180000,
+      "scores": {"費用": 3, "運用の楽さ": 2, "変えやすさ": 4, "伸びしろ": 5}
+    },
+    "C 大きいDB＋読み取りの複製": {
+      "availability": {"series": [0.9999, {"parallel": [0.999, 0.999, 0.999]}, {"parallel": [0.9995, 0.9995]}]},
+      "max_rps": 1700, "p99_ms": 180, "oversell": false, "monthly_cost": 250000,
+      "scores": {"費用": 2, "運用の楽さ": 4, "変えやすさ": 3, "伸びしろ": 3}
+    },
+    "D 3地域でRaft（強い一貫性）": {
+      "availability": {"series": [0.9999, {"parallel": [0.9995, 0.9995, 0.9995]}]},
+      "max_rps": 2000, "p99_ms": 420, "oversell": false, "monthly_cost": 600000,
+      "scores": {"費用": 1, "運用の楽さ": 1, "変えやすさ": 2, "伸びしろ": 4}
+    },
+    "E 店ごとに売ってあとで合わせる": {
+      "availability": {"series": [0.9999, {"parallel": [0.999, 0.999, 0.999]}]},
+      "max_rps": 5000, "p99_ms": 80, "oversell": true, "monthly_cost": 120000,
+      "scores": {"費用": 4, "運用の楽さ": 3, "変えやすさ": 3, "伸びしろ": 5}
+    }
+  },
+  "weights": {"費用": 0.3, "運用の楽さ": 0.3, "変えやすさ": 0.2, "伸びしろ": 0.2}
+}

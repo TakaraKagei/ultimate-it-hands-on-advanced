@@ -538,6 +538,79 @@ def l008():
     mpl_save(fig, OUT / "shard-hot.svg")
 
 
+# ---------------------------------------------------------------- 009 設計を比べる
+def l009():
+    W = ROOT / "1-workspace/16-arch/09-design/fixtures"
+    nfr = json.loads((W / "nfr.json").read_text(encoding="utf-8"))
+    data = json.loads((W / "options.json").read_text(encoding="utf-8"))
+    sys.path.insert(0, str(ANS / "A01-ARCH-009"))
+    import compare
+    opts, weights = data["options"], data["weights"]
+
+    # 1. 要件で絞る
+    reqs = ["可用性", "処理できる数", "p99", "売りすぎ", "費用"]
+    sc = dict(compare.score(opts, weights))
+    f = Fig(1000, 400, "要件で絞ってから、重みで比べる（重みの点だけなら A が 1 位）")
+    x0, y0, cw, rh = 300, 80, 100, 50
+    for j, r in enumerate(reqs + ["重みの点"]):
+        f.text(x0 + j * cw + cw / 2, y0 - 12, r, size=11.5, weight="bold")
+    for i, (name, o) in enumerate(opts.items()):
+        y = y0 + i * rh
+        bad = compare.check(o, nfr)
+        f.text(30, y + 30, name, size=12, anchor="start", weight="bold" if not bad else "normal",
+               color=C.INK if not bad else C.GRAY_D)
+        for j, r in enumerate(reqs):
+            ok = r not in bad
+            f.box(x0 + j * cw + 6, y + 6, cw - 12, rh - 12, "○" if ok else "×",
+                  fill=C.TEAL_L if ok else C.CORAL_L, stroke=C.TEAL if ok else C.CORAL, size=14)
+        f.box(x0 + len(reqs) * cw + 6, y + 6, cw - 12, rh - 12, f"{sc[name]:.2f}",
+              fill=C.MUSTARD_L if not bad else C.WHITE, stroke=C.MUSTARD if not bad else C.GRAY, size=13)
+    f.note(30, y0 + 5 * rh + 14, 940, 40, "要件を満たすのは B と C だけ。その中で点の高い B（3.30）を選ぶ。点の高い A（3.80）と E（3.70）は、要件を満たさない", size=11.5)
+    f.save(OUT / "design-filter.svg", "5つの案のうち、要件を全部満たすのはBとCだけ。重みの点だけならAが3.80で1位だが、Aは処理できる数が足りない。残った中でBの3.30を選ぶ")
+
+    # 2. 重みの変化
+    plt = mpl_setup()
+    b, c = opts["B キュー＋Saga＋キャッシュ"], opts["C 大きいDB＋読み取りの複製"]
+    fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
+    for ax, crit in zip(axes, ["運用の楽さ", "伸びしろ"]):
+        ws = [i / 100 for i in range(0, 101)]
+        def total(o, w):
+            rest = {k: v for k, v in weights.items() if k != crit}
+            rs = sum(rest.values())
+            return w * o["scores"][crit] + (1 - w) * sum(o["scores"][k] * v for k, v in rest.items()) / rs
+        ax.plot(ws, [total(b, w) for w in ws], color=C.TEAL, lw=2.4, label="B キュー＋Saga＋キャッシュ")
+        ax.plot(ws, [total(c, w) for w in ws], color=C.MUSTARD, lw=2.4, label="C 大きいDB＋読み取りの複製")
+        ax.axvline(weights[crit], color=C.GRAY_D, ls="--", lw=1)
+        ax.text(weights[crit] + 0.01, 1.3, f"いま {weights[crit]}", color=C.GRAY_D, fontsize=10)
+        fw = compare.flip_weight(b, c, weights, crit)
+        ax.plot([fw], [total(b, fw)], "o", color=C.CORAL)
+        ax.text(fw + 0.02, total(b, fw) + 0.15, f"{fw:.2f} で同点", color=C.CORAL, fontsize=10.5)
+        ax.set_ylim(1, 5)
+        ax.set_xlabel(f"「{crit}」の重み（ほかは比を保つ）")
+        ax.set_title(f"「{crit}」の重みを変えると", loc="left", fontsize=10.5)
+    axes[0].set_ylabel("重みの点")
+    axes[0].legend(frameon=False, fontsize=9, loc="upper left")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "design-weight.svg")
+
+    # 3. ADR
+    f = Fig(1000, 410, "ADR：1 つの判断と、その理由を残す。決めたあとは書きかえず、新しい ADR で置きかえる")
+    secs = [("状態・日付", "提案 → 承認・却下 → 置きかえ済み"), ("背景", "なぜ決める必要があるのか"),
+            ("検討した案", "選ばなかった案も 2 つ以上"), ("決定", "何を選んだか"), ("結果", "良いことと、悪いことの両方")]
+    for i, (h, d) in enumerate(secs):
+        y = 60 + i * 56
+        f.box(40, y, 170, 44, h, fill=C.TEAL_L, stroke=C.TEAL, size=13)
+        f.text(225, y + 27, d, size=12, anchor="start")
+    f.box(560, 60, 400, 100, "ADR-0001 1 台の DB（置きかえ済み）", fill=C.GRAY, stroke=C.GRAY_D, size=12.5,
+          sub="消さずに残す。なぜそうしたかが分かる")
+    f.box(560, 200, 400, 100, "ADR-0004 キューと Saga（承認）", fill=C.TEAL_L, stroke=C.TEAL, size=12.5,
+          sub="置きかえ：ADR-0001")
+    f.arrow(760, 198, 760, 162, color=C.TEAL)
+    f.text(772, 184, "置きかえる", size=10.5, anchor="start", color=C.TEAL)
+    f.note(40, 350, 920, 34, "見本の 5 つのうち 3 つに問題：案が 1 つだけ・悪い結果がない（AI が書いた 0002）、背景がない、状態「決定」", size=11)
+    f.save(OUT / "design-adr.svg", "ADRは状態、背景、検討した案、決定、結果の5つでできている。古いADR-0001は消さずに置きかえ済みとして残し、新しいADR-0004から置きかえを示す")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

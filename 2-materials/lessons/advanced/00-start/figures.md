@@ -2013,3 +2013,17 @@ Flat illustration, wordless picture. A cafe counter where one barista serves cus
 ```text
 Flat illustration, wordless picture. A large round wooden lazy-susan table seen from above at an angle, with colorful small markers placed at uneven spots around its rim, each marker in one of five colors. Five cafe staff stand around it, each in a matching color apron, catching small recipe cards that slide off the edge into their baskets. A new fifth staff member is just stepping in and placing new markers of their color between the existing ones. One basket overflows with cards because many people are throwing the same popular card toward it. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### arch-design
+
+![4人が机に設計図を並べ、真ん中に天秤がある。赤いリボンの付いた図が机の下に落ちている。右の人は厚い帳面に書きとめ、後ろの棚には古い帳面が並ぶ](../16-arch/img/design.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | 4人が机に設計図を並べ、真ん中に天秤がある。赤いリボンの付いた図が机の下に落ちている。右の人は厚い帳面に書きとめ、後ろの棚には古い帳面が並ぶ |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A small cafe team of four sits at a long table covered with five different hand-drawn blueprint sheets showing simple boxes and arrows. In the middle stands a large old-fashioned balance scale with small weights. Three of the blueprints have been gently set aside with soft red ribbons, while two remain in front of the scale being weighed. One person writes in a thick bound notebook to keep a record, and older notebooks are stacked neatly on a shelf behind them. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

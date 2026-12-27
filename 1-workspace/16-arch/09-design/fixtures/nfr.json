@@ -1,0 +1,9 @@
+{
+  "note": "こもれびの日の注文の、非機能要件（16 章 非機能要件を数字にする で決めた数）",
+  "peak_rps": 1245,
+  "headroom": 1.3,
+  "p99_ms": 300,
+  "availability": 0.999,
+  "oversell": false,
+  "monthly_cost_max": 300000
+}
