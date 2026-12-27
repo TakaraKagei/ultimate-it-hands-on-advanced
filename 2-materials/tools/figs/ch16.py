@@ -347,6 +347,59 @@ def l005():
     mpl_save(fig, OUT / "cap-latency.svg")
 
 
+# ---------------------------------------------------------------- 006 Raft
+def l006():
+    d = json.loads((ANS / "A01-ARCH-006/experiment/raft.json").read_text(encoding="utf-8"))
+
+    # 1. 選挙の時間
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.6))
+    r = d["150〜300 ms でばらばら"]["times"]
+    ax.hist(r, bins=30, color=C.TEAL)
+    fixed = d["全員 150 ms"]
+    ax.set_title(f"はじめのリーダー（150〜300 ms でばらばら・200 回）\n全員 150 ms だと {fixed['none']} 回とも 3 秒で決まらない",
+                 loc="left", fontsize=10)
+    ax.set_xlabel("リーダーが決まった時刻（ms）")
+    ax.set_ylabel("回数")
+    g = d["failover"]
+    ax2.hist(g, bins=30, color=C.CORAL)
+    ax2.set_title(f"リーダーを止めてから次が決まるまで（200 回）\np50 {pct(g, 50):.0f} ms・p99 {pct(g, 99):.0f} ms", loc="left", fontsize=10)
+    ax2.set_xlabel("ms")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "raft-election.svg")
+
+    # 2. ログの確かめ
+    f = Fig(1000, 360, "AppendEntries：「直前の項目が同じか」を確かめてから書く。食い違いは捨てる")
+    def row(y, label, terms, hl=None, col=C.WHITE):
+        f.text(40, y + 22, label, size=12, weight="bold", anchor="start")
+        for i, t in enumerate(terms):
+            x = 190 + i * 70
+            fill = C.CORAL_L if hl and i in hl else col
+            f.box(x, y, 60, 40, str(t), fill=fill, stroke=C.GRAY_D, size=13)
+            f.text(x + 30, y - 6, f"{i + 1}", size=9, color=C.GRAY_D)
+    row(70, "リーダー（term 3）", [1, 1, 3, 3], col=C.TEAL_L)
+    row(150, "フォロワー", [1, 1, 2, 2, 2], hl={2, 3, 4})
+    f.arrow(290, 112, 290, 148, color=C.TEAL)
+    f.text(480, 132, "リーダーが送る：prev = 2 番（term 1）、続きは [3, 3]", size=10.5, anchor="start", color=C.TEAL)
+    f.text(560, 172, "→ 2 番は term 1 で同じ。3 番から食い違う（2 ≠ 3）ので、3〜5 番を捨てて書く", size=11, anchor="start", color=C.CORAL)
+    row(230, "書いたあと", [1, 1, 3, 3], col=C.TEAL_L)
+    f.note(40, 290, 920, 50, "確定（commit）は、過半数が持っていて、しかも今の term の項目だけ。前の term の項目は、数だけでは確定しない", size=11.5)
+    f.save(OUT / "raft-log.svg", "リーダーは直前の2番がterm 1であることを伝え、フォロワーは同じことを確かめてから書く。3番から食い違うので、フォロワーは3から5番を捨ててリーダーと同じログにする")
+
+    # 3. でたらめに壊す
+    ch = d["chaos"]
+    f = Fig(1000, 300, "分断と停止をでたらめに起こす（100 回・各 7 秒）")
+    a, b = ch["正しい投票"], ch["ログを確かめない投票"]
+    f.box(30, 70, 440, 100, "正しい投票（ログが新しい候補だけ）", fill=C.TEAL_L, stroke=C.TEAL, size=13.5,
+          sub=f"確定した注文が書きかわった回 {a['runs_bad']}/100・選挙の安全の違反 {a['election']}")
+    f.box(530, 70, 440, 100, "ログを確かめない投票", fill=C.CORAL_L, stroke=C.CORAL, size=13.5,
+          sub=f"確定した注文が書きかわった回 {b['runs_bad']}/100")
+    f.note(30, 190, 940, 84, "確かめないと：ある注文が過半数に届いて確定する → リーダーが止まる → その注文を持っていない台が先に選挙を始め、\n"
+           "確かめない投票で過半数を集めてリーダーになる → 自分のログでほかの台を上書きする → 確定したはずの注文が消える。\n"
+           "正しい投票では、確定した注文を持つ台が過半数にいるので、持っていない台は過半数の票を集められない", size=11.5)
+    f.save(OUT / "raft-chaos.svg", "正しい投票では100回とも確定した注文は変わらなかった。ログを確かめない投票では100回中92回で、確定した注文が書きかわった")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

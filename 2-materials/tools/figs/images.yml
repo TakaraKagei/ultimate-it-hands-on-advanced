@@ -971,3 +971,10 @@
   prompt: Flat illustration, wordless picture. Three small cafe shops stand apart on a map-like ground, each with a wall clock showing slightly different hand positions. Between two shops a telephone wire is cut and dangling, so one shop is isolated. In two shops at the same moment, two different customers each happily hold up the very last special coffee bag, while staff in both shops look surprised. A small paper notebook in each shop has simple tally marks made of plain lines. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: arch-raft
+  file: 2-materials/lessons/advanced/16-arch/img/raft.webp
+  aspect: '16:9'
+  alt: 丸い机で店長たちが同じ帳面を開き、冠をかぶった1人が読み上げ、ほかの人が書き写している。空いた椅子には前のリーダーの冠が残り、何人かが手を挙げて投票している。机には大きさの少し違う砂時計が並ぶ
+  prompt: Flat illustration, wordless picture. Five cafe managers sit around a round table, each with an identical thick ledger book open in front of them. One manager wearing a small crown-shaped hat reads entries aloud while the others copy them into their own ledgers. One empty chair has an abandoned crown hat on it, showing a previous leader who left, and the others are raising hands to vote for a new leader. Small sand timers of slightly different sizes stand in front of each person. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

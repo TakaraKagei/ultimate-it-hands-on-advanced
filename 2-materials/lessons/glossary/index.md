@@ -771,3 +771,8 @@
 | <span class="term-star">★</span>CAP 定理 | 分断が起きたとき、一貫性と可用性の両方は取れない、という考え | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
 | ☆PACELC | 分断がないときも、速さと一貫性の取り引きがある、という考え | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
 | ☆LWW | 最後に書いたものを残す（last write wins）。時計がずれると、新しい書きこみを捨てる | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
+| <span class="term-star">★</span>合意（コンセンサス） | 複数の台が、落ちたり遅れたりしても、同じ答えに決まる仕組み | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
+| <span class="term-star">★</span>term | 選挙ごとに 1 つ進む番号。古い term のリーダーの言うことは聞かない | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
+| <span class="term-star">★</span>確定（commit） | 過半数に複製され、もう消えないと決まった項目 | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
+| ☆AppendEntries | リーダーがログの続きを送る頼み。空のものは「生きている」合図（ハートビート） | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
+| ☆RequestVote | 候補が票を頼む頼み。自分のログの最後の term と長さを付ける | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |

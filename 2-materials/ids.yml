@@ -123,5 +123,6 @@ lessons:
   A01-ARCH-003: 2-materials/lessons/advanced/16-arch/03-queue.md
   A01-ARCH-004: 2-materials/lessons/advanced/16-arch/04-saga.md
   A01-ARCH-005: 2-materials/lessons/advanced/16-arch/05-clock.md
+  A01-ARCH-006: 2-materials/lessons/advanced/16-arch/06-raft.md
 
 renamed: {}
