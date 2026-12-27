@@ -1,6 +1,6 @@
 # Ultimate IT Hands-on 上級編
 
-[初級編](https://github.com/TakaraKagei/ultimate-it-hands-on)・[中級編](https://github.com/TakaraKagei/ultimate-it-hands-on-intermediate)の次に進む、オープンな実践教材です（制作中）。**要件に応じてシステムを設計し、性能・可用性・セキュリティ・費用を考えて改善できる**ようになることを目指します。
+[初級編](https://github.com/TakaraKagei/ultimate-it-hands-on)・[中級編](https://github.com/TakaraKagei/ultimate-it-hands-on-intermediate)の次に進む、オープンな実践教材です。**要件に応じてシステムを設計し、性能・可用性・セキュリティ・費用を考えて改善できる**ようになることを目指します。
 
 - 理念は「**自分で触る**（中身を小さく作る・測る）」「**考える**（比べて選び、理由を書く）」「**AIが何をやっているかを理解する**（AIの中身を作る・AIの仕事を確かめる）」の3つです。
 - 架空のカフェチェーン「こもれび珈琲」（全国120店舗）の案件を通して、テックリードの立場で学びます。
