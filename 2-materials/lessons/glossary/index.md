@@ -737,3 +737,7 @@
 | <span class="term-star">★</span>Plugin | Skill・Subagent・Hooks・MCP サーバーなどを 1 つにまとめて配る形 | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
 | ☆マーケットプレイス | Plugin の一覧。チームはここから入れる | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
 | ☆`${CLAUDE_PLUGIN_ROOT}` | 入れた Plugin の場所を指す変数 | [チームに配る（全員の設定をそろえたい）](../advanced/15-aidev/06-team.md) |
+| <span class="term-star">★</span>仕様からのテスト | コードではなく仕様（境目・順番・おかしな入力）を見て書くテスト | [AIの成果物を確かめる（テストに合格したのに、ポイントがずれた）](../advanced/15-aidev/07-verify.md) |
+| <span class="term-star">★</span>pass@k | k 個の案を選んだとき、1 つでも正しいものが入る見込み | [AIの成果物を確かめる（テストに合格したのに、ポイントがずれた）](../advanced/15-aidev/07-verify.md) |
+| ☆生き残った変異体 | 壊したのにテストが通ったもの。テストが確かめていない場所を示す | [AIの成果物を確かめる（テストに合格したのに、ポイントがずれた）](../advanced/15-aidev/07-verify.md) |
+| ☆テストの写し | コードを読んで書いたために、コードの誤りまで正解にしてしまうテスト | [AIの成果物を確かめる（テストに合格したのに、ポイントがずれた）](../advanced/15-aidev/07-verify.md) |

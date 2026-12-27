@@ -178,6 +178,7 @@ nav = [
       "advanced/15-aidev/04-guard.md",
       "advanced/15-aidev/05-subagent.md",
       "advanced/15-aidev/06-team.md",
+      "advanced/15-aidev/07-verify.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

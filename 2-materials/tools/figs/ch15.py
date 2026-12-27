@@ -406,6 +406,71 @@ def l006():
     f.save(OUT / "team-validate.svg", "公式の検証は名前の誤りとCLAUDE.mdを指摘したが、agentsの置き場所の誤りは何も言わず、絶対パスとパスワードは一覧に出すだけだった。自分の決まりはすべてをエラーか警告にした")
 
 
+# ---------------------------------------------------------------- 007 AI の成果物を確かめる
+def l007():
+    d = json.loads((ANS / "A01-AIDEV-007/experiment/eval.json").read_text(encoding="utf-8"))
+    rows, sm, mut = d["rows"], d["summary"], d["mutation"]
+    why = {"c2": "誕生日の 500 円ちょうど", "c3": "上限を誕生日より先にかけた", "c4": "金額のまま倍・負の数を通す"}
+
+    # 1. 5 つの案
+    f = Fig(1000, 380, "AI が書いた 5 つの案を、AI のテストと、仕様から書いたテストで確かめた")
+    f.text(400, 64, "AI のテスト", size=12, weight="bold")
+    f.text(580, 64, "仕様のテスト", size=12, weight="bold")
+    for i, r in enumerate(rows):
+        y = 78 + i * 46
+        f.text(60, y + 24, f"{r['cand']}.py", size=12.5, anchor="start", mono=True)
+        for x, ok in ((400, r["ai_pass"]), (580, r["spec_pass"])):
+            f.box(x - 60, y + 6, 120, 30, "合格" if ok else "不合格", fill=C.TEAL_L if ok else C.CORAL_L,
+                  stroke=C.TEAL if ok else C.CORAL, size=11.5)
+        if not r["spec_pass"]:
+            f.text(670, y + 26, why.get(r["cand"], ""), size=11.5, anchor="start", color=C.CORAL)
+    f.note(30, 316, 940, 46, f"pass@1：AI のテストで見ると {sm['pass@1_ai']}、仕様のテストで見ると {sm['pass@1_spec']}"
+           f"　／　pass@3：{sm['pass@3_ai']} と {sm['pass@3_spec']}（3 つ選べば 9 割で正しい案が 1 つ入る）", size=11.5)
+    f.save(OUT / "verify-candidates.svg", "5つの案はどれも、AIが同時に書いたテストで合格した。仕様から書いたテストでは、c1とc5だけが合格し、c2、c3、c4は境目や順番の誤りで落ちた")
+
+    # 2. ミューテーション
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.9), gridspec_kw={"width_ratios": [1, 1.25]})
+    labels = ["c1 / AI のテスト", "c1 / 仕様のテスト", "c5 / AI のテスト", "c5 / 仕様のテスト"]
+    vals = [mut[k]["killed"] / mut[k]["total"] * 100 for k in labels]
+    cols = [C.CORAL, C.TEAL, C.CORAL, C.TEAL]
+    ax.barh(range(4)[::-1], vals, color=cols)
+    for i, k in enumerate(labels):
+        ax.text(vals[i] + 1, 3 - i, f"{mut[k]['killed']}/{mut[k]['total']}", va="center", fontsize=10)
+    ax.set_yticks(range(4)[::-1])
+    ax.set_yticklabels(labels, fontsize=10)
+    ax.set_xlim(0, 118)
+    ax.set_xlabel("見つけた変異の割合（%）")
+    ax.set_title("少しずつ壊したコードに、テストは気づいたか", loc="left", fontsize=10.5)
+    ax2.axis("off")
+    ax2.set_title("c1 で AI のテストが見逃した 7 つの変異", loc="left", fontsize=10.5)
+    meaning = {"1.5 → 2.5": "silver の倍率を変えても気づかない", "or → and": "負の数・bool の確かめを壊しても通る",
+               "< → <=": "0 円をエラーにしても通る", "0 → 1": "0 円をエラーにしても通る",
+               ">= → >": "500 円ちょうどの誕生日（c2 と同じ誤り）", "500 → 501": "誕生日の境目をずらしても通る",
+               "1000 → 1001": "上限を変えても通る"}
+    for i, m in enumerate(mut["c1 / AI のテスト"]["survived"]):
+        ax2.text(0.0, 0.92 - i * 0.135, f"{m['line']} 行目  {m['desc']}", fontsize=10, transform=ax2.transAxes)
+        ax2.text(0.42, 0.92 - i * 0.135, meaning.get(m["desc"], ""), fontsize=10, color=C.CORAL, transform=ax2.transAxes)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "verify-mutation.svg")
+
+    # 3. 確かめる層
+    f = Fig(1000, 270, "AI の成果物を確かめる層と、それぞれが見つけたもの")
+    steps = [("AI が書いたテスト", "5 案すべて合格", C.WHITE, C.GRAY_D),
+             ("仕様からのテスト", "3 案の誤りを見つけた", C.TEAL_L, C.TEAL),
+             ("ミューテーション", "テストの穴 7 つを見つけた", C.TEAL_L, C.TEAL),
+             ("人のレビュー", "仕様そのものの誤り", C.MUSTARD_L, C.MUSTARD)]
+    for i, (a, b, fill, stroke) in enumerate(steps):
+        x = 30 + i * 240
+        f.box(x, 70, 210, 76, a, fill=fill, stroke=stroke, size=12.5, sub=b)
+        if i < len(steps) - 1:
+            f.arrow(x + 210, 108, x + 240, 108)
+    f.note(30, 168, 940, 80, "・AI のテストは、AI と同じ思いこみで書かれる。コードを読んで書いたテストは、コードの誤りをそのまま写す\n"
+           "・仕様（境目・順番・おかしな入力）から書いたテストは、誰が書いたコードにも同じ物差しになる\n"
+           "・ミューテーションは「テストが何を確かめていないか」を見せる。仕様が正しいかは、人が確かめる", size=11.5)
+    f.save(OUT / "verify-layers.svg", "AIが書いたテストは誤りを見つけなかった。仕様からのテストは3つの案の誤りを、ミューテーションはテストの穴7つを見つけた。仕様そのものの正しさは人が確かめる")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:

@@ -915,3 +915,10 @@
   prompt: Flat illustration, wordless picture. A cafe team kitchen where a manager hands identical neat toolboxes to several baristas lined up at a counter. Each toolbox contains the same small set of tools and a little guard dog figurine. Above the counter hangs one large calm rulebook board shown only as plain colored stripes, with a lock on its frame, and each barista also has a small personal sticky note on their own station. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: aidev-verify
+  file: 2-materials/lessons/advanced/15-aidev/img/verify.webp
+  aspect: '16:9'
+  alt: ロボットが両手の親指を立てる横で、人がスポイトと温度計で5つのカップを1つずつ確かめ、赤い旗と緑の葉を立てていく
+  prompt: Flat illustration, wordless picture. A cafe quality check table where five identical looking coffee cups made by a robot barista are lined up. A careful person tests each cup with a small dropper and a thermometer against a recipe card shown only as plain colored stripes, and three cups get a small red flag while two get a green leaf. In the background, the robot proudly holds its own thumbs up, which the person politely ignores. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

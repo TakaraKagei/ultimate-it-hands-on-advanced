@@ -1,0 +1,157 @@
+{
+ "rows": [
+  {
+   "cand": "c1",
+   "ai_pass": true,
+   "spec_pass": true,
+   "spec_failed": []
+  },
+  {
+   "cand": "c2",
+   "ai_pass": true,
+   "spec_pass": false,
+   "spec_failed": [
+    "test_誕生日は500円以上"
+   ]
+  },
+  {
+   "cand": "c3",
+   "ai_pass": true,
+   "spec_pass": false,
+   "spec_failed": [
+    "test_上限は誕生日もふくめて1000"
+   ]
+  },
+  {
+   "cand": "c4",
+   "ai_pass": true,
+   "spec_pass": false,
+   "spec_failed": [
+    "test_おかしな入力はValueError",
+    "test_段階の倍率と切り捨て"
+   ]
+  },
+  {
+   "cand": "c5",
+   "ai_pass": true,
+   "spec_pass": true,
+   "spec_failed": []
+  }
+ ],
+ "summary": {
+  "n": 5,
+  "ai_pass": 5,
+  "spec_pass": 2,
+  "pass@1_ai": 1.0,
+  "pass@1_spec": 0.4,
+  "pass@3_ai": 1.0,
+  "pass@3_spec": 0.9
+ },
+ "mutation": {
+  "c1 / AI のテスト": {
+   "total": 18,
+   "killed": 11,
+   "survived": [
+    {
+     "id": "m2",
+     "line": 1,
+     "desc": "1.5 → 2.5"
+    },
+    {
+     "id": "m5",
+     "line": 5,
+     "desc": "or → and"
+    },
+    {
+     "id": "m7",
+     "line": 5,
+     "desc": "< → <="
+    },
+    {
+     "id": "m8",
+     "line": 5,
+     "desc": "0 → 1"
+    },
+    {
+     "id": "m14",
+     "line": 10,
+     "desc": ">= → >"
+    },
+    {
+     "id": "m15",
+     "line": 10,
+     "desc": "500 → 501"
+    },
+    {
+     "id": "m18",
+     "line": 12,
+     "desc": "1000 → 1001"
+    }
+   ],
+   "score": 0.611,
+   "seconds": 0.5
+  },
+  "c1 / 仕様のテスト": {
+   "total": 18,
+   "killed": 18,
+   "survived": [],
+   "score": 1.0,
+   "seconds": 0.5
+  },
+  "c5 / AI のテスト": {
+   "total": 18,
+   "killed": 10,
+   "survived": [
+    {
+     "id": "m2",
+     "line": 3,
+     "desc": "3 → 4"
+    },
+    {
+     "id": "m3",
+     "line": 3,
+     "desc": "2 → 3"
+    },
+    {
+     "id": "m5",
+     "line": 4,
+     "desc": "1000 → 1001"
+    },
+    {
+     "id": "m6",
+     "line": 5,
+     "desc": "500 → 501"
+    },
+    {
+     "id": "m9",
+     "line": 9,
+     "desc": "or → and"
+    },
+    {
+     "id": "m11",
+     "line": 11,
+     "desc": "< → <="
+    },
+    {
+     "id": "m12",
+     "line": 11,
+     "desc": "0 → 1"
+    },
+    {
+     "id": "m17",
+     "line": 18,
+     "desc": ">= → >"
+    }
+   ],
+   "score": 0.556,
+   "seconds": 0.5
+  },
+  "c5 / 仕様のテスト": {
+   "total": 18,
+   "killed": 18,
+   "survived": [],
+   "score": 1.0,
+   "seconds": 0.6
+  }
+ }
+}
