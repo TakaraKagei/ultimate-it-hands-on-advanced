@@ -2083,3 +2083,17 @@ Flat illustration, wordless picture. Many hands reach at once toward a single sm
 ```text
 Flat illustration, wordless picture. Left half, a small cafe storeroom with a single door. A clerk stands inside the doorway holding the only key and talking on a long phone call, while a long line of other clerks with order slips waits outside, looking at their watches. Right half, the same storeroom; a clerk finishes a phone call in the hallway first, then steps into the storeroom briefly, and the line beside it is short and moving. Above both scenes, a person with a stopwatch stands on a small ladder, observing at a steady pace and ticking marks on a clipboard without text. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### cap-chaos
+
+![左では大勢が、煙を出す機械へ一斉に群がっている。右では落ち着いた店員がレバーを下ろして砂時計を持ち、鳥が様子を見に飛び、箱に封筒が待っている](../17-cap/img/chaos.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | 左では大勢が、煙を出す機械へ一斉に群がっている。右では落ち着いた店員がレバーを下ろして砂時計を持ち、鳥が様子を見に飛び、箱に封筒が待っている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. Left half, a crowd of cafe clerks frantically pressing buttons on a single old telephone at once, while a plain unmarked gray box-shaped machine in the background smokes and shakes, overwhelmed (no booth, no crown, no emblem, no lettering on it). Right half, a calm clerk has pulled a big lever switch on the wall down to the off position and holds a small hourglass; a single carrier pigeon flies toward the distant machine to check if it has recovered. Beside the calm clerk, a sturdy wooden box holds a neat stack of envelopes waiting to be delivered later. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

@@ -195,6 +195,70 @@ def l003():
     f.save(OUT / "perf-lock.svg", "AIの版は決済の15ミリ秒の間も鍵を持ち、Bは鍵が空くまで待つ。自分の版は鍵を持たずに決済を待ち、書くときだけ鍵を持つ")
 
 
+# ---------------------------------------------------------------- 004 壊して確かめる
+def l004():
+    d = json.loads((ANS / "A01-CAP-004/experiment/chaos.json").read_text(encoding="utf-8"))
+
+    # 1. 送り直しの嵐
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(2, 1, figsize=(10, 5.4), sharex=True)
+    for name, col in (("AI の案", C.CORAL), ("自分の案", C.TEAL)):
+        r = d["down"][name]
+        xs = list(range(len(r["calls_per_s"])))
+        ax.plot(xs, [max(v, 0.8) for v in r["calls_per_s"]], marker="o", ms=3, color=col, label=name)
+        ok = r["ok_share"]
+        ax2.plot([i for i, v in enumerate(ok) if v is not None], [v * 100 for v in ok if v is not None],
+                 marker="o", ms=3, color=col, label=name)
+    for a in (ax, ax2):
+        a.axvspan(3, 6, color=C.CORAL_L, alpha=0.6, lw=0)
+    ax.axhline(200, color=C.GRAY_D, ls="--", lw=1)
+    ax.text(19, 230, "決済がさばける量（1 秒 200 回）", ha="right", color=C.GRAY_D, fontsize=10)
+    ax.text(4.5, 1.2, "決済が落ちている", ha="center", color=C.CORAL, fontsize=10)
+    ax.set_yscale("log")
+    ax.set_ylim(0.7, 5000)
+    ax.set_ylabel("決済を呼んだ数／秒")
+    ax.legend(loc="upper left", fontsize=10)
+    ax2.set_ylim(-5, 105)
+    ax2.set_ylabel("その秒に押した注文の\n成功の割合（%）")
+    ax2.set_xlabel("時刻（秒）。注文は 1 秒 60 件・15 秒まで")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "chaos-storm.svg")
+
+    # 2. ブレーカーの状態
+    f = Fig(1000, 330, "サーキットブレーカー：続けて失敗したら、しばらく呼ばずにすぐ失敗する")
+    f.box(60, 130, 220, 80, "閉じている\n（ふつうに呼ぶ）", fill=C.TEAL_L, stroke=C.TEAL, size=13)
+    f.box(390, 130, 220, 80, "開いている\n（呼ばずにすぐ失敗）", fill=C.CORAL_L, stroke=C.CORAL, size=13)
+    f.box(720, 130, 220, 80, "半開き\n（1 件だけ試す）", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=13)
+    f.arrow(280, 150, 388, 150, color=C.GRAY_D)
+    f.text(334, 138, "続けて N 回失敗", size=11)
+    f.arrow(610, 150, 718, 150, color=C.GRAY_D)
+    f.text(664, 138, "cooldown 秒たつ", size=11)
+    f.arrow(720, 200, 612, 200, color=C.CORAL)
+    f.text(666, 222, "試しが失敗", size=11, color=C.CORAL)
+    f.path("M 830 210 C 830 290, 170 290, 170 214", stroke=C.TEAL, sw=2, marker=C.TEAL)
+    f.text(500, 300, "試しが成功 → 閉じる（失敗の数を 0 に）", size=11.5, color=C.TEAL)
+    f.text(170, 112, "成功すると、続けての失敗の数は 0 に戻る", size=11)
+    f.save(OUT / "chaos-breaker.svg", "閉じている状態で続けてN回失敗すると開き、cooldown秒たつと半開きで1件だけ試す。成功なら閉じ、失敗ならまた開く")
+
+    # 3. outbox を送る係が落ちたとき
+    fig, ax = plt.subplots(figsize=(10, 3.2))
+    rel = d["relay"]
+    names = list(rel)
+    diffs = [rel[n]["points"] - rel[n]["expected"] for n in names]
+    cols = [C.CORAL, C.MUSTARD, C.TEAL]
+    ax.barh(range(len(names)), diffs, color=cols)
+    ax.axvline(0, color=C.GRAY_D, lw=1)
+    for i, v in enumerate(diffs):
+        lab = f"{v:+d} ポイント" + ("（届かなかった）" if v < 0 else "（2 回数えた）" if v > 0 else "（ぴったり）")
+        ax.text(max(v, 0) + 8, i, lab, va="center", ha="left", fontsize=10.5)
+    ax.set_yticks(range(len(names)), names)
+    ax.invert_yaxis()
+    ax.set_xlim(-420, 420)
+    ax.set_xlabel(f"付いたポイント − 付くはずのポイント（{rel[names[0]]['expected']}）")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "chaos-relay.svg")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:
