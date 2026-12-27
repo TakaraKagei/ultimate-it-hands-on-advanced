@@ -1887,3 +1887,31 @@ Flat illustration, wordless picture. A cafe quality check table where five ident
 ```text
 Flat illustration, wordless picture. A cafe team builds a long wooden bridge across a small river, plank by plank, together with a friendly robot helper. The finished planks near the shore already carry a few customers walking carefully behind a small gate that opens only for a few people at a time, while the far end of the bridge is still under construction with a neat stack of numbered-free planks and a simple pinned plan drawing made of plain shapes. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### arch-hero
+
+![大きな机に、カフェの町の模型がある。人たちがストップウォッチやてんびんを持ち、橋や門を置いて、道や倉庫や人の列を整えている。ロボットの助手が模型を指さしている](../16-arch/img/hero.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | 大きな机に、カフェの町の模型がある。人たちがストップウォッチやてんびんを持ち、橋や門を置いて、道や倉庫や人の列を整えている。ロボットの助手が模型を指さしている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A small team of architects and engineers stands around a large table with a miniature model of a busy cafe district, with tiny roads, small warehouses, delivery paths and little queues of people. One person places a small bridge, another adjusts a tiny traffic gate, another holds a stopwatch and a balance scale, and a friendly robot helper points at the model. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
+
+### arch-nfr
+
+![昼のいちばん混む瞬間に、客が一度に店へ流れこむ。店主と技術者はストップウォッチと、1か所だけ鋭くとがった線の図を持ち、レジには人が多めに待っている。奥には、静かな朝の店が薄く描かれている](../16-arch/img/nfr.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | 昼のいちばん混む瞬間に、客が一度に店へ流れこむ。店主と技術者はストップウォッチと、1か所だけ鋭くとがった線の図を持ち、レジには人が多めに待っている。奥には、静かな朝の店が薄く描かれている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe owner and an engineer stand in front of a bakery counter at the busiest moment of lunch, when a sudden crowd pours in through the door all at once. The engineer holds a stopwatch and a clipboard with a simple wavy line chart that has one very sharp spike, while behind the counter extra staff are ready at extra registers. On a quiet side, a calm morning scene with only one customer is shown faded for contrast. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

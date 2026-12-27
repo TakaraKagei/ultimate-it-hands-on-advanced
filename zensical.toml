@@ -181,6 +181,10 @@ nav = [
       "advanced/15-aidev/07-verify.md",
       "advanced/15-aidev/08-bigfeature.md",
     ] },
+    { "16 システム設計" = [
+      "advanced/16-arch/index.md",
+      "advanced/16-arch/01-nfr.md",
+    ] },
   ] },
   { "用語辞典" = "glossary/index.md" },
 ]
