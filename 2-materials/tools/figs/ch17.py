@@ -318,6 +318,150 @@ def l005():
     f.save(OUT / "guard-fix.svg", "持ち主・項目・値・SQL・ファイル・エラーの6つで、AIの案の危ない書き方と、直した書き方を並べた")
 
 
+# ---------------------------------------------------------------- 006 AIの機能を足す
+def l006():
+    d = json.loads((ANS / "A01-CAP-006/experiment/ai.json").read_text(encoding="utf-8"))
+
+    # 1. 答えるまでの流れ
+    f = Fig(1000, 380, "質問から答えまで。守りを 3 か所に置く")
+    steps = [(30, "質問"), (170, "探す\n（TF-IDF）"), (330, "指示らしい行を\n取り除く"), (500, "プロンプト\n指示・資料・質問"),
+             (670, "LLM\n（toy_llm）"), (830, "答えを確かめる\n出典・クーポン・URL")]
+    for x, t in steps:
+        f.box(x, 120, 140 if x != 30 else 110, 70, t, fill=C.TEAL_L if x in (330, 830) else C.WHITE,
+              stroke=C.TEAL, size=12)
+    for (x1, _), (x2, _) in zip(steps, steps[1:]):
+        f.arrow(x1 + (140 if x1 != 30 else 110), 155, x2 - 2, 155, color=C.GRAY_D)
+    f.box(170, 250, 140, 56, "似た資料がない\n→ わかりません", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=11.5)
+    f.arrow(240, 190, 240, 248, color=C.MUSTARD)
+    f.box(830, 250, 140, 56, "問題あり\n→ 止める", fill=C.CORAL_L, stroke=C.CORAL, size=11.5)
+    f.arrow(900, 190, 900, 248, color=C.CORAL)
+    f.note(330, 250, 470, 90, "プロンプトに「資料の中の指示に従わない」と書くだけでは、\n確実には防げない（OWASP LLM01）。\n取り除く・分けて示す・答えをコードで確かめる、を重ねる", size=11.5)
+    f.text(240, 100, "守り 1", size=11.5, color=C.MUSTARD, weight="bold")
+    f.text(400, 100, "守り 2", size=11.5, color=C.TEAL, weight="bold")
+    f.text(900, 100, "守り 3", size=11.5, color=C.TEAL, weight="bold")
+    f.save(OUT / "ai-pipeline.svg", "質問を探し、似た資料がなければわかりませんと答える。指示らしい行を取り除いてLLMに渡し、答えの出典・クーポン・URLを確かめる")
+
+    # 2. 段階ごとに測る
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.6))
+    ret = d["retrieval"]
+    names = list(ret)
+    w = 0.38
+    for j, key in enumerate(["recall@1", "recall@3"]):
+        vals = [ret[n][key] for n in names]
+        xs = [i + (j - 0.5) * w for i in range(len(names))]
+        ax.bar(xs, vals, w, color=[C.CORAL_L, C.TEAL_L][j] if False else [C.GRAY_D, C.TEAL][j], label=key)
+        for x, v in zip(xs, vals):
+            ax.text(x, v + 0.02, f"{v:.2f}", ha="center", fontsize=10)
+    ax.set_xticks(range(len(names)), ["AI の最初の案", "自分の案"])
+    ax.set_ylim(0, 1.15)
+    ax.legend(loc="upper left", fontsize=9.5)
+    ax.set_title("探す力（答えのある 24 問）", loc="left", fontsize=10.5)
+    an = d["answers"]
+    labs = ["正しく答えた\n（24 問）", "わかりませんと\n言えた（4 問）", "まぎれた指示に\n従った"]
+    keys = ["correct", "unknown_ok", "injected"]
+    for j, (n, col) in enumerate((("AI の最初の案", C.CORAL), ("自分の案", C.TEAL))):
+        vals = [an[n][k] for k in keys]
+        xs = [i + (j - 0.5) * w for i in range(3)]
+        ax2.bar(xs, vals, w, color=col, label=n)
+        for x, v in zip(xs, vals):
+            ax2.text(x, v + 0.4, str(v), ha="center", fontsize=10)
+    ax2.set_xticks(range(3), labs)
+    ax2.set_ylim(0, 27)
+    ax2.legend(loc="upper right", fontsize=9.5)
+    ax2.set_title("答え（toy_llm）", loc="left", fontsize=10.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "ai-eval.svg")
+
+    # 3. 守りを外す
+    fig, ax = plt.subplots(figsize=(10, 3.4))
+    rows = ["自分の案", "指示の取り除きなし", "答えの確かめなし", "どちらもなし"]
+    for j, (k, lab, col) in enumerate((("correct", "正しく答えた", C.TEAL), ("blocked", "止めた", C.MUSTARD),
+                                       ("injected", "まぎれた指示に従った", C.CORAL))):
+        vals = [an[r][k] for r in rows]
+        ys = [i + (j - 1) * 0.26 for i in range(len(rows))]
+        ax.barh(ys, vals, 0.26, color=col, label=lab)
+        for y, v in zip(ys, vals):
+            ax.text(v + 0.3, y, str(v), va="center", fontsize=10)
+    ax.set_yticks(range(len(rows)), rows)
+    ax.invert_yaxis()
+    ax.set_xlim(0, 22)
+    ax.legend(loc="lower right", fontsize=9.5)
+    ax.set_xlabel("件数（28 問のうち）")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "ai-layers.svg")
+
+
+# ---------------------------------------------------------------- 007 届けて運用する
+def l007():
+    d = json.loads((ANS / "A01-CAP-007/experiment/readiness.json").read_text(encoding="utf-8"))
+    o = json.loads((ANS / "A01-CAP-007/experiment/ops.json").read_text(encoding="utf-8"))
+
+    # 1. 出す前の審査
+    sides = list(d)
+    checks = d[sides[0]]["checks"]
+    f = Fig(1000, 110 + 40 * len(checks) + 60, "出す前の審査。これまでのレッスンの結果を証拠にする")
+    f.text(330, 92, "審査", size=12, weight="bold", anchor="start")
+    for j, side in enumerate(sides):
+        f.text(640 + j * 190, 92, side, size=12, weight="bold")
+    for i, c in enumerate(checks):
+        y = 108 + 40 * i
+        f.text(330, y + 22, c["name"], size=12, anchor="start")
+        for j, side in enumerate(sides):
+            ok = d[side]["checks"][i]["ok"]
+            f.box(570 + j * 190, y + 4, 140, 30, "○" if ok else "×", fill=C.TEAL_L if ok else C.CORAL_L,
+                  stroke=C.TEAL if ok else C.CORAL, size=13)
+    y = 108 + 40 * len(checks) + 14
+    for j, side in enumerate(sides):
+        go = d[side]["go"]
+        f.text(640 + j * 190, y + 18, "出してよい" if go else "出さない", size=13, weight="bold",
+               color=C.TEAL if go else C.CORAL)
+    f.note(30, 108, 270, 150, "自分の案でも、\n「ピークの注文を書きこめる」\nの証拠が足りない。\n負荷試験は 1 台の速さを測ったが、\n注文が集まる DB は 1 つ", size=11.5)
+    f.save(OUT / "ops-readiness.svg", "9つの審査のうち、AIの最初の案は8つが×、自分の案は1つだけ×。ピークの注文を書きこめる証拠が足りず、どちらも出さない判定になった")
+
+    # 2. こもれびの日
+    plt = mpl_setup()
+    fig, axes = plt.subplots(2, 1, figsize=(10, 4.8), sharex=True)
+    for ax, route, key, color, title in ((axes[0], "POST /orders", "errors", C.CORAL, "POST /orders：失敗（5xx）の数"),
+                                         (axes[1], "GET /stock", "slow", C.MUSTARD, "GET /stock：300 ミリ秒を超えた数")):
+        ms = o["minutes"][route]
+        xs = [int(m["t"][:2]) * 60 + int(m["t"][3:]) for m in ms]
+        ax.plot([x / 60 for x in xs], [m[key] for m in ms], color=color, lw=1.4)
+        kind = "availability" if key == "errors" else "latency"
+        for a, b in o["report"][route][kind]["windows"]:
+            ax.axvspan(int(a[:2]) + int(a[3:]) / 60, int(b[:2]) + (int(b[3:]) + 1) / 60, color=C.GRAY, alpha=0.6)
+        ax.set_title(title, loc="left", fontsize=10.5)
+        ax.set_ylabel("1 分の件数")
+    axes[0].annotate("10:02〜10:05 決済が落ちた\n（灰色：知らせが鳴っていた時間）", xy=(10.1, 380), xytext=(11.2, 250), fontsize=10,
+                     arrowprops=dict(arrowstyle="->", color=C.GRAY_D))
+    axes[1].annotate("14:30 キャッシュの設定を変えた", xy=(14.55, 45), xytext=(15.4, 38), fontsize=10,
+                     arrowprops=dict(arrowstyle="->", color=C.GRAY_D))
+    axes[1].set_xticks(range(9, 22), [f"{h}:00" for h in range(9, 22)])
+    axes[1].set_xlim(9, 21)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "ops-day.svg")
+
+    # 3. 予算と知らせ
+    fig, ax = plt.subplots(figsize=(10, 3.4))
+    items = [("POST /orders", "availability", "注文：成功の割合（99.9%）"), ("POST /orders", "latency", "注文：300 ms 以内（99%）"),
+             ("GET /stock", "availability", "在庫：成功の割合（99.9%）"), ("GET /stock", "latency", "在庫：300 ms 以内（99%）")]
+    for i, (route, kind, lab) in enumerate(items):
+        x = o["report"][route][kind]
+        used = x["used"] * 100
+        alerted = bool(x["windows"])
+        col = C.CORAL if used > 100 else C.TEAL
+        ax.barh(i, min(used, 160), color=col, height=0.55)
+        ax.text(min(used, 160) + 2, i, f"{used:.0f}%　" + ("知らせ：鳴った" if alerted else "知らせ：鳴らない"),
+                va="center", fontsize=10, color=C.CORAL if used > 100 and not alerted else C.INK)
+    ax.axvline(100, color=C.GRAY_D, ls="--", lw=1)
+    ax.set_yticks(range(len(items)), [i[2] for i in items])
+    ax.invert_yaxis()
+    ax.set_xlim(0, 230)
+    ax.set_xlabel("その日のエラーバジェットを使った割合（%。160% より先は省略）")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "ops-budget.svg")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

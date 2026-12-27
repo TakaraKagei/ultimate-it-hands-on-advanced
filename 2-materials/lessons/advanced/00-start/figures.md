@@ -2111,3 +2111,31 @@ Flat illustration, wordless picture. Left half, a crowd of cafe clerks frantical
 ```text
 Flat illustration, wordless picture. A cutaway view of a small cafe back office. At the entrance, a clerk compares a visitor's membership card with the visitor's face. Inside, a wall of small lockers; a mischievous person tries to open a locker that is not theirs with their own key, and it does not open. In a corner, a staff member writes neatly in a ledger book each time a customer uses stamps. Near a narrow back window, a calm guard blocks someone trying to push a long ladder through toward a locked storeroom. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### cap-ai
+
+![引き出しの棚から店員がカードを出して1行を指し、横では虫めがねの店員が怪しい付せんをはがして捨てている。壁には採点の表がある](../17-cap/img/ai.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | 引き出しの棚から店員がカードを出して1行を指し、横では虫めがねの店員が怪しい付せんをはがして捨てている。壁には採点の表がある |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A friendly cafe information desk. Behind it, a large wooden card catalog cabinet of index cards; one clerk pulls out a matching card and points to a single highlighted line on it while answering a customer. Nearby, a second clerk with a magnifying glass peels a suspicious sticky note off one index card before it reaches the desk and drops the note into a small bin. On the wall, a simple board with rows of plain check marks and cross marks used to grade answers. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
+
+### cap-ops
+
+![戸口では店員が台車を止めている。横の板には緑のランプが並び、1つだけ黄色く光る。右では3人がお茶を飲む。壁のグラフの下には付せんが並ぶ](../17-cap/img/ops.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | 戸口では店員が台車を止めている。横の板には緑のランプが並び、1つだけ黄色く光る。右では3人がお茶を飲む。壁のグラフの下には付せんが並ぶ |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. One continuous scene in a cozy cafe back room, no panels and no captions. On the left, a staff member stands at the door holding up one hand to pause a delivery cart, while a colleague checks a tall board of plain round lamps, most glowing green and one glowing amber. On the right, three staff members sit calmly around a table with coffee cups, looking at a simple wall chart of a single line that dips sharply for a moment and then recovers, and they stick plain blank paper notes under the chart; nobody is pointing at anyone. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers, no titles anywhere in the image.
+```
