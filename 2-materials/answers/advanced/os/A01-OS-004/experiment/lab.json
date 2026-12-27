@@ -1,0 +1,165 @@
+{
+ "yamada": {
+  "verify": [],
+  "exposure": [
+   9.6,
+   "UNSAFE"
+  ],
+  "ok": {
+   "state": "failed",
+   "result": "start-limit-hit",
+   "restarts": 5,
+   "memory_peak_mb": null,
+   "starts": 5,
+   "log": [
+    "nightly: 始めます（mode=ok、user=0）",
+    "nightly: DB のパスワードを、環境変数から読みました",
+    "nightly: 40 店、合計 46,778,839 円を /var/lib/uitho/report.json に書きました"
+   ],
+   "user": "0",
+   "seconds": 6.3
+  },
+  "secret_visible_to_others": true,
+  "fail": {
+   "state": "failed",
+   "result": "exit-code",
+   "restarts": 5,
+   "memory_peak_mb": null,
+   "starts": 10,
+   "log": [
+    "nightly: 始めます（mode=fail、user=0）",
+    "nightly: DB のパスワードを、環境変数から読みました",
+    "nightly: 店 17 のデータが読めません"
+   ],
+   "user": "0",
+   "seconds": 1.6
+  },
+  "alerted": false,
+  "hog": {
+   "state": "active",
+   "result": "success",
+   "restarts": 4,
+   "memory_peak_mb": 306,
+   "starts": 15,
+   "log": [
+    "nightly: 始めます（mode=hog、user=0）",
+    "nightly: DB のパスワードを、環境変数から読みました",
+    "nightly: 300 MB を使いました"
+   ],
+   "user": "0",
+   "seconds": 15.0
+  },
+  "hang": {
+   "state": "active",
+   "result": "success",
+   "restarts": 0,
+   "memory_peak_mb": 5,
+   "starts": 16,
+   "log": [
+    "nightly: 300 MB を使いました",
+    "nightly: 始めます（mode=hang、user=0）",
+    "nightly: DB のパスワードを、環境変数から読みました"
+   ],
+   "user": "0",
+   "seconds": 10.5
+  },
+  "etc": {
+   "state": "failed",
+   "result": "start-limit-hit",
+   "restarts": 5,
+   "memory_peak_mb": null,
+   "starts": 21,
+   "log": [
+    "nightly: DB のパスワードを、環境変数から読みました",
+    "nightly: /etc に書けてしまいました",
+    "nightly: 40 店、合計 46,778,839 円を /var/lib/uitho/report.json に書きました"
+   ],
+   "user": "0",
+   "seconds": 6.3
+  },
+  "etc_written": true,
+  "timer": {
+   "next": "Mon 2026-12-28 02:30:00 JST",
+   "last": ""
+  },
+  "catch_up_after_downtime": false
+ },
+ "mine": {
+  "verify": [],
+  "exposure": [
+   1.5,
+   "OK"
+  ],
+  "ok": {
+   "state": "inactive",
+   "result": "success",
+   "restarts": 0,
+   "memory_peak_mb": null,
+   "starts": 1,
+   "log": [
+    "nightly: 始めます（mode=ok、user=996）",
+    "nightly: 40 店、合計 46,778,839 円を /var/lib/uitho/report.json に書きました"
+   ],
+   "user": "996",
+   "seconds": 1.6
+  },
+  "secret_visible_to_others": false,
+  "fail": {
+   "state": "failed",
+   "result": "exit-code",
+   "restarts": 0,
+   "memory_peak_mb": 5,
+   "starts": 1,
+   "log": [
+    "nightly: 始めます（mode=fail、user=996）",
+    "nightly: 店 17 のデータが読めません"
+   ],
+   "user": "996",
+   "seconds": 1.6
+  },
+  "alerted": true,
+  "hog": {
+   "state": "failed",
+   "result": "oom-kill",
+   "restarts": 0,
+   "memory_peak_mb": 200,
+   "starts": 1,
+   "log": [
+    "nightly: 始めます（mode=hog、user=996）"
+   ],
+   "user": "996",
+   "seconds": 1.6
+  },
+  "hang": {
+   "state": "failed",
+   "result": "timeout",
+   "restarts": 0,
+   "memory_peak_mb": 5,
+   "starts": 1,
+   "log": [
+    "nightly: 始めます（mode=hang、user=996）"
+   ],
+   "user": "996",
+   "seconds": 5.2
+  },
+  "etc": {
+   "state": "failed",
+   "result": "exit-code",
+   "restarts": 0,
+   "memory_peak_mb": 5,
+   "starts": 1,
+   "log": [
+    "nightly: 始めます（mode=etc、user=996）",
+    "nightly: /etc に書けません：Read-only file system"
+   ],
+   "user": "996",
+   "seconds": 1.6
+  },
+  "etc_written": false,
+  "timer": {
+   "next": "Sun 2026-12-27 10:41:06 JST",
+   "last": "Fri 2026-12-25 10:36:18 JST"
+  },
+  "catch_up_after_downtime": true
+ }
+}

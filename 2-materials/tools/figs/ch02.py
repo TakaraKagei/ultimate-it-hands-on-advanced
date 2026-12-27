@@ -250,6 +250,86 @@ def l003():
     f.save(OUT / "fio-atomic.svg", "一時ファイルに書き、fsyncし、os.replaceで名前を入れかえ、フォルダをfsyncする4つの手順の図")
 
 
+# ---------------------------------------------------------------- 004 systemd
+def l004():
+    lab = json.loads((ANS / "A01-OS-004/experiment/lab.json").read_text(encoding="utf-8"))
+
+    # 1. 部品の関係
+    f = Fig(1000, 470, "タイマーがサービスを起こし、systemd が見張る")
+    f.box(30, 90, 190, 110, "nightly.timer", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=13,
+          sub="OnCalendar=02:30\nPersistent=true\nRandomizedDelaySec")
+    f.arrow(222, 145, 300, 145, label="起こす", label_size=10.5)
+    f.rect(300, 60, 440, 300, fill=C.TEAL_L, stroke=C.TEAL, rx=10)
+    f.text(316, 84, "nightly.service（Type=oneshot・User=batch）", size=12, anchor="start", weight="bold", color=C.TEAL)
+    f.rect(320, 100, 400, 70, fill=C.WHITE, stroke=C.CORAL, rx=6)
+    f.text(336, 122, "cgroup（使ってよい量）", size=11.5, anchor="start", weight="bold", color=C.CORAL)
+    f.text(336, 146, "MemoryMax=200M・CPUQuota=50%・TimeoutStartSec", size=10.5, anchor="start", mono=True)
+    f.rect(320, 180, 400, 90, fill=C.WHITE, stroke=C.CORAL, rx=6)
+    f.text(336, 202, "サンドボックス（触ってよい場所）", size=11.5, anchor="start", weight="bold", color=C.CORAL)
+    f.text(336, 226, "ProtectSystem=strict・PrivateTmp", size=10.5, anchor="start", mono=True)
+    f.text(336, 248, "NoNewPrivileges・SystemCallFilter …", size=10.5, anchor="start", mono=True)
+    f.rect(320, 280, 400, 64, fill=C.WHITE, stroke=C.GRAY_D, rx=6)
+    f.text(336, 302, "python3 /work/jobs/nightly.py", size=10.5, anchor="start", mono=True)
+    f.text(336, 326, "書けるのは StateDirectory（/var/lib/uitho）だけ", size=10.5, anchor="start")
+    f.box(800, 70, 180, 70, "journal", fill=C.WHITE, stroke=C.GRAY_D, size=13, sub="出力と終わり方")
+    f.arrow(742, 120, 798, 105)
+    f.box(800, 170, 180, 70, "LoadCredential", fill=C.WHITE, stroke=C.GRAY_D, size=12, sub="秘密はファイルで渡す")
+    f.arrow(798, 205, 742, 205)
+    f.box(800, 280, 180, 70, "notify@.service", fill=C.CORAL_L, stroke=C.CORAL, size=12, sub="OnFailure= で知らせる")
+    f.arrow(742, 315, 798, 315, label="失敗", label_size=10.5)
+    f.note(30, 385, 940, 60, "cron は「時刻に起こす」だけ。systemd は、起こしたあとも、使う量・触る場所・失敗・逃した回を見張る。"
+           "\n設定は、すべてユニットファイルに書く（読める・レビューできる）", size=11)
+    f.save(OUT / "systemd-parts.svg", "タイマーがサービスを起こす。サービスは使ってよい量と触ってよい場所の中で動き、出力はjournalへ、失敗はnotifyへ知らせる")
+
+    # 2. 実験の結果
+    y_, m_ = lab["yamada"], lab["mine"]
+    rows = [
+        ("動かす利用者", f"root（{y_['ok']['user']}）", f"batch（{m_['ok']['user']}）", False),
+        ("ふつうに動かす", f"再起動 {y_['ok']['restarts']} 回で止まる", "1 回で終わる", False),
+        ("ほかの人がパスワードを見る", "見える", "見えない", False),
+        ("失敗させる", "知らせなし", "知らせが届く", False),
+        ("メモリを使いすぎる", f"{y_['hog']['memory_peak_mb']} MB まで使う", f"{m_['hog']['memory_peak_mb']} MB で止める", False),
+        ("終わらない", "動き続ける", "5 秒で止める", False),
+        ("/etc に書く", "書けてしまう", "書けない", False),
+        ("2 日止まったあと", "逃した分は動かない", "1 回だけ取り戻す", False),
+        ("systemd-analyze security", f"{y_['exposure'][0]} {y_['exposure'][1]}", f"{m_['exposure'][0]} {m_['exposure'][1]}", False),
+    ]
+    f = Fig(1000, 470, "同じ仕事を、山田さんの案と、守りを固めたユニットで動かした（実験室で測った結果）")
+    f.text(360, 70, "山田さんの案", size=12.5, weight="bold", color=C.CORAL)
+    f.text(760, 70, "守りを固めたユニット", size=12.5, weight="bold", color=C.TEAL)
+    for i, (lab_, a, b, _) in enumerate(rows):
+        y = 84 + i * 40
+        f.text(200, y + 23, lab_, size=11.5, anchor="end")
+        f.rect(215, y + 4, 290, 30, fill=C.CORAL_L, stroke=C.CORAL, rx=4)
+        f.text(360, y + 24, a, size=11.5)
+        f.rect(615, y + 4, 290, 30, fill=C.TEAL_L, stroke=C.TEAL, rx=4)
+        f.text(760, y + 24, b, size=11.5)
+    f.save(OUT / "systemd-lab.svg", "山田さんの案はrootで動き、再起動をくり返し、パスワードが見え、メモリも/etcも制限がない。守りを固めたユニットは、それぞれを止め、失敗を知らせ、逃した回を1回取り戻す")
+
+    # 3. Persistent= と RandomizedDelaySec=
+    f = Fig(1000, 330, "パソコンが止まっていた夜の分はどうなる？（Persistent=）")
+    X = lambda d: 90 + d * 200
+    f.line(X(0), 120, X(4.2), 120, color=C.GRAY_D)
+    for d, lab_ in enumerate(["12/24", "12/25", "12/26", "12/27", "12/28"]):
+        f.line(X(d), 114, X(d), 126, color=C.GRAY_D)
+        f.text(X(d), 106, lab_, size=10.5, color=C.GRAY_D)
+    f.rect(X(0.3), 132, X(3.375) - X(0.3), 26, fill=C.GRAY, stroke=C.GRAY, rx=3)
+    f.text((X(0.3) + X(3.375)) / 2, 150, "止まっていた", size=10.5, color=C.WHITE)
+    for d in (1, 2, 3):
+        f.circle(X(d + 0.104), 120, 6, fill=C.WHITE, stroke=C.CORAL)
+    f.text(X(2.1), 184, "02:30 が 3 回来たが、動けなかった", size=10.5, color=C.CORAL)
+    f.circle(X(0.104), 120, 6, fill=C.TEAL, stroke=C.TEAL)
+    f.text(60, 232, "Persistent=true", size=11.5, anchor="start", weight="bold", color=C.TEAL)
+    f.circle(X(3.45), 226, 7, fill=C.TEAL, stroke=C.TEAL)
+    f.text(X(3.45) - 14, 222, "起きたら 1 回だけ取り戻す", size=10.5, anchor="end", color=C.TEAL)
+    f.text(X(3.45) - 14, 240, "（RandomizedDelaySec の分だけずらす）", size=10, anchor="end", color=C.GRAY_D)
+    f.circle(X(4.104), 226, 6, fill=C.TEAL, stroke=C.TEAL)
+    f.text(60, 282, "Persistent なし", size=11.5, anchor="start", weight="bold", color=C.CORAL)
+    f.circle(X(4.104), 276, 6, fill=C.CORAL, stroke=C.CORAL)
+    f.text(X(4.104) - 12, 280, "次の 02:30 まで待つ（3 晩分が抜ける）", size=10.5, anchor="end", color=C.CORAL)
+    f.save(OUT / "systemd-persistent.svg", "パソコンが3晩止まっていたとき、Persistent=trueなら起きたあと1回だけ取り戻す。Persistentがなければ次の2時半まで待ち、3晩分が抜ける")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

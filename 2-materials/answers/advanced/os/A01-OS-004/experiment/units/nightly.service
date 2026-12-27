@@ -1,0 +1,36 @@
+[Unit]
+Description=Nightly sales report
+OnFailure=notify@%n.service
+
+[Service]
+Type=oneshot
+User=batch
+ExecStart=/usr/bin/python3 /work/jobs/nightly.py
+LoadCredential=db:/etc/uitho/db.secret
+StateDirectory=uitho
+MemoryMax=200M
+CPUQuota=50%
+TimeoutStartSec=30min
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+UMask=0077

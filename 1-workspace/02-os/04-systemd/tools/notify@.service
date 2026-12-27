@@ -1,0 +1,7 @@
+# 失敗を知らせるユニット（OnFailure=notify@%n.service から呼ばれる）
+[Unit]
+Description=Notify failure of %i
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /work/jobs/notify.py %i

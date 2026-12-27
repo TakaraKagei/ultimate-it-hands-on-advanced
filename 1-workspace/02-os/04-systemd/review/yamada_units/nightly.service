@@ -1,0 +1,13 @@
+# 山田さんの案：毎晩の集計（nightly.service）
+[Unit]
+Description=Nightly sales report
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /work/jobs/nightly.py
+Restart=always
+Environment=DB_PASSWORD=cafe-pass-0000
+StandardOutput=append:/var/log/nightly.log
+
+[Install]
+WantedBy=multi-user.target

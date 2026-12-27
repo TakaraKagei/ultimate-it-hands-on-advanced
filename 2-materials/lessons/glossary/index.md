@@ -94,6 +94,12 @@
 | ☆Dirty | ページキャッシュにあって、まだディスクに書いていないデータ | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
 | ☆JSON Lines | 1行に1つの JSON を書く形式。足すだけで保存できる | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
 | ☆グループコミット | いくつかの記録をまとめて、1回の fsync で残すこと | [ファイルとI/O（停電で注文が消えないように）](../advanced/02-os/03-fileio.md) |
+| <span class="term-star">★</span>ユニットとタイマー | systemd が扱う単位。タイマーが、決まった時刻にサービスを起こす | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
+| <span class="term-star">★</span>リソースの上限 | `MemoryMax=`・`CPUQuota=`・`TimeoutStartSec=`。cgroup で、使ってよい量を決める | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
+| <span class="term-star">★</span>サンドボックス | `ProtectSystem=`・`PrivateTmp=` など。触ってよい場所と権限を絞る | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
+| ☆`Persistent=` | 止まっていたあいだに逃した回を、起きたあと 1 回だけ取り戻す | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
+| ☆資格情報（credential） | 秘密を、環境変数ではなくファイルで、そのユニットにだけ渡す仕組み | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
+| ☆exposure level | `systemd-analyze security` が示す 0〜10 の数。高いほど、守りが少ない | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
 
 ## 03 ネットワーク
 
@@ -185,7 +191,6 @@
 | ☆構文の木（AST） | 式の組み立てを木の形で表したもの。計算の順番が形で決まる | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
 | ☆再帰下降の構文解析 | 文法の1行を1つの関数にして、呼び合いながら読む方法 | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
 | ☆DSL | ある仕事のためだけに作る、小さな言語 | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
-| ☆サンドボックス | 動かすものが、決めた範囲の外に触れられないようにするしくみ | [小さな言語を作る（割引のルールを店舗で書きたい）](../advanced/04-prog/06-dsl.md) |
 | <span class="term-star">★</span>モック | 本物の代わりに置き、呼ばれ方を記録・確認するもの | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
 | <span class="term-star">★</span>プロパティベーステスト | でたらめに作った多くの入力で、成り立つべき性質を確かめるテスト | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |
 | <span class="term-star">★</span>ミューテーションテスト | コードをわざと少し変えて、テストが失敗するか（気づくか）を確かめる方法 | [テストの戦略（テストがあるのに壊れる）](../advanced/04-prog/07-testing.md) |

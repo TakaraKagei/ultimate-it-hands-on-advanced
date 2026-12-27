@@ -1691,3 +1691,17 @@ Flat illustration, wordless picture. Two wall boards side by side in a cafe offi
 ```text
 Flat illustration, wordless picture. A cafe kitchen seen from the side. On the left, one cook juggles several kettles and toasters that are all heating at the same time, glancing at each while waiting. In the middle, four cooks chop vegetables side by side at four separate cutting boards, but two of the cooks are slower and smaller, standing at a narrow side table. On the right, two cooks both reach for the same single notebook on a hook at the same moment, and a small padlock hangs next to it. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### os-systemd
+
+![夜の事務室で、懐中時計を持つ世話係のロボットが、月の時計の横に立つ。ひもの先の働き手は、柵とメーターとベルの付いたガラスの箱の中で書類を運ぶ](../02-os/img/systemd.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 02-os |
+| 表している場面 | 夜の事務室で、懐中時計を持つ世話係のロボットが、月の時計の横に立つ。ひもの先の働き手は、柵とメーターとベルの付いたガラスの箱の中で書類を運ぶ |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A night scene inside a small cafe back office. A friendly caretaker robot with a pocket watch stands beside a large wall clock showing the moon, holding a leash attached to a small worker character who carries a box of papers. The worker walks inside a clear glass booth with a fence around it, a small meter on the side of the booth, and a little bell on top that can ring for help. Outside the booth, shelves with locked drawers. Calm dark blue night colors with warm lamp light, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
