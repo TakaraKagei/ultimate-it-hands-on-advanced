@@ -2097,3 +2097,17 @@ Flat illustration, wordless picture. Left half, a small cafe storeroom with a si
 ```text
 Flat illustration, wordless picture. Left half, a crowd of cafe clerks frantically pressing buttons on a single old telephone at once, while a plain unmarked gray box-shaped machine in the background smokes and shakes, overwhelmed (no booth, no crown, no emblem, no lettering on it). Right half, a calm clerk has pulled a big lever switch on the wall down to the off position and holds a small hourglass; a single carrier pigeon flies toward the distant machine to check if it has recovered. Beside the calm clerk, a sturdy wooden box holds a neat stack of envelopes waiting to be delivered later. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### cap-guard
+
+![入口で店員が会員証と顔を見比べ、棚では他人の箱を自分の鍵で開けようとする人がいる。机では記録を書き、窓の前で守る人が立つ](../17-cap/img/guard.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 17-cap |
+| 表している場面 | 入口で店員が会員証と顔を見比べ、棚では他人の箱を自分の鍵で開けようとする人がいる。机では記録を書き、窓の前で守る人が立つ |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cutaway view of a small cafe back office. At the entrance, a clerk compares a visitor's membership card with the visitor's face. Inside, a wall of small lockers; a mischievous person tries to open a locker that is not theirs with their own key, and it does not open. In a corner, a staff member writes neatly in a ledger book each time a customer uses stamps. Near a narrow back window, a calm guard blocks someone trying to push a long ladder through toward a locked storeroom. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

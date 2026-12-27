@@ -812,3 +812,8 @@
 | <span class="term-star">★</span>送り直しの嵐（リトライストーム） | 失敗した頼みが一斉に送り直され、相手が戻れなくなること | [壊して確かめる（決済が落ちた3秒間）](../advanced/17-cap/04-chaos.md) |
 | <span class="term-star">★</span>少なくとも 1 回届ける（at-least-once） | 落ちても送り直すので、消えない代わりに 2 回届くことがある | [壊して確かめる（決済が落ちた3秒間）](../advanced/17-cap/04-chaos.md) |
 | ☆準安定な障害 | きっかけがなくなっても、送り直しなどの負荷で落ちたままになる状態 | [壊して確かめる（決済が落ちた3秒間）](../advanced/17-cap/04-chaos.md) |
+| <span class="term-star">★</span>BOLA（オブジェクト単位の認可の不備） | ID を変えるだけで、他人の記録を読んだり変えたりできる弱点 | [守る（他人のポイントが見える）](../advanced/17-cap/05-guard.md) |
+| <span class="term-star">★</span>Mass Assignment | 送られた項目を、そのまま記録の項目に書きこんでしまう弱点 | [守る（他人のポイントが見える）](../advanced/17-cap/05-guard.md) |
+| <span class="term-star">★</span>パストラバーサル | ファイル名に「../」を入れて、置き場所の外を読む攻撃 | [守る（他人のポイントが見える）](../advanced/17-cap/05-guard.md) |
+| ☆監査の記録 | 誰が・いつ・何をしたかを残す記録。否認への備え | [守る（他人のポイントが見える）](../advanced/17-cap/05-guard.md) |
+| ☆攻めのテスト | 攻め方をテストにして、直したあとも毎回動かすこと | [守る（他人のポイントが見える）](../advanced/17-cap/05-guard.md) |

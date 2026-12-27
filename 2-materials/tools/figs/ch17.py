@@ -259,6 +259,65 @@ def l004():
     mpl_save(fig, OUT / "chaos-relay.svg")
 
 
+# ---------------------------------------------------------------- 005 守る
+def l005():
+    d = json.loads((ANS / "A01-CAP-005/experiment/attacks.json").read_text(encoding="utf-8"))
+
+    # 1. データの流れと STRIDE
+    f = Fig(1000, 420, "データの流れに、STRIDE の 6 つの脅威を当てはめる")
+    f.box(40, 170, 150, 70, "アプリ\n（利用者）", fill=C.WHITE, stroke=C.GRAY_D, size=13)
+    f.line(250, 70, 250, 380, color=C.CORAL, sw=2, dash="6 5")
+    f.text(250, 60, "信頼の境界", size=11.5, color=C.CORAL)
+    f.box(310, 150, 200, 110, "会員・ポイントの API\n（members_api.py）", fill=C.TEAL_L, stroke=C.TEAL, size=13)
+    f.box(620, 80, 170, 56, "注文の DB", fill=C.WHITE, stroke=C.TEAL, size=12.5)
+    f.box(620, 176, 170, 56, "会員の DB\n（ポイント・記録）", fill=C.WHITE, stroke=C.TEAL, size=12)
+    f.box(620, 272, 170, 56, "レシートのフォルダ", fill=C.WHITE, stroke=C.TEAL, size=12.5)
+    f.arrow(190, 205, 308, 205, color=C.GRAY_D)
+    for y in (108, 204, 300):
+        f.arrow(510, 205, 618, y, color=C.GRAY_D)
+    tags = [(115, 270, "S：他人のトークンを使う"), (290, 300, "T：points を書きかえる・マイナスで使う"),
+            (290, 322, "R：使っていないと言い張る"), (290, 344, "I：他人の情報・SQL・../・エラーの全文"),
+            (290, 366, "D：連打（17-02 のレート制限）"), (290, 388, "E：role を admin にする")]
+    for x, y, t in tags:
+        f.text(x, y, t, size=11.5, anchor="middle" if x < 200 else "start", color=C.INK)
+    f.note(820, 150, 160, 120, "外から来るもの\n（パス・本文・\nファイル名）は\nすべて疑う", size=11.5)
+    f.save(OUT / "guard-stride.svg", "アプリと会員APIの間に信頼の境界があり、APIは注文DB・会員DB・レシートにつながる。S・T・R・I・D・Eの例をそれぞれ当てはめた")
+
+    # 2. 攻めの結果
+    names = list(d)
+    attacks = list(d[names[0]])
+    label = {"idor": "他人の会員情報（I）", "mass_assign": "項目を混ぜて書きかえ（T・E）", "negative_redeem": "マイナスで使う（T）",
+             "sqli": "SQL インジェクション（I）", "traversal": "../ でファイルを読む（I）", "leak": "エラーの全文（I）"}
+    f = Fig(1000, 70 + 46 * len(attacks) + 40, "自分の attacks.py で攻めた結果（127.0.0.1）")
+    for j, n in enumerate(names):
+        f.text(560 + j * 220, 80, n, size=13, weight="bold")
+    for i, a in enumerate(attacks):
+        y = 96 + i * 46
+        f.text(60, y + 27, label[a], size=12.5, anchor="start")
+        for j, n in enumerate(names):
+            hit = d[n][a]
+            f.box(470 + j * 220, y + 4, 180, 36, "× 通った" if hit else "○ 防いだ",
+                  fill=C.CORAL_L if hit else C.TEAL_L, stroke=C.CORAL if hit else C.TEAL, size=12.5)
+    f.save(OUT / "guard-matrix.svg", "6つの攻め方は、AIの最初の案ではすべて通り、自分の案ではすべて防いだ")
+
+    # 3. 危ない書き方と直した書き方
+    rows = [("持ち主", "who = パスの名前 → そのまま返す", "自分でなければ 404"),
+            ("項目", "for k, v in body: SET {k} = ?", "nickname だけ受け付ける"),
+            ("値", "points = points - n（n は何でも）", "1 以上の整数・足りなければ 409"),
+            ("SQL", "f\"... sku = '{sku}'\"", "... sku = ?（値は別に渡す）"),
+            ("ファイル", "receipts / name を読む", "名前の形・持ち主・フォルダの中か"),
+            ("エラー", "traceback をそのまま返す", "{code, message} だけ返す")]
+    f = Fig(1000, 80 + 44 * len(rows) + 30, "危ない書き方と、直した書き方")
+    f.text(330, 72, "AI の最初の案", size=12.5, weight="bold", color=C.CORAL)
+    f.text(760, 72, "直した案", size=12.5, weight="bold", color=C.TEAL)
+    for i, (k, bad, good) in enumerate(rows):
+        y = 86 + i * 44
+        f.text(60, y + 24, k, size=12.5, weight="bold", anchor="start")
+        f.box(150, y, 380, 34, bad, fill=C.CORAL_L, stroke=C.CORAL, size=11.5)
+        f.box(570, y, 380, 34, good, fill=C.TEAL_L, stroke=C.TEAL, size=11.5)
+    f.save(OUT / "guard-fix.svg", "持ち主・項目・値・SQL・ファイル・エラーの6つで、AIの案の危ない書き方と、直した書き方を並べた")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

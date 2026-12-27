@@ -199,6 +199,7 @@ nav = [
       "advanced/17-cap/02-orders.md",
       "advanced/17-cap/03-perf.md",
       "advanced/17-cap/04-chaos.md",
+      "advanced/17-cap/05-guard.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

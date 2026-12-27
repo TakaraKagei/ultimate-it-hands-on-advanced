@@ -1,0 +1,1 @@
+{"AI の最初の案": {"idor": true, "mass_assign": true, "negative_redeem": true, "sqli": true, "traversal": true, "leak": true}, "自分の案": {"idor": false, "mass_assign": false, "negative_redeem": false, "sqli": false, "traversal": false, "leak": false}}
