@@ -766,3 +766,8 @@
 | <span class="term-star">★</span>補償トランザクション | 終わった手順を打ち消す、反対の処理（返金・在庫を戻す・取り消し） | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |
 | <span class="term-star">★</span>オーケストレーション | 進め役が、どの手順をいつ行うかを指示する進め方 | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |
 | ☆コレオグラフィ | 各サービスが出来事を出し、それを見た次のサービスが動く進め方 | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |
+| <span class="term-star">★</span>ランポート時計 | 出来事ごとに 1 つ進め、受け取ったら「大きいほう ＋ 1」にする数。因果の順番を守る | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
+| <span class="term-star">★</span>ベクトル時計 | 機械ごとの数を並べたもの。「前」「後」「同時」を見分けられる | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
+| <span class="term-star">★</span>CAP 定理 | 分断が起きたとき、一貫性と可用性の両方は取れない、という考え | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
+| ☆PACELC | 分断がないときも、速さと一貫性の取り引きがある、という考え | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |
+| ☆LWW | 最後に書いたものを残す（last write wins）。時計がずれると、新しい書きこみを捨てる | [時計とCAP定理（2つの店で同時に最後の1個）](../advanced/16-arch/05-clock.md) |

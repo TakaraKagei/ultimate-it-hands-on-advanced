@@ -1957,3 +1957,17 @@ Flat illustration, wordless picture. A cafe kitchen with a long conveyor of orde
 ```text
 Flat illustration, wordless picture. A row of four small cafe service booths connected by a path, a order booth, a storage room with shelves, a cashier with a coin tray, and a delivery bicycle stand. A staff member with a clipboard walks along the path guiding the steps. At the last booth something has failed, shown by a toppled empty box, so the staff member walks back along the path, returning coins to a smiling customer and putting a reserved cake back on the shelf, in reverse order. A thick notebook lies open on a small table, recording every step. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### arch-clock
+
+![3つの店がはなれて建ち、壁の時計の針が少しずつずれている。2つの店をつなぐ線が切れている。2つの店で同時に、客が最後の1袋のコーヒーを掲げ、店の人が驚いている](../16-arch/img/clock.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | 3つの店がはなれて建ち、壁の時計の針が少しずつずれている。2つの店をつなぐ線が切れている。2つの店で同時に、客が最後の1袋のコーヒーを掲げ、店の人が驚いている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. Three small cafe shops stand apart on a map-like ground, each with a wall clock showing slightly different hand positions. Between two shops a telephone wire is cut and dangling, so one shop is isolated. In two shops at the same moment, two different customers each happily hold up the very last special coffee bag, while staff in both shops look surprised. A small paper notebook in each shop has simple tally marks made of plain lines. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

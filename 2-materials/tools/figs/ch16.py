@@ -282,6 +282,71 @@ def l004():
     f.save(OUT / "saga-crash.svg", "記録なしでは100件中70件の形が正しくなく、40件でお金だけ引かれた。記録を残し、endのない88件を立て直しで取り消すと、正しくない注文は0件になった")
 
 
+# ---------------------------------------------------------------- 005 時計と CAP 定理
+def l005():
+    ck = json.loads((ANS / "A01-ARCH-005/experiment/clocks.json").read_text(encoding="utf-8"))
+    cp = json.loads((ANS / "A01-ARCH-005/experiment/cap.json").read_text(encoding="utf-8"))
+
+    # 1. 時計のずれ
+    f = Fig(1000, 380, "B の時計が 300 ミリ秒遅れていると、あとから書いたのに「古い」と判断される")
+    f.text(40, 105, "店 A", size=13, weight="bold", anchor="start")
+    f.text(40, 205, "店 B", size=13, weight="bold", anchor="start")
+    f.line(110, 100, 960, 100, color=C.GRAY_D)
+    f.line(110, 200, 960, 200, color=C.GRAY_D)
+    f.box(200, 70, 220, 60, "在庫を 3 に", fill=C.WHITE, stroke=C.GRAY_D, size=12, sub="壁 12:00:00.000・ランポート 5")
+    f.arrow(420, 115, 560, 185, label="50 ms で届く", label_size=10)
+    f.box(560, 170, 260, 60, "それを見て在庫を 2 に", fill=C.CORAL_L, stroke=C.CORAL, size=12,
+          sub="壁 11:59:59.800・ランポート 6")
+    f.text(690, 255, "壁の時計では A のほうが新しい → B の書きこみを捨てる", size=11, color=C.CORAL)
+    f.text(690, 278, "ランポート時計では 5 < 6 → B が新しい（正しい）", size=11, color=C.TEAL)
+    f.note(40, 300, 920, 60, f"となりあう {ck['pairs']} 組のうち、あとが前を見ていたのは {ck['causal']} 組。壁の時計は {ck['wall_wrong']} 組で順番を間違え、"
+           f"ランポート時計は {ck['lamport_wrong']} 組。\nどちらも相手を見ていない「同時」の {ck['concurrent']} 組は、ベクトル時計なら「同時」と分かる", size=11.5)
+    f.save(OUT / "clock-skew.svg", "店Bの時計が300ミリ秒遅れていると、Aの書きこみを見てから書いたBの書きこみが古いと判断され、412組のうち121組で順番を間違えた。ランポート時計では0組だった")
+
+    # 2. 分断の間の売れ方
+    plt = mpl_setup()
+    fig, axes = plt.subplots(1, 2, figsize=(10, 3.6), sharey=True)
+    sys.path.insert(0, str(ANS / "A01-ARCH-005"))
+    import cap as capmod  # noqa: E402
+    req = [tuple(r) for r in cp["requests"]]
+    for ax, mode in zip(axes, ("CP", "AP")):
+        for store, col in (("A", C.TEAL), ("B", C.MUSTARD), ("C", C.CORAL)):
+            xs, ys = [0], [0]
+            for k in range(1, len(req) + 1):
+                r = capmod.simulate(mode, req[:k], 50, (2, 12, {"C"}))
+                xs.append(req[k - 1][0])
+                ys.append(r["by_store"][store])
+            ax.step(xs, ys, where="post", color=col, label=f"店 {store}")
+        tot = cp["runs"][f"{mode}・分断あり"]
+        ax.axvspan(2, 12, color=C.GRAY, alpha=0.15)
+        ax.text(7, 36, "C が切り離された", ha="center", fontsize=9, color=C.GRAY_D)
+        ax.set_title(f"{mode}：売った {tot['sold']}・売りすぎ {tot['oversold']}・断った {tot['unavailable']}", loc="left", fontsize=10.5)
+        ax.set_xlabel("秒")
+        ax.legend(fontsize=9, frameon=False, loc="upper left")
+    axes[0].set_ylabel("店ごとに売った数（在庫は全部で 50）")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "cap-sales.svg")
+
+    # 3. 分断がないときの速さ
+    lat = cp["latency"]
+    fig, ax = plt.subplots(figsize=(10, 3.2))
+    names = list(lat)
+    x = range(len(names))
+    a = [lat[n]["CP"] for n in names]
+    b = [lat[n]["AP"] for n in names]
+    ax.barh([i + 0.2 for i in x], a, height=0.4, color=C.CORAL, label="CP（過半数を待つ）")
+    ax.barh([i - 0.2 for i in x], b, height=0.4, color=C.TEAL, label="AP（自分だけ書く）")
+    for i in x:
+        ax.text(a[i] + 1, i + 0.2, f"{a[i]:.0f} ms", va="center", fontsize=9)
+        ax.text(b[i] + 1, i - 0.2, f"{b[i]:.0f} ms", va="center", fontsize=9)
+    ax.set_yticks(list(x))
+    ax.set_yticklabels(names, fontsize=9)
+    ax.set_xlabel("1 回の書きこみ（往復の時間は仮に置いた値）")
+    ax.legend(fontsize=9, frameon=False, loc="lower right")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "cap-latency.svg")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:
