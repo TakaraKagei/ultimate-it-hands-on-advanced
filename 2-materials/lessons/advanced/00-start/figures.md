@@ -1915,3 +1915,17 @@ Flat illustration, wordless picture. A small team of architects and engineers st
 ```text
 Flat illustration, wordless picture. A cafe owner and an engineer stand in front of a bakery counter at the busiest moment of lunch, when a sudden crowd pours in through the door all at once. The engineer holds a stopwatch and a clipboard with a simple wavy line chart that has one very sharp spike, while behind the counter extra staff are ready at extra registers. On a quiet side, a calm morning scene with only one customer is shown faded for contrast. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### arch-cache
+
+![カフェで、すぐ取れる棚が空になった瞬間、客が奥の台所の1つの戸へ一度に押しよせて詰まっている。右では、店の人が1人だけ台所へ向かい、客は少し前に作ったサンドイッチを食べて待っている](../16-arch/img/cache.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | カフェで、すぐ取れる棚が空になった瞬間、客が奥の台所の1つの戸へ一度に押しよせて詰まっている。右では、店の人が1人だけ台所へ向かい、客は少し前に作ったサンドイッチを食べて待っている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. Inside a cafe, a small display shelf near the counter holds ready-made sandwiches for quick grabbing, while a large kitchen in the back makes food slowly. At one moment the shelf becomes empty and a huge crowd of customers all rush toward the single kitchen door at once, jamming it. In a second smaller panel on the right, one calm staff member alone walks to the kitchen while the crowd waits happily, each given a slightly older but still good sandwich from a side tray. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

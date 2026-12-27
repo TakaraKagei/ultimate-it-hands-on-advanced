@@ -184,6 +184,7 @@ nav = [
     { "16 システム設計" = [
       "advanced/16-arch/index.md",
       "advanced/16-arch/01-nfr.md",
+      "advanced/16-arch/02-cache.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

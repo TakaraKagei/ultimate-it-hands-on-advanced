@@ -94,6 +94,78 @@ def l001():
     f.save(OUT / "nfr-avail.svg", "ロードバランサ、API、データベース、決済の4つが直列だと全体は99.74%で、30日に約112分止まる。APIを2台にしても99.84%で、決済だけで目標の43分を使い切る")
 
 
+# ---------------------------------------------------------------- 002 キャッシュの上級
+def l002():
+    h = json.loads((ANS / "A01-ARCH-002/experiment/herd.json").read_text(encoding="utf-8"))
+    wr = json.loads((ANS / "A01-ARCH-002/experiment/writes.json").read_text(encoding="utf-8"))
+
+    # 1. 人気のキーが切れた瞬間
+    plt = mpl_setup()
+    modes = list(h["herd"])
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.6))
+    q = [h["herd"][m]["queries"] for m in modes]
+    ax.bar(modes, q, color=[C.CORAL, C.TEAL, C.TEAL])
+    for i, v in enumerate(q):
+        ax.text(i, v + 6, str(v), ha="center", fontsize=10)
+    ax.set_ylabel("DB への読み込み（回）")
+    ax.set_title("300 人が同時に来たとき", loc="left", fontsize=10.5)
+    p99 = [h["herd"][m]["p99"] for m in modes]
+    p50 = [h["herd"][m]["p50"] for m in modes]
+    x = range(len(modes))
+    ax2.bar([i - 0.18 for i in x], p50, width=0.36, color=C.TEAL_L, edgecolor=C.TEAL, label="p50")
+    ax2.bar([i + 0.18 for i in x], p99, width=0.36, color=C.CORAL, label="p99")
+    for i in x:
+        ax2.text(i + 0.18, p99[i] + 60, f"{p99[i]:.0f}", ha="center", fontsize=9)
+        ax2.text(i - 0.18, p50[i] + 60, f"{p50[i]:.0f}", ha="center", fontsize=9)
+    ax2.set_xticks(list(x))
+    ax2.set_xticklabels(modes)
+    ax2.set_ylabel("待った時間（ms）")
+    ax2.set_title("DB は接続 4 本・1 回 40 ms", loc="left", fontsize=10.5)
+    ax2.legend(fontsize=9, frameon=False)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "cache-herd.svg")
+
+    # 2. 期限のずれ
+    fig, ax = plt.subplots(figsize=(10, 3.2))
+    for name, col in (("ずらさない", C.CORAL), ("±10% ずらす", C.TEAL)):
+        v = h["jitter"][name]
+        ax.plot(range(len(v)), v, color=col, linewidth=1, label=f"{name}（いちばん多い秒 {max(v)} 回）")
+    ax.set_yscale("log")
+    ax.set_xlabel("秒（1,000 個のキーを 0 秒に入れ、期限 300 秒）")
+    ax.set_ylabel("1 秒の読み込み（対数）")
+    ax.legend(fontsize=9, frameon=False)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "cache-jitter.svg")
+
+    # 3. 書きこみの順番
+    cs = wr["cases"]
+    f = Fig(1000, 400, "キャッシュに古い値が残る並び方（読む人 R と書く人 W）")
+    lanes = {"R": 90, "W": 170}
+    f.text(40, 100, "読む人", size=12, weight="bold", anchor="start")
+    f.text(40, 180, "書く人", size=12, weight="bold", anchor="start")
+    steps = [("R", "R1 キャッシュになし"), ("R", "R2 DB を読む（v1）"), ("W", "W1 DB を v2 に"), ("W", "W2 キャッシュを消す"),
+             ("R", "R3 v1 を入れる")]
+    for i, (who, label) in enumerate(steps):
+        x = 130 + i * 168
+        bad = i == 4
+        f.box(x, lanes[who] - 20, 158, 40, label, fill=C.CORAL_L if bad else C.WHITE, stroke=C.CORAL if bad else C.GRAY_D, size=11)
+    f.line(130, 225, 970, 225, color=C.GRAY_D)
+    f.text(970, 242, "時間 →", size=10, anchor="end", color=C.GRAY_D)
+    a, b = cs["読む人と書く人"], cs["書く人 2 人"]
+    rows = [("新しい値を入れる（set）", len(a["set"]), a["total"], len(b["set"]), b["total"]),
+            ("消す（delete）", len(a["delete"]), a["total"], len(b["delete"]), b["total"]),
+            ("版が新しいときだけ入れる", len(a["versioned"]), a["total"], len(b["versioned"]), b["total"])]
+    f.text(130, 272, "やり方", size=11, weight="bold", anchor="start")
+    f.text(560, 272, "読む人と書く人", size=11, weight="bold")
+    f.text(800, 272, "書く人 2 人", size=11, weight="bold")
+    for i, (n, x1, t1, x2, t2) in enumerate(rows):
+        y = 300 + i * 28
+        f.text(130, y, n, size=11, anchor="start")
+        f.text(560, y, f"{x1} / {t1} 通り", size=11, color=C.CORAL if x1 else C.TEAL)
+        f.text(800, y, f"{x2} / {t2} 通り", size=11, color=C.CORAL if x2 else C.TEAL)
+    f.save(OUT / "cache-race.svg", "読む人がDBの古い値を読んだあと、書く人がDBを直してキャッシュを消し、最後に読む人が古い値を入れると残る。書く人が2人いると、新しい値を入れるやり方でも6通り中2通りで古い値が残った")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:
