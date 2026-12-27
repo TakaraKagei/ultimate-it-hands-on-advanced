@@ -26,6 +26,7 @@ nav = [
       "advanced/01-comp/index.md",
       "advanced/01-comp/01-cpu.md",
       "advanced/01-comp/02-memory.md",
+      "advanced/01-comp/03-concurrency.md",
       "advanced/01-comp/04-binary.md",
       "advanced/01-comp/05-float.md",
       "advanced/01-comp/06-unicode.md",

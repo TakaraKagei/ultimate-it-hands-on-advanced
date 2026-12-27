@@ -635,6 +635,91 @@ def l007():
     mpl_save(fig, OUT / "pyvm-speed.svg")
 
 
+# ---------------------------------------------------------------- 003 並行と並列
+def l003():
+    runs = json.loads((ANS / "A01-COMP-003/experiment/bench.json").read_text())
+    g, ft = runs[0], runs[1]
+
+    # 1. 時間の使い方
+    f = Fig(1000, 470, "待つ仕事と、CPU の仕事。何を重ねられるかが違う")
+    def lane(y, label, blocks, note=None):
+        f.text(200, y + 17, label, size=11, anchor="end")
+        for x0, w, kind in blocks:
+            col = {"cpu": C.TEAL, "wait": C.MUSTARD_L, "idle": C.GRAY}[kind]
+            f.rect(210 + x0, y, w, 24, fill=col, stroke=C.WHITE, rx=2)
+        if note:
+            f.text(980, y + 17, note, size=10, anchor="end", color=C.GRAY_D)
+    f.text(40, 70, "待つ仕事（店 3 軒に聞く）", size=12, anchor="start", weight="bold")
+    lane(84, "順に", [(i * 140, 10, "cpu") for i in range(3)] + [(i * 140 + 10, 130, "wait") for i in range(3)], "待つあいだ何もしない")
+    for k in range(3):
+        lane(116 + k * 28, f"スレッド・asyncio {k + 1}", [(k * 12, 10, "cpu"), (k * 12 + 10, 130, "wait")], "待ちを重ねる" if k == 0 else None)
+    f.text(40, 236, "CPU の仕事（明細を 3 つ集計）", size=12, anchor="start", weight="bold")
+    lane(250, "GIL のあるスレッド", [(i * 50, 50, "cpu" if i % 3 == k else "idle") for k in range(1) for i in range(12)], "1 本ずつ交代")
+    for k in range(3):
+        lane(282 + k * 28, f"プロセス・GIL なし {k + 1}", [(0, 200, "cpu")], "本当に同時" if k == 0 else None)
+    f.rect(210, 392, 14, 14, fill=C.TEAL, stroke=C.TEAL)
+    f.text(230, 404, "CPU で計算", size=10, anchor="start")
+    f.rect(330, 392, 14, 14, fill=C.MUSTARD_L, stroke=C.MUSTARD)
+    f.text(350, 404, "相手を待つ", size=10, anchor="start")
+    f.rect(450, 392, 14, 14, fill=C.GRAY, stroke=C.GRAY)
+    f.text(470, 404, "GIL の順番待ち", size=10, anchor="start")
+    f.note(210, 420, 700, 36, "並行（concurrency）：待ちを重ねて、全体を早く終える。並列（parallelism）：いくつもの CPU で同時に計算する", size=10.5)
+    f.save(OUT / "conc-timeline.svg", "待つ仕事はスレッドやasyncioで待ちを重ねられる。CPUの仕事はGILのあるスレッドでは交代になり、プロセスかGILなしなら同時に動く")
+
+    # 2. 測った結果
+    f = Fig(1000, 430, f"このパソコン（速いコア 4・省電力コア 6）で測った時間（秒）")
+    rows = [("待つ仕事：順に", g["io"]["serial"], C.GRAY_D), ("　スレッド 16", g["io"]["threads_16"], C.TEAL), ("　asyncio 20", g["io"]["async_20"], C.TEAL),
+            ("CPU：順に（GIL あり）", g["cpu"]["serial"], C.GRAY_D), ("　スレッド 8（GIL あり）", g["cpu"]["threads_8"], C.CORAL), ("　プロセス 8（GIL あり）", g["cpu"]["processes_8"], C.TEAL),
+            ("CPU：順に（GIL なし）", ft["cpu"]["serial"], C.GRAY_D), ("　スレッド 8（GIL なし）", ft["cpu"]["threads_8"], C.TEAL)]
+    for i, (lab, v, col) in enumerate(rows):
+        y = 60 + i * 34
+        f.text(250, y + 18, lab, size=11, anchor="end")
+        w = v / 5.0 * 300
+        f.rect(260, y + 4, w, 22, fill=col, stroke=col, rx=2)
+        f.text(266 + w, y + 20, f"{v:.2f}", size=10.5, anchor="start")
+    X = lambda n: 690 + (n - 1) / 7 * 270
+    Y = lambda v: 360 - v / 8 * 270
+    f.rect(690, 90, 270, 270, fill=C.WHITE, stroke=C.GRAY)
+    f.text(825, 76, "並べる数と速さの倍率（CPU の仕事）", size=11, weight="bold")
+    f.line(X(1), Y(1), X(8), Y(8), color=C.GRAY_D, dash="4,4")
+    f.text(X(8) - 4, Y(8) + 16, "理想", size=9.5, anchor="end", color=C.GRAY_D)
+    for run, col, lab in ((g, C.TEAL, "プロセス（GIL あり）"), (ft, C.CORAL, "スレッド（GIL なし）")):
+        pts = [(int(n), v) for n, v in run["scaling"]["speedup"].items()]
+        f.path("M" + " L".join(f"{X(n):.1f},{Y(v):.1f}" for n, v in pts), stroke=col, sw=2.2)
+        for n, v in pts:
+            f.circle(X(n), Y(v), 3.5, fill=col, stroke=col)
+        f.text(X(8) + 2, Y(pts[-1][1]) - 6 if col == C.TEAL else Y(pts[-1][1]) + 14, f"{pts[-1][1]} 倍", size=9.5, anchor="end", color=col)
+    for n in (1, 2, 4, 6, 8):
+        f.text(X(n), 376, str(n), size=9.5, color=C.GRAY_D)
+    f.text(825, 394, "並べる数", size=9.5, color=C.GRAY_D)
+    f.text(690, 410, "赤：スレッド（GIL なし）　青：プロセス（GIL あり）", size=9.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "conc-bench.svg", "待つ仕事は順に4.73秒がスレッドで0.38秒、asyncioで0.29秒。CPUの仕事はGILありのスレッドで速くならず、プロセスとGILなしのスレッドで速くなるが、8つ並べても2倍あまり")
+
+    # 3. 数え落とし
+    f = Fig(1000, 360, "鍵なしで 1 つの数を増やすと、数え落とす（8 スレッド × 20 万回 ＝ 160 万）")
+    steps = [("A：読む", "n = 5", 0), ("B：読む", "n = 5", 1), ("A：足して書く", "n = 6", 0), ("B：足して書く", "n = 6", 1)]
+    for i, (lab, val, who) in enumerate(steps):
+        x = 60 + i * 120
+        y = 80 + who * 60
+        f.rect(x, y, 110, 44, fill=C.TEAL_L if who == 0 else C.MUSTARD_L, stroke=C.GRAY, rx=4)
+        f.text(x + 55, y + 18, lab, size=10.5, weight="bold")
+        f.text(x + 55, y + 35, val, size=10.5)
+    f.text(300, 230, "2 回足したのに、6 にしかならない（1 回分が消えた）", size=11, color=C.CORAL)
+    rc_g, rc_f = g["race"], ft["race"]
+    items = [("GIL あり：鍵なし", rc_g["unsafe"]), ("GIL なし：鍵なし", rc_f["unsafe"]), ("GIL なし：鍵あり", rc_f["locked"]), ("GIL なし：自分の分を足す", rc_f["local"])]
+    for i, (lab, v) in enumerate(items):
+        y = 70 + i * 50
+        f.text(720, y + 18, lab, size=11, anchor="end")
+        w = v / 1_600_000 * 220
+        col = C.CORAL if v < 1_600_000 else C.TEAL
+        f.rect(730, y + 4, w, 24, fill=col, stroke=col, rx=2)
+        f.text(736 + w if w < 160 else 734 + w - 6, y + 21, f"{v:,}", size=10.5, anchor="start" if w < 160 else "end", color=C.INK if w < 160 else C.WHITE)
+    t = rc_f
+    f.text(720, 300, f"かかった秒（GIL なし）：鍵なし {ft['race_time']['unsafe']}・鍵あり {ft['race_time']['locked']}・自分の分 {ft['race_time']['local']}", size=10, color=C.GRAY_D)
+    f.text(720, 320, "GIL ありで合っていたのは、たまたま。保証ではない", size=10, color=C.GRAY_D)
+    f.save(OUT / "conc-race.svg", "鍵なしで増やすと、GILありでは160万で合ったが、GILなしでは26万あまりに減った。鍵ありと自分の分を足す方法は160万で正しい")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()

@@ -1,0 +1,78 @@
+[
+ {
+  "python": "3.14.6",
+  "free_threading_build": false,
+  "gil": true,
+  "cpus": 10,
+  "io": {
+   "serial": 4.7258842079900205,
+   "threads_16": 0.3752284580259584,
+   "async_20": 0.2865076659945771
+  },
+  "cpu": {
+   "serial": 2.0175184999825433,
+   "threads_8": 2.752993415982928,
+   "processes_8": 1.3246629579807632
+  },
+  "scaling": {
+   "way": "processes",
+   "serial": 2.725,
+   "speedup": {
+    "1": 1.06,
+    "2": 1.38,
+    "4": 1.78,
+    "6": 1.77,
+    "8": 2.34
+   }
+  },
+  "race": {
+   "expected": 1600000,
+   "unsafe": 1600000,
+   "locked": 1600000,
+   "local": 1600000
+  },
+  "race_time": {
+   "unsafe": 0.063,
+   "locked": 0.149,
+   "local": 0.023
+  }
+ },
+ {
+  "python": "3.14.3",
+  "free_threading_build": true,
+  "gil": false,
+  "cpus": 10,
+  "io": {
+   "serial": 4.746668333013076,
+   "threads_16": 0.3798333340091631,
+   "async_20": 0.28787004097830504
+  },
+  "cpu": {
+   "serial": 1.7983409159933217,
+   "threads_8": 1.1772779159946367,
+   "processes_8": 1.7811406250111759
+  },
+  "scaling": {
+   "way": "threads",
+   "serial": 2.623,
+   "speedup": {
+    "1": 0.97,
+    "2": 1.26,
+    "4": 1.73,
+    "6": 1.72,
+    "8": 2.15
+   }
+  },
+  "race": {
+   "expected": 1600000,
+   "unsafe": 264818,
+   "locked": 1600000,
+   "local": 1600000
+  },
+  "race_time": {
+   "unsafe": 0.165,
+   "locked": 0.561,
+   "local": 0.008
+  }
+ }
+]

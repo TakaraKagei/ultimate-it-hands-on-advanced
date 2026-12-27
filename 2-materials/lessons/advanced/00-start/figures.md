@@ -1677,3 +1677,17 @@ Flat illustration, wordless picture. A conveyor belt carries small order tickets
 ```text
 Flat illustration, wordless picture. Two wall boards side by side in a cafe office. The left board is crowded with many small charts in many bright colors, a pie with many thin slices, overlapping lines, and a busy person in front of it looks confused. The right board is calm, with three simple big tiles at the top, one clean horizontal bar chart where only one bar is highlighted in a single color and the rest are light grey, and one simple line with a small marker, and a person in front of it nods with understanding. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### comp-concurrency
+
+![左の人は温まるのを待つやかんやトースターを同時に見張る。真ん中では何人かが並んで切るが、横の小さな台の人は遅い。右では2人が錠の付いた1冊のノートに同時に手を伸ばす](../01-comp/img/concurrency.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 01-comp |
+| 表している場面 | 左の人は温まるのを待つやかんやトースターを同時に見張る。真ん中では何人かが並んで切るが、横の小さな台の人は遅い。右では2人が錠の付いた1冊のノートに同時に手を伸ばす |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe kitchen seen from the side. On the left, one cook juggles several kettles and toasters that are all heating at the same time, glancing at each while waiting. In the middle, four cooks chop vegetables side by side at four separate cutting boards, but two of the cooks are slower and smaller, standing at a narrow side table. On the right, two cooks both reach for the same single notebook on a hook at the same moment, and a small padlock hangs next to it. Clean, simple composition with lots of empty space, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

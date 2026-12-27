@@ -40,6 +40,12 @@
 | ☆LRU | いちばん長く使っていないものから追い出す決め方 | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
 | ☆レイテンシ | 頼んでから届くまでの時間。ここでは、メモリを1回読むのにかかる時間 | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
 | ☆ポインタをたどる測り方 | 次に読む住所を、読んだ値で決める測り方。読みを重ねられないので、1回の時間が分かる | [メモリの階層を測る](../advanced/01-comp/02-memory.md) |
+| <span class="term-star">★</span>並行と並列 | 並行は、待ちを重ねて全体を早く終えること。並列は、いくつもの CPU で同時に計算すること | [並行と並列（スレッド・プロセス・asyncio・GIL）](../advanced/01-comp/03-concurrency.md) |
+| <span class="term-star">★</span>GIL | CPython で、一度に 1 つのスレッドしか Python のコードを動かせないようにする鍵 | [並行と並列（スレッド・プロセス・asyncio・GIL）](../advanced/01-comp/03-concurrency.md) |
+| <span class="term-star">★</span>競合状態とロック | 同時に書いて結果がこわれること。ロックで、一度に 1 つだけが触るようにする | [並行と並列（スレッド・プロセス・asyncio・GIL）](../advanced/01-comp/03-concurrency.md) |
+| ☆デッドロック | 2 つが、お互いの鍵を待って止まること。鍵をとる順をそろえて防ぐ | [並行と並列（スレッド・プロセス・asyncio・GIL）](../advanced/01-comp/03-concurrency.md) |
+| ☆アムダールの法則 | 並列にできない部分が、速さの上限を決める。倍率 ＝ 1 ÷ ((1 − p) ＋ p ÷ n) | [並行と並列（スレッド・プロセス・asyncio・GIL）](../advanced/01-comp/03-concurrency.md) |
+| ☆セマフォ | 同時に使える数を数える仕組み。同時に動かす数の上限に使う | [並行と並列（スレッド・プロセス・asyncio・GIL）](../advanced/01-comp/03-concurrency.md) |
 | <span class="term-star">★</span>エンディアン | 2バイト以上の数を、大きい桁と小さい桁のどちらから並べるかの決まり | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
 | <span class="term-star">★</span>2の補数 | 負の数の表し方。1バイトなら `ff` が −1、`80` が −128 | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
 | <span class="term-star">★</span>ビット演算 | ビットをずらす（`>>`・`<<`）、残す（`&`）、立てる（OR）、反転する（`^`）計算 | [バイナリとビット（レジの通信の形式を読む）](../advanced/01-comp/04-binary.md) |
@@ -301,7 +307,6 @@
 | ☆PARTITION BY | 窓を区切る列。店ごと・会員ごとに、別々に計算する | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
 | ☆カレンダーの表 | 日付を1日1行で並べた表。記録のない日を埋めるのに使う | [ウィンドウ関数とWITH（前日比と順位を出したい）](../advanced/07-db/03-window.md) |
 | <span class="term-star">★</span>行のロック | 書いている行に、確定か取り消しまでかかる鍵。同じ行を書く別のトランザクションは待つ | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
-| <span class="term-star">★</span>デッドロック | お互いが相手の持つロックを待って、どちらも進めない状態。データベースが1つを中止する | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
 | <span class="term-star">★</span>なくなる更新 | 2人が同じ値を読んで計算し、あとから書いたほうが先の書きこみを上書きしてしまうこと | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
 | ☆SELECT … FOR UPDATE | 読むときから、その行にロックをかける書き方 | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
 | ☆書きこみのゆがみ | 2人が同じ前提を読み、別々の行を書いた結果、前提が崩れること | [ロックとデッドロック（同時の注文で在庫が合わない）](../advanced/07-db/04-lock.md) |
