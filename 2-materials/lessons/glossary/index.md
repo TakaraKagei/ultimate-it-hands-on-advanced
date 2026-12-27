@@ -757,3 +757,8 @@
 | <span class="term-star">★</span>stale-while-revalidate | 古い値で答えながら、裏で 1 回だけ読み直すこと | [キャッシュの上級（キャッシュが切れた瞬間に落ちる）](../advanced/16-arch/02-cache.md) |
 | ☆TTL のジッタ | 期限を少しずつ乱数でずらして、同時に切れないようにすること | [キャッシュの上級（キャッシュが切れた瞬間に落ちる）](../advanced/16-arch/02-cache.md) |
 | ☆非同期の複製 | 主が「書けた」と返したあとで、複製に届く書き方。届く前に主が落ちると失われる | [キャッシュの上級（キャッシュが切れた瞬間に落ちる）](../advanced/16-arch/02-cache.md) |
+| <span class="term-star">★</span>少なくとも 1 回の配信 | なくさない代わりに、2 回以上届くことを許す届け方（at-least-once） | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
+| <span class="term-star">★</span>冪等な受け手 | 同じメッセージを何度受け取っても、1 回分しか反映しない受け手 | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
+| <span class="term-star">★</span>DLQ | 何度やっても処理できないメッセージを移す、別のキュー（デッドレターキュー） | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
+| ☆見えない時間 | 受け取ったメッセージを、ほかの受け手から隠しておく時間（visibility timeout） | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
+| ☆ジッタ | 待ち時間に足す乱数。みんなの再試行の時刻をばらけさせる | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |

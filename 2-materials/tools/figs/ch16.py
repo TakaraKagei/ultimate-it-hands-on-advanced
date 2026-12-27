@@ -166,6 +166,64 @@ def l002():
     f.save(OUT / "cache-race.svg", "読む人がDBの古い値を読んだあと、書く人がDBを直してキャッシュを消し、最後に読む人が古い値を入れると残る。書く人が2人いると、新しい値を入れるやり方でも6通り中2通りで古い値が残った")
 
 
+# ---------------------------------------------------------------- 003 キューの上級
+def l003():
+    od = json.loads((ANS / "A01-ARCH-003/experiment/orders.json").read_text(encoding="utf-8"))
+    rt = json.loads((ANS / "A01-ARCH-003/experiment/retry.json").read_text(encoding="utf-8"))
+
+    # 1. 注文の結果
+    plt = mpl_setup()
+    fig, ax = plt.subplots(figsize=(10, 3.8))
+    names = [r["name"].replace(" ＋ ", "\n＋ ") for r in od]
+    keys = [("wrong_final", "最後の状態が違う注文", C.CORAL), ("out_of_order", "順番が入れかわった注文", C.MUSTARD),
+            ("double_points", "ポイントが二重の注文", C.TEAL)]
+    for k, (key, label, col) in enumerate(keys):
+        xs = [i + (k - 1) * 0.25 for i in range(len(od))]
+        vals = [r[key] for r in od]
+        ax.bar(xs, vals, width=0.25, color=col, label=label)
+        for x_, v in zip(xs, vals):
+            ax.text(x_, v + 0.3, str(v), ha="center", fontsize=9)
+    for i, r in enumerate(od):
+        ax.text(i, 18.5, f"壊れたものを {r['bad_tries']} 回試した" + ("（DLQ へ）" if r["dlq"] else ""), ha="center", fontsize=8.5,
+                color=C.GRAY_D)
+    ax.set_xticks(range(len(od)))
+    ax.set_xticklabels(names, fontsize=9)
+    ax.set_ylim(0, 20)
+    ax.set_ylabel("100 件の注文のうち")
+    ax.legend(fontsize=9, frameon=False, loc="upper right", bbox_to_anchor=(1, 0.92))
+    fig.tight_layout()
+    mpl_save(fig, OUT / "queue-orders.svg")
+
+    # 2. 再試行
+    fig, axes = plt.subplots(1, 3, figsize=(10, 3.2), sharey=True)
+    for ax, (name, r), col in zip(axes, rt.items(), (C.CORAL, C.MUSTARD, C.TEAL)):
+        v = r["per_tick"][:300]
+        ax.bar([i / 10 for i in range(len(v))], v, width=0.1, color=col)
+        ax.set_yscale("log")
+        sub = f"{r['done_at']} 秒で全員終わる" if not r["left"] else f"600 秒で {r['left']} 人残る"
+        ax.set_title(f"{name}\n呼び出し {r['calls']:,} 回・{sub}", loc="left", fontsize=9.5)
+        ax.set_xlabel("秒（最初の 30 秒）")
+    axes[0].set_ylabel("0.1 秒の呼び出し（対数）")
+    fig.tight_layout()
+    mpl_save(fig, OUT / "queue-retry.svg")
+
+    # 3. しくみ
+    f = Fig(1000, 380, "受け取る → 処理する → 消す。消すまでは、見えない時間のあと、もう一度届く")
+    f.box(30, 70, 200, 70, "キュー", fill=C.TEAL_L, stroke=C.TEAL, size=14, sub="FIFO：注文ごとに 1 つずつ")
+    f.box(330, 70, 200, 70, "受け手（4 人）", fill=C.WHITE, stroke=C.GRAY_D, size=14, sub="処理してから消す")
+    f.box(640, 70, 160, 70, "処理した記録", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=13, sub="同じ ID は 2 回しない")
+    f.arrow(230, 95, 330, 95, label="受け取る", label_size=10.5)
+    f.arrow(530, 105, 640, 105)
+    f.arrow(330, 125, 230, 125, label="消す（receipt）", label_size=10.5)
+    f.box(30, 200, 200, 60, "見えない時間が切れる", fill=C.CORAL_L, stroke=C.CORAL, size=12, sub="消す前に落ちたら、もう一度")
+    f.arrow(130, 200, 130, 142, color=C.CORAL)
+    f.box(330, 200, 200, 60, "3 回受け取っても失敗", fill=C.CORAL_L, stroke=C.CORAL, size=12, sub="壊れたメッセージ")
+    f.box(640, 200, 160, 60, "DLQ", fill=C.WHITE, stroke=C.CORAL, size=14, sub="人が調べる")
+    f.arrow(530, 230, 640, 230, color=C.CORAL)
+    f.note(30, 290, 940, 60, "ふつうのキューは「少なくとも 1 回」届け、順番は努力目標。FIFO は送る側の重複を捨てるが、\n受け手が消す前に落ちれば、もう一度届く。だから受け手は、同じものを 2 回処理しないように作る", size=11.5)
+    f.save(OUT / "queue-flow.svg", "受け手はキューから受け取り、処理してから消す。消す前に落ちると見えない時間のあとにもう一度届き、3回失敗したものはDLQへ移す。受け手は処理した記録を見て、同じものを2回処理しない")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

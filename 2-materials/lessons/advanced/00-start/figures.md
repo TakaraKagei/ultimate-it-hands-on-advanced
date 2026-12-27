@@ -1929,3 +1929,17 @@ Flat illustration, wordless picture. A cafe owner and an engineer stand in front
 ```text
 Flat illustration, wordless picture. Inside a cafe, a small display shelf near the counter holds ready-made sandwiches for quick grabbing, while a large kitchen in the back makes food slowly. At one moment the shelf becomes empty and a huge crowd of customers all rush toward the single kitchen door at once, jamming it. In a second smaller panel on the right, one calm staff member alone walks to the kitchen while the crowd waits happily, each given a slightly older but still good sandwich from a side tray. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### arch-queue
+
+![ベルトコンベアで流れてくる注文の札を、料理人たちが並んで処理している。破れた札は別の皿に分けられ、店の人が虫めがねで調べている。窓の外では、配達の人たちが少しずつ違う時刻に戻ってくる](../16-arch/img/queue.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | ベルトコンベアで流れてくる注文の札を、料理人たちが並んで処理している。破れた札は別の皿に分けられ、店の人が虫めがねで調べている。窓の外では、配達の人たちが少しずつ違う時刻に戻ってくる |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe kitchen with a long conveyor of order tickets shaped as plain colored cards with simple cup icons, flowing to four cooks working in parallel. Cards of the same color are kept in their own lane so they stay in sequence. One crumpled broken card is set aside into a small separate tray at the end, where a staff member examines it with a magnifying glass. A few waiting delivery riders outside the window come back at different moments rather than all at once. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
