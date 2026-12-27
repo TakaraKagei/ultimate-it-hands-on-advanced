@@ -776,3 +776,8 @@
 | <span class="term-star">★</span>確定（commit） | 過半数に複製され、もう消えないと決まった項目 | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
 | ☆AppendEntries | リーダーがログの続きを送る頼み。空のものは「生きている」合図（ハートビート） | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
 | ☆RequestVote | 候補が票を頼む頼み。自分のログの最後の term と長さを付ける | [Raftを作る（リーダーが落ちたら？）](../advanced/16-arch/06-raft.md) |
+| <span class="term-star">★</span>レート制限 | 決まった時間に通す頼みの数に、上限を付けること | [レート制限とバックプレッシャー（1つのアプリが全部を止めた）](../advanced/16-arch/07-ratelimit.md) |
+| <span class="term-star">★</span>トークンバケット | 一定の速さでトークンがたまり、上限まで貯められるバケツ。少しの集中（burst）は許し、平均は rate に抑える | [レート制限とバックプレッシャー（1つのアプリが全部を止めた）](../advanced/16-arch/07-ratelimit.md) |
+| <span class="term-star">★</span>バックプレッシャー | 受け手があふれそうなとき、送り手に「遅くして」と伝え返すこと | [レート制限とバックプレッシャー（1つのアプリが全部を止めた）](../advanced/16-arch/07-ratelimit.md) |
+| ☆ロードシェディング | 処理しきれない頼みを、早めに断って捨てること | [レート制限とバックプレッシャー（1つのアプリが全部を止めた）](../advanced/16-arch/07-ratelimit.md) |
+| ☆Retry-After | 「何秒後にもう一度」と伝える HTTP のヘッダー | [レート制限とバックプレッシャー（1つのアプリが全部を止めた）](../advanced/16-arch/07-ratelimit.md) |

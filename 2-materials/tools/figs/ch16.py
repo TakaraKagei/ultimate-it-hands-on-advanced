@@ -400,6 +400,68 @@ def l006():
     f.save(OUT / "raft-chaos.svg", "正しい投票では100回とも確定した注文は変わらなかった。ログを確かめない投票では100回中92回で、確定した注文が書きかわった")
 
 
+# ---------------------------------------------------------------- 007 レート制限
+def l007():
+    d = json.loads((ANS / "A01-ARCH-007/experiment/limits.json").read_text(encoding="utf-8"))
+    sys.path.insert(0, str(ANS / "A01-ARCH-007"))
+    import ratelimit
+
+    # 1. 区切りの前後
+    plt = mpl_setup()
+    times = [59.0 + i * 0.01 for i in range(201)]
+    fw, tb = ratelimit.FixedWindow(100, 60), ratelimit.TokenBucket(100 / 60, 100)
+    a = [t for t in times if fw.allow(t)]
+    b = [t for t in times if tb.allow(t)]
+    fig, ax = plt.subplots(figsize=(10, 3.6))
+    ax.step(a, range(1, len(a) + 1), where="post", color=C.CORAL, lw=2.4, label=f"固定ウィンドウ（{len(a)} 回）")
+    ax.step(b, range(1, len(b) + 1), where="post", color=C.TEAL, lw=2.4, label=f"トークンバケット（{len(b)} 回）")
+    ax.axvline(60, color=C.GRAY_D, ls="--", lw=1)
+    ax.text(60.02, 10, "1 分の区切り", color=C.GRAY_D, fontsize=10)
+    ax.set_xlabel("時刻（秒）")
+    ax.set_ylabel("通した回数（累計）")
+    ax.set_title("1 分 100 回まで、のはずが：59〜61 秒に集中させたとき", loc="left", fontsize=11)
+    ax.legend(loc="upper left", frameon=False)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "limit-window.svg")
+
+    # 2. 時間ごとの成功率
+    names = {"unbounded": "全部ならべる", "bounded": "待ちの上限で断る", "per_client": "アプリごとの上限 ＋ 待ちの上限"}
+    cols = {"unbounded": C.CORAL, "bounded": C.MUSTARD, "per_client": C.TEAL}
+    fig, ax = plt.subplots(figsize=(10, 3.8))
+    ax.axvspan(10, 40, color=C.CORAL_L, alpha=0.6)
+    ax.text(25, 50, "こわれたアプリが 1 秒 200 件", ha="center", color=C.CORAL, fontsize=10)
+    for m, v in d["overload"].items():
+        xs = [int(k) + 0.5 for k, y in v["timeline"].items() if y is not None]
+        ys = [y for y in v["timeline"].values() if y is not None]
+        ax.plot(xs, ys, color=cols[m], lw=2.4, label=names[m])
+    ax.set_ylim(-3, 105)
+    ax.set_xlabel("時刻（秒）")
+    ax.set_ylabel("ふつうのアプリの成功（%）")
+    ax.set_title("処理できるのは 1 秒 100 件。ふつうのアプリ 50 台の成功率", loc="left", fontsize=11)
+    ax.legend(loc="center right", frameon=False, fontsize=9.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "limit-timeline.svg")
+
+    # 3. 内訳
+    fig, ax = plt.subplots(figsize=(10, 3.4))
+    ms = list(d["overload"])
+    y = range(len(ms))
+    left = [0] * len(ms)
+    for key, lab, col in (("ok", "成功", C.TEAL), ("rejected", "すぐ断られた", C.MUSTARD), ("timeout", "待ちすぎてあきらめた", C.CORAL)):
+        vals = [d["overload"][m]["normal"][key] for m in ms]
+        ax.barh(y, vals, left=left, color=col, label=lab)
+        left = [l + v for l, v in zip(left, vals)]
+    for i, m in enumerate(ms):
+        ax.text(left[i] + 40, i, f"無駄な処理 {d['overload'][m]['wasted']:,} 件", va="center", fontsize=10, color=C.GRAY_D)
+    ax.set_yticks(list(y), [names[m] for m in ms])
+    ax.invert_yaxis()
+    ax.set_xlim(0, 5200)
+    ax.set_xlabel("ふつうのアプリの頼み（件）")
+    ax.legend(loc="lower right", frameon=False, fontsize=9.5, ncol=3, bbox_to_anchor=(1, 1.02))
+    fig.tight_layout()
+    mpl_save(fig, OUT / "limit-result.svg")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:
