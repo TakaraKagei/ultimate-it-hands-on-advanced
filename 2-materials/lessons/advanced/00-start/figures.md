@@ -1873,3 +1873,17 @@ Flat illustration, wordless picture. A cafe team kitchen where a manager hands i
 ```text
 Flat illustration, wordless picture. A cafe quality check table where five identical looking coffee cups made by a robot barista are lined up. A careful person tests each cup with a small dropper and a thermometer against a recipe card shown only as plain colored stripes, and three cups get a small red flag while two get a green leaf. In the background, the robot proudly holds its own thumbs up, which the person politely ignores. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### aidev-bigfeature
+
+![店の人たちとロボットが、川に木の橋を1枚ずつかけていく。できた手前には小さな門があり、客が少しずつ渡る。奥はまだ作っている途中で、計画の図が立ててある](../15-aidev/img/bigfeature.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 15-aidev |
+| 表している場面 | 店の人たちとロボットが、川に木の橋を1枚ずつかけていく。できた手前には小さな門があり、客が少しずつ渡る。奥はまだ作っている途中で、計画の図が立ててある |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe team builds a long wooden bridge across a small river, plank by plank, together with a friendly robot helper. The finished planks near the shore already carry a few customers walking carefully behind a small gate that opens only for a few people at a time, while the far end of the bridge is still under construction with a neat stack of numbered-free planks and a simple pinned plan drawing made of plain shapes. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

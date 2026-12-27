@@ -471,6 +471,77 @@ def l007():
     f.save(OUT / "verify-layers.svg", "AIが書いたテストは誤りを見つけなかった。仕様からのテストは3つの案の誤りを、ミューテーションはテストの穴7つを見つけた。仕様そのものの正しさは人が確かめる")
 
 
+# ---------------------------------------------------------------- 008 大きな機能を AI と進める
+def l008():
+    d = json.loads((ANS / "A01-AIDEV-008/experiment/plan.json").read_text(encoding="utf-8"))
+    ai = json.loads((ROOT / "1-workspace/15-aidev/08-bigfeature/fixtures/ai_plan.json").read_text(encoding="utf-8"))["tasks"]
+
+    # 1. AI の計画の図
+    f = Fig(1000, 450, "AI が書いた最初の計画を、依存の図にした（赤が問題）")
+    pos = {"T1": (40, 190), "T2": (200, 120), "T3": (200, 260), "T4": (360, 190), "T5": (530, 60), "T6": (530, 190),
+           "T7": (530, 320), "T9": (700, 380), "T8": (700, 190), "T10": (860, 190), "T11": (360, 380)}
+    bad = {"T5": "10 日（大きすぎ）", "T6": "4 日（大きすぎ）", "T7": "T9 と輪", "T9": "T7 と輪", "T10": "1 回で全員に",
+           "T11": "T12 がない"}
+    by = {t["id"]: t for t in ai}
+    for t in ai:
+        x, y = pos[t["id"]]
+        for dep in t["deps"]:
+            if dep in pos:
+                x0, y0 = pos[dep]
+                col = C.CORAL if {t["id"], dep} == {"T7", "T9"} else C.GRAY_D
+                f.arrow(x0 + 120, y0 + 25, x, y + 25, color=col)
+    for t in ai:
+        x, y = pos[t["id"]]
+        b = t["id"] in bad
+        f.box(x, y, 120, 50, f"{t['id']}（{t['days']} 日）", fill=C.CORAL_L if b else C.WHITE, stroke=C.CORAL if b else C.GRAY_D,
+              size=11.5, sub=bad.get(t["id"], by[t["id"]]["title"][:9]))
+    f.box(200, 380, 110, 50, "T12 ？", fill=C.WHITE, stroke=C.CORAL, size=11.5, sub="計画にない")
+    f.arrow(310, 405, 360, 405, color=C.CORAL, dash="5,4")
+    f.save(OUT / "big-dag.svg", "AIの計画には、計画にないT12を待つ仕事、T7とT9の依存の輪、10日と4日の大きすぎる仕事、全員に一度で出すT10があった")
+
+    # 2. 人数と日数
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.8), gridspec_kw={"width_ratios": [1, 1.6]})
+    ws = [r["workers"] for r in d["by_workers"]]
+    ax.bar([str(w) for w in ws], [r["days"] for r in d["by_workers"]], color=C.TEAL)
+    ax.axhline(d["critical"]["days"], color=C.CORAL, linestyle="--")
+    for i, r in enumerate(d["by_workers"]):
+        ax.text(i, r["days"] + 0.5, f"{r['days']}", ha="center", fontsize=10)
+    ax.set_xlabel("人（または AI のセッション）の数")
+    ax.set_ylabel("かかる日数")
+    ax.set_title(f"点線はいちばん長い鎖（{d['critical']['days']} 日）", loc="left", fontsize=10.5)
+    sched = next(r for r in d["by_workers"] if r["workers"] == 3)["plan"]
+    crit = set(d["critical"]["path"])
+    for s_ in sched:
+        ax2.barh(s_["worker"], s_["end"] - s_["start"], left=s_["start"], color=C.CORAL if s_["id"] in crit else C.TEAL_L,
+                 edgecolor=C.INK, linewidth=0.5)
+        ax2.text((s_["start"] + s_["end"]) / 2, s_["worker"], s_["id"], ha="center", va="center", fontsize=8.5)
+    ax2.set_yticks([1, 2, 3])
+    ax2.set_yticklabels(["1 人目", "2 人目", "3 人目"])
+    ax2.invert_yaxis()
+    ax2.set_xlabel("日")
+    ax2.set_title("3 人で進めたときの割り当て（赤がいちばん長い鎖）", loc="left", fontsize=10.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "big-schedule.svg")
+
+    # 3. 公開のしかた
+    r1, r2 = d["rollout"]["一度に全員"], d["rollout"]["段階的に"]
+    f = Fig(1000, 320, "古いアプリでだけ落ちる不具合があったとき、公開のしかたで当たる人の数が変わる")
+    f.box(30, 70, 440, 120, f"一度に全員（100%）", fill=C.CORAL_L, stroke=C.CORAL, size=14,
+          sub=f"有効 {r1['stages'][0]['enabled']:,} 人・エラー {r1['stages'][0]['rate']:.1%} → 不具合に当たった人 {r1['affected']:,}")
+    f.box(530, 70, 440, 120, "段階的に（社員 → 1% → 5% → …）", fill=C.TEAL_L, stroke=C.TEAL, size=14,
+          sub=f"1% の段階で止めた → 不具合に当たった人 {r2['affected']}")
+    for i, s_ in enumerate(r2["stages"]):
+        y = 214 + i * 40
+        label = "社員" if s_["staff"] else f"{s_['percent']}%"
+        stop = i == r2["stopped_at"]
+        f.box(530, y, 440, 32, f"{label}：有効 {s_['enabled']} 人・エラー {s_['errors']}（{s_['rate']:.1%}）"
+              + ("→ 2% を超えたので止める" if stop else "→ 50 人に足りず、まだ判断しない"),
+              fill=C.CORAL_L if stop else C.WHITE, stroke=C.CORAL if stop else C.GRAY_D, size=11)
+    f.note(30, 214, 440, 72, "同じ人には、いつも同じ答え（ハッシュで決める）。\n5% から 25% に上げても、5% の人は全員そのまま", size=11.5)
+    f.save(OUT / "big-rollout.svg", "全員へ一度に出すと、1555人が不具合に当たった。社員、1%と段階的に出すと、1%の段階でエラーの割合が2%を超えて止まり、当たったのは29人だった")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:

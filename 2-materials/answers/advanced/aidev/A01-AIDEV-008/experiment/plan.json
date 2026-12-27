@@ -1,0 +1,567 @@
+{
+ "ai_issues": [
+  [
+   "missing-dep",
+   "T11",
+   "T11 が待つ T12 が、計画にありません"
+  ],
+  [
+   "cycle",
+   "T7",
+   "依存が輪になっています：T7 → T9 → T7"
+  ],
+  [
+   "too-big",
+   "T5",
+   "T5 は 10 日。3 日以内に分けてください"
+  ],
+  [
+   "too-big",
+   "T6",
+   "T6 は 4 日。3 日以内に分けてください"
+  ],
+  [
+   "big-bang",
+   "T10",
+   "本番に出すのが T10 の 1 回だけです。段階を分けてください"
+  ]
+ ],
+ "critical": {
+  "days": 22,
+  "path": [
+   "T1",
+   "T2",
+   "T5a",
+   "T5b",
+   "T5c",
+   "T8",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "total_days": 36
+ },
+ "by_workers": [
+  {
+   "workers": 1,
+   "days": 36,
+   "plan": [
+    {
+     "id": "T1",
+     "worker": 1,
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": "T2",
+     "worker": 1,
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": "T3",
+     "worker": 1,
+     "start": 5,
+     "end": 7
+    },
+    {
+     "id": "T4",
+     "worker": 1,
+     "start": 7,
+     "end": 10
+    },
+    {
+     "id": "T5a",
+     "worker": 1,
+     "start": 10,
+     "end": 13
+    },
+    {
+     "id": "T5b",
+     "worker": 1,
+     "start": 13,
+     "end": 16
+    },
+    {
+     "id": "T11",
+     "worker": 1,
+     "start": 16,
+     "end": 18
+    },
+    {
+     "id": "T9",
+     "worker": 1,
+     "start": 18,
+     "end": 19
+    },
+    {
+     "id": "T5c",
+     "worker": 1,
+     "start": 19,
+     "end": 22
+    },
+    {
+     "id": "T6",
+     "worker": 1,
+     "start": 22,
+     "end": 25
+    },
+    {
+     "id": "T7",
+     "worker": 1,
+     "start": 25,
+     "end": 28
+    },
+    {
+     "id": "T8",
+     "worker": 1,
+     "start": 28,
+     "end": 30
+    },
+    {
+     "id": "R1",
+     "worker": 1,
+     "start": 30,
+     "end": 31
+    },
+    {
+     "id": "R2",
+     "worker": 1,
+     "start": 31,
+     "end": 34
+    },
+    {
+     "id": "R3",
+     "worker": 1,
+     "start": 34,
+     "end": 36
+    }
+   ]
+  },
+  {
+   "workers": 2,
+   "days": 25,
+   "plan": [
+    {
+     "id": "T1",
+     "worker": 1,
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": "T2",
+     "worker": 1,
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": "T3",
+     "worker": 2,
+     "start": 2,
+     "end": 4
+    },
+    {
+     "id": "T4",
+     "worker": 1,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5a",
+     "worker": 2,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5b",
+     "worker": 1,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T11",
+     "worker": 2,
+     "start": 8,
+     "end": 10
+    },
+    {
+     "id": "T9",
+     "worker": 2,
+     "start": 10,
+     "end": 11
+    },
+    {
+     "id": "T5c",
+     "worker": 1,
+     "start": 11,
+     "end": 14
+    },
+    {
+     "id": "T6",
+     "worker": 2,
+     "start": 11,
+     "end": 14
+    },
+    {
+     "id": "T7",
+     "worker": 1,
+     "start": 14,
+     "end": 17
+    },
+    {
+     "id": "T8",
+     "worker": 1,
+     "start": 17,
+     "end": 19
+    },
+    {
+     "id": "R1",
+     "worker": 1,
+     "start": 19,
+     "end": 20
+    },
+    {
+     "id": "R2",
+     "worker": 1,
+     "start": 20,
+     "end": 23
+    },
+    {
+     "id": "R3",
+     "worker": 1,
+     "start": 23,
+     "end": 25
+    }
+   ]
+  },
+  {
+   "workers": 3,
+   "days": 22,
+   "plan": [
+    {
+     "id": "T1",
+     "worker": 1,
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": "T9",
+     "worker": 3,
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": "T2",
+     "worker": 1,
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": "T3",
+     "worker": 2,
+     "start": 2,
+     "end": 4
+    },
+    {
+     "id": "T4",
+     "worker": 1,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5a",
+     "worker": 2,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5b",
+     "worker": 1,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T11",
+     "worker": 2,
+     "start": 8,
+     "end": 10
+    },
+    {
+     "id": "T6",
+     "worker": 3,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T7",
+     "worker": 2,
+     "start": 10,
+     "end": 13
+    },
+    {
+     "id": "T5c",
+     "worker": 1,
+     "start": 11,
+     "end": 14
+    },
+    {
+     "id": "T8",
+     "worker": 1,
+     "start": 14,
+     "end": 16
+    },
+    {
+     "id": "R1",
+     "worker": 1,
+     "start": 16,
+     "end": 17
+    },
+    {
+     "id": "R2",
+     "worker": 1,
+     "start": 17,
+     "end": 20
+    },
+    {
+     "id": "R3",
+     "worker": 1,
+     "start": 20,
+     "end": 22
+    }
+   ]
+  },
+  {
+   "workers": 4,
+   "days": 22,
+   "plan": [
+    {
+     "id": "T1",
+     "worker": 1,
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": "T9",
+     "worker": 3,
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": "T2",
+     "worker": 1,
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": "T3",
+     "worker": 2,
+     "start": 2,
+     "end": 4
+    },
+    {
+     "id": "T4",
+     "worker": 1,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5a",
+     "worker": 2,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5b",
+     "worker": 1,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T11",
+     "worker": 2,
+     "start": 8,
+     "end": 10
+    },
+    {
+     "id": "T6",
+     "worker": 3,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T7",
+     "worker": 4,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T5c",
+     "worker": 1,
+     "start": 11,
+     "end": 14
+    },
+    {
+     "id": "T8",
+     "worker": 1,
+     "start": 14,
+     "end": 16
+    },
+    {
+     "id": "R1",
+     "worker": 1,
+     "start": 16,
+     "end": 17
+    },
+    {
+     "id": "R2",
+     "worker": 1,
+     "start": 17,
+     "end": 20
+    },
+    {
+     "id": "R3",
+     "worker": 1,
+     "start": 20,
+     "end": 22
+    }
+   ]
+  },
+  {
+   "workers": 6,
+   "days": 22,
+   "plan": [
+    {
+     "id": "T1",
+     "worker": 1,
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": "T9",
+     "worker": 3,
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": "T2",
+     "worker": 1,
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": "T3",
+     "worker": 2,
+     "start": 2,
+     "end": 4
+    },
+    {
+     "id": "T4",
+     "worker": 1,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5a",
+     "worker": 2,
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": "T5b",
+     "worker": 1,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T11",
+     "worker": 2,
+     "start": 8,
+     "end": 10
+    },
+    {
+     "id": "T6",
+     "worker": 3,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T7",
+     "worker": 4,
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": "T5c",
+     "worker": 1,
+     "start": 11,
+     "end": 14
+    },
+    {
+     "id": "T8",
+     "worker": 1,
+     "start": 14,
+     "end": 16
+    },
+    {
+     "id": "R1",
+     "worker": 1,
+     "start": 16,
+     "end": 17
+    },
+    {
+     "id": "R2",
+     "worker": 1,
+     "start": 17,
+     "end": 20
+    },
+    {
+     "id": "R3",
+     "worker": 1,
+     "start": 20,
+     "end": 22
+    }
+   ]
+  }
+ ],
+ "rollout": {
+  "一度に全員": {
+   "stages": [
+    {
+     "percent": 100,
+     "staff": false,
+     "enabled": 20000,
+     "errors": 1555,
+     "rate": 0.0777
+    }
+   ],
+   "stopped_at": 0,
+   "affected": 1555
+  },
+  "段階的に": {
+   "stages": [
+    {
+     "percent": 0,
+     "staff": true,
+     "enabled": 30,
+     "errors": 3,
+     "rate": 0.1
+    },
+    {
+     "percent": 1,
+     "staff": false,
+     "enabled": 196,
+     "errors": 26,
+     "rate": 0.1327
+    }
+   ],
+   "stopped_at": 1,
+   "affected": 29
+  }
+ },
+ "actual_percent": [
+  0.98,
+  5.0,
+  25.15,
+  49.6
+ ]
+}

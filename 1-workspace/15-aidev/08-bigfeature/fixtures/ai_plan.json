@@ -1,0 +1,107 @@
+{
+ "feature": "モバイルオーダーの受け取り時間指定",
+ "made_by": "AI が書いた最初の計画",
+ "tasks": [
+  {
+   "id": "T1",
+   "title": "受け取り枠のデータ設計",
+   "days": 2,
+   "deps": [],
+   "area": "db"
+  },
+  {
+   "id": "T2",
+   "title": "受け取り枠の API",
+   "days": 3,
+   "deps": [
+    "T1"
+   ],
+   "area": "api"
+  },
+  {
+   "id": "T3",
+   "title": "注文に受け取り時間を足す移行",
+   "days": 2,
+   "deps": [
+    "T1"
+   ],
+   "area": "db"
+  },
+  {
+   "id": "T4",
+   "title": "注文 API に受け取り時間を足す",
+   "days": 3,
+   "deps": [
+    "T2",
+    "T3"
+   ],
+   "area": "api"
+  },
+  {
+   "id": "T5",
+   "title": "アプリの時間を選ぶ画面",
+   "days": 10,
+   "deps": [
+    "T4"
+   ],
+   "area": "app"
+  },
+  {
+   "id": "T6",
+   "title": "店の受け取り一覧の画面",
+   "days": 4,
+   "deps": [
+    "T4"
+   ],
+   "area": "store"
+  },
+  {
+   "id": "T7",
+   "title": "準備ができたら知らせる",
+   "days": 3,
+   "deps": [
+    "T4",
+    "T9"
+   ],
+   "area": "notify"
+  },
+  {
+   "id": "T8",
+   "title": "負荷試験",
+   "days": 2,
+   "deps": [
+    "T5",
+    "T6",
+    "T7"
+   ],
+   "area": "qa"
+  },
+  {
+   "id": "T9",
+   "title": "知らせる文面のひな形",
+   "days": 1,
+   "deps": [
+    "T7"
+   ],
+   "area": "notify"
+  },
+  {
+   "id": "T10",
+   "title": "全部まとめて本番に出す",
+   "days": 1,
+   "deps": [
+    "T8"
+   ],
+   "area": "release"
+  },
+  {
+   "id": "T11",
+   "title": "決済の締め時間の扱い",
+   "days": 2,
+   "deps": [
+    "T12"
+   ],
+   "area": "api"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "feature": "モバイルオーダーの受け取り時間指定",
+ "made_by": "鈴木さんが直した計画",
+ "tasks": [
+  {
+   "id": "T1",
+   "title": "受け取り枠のデータ設計",
+   "days": 2,
+   "deps": [],
+   "area": "db"
+  },
+  {
+   "id": "T2",
+   "title": "受け取り枠の API",
+   "days": 3,
+   "deps": [
+    "T1"
+   ],
+   "area": "api"
+  },
+  {
+   "id": "T3",
+   "title": "注文に受け取り時間を足す移行（列を足すだけ）",
+   "days": 2,
+   "deps": [
+    "T1"
+   ],
+   "area": "db"
+  },
+  {
+   "id": "T4",
+   "title": "注文 API に受け取り時間を足す（フラグの裏）",
+   "days": 3,
+   "deps": [
+    "T2",
+    "T3"
+   ],
+   "area": "api"
+  },
+  {
+   "id": "T5a",
+   "title": "時間を選ぶ画面：一覧の表示",
+   "days": 3,
+   "deps": [
+    "T2"
+   ],
+   "area": "app"
+  },
+  {
+   "id": "T5b",
+   "title": "時間を選ぶ画面：選んで注文に付ける",
+   "days": 3,
+   "deps": [
+    "T4",
+    "T5a"
+   ],
+   "area": "app"
+  },
+  {
+   "id": "T5c",
+   "title": "時間を選ぶ画面：満席・締め切りの表示",
+   "days": 3,
+   "deps": [
+    "T5b",
+    "T11"
+   ],
+   "area": "app"
+  },
+  {
+   "id": "T6",
+   "title": "店の受け取り一覧の画面",
+   "days": 3,
+   "deps": [
+    "T4"
+   ],
+   "area": "store"
+  },
+  {
+   "id": "T9",
+   "title": "知らせる文面のひな形",
+   "days": 1,
+   "deps": [],
+   "area": "notify"
+  },
+  {
+   "id": "T7",
+   "title": "準備ができたら知らせる",
+   "days": 3,
+   "deps": [
+    "T4",
+    "T9"
+   ],
+   "area": "notify"
+  },
+  {
+   "id": "T11",
+   "title": "決済の締め時間の扱い",
+   "days": 2,
+   "deps": [
+    "T4"
+   ],
+   "area": "api"
+  },
+  {
+   "id": "T8",
+   "title": "負荷試験",
+   "days": 2,
+   "deps": [
+    "T5c",
+    "T6",
+    "T7"
+   ],
+   "area": "qa"
+  },
+  {
+   "id": "R1",
+   "title": "社員だけに公開（フラグ）",
+   "days": 1,
+   "deps": [
+    "T8"
+   ],
+   "area": "release"
+  },
+  {
+   "id": "R2",
+   "title": "5% → 25% に公開して見張る",
+   "days": 3,
+   "deps": [
+    "R1"
+   ],
+   "area": "release"
+  },
+  {
+   "id": "R3",
+   "title": "100% に公開し、古い道を消す",
+   "days": 2,
+   "deps": [
+    "R2"
+   ],
+   "area": "release"
+  }
+ ]
+}
