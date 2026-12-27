@@ -78,6 +78,16 @@ sources:
 
 ## 仕組みを知ろう
 
+### まず基礎のおさらい
+
+| 基礎 | 中身 |
+|---|---|
+| イメージ | コンテナの元になるファイルのまとまり。層を重ねてできている |
+| Dockerfile | イメージを作る手順。RUN や COPY の行ごとに層が増える |
+| 脆弱性 | 攻撃に使われる弱いところ。番号（CVE）で呼ぶ |
+| 秘密 | API キー・パスワード・秘密の鍵。イメージに入れると、取り出せる人が増える |
+| root で動かす | コンテナの中の root は、破られたときの被害が大きい |
+
 ### 層は、足すことしかできない
 
 `docker save` で書き出した tar には、`manifest.json`（設定のファイルと層の tar の並び）・設定・層の tar が入っています。設定の `history` には、各層を作った命令が残ります。Dockerfile の `COPY` や `RUN` は、1つずつ層を足します。
@@ -168,7 +178,7 @@ python 08-virt/02-image/tools/image_lab.py
 | fat（`python:3.14`・root・shell の形の CMD） | 405.7 MB・パッケージ 469 個。gcc・make・curl・wget・git・ssh まで入っている。uid 0 |
 | slim（`python:3.14-slim`・uid 10001・exec の形） | 44.1 MB・パッケージ 87 個。道具は sh・bash・apt-get・perl。uid 10001 |
 | leak-copy（`COPY secret.env` → `RUN … rm`） | 層 4 の `app/secret.env` に秘密がそのまま。層 5 には `app/.wh.secret.env` だけ。`docker run` の中には見えない |
-| leak-arg（`ARG API_TOKEN`） | 層のファイルには残らない。設定の `history` に `\|1 API_TOKEN=uitho-dummy-token-7f3a9c /bin/sh -c …` |
+| leak-arg（`ARG API_TOKEN`） | 層のファイルには残らない。設定の `history` に <code>&#124;1 API_TOKEN=uitho-dummy-token-7f3a9c /bin/sh -c …</code> |
 | multistage（前の段で秘密を使い、できたものだけ写す） | 層にも history にも秘密はない。uid 10001 |
 | secret-mount（`RUN --mount=type=secret`・buildx 0.39） | ビルドの中では読めた（長さ 24 と表示）。層にも history にも秘密はない |
 | slim の digest に ssh-keygen で署名し、確かめる | `Good "uitho-image" signature` |

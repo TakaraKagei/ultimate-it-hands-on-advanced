@@ -70,6 +70,16 @@ sources:
 
 ## 仕組みを知ろう
 
+### まず基礎のおさらい
+
+| 基礎 | 中身 |
+|---|---|
+| 型ヒント | `def f(x: int) -> str:` のように書く。動かすときには確かめない |
+| 型を確かめる道具 | mypy などの道具は、実行の前に型の食いちがいを探す |
+| 中身の型 | `list[int]` のように角かっこで書く。`dict[str, int]` は「str の鍵 → int の値」 |
+| None | 値がないことを表す。<code>int &#124; None</code> は「int か None」 |
+| ダックタイピング | 型の名前より、持っているメソッドを見て扱う。「鳴けばアヒル」 |
+
 ### 型は動かす前に調べるもの
 
 ![型のない関数はAnyを返すので、Noneかもしれない値を使ってもエラーが出ない。型を付けると、同じコードでエラーが見つかる様子を比べた図](img/types-any.svg)
@@ -88,7 +98,7 @@ sources:
 
 | 書き方（3.12から） | 意味 |
 |---|---|
-| `def first[T](xs: Sequence[T]) -> T \| None` | 渡したものの中身の型が、戻り値に伝わる（`first([1, 2])` は `int \| None`） |
+| <code>def first[T](xs: Sequence[T]) -&gt; T &#124; None</code> | 渡したものの中身の型が、戻り値に伝わる（`first([1, 2])` は <code>int &#124; None</code>） |
 | `def group_by[T, K: Hashable](...)` | K は Hashable に限る（上限、bound） |
 | `class Cache[K: Hashable, V]:` | クラスもジェネリクスにできる。`Cache[str, int]` |
 | `class Member(TypedDict)` | キーごとに値の型が決まった辞書。実行時はただの dict |
@@ -126,10 +136,10 @@ touch 04-prog/05-types/generic.py
 <!-- design:04-prog/05-types/generic.py -->
 | 作るもの | すること |
 |---|---|
-| `first[T](xs: Sequence[T]) -> T \| None` | 最初の要素。空なら `None` |
+| <code>first[T](xs: Sequence[T]) -&gt; T &#124; None</code> | 最初の要素。空なら `None` |
 | `group_by[T, K: Hashable](items, key)` | `key(x)` ごとに分けた `dict[K, list[T]]`。中の順は来た順 |
 | `Page[T]` | `@dataclass(frozen=True)`。`items: tuple[T, ...]`・`total: int`。`map[U](f) -> Page[U]` は items を変換した新しい Page |
-| `Cache[K: Hashable, V]` | `Cache(limit=128)`（1未満は `ValueError`）。`get(k) -> V \| None`・`put(k, v)`・`len`。いっぱいなら、いちばん長く使われていないものを消す |
+| `Cache[K: Hashable, V]` | `Cache(limit=128)`（1未満は `ValueError`）。<code>get(k) -&gt; V &#124; None</code>・`put(k, v)`・`len`。いっぱいなら、いちばん長く使われていないものを消す |
 | 型 | `mypy --strict` でエラーが0件。`Any` を使わない |
 <!-- /design -->
 
@@ -147,7 +157,7 @@ python check.py A01-PROG-005-H1
 | 作るもの | すること |
 |---|---|
 | `Member`・`Order` | TypedDict。Member は `name: str`・`points: int`・`rank: Literal["gold", "normal"]`。Order は `member: str`・`total: int`・`discount: float` |
-| `MEMBERS`・`find_member(mid) -> Member \| None` | `shop/members.py` と同じ会員 |
+| `MEMBERS`・<code>find_member(mid) -&gt; Member &#124; None</code> | `shop/members.py` と同じ会員 |
 | `add_points(mid, amount) -> int` | いない会員は `KeyError` |
 | `make_order(mid, items) -> Order` | items は `(コード, 単価, 個数)` の並び。gold なら discount 0.1、それ以外（いない会員も）0.0 |
 | `receipt(order) -> str` | `"合計 750 円"` |
@@ -230,7 +240,7 @@ A01-PROG-005-Q2
 | 状況 | 確認すること |
 |---|---|
 | `reveal_type` が `Any` や `object` になる | 引数や戻り値に型を付けたか。`dict`・`list` に中身の型を書いたか |
-| `Value of type "... \| None" is not indexable` | `if m is None:` で先に扱ったか |
+| <code>Value of type "... &#124; None" is not indexable</code> | `if m is None:` で先に扱ったか |
 | TypedDict に新しいキーを足すとエラー | `{**order, "total": ...}` で、決めたキーだけの新しい辞書を作る |
 | `isinstance(x, Notifier)` で TypeError | Protocol に `@runtime_checkable` が要る。それでも名前しか見ない |
 | `K: Hashable` の書き方でエラー | Python 3.12以上か。mypy に `--python-version 3.14` を渡しているか |

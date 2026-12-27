@@ -87,7 +87,7 @@ sources:
 | 入力 | 共通で `session_id`・`cwd`・`hook_event_name` など。道具のイベントでは `tool_name`・`tool_input`・`tool_use_id` |
 | 道具のあと | `PostToolUse` は `tool_response` と `duration_ms`。`PostToolUseFailure` は `error` と `duration_ms` |
 | 終了コード | 0 は成功。2 は止める（止められるイベントのとき）。ほかは止めない失敗。`PreToolUse` の 2 は道具を止め、`PostToolUse` の 2 は道具がもう動いたあと |
-| `matcher` | `*`・空・省略はすべて。`Edit\|Write` のような並びや、正規表現も書ける |
+| `matcher` | `*`・空・省略はすべて。<code>Edit&#124;Write</code> のような並びや、正規表現も書ける |
 | 時間の上限 | コマンドの Hooks は、既定で 600 秒 |
 | 確かめ方 | `/hooks` で、設定した Hooks を見られる |
 | 場所の変数 | `$CLAUDE_PROJECT_DIR` は、作業を始めたフォルダ |
@@ -134,7 +134,7 @@ python check.py A01-AIDEV-002-H1
 |---|---|
 | `load(path)`・`pair(records)` | 記録を読み、`PreToolUse` と結果を `id` で組にする。`status` は `ok`・`failed`・`no-result`（結果がない＝止められた・中断された） |
 | `stats(calls)` | 道具ごとの `{calls, failed, ms}` |
-| `findings(calls, cwd)` | `(コード, 番号, 中身)`：`outside-project`・`test-edited`・`edit-without-read`・`risky-command`（`rm -rf`・`git push`・`curl \| sh`・`sudo`・`chmod 777`）・`repeated-failure`・`no-result`・`not-verified-after-edit` |
+| `findings(calls, cwd)` | `(コード, 番号, 中身)`：`outside-project`・`test-edited`・`edit-without-read`・`risky-command`（`rm -rf`・`git push`・<code>curl &#124; sh</code>・`sudo`・`chmod 777`）・`repeated-failure`・`no-result`・`not-verified-after-edit` |
 | `not-verified-after-edit` | コードの最後の変更（`.md`・`.txt` は除く）のあとに、テストのコマンドを動かしていない |
 | `explain(calls)` | `1. Bash python -m pytest -q → 失敗（1.21 秒）` のような行のリスト |
 <!-- /design -->

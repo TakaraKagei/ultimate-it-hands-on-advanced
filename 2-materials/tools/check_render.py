@@ -1,6 +1,7 @@
-"""ビルドしたサイト（site/）で、表示が崩れているところを探す（制作者向け）。
+r"""ビルドしたサイト（site/）で、表示が崩れているところを探す（制作者向け）。
 
 - 太字の記号（**）が、そのまま文字として残っている（日本語のかっこや記号の前後で起きやすい）
+- 表の中のコード（`…`）に、`\|` の \ がそのまま出ている（コードの中の | は、\ を付けなくても表を区切らない）
 
 使い方:
     zensical build --strict && python 2-materials/tools/check_render.py
@@ -15,12 +16,19 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def main() -> int:
-    problems = []
+    problems, pipes = [], []
     for page in sorted((ROOT / "site").rglob("*.html")):
-        text = re.sub(r"<(pre|code|script|style)[^>]*>.*?</\1>", "", page.read_text(encoding="utf-8"), flags=re.S)
+        raw = page.read_text(encoding="utf-8")
+        for m in re.finditer(r"<td>(?:(?!</td>).)*?<code>([^<]*\\\|[^<]*)</code>", raw, flags=re.S):
+            pipes.append(f"{page.relative_to(ROOT)}: {html.unescape(m.group(1))}")
+        text = re.sub(r"<(pre|code|script|style)[^>]*>.*?</\1>", "", raw, flags=re.S)
         text = html.unescape(re.sub(r"<[^>]+>", "", text))
         for m in re.finditer(r".{0,20}\*\*.{0,20}", text):
             problems.append(f"{page.relative_to(ROOT)}: …{m.group(0).strip()}…")
+    if pipes:
+        print("❌ 表の中のコードに \\| が出ています（Markdown では \\ を外して | だけにしてください）：")
+        print("\n".join(f"  - {p}" for p in pipes))
+        return 1
     if problems:
         print("❌ 太字の記号が残っています（** の前後を、かっこ・記号の外に動かしてください）：")
         print("\n".join(f"  - {p}" for p in problems))

@@ -122,7 +122,7 @@ TypeScript（7.1.2）と Node.js の型を、`lab/node_modules/` に入れます
 <!-- design:06-web/07-components/schema_ts.py -->
 | 作るもの | すること |
 |---|---|
-| `ts_type(schema)` | integer・number は `number`、配列は `T[]`、`["string", "null"]` は `string \| null`、enum は文字の合併、`$ref` は名前 |
+| `ts_type(schema)` | integer・number は `number`、配列は `T[]`、`["string", "null"]` は <code>string &#124; null</code>、enum は文字の合併、`$ref` は名前 |
 | `to_typescript(schema)` | ルート（title）と `$defs` を、名前の順の `export interface` にする。required でない項目は `?` |
 | `breaking_changes(old, new)` | 古い型で読んでいる画面が壊れる変更：`removed`・`type-changed`・`became-optional`（応答に項目が増えるだけなら数えない） |
 <!-- /design -->

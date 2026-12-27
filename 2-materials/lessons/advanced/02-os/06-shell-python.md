@@ -79,8 +79,8 @@ sources:
 | 基礎 | 中身 |
 |---|---|
 | JSON Lines | 1 行に 1 つの JSON。ログによく使う |
-| パイプ（`\|`） | 前の命令の出力を、次の命令の入力にする |
-| `sort \| uniq -c` | 並べて、同じ行を数える |
+| パイプ（<code>&#124;</code>） | 前の命令の出力を、次の命令の入力にする |
+| <code>sort &#124; uniq -c</code> | 並べて、同じ行を数える |
 | `xargs` | 入力を引数に変えて命令を動かす |
 | 単語の分割 | シェルは、引用していない `$(…)` の結果を空白で切る |
 
@@ -143,7 +143,7 @@ python check.py A01-OS-006-H1
 | 作るもの | すること |
 |---|---|
 | `find_files(root, suffix=".jsonl")` | 下のフォルダもふくめ、名前の順に。空白やかっこが入っていてもよい |
-| `jq_lines(filter_, paths)` | `["jq", "-R", "-r", "fromjson? \| …", *paths]` を、シェルを通さずに動かす |
+| `jq_lines(filter_, paths)` | <code>["jq", "-R", "-r", "fromjson? &#124; …", *paths]</code> を、シェルを通さずに動かす |
 | `parallel_map(fn, items, workers=4)` | 同時に workers 個まで。結果は items の順 |
 | `shell_quote(args)` | `shlex.join` で、人に見せる 1 行を作る |
 | `audit(script)` | `(行, コード)`：`ls-loop`・`xargs-no-null`・`grep-json`・`jq-strict`・`unquoted-var` |
@@ -195,8 +195,8 @@ docker run --rm -v "$PWD/02-os/06-shell-python:/work" uitho-lab python3 /work/to
 | 確かめること | どう確かめるか |
 |---|---|
 | 書き方のゆれ | grep で JSON を探していないか。jq で項目として読んでいるか |
-| 壊れた行 | `jq -R 'fromjson? \| …'` のように、壊れた行で止まらないか。何行飛ばしたか分かるか |
-| ファイル名 | `$(ls)` を使っていないか。`find -print0 \| xargs -0` か |
+| 壊れた行 | <code>jq -R 'fromjson? &#124; …'</code> のように、壊れた行で止まらないか。何行飛ばしたか分かるか |
+| ファイル名 | `$(ls)` を使っていないか。<code>find -print0 &#124; xargs -0</code> か |
 | 確かめた跡 | 別の方法（Python など）で数えた答えと比べたか |
 
 ## レビューしよう　`A01-OS-006-R1`
