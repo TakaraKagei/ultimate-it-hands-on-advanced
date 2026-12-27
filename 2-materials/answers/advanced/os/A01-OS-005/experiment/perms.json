@@ -1,0 +1,159 @@
+[
+ {
+  "case": "1 ふつうの 770 のフォルダ",
+  "user": "yamada",
+  "op": "read",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "1 ふつうの 770 のフォルダ",
+  "user": "yamada",
+  "op": "write",
+  "path": "/srv/s/rep/a.csv",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "1 ふつうの 770 のフォルダ",
+  "user": "tanaka",
+  "op": "ls",
+  "path": "/srv/s/rep",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "1 ふつうの 770 のフォルダ",
+  "user": "kuroda",
+  "op": "read",
+  "path": "/srv/s/rep/a.csv",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "2 setgid でグループを引きつぐ",
+  "user": "yamada",
+  "op": "write",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "2 setgid でグループを引きつぐ",
+  "user": "yamada",
+  "op": "delete",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "3 sticky で、ほかの人のファイルを消せない",
+  "user": "yamada",
+  "op": "write",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "3 sticky で、ほかの人のファイルを消せない",
+  "user": "yamada",
+  "op": "delete",
+  "path": "/srv/s/rep/a.csv",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "3 sticky で、ほかの人のファイルを消せない",
+  "user": "suzuki",
+  "op": "delete",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "4 ACL で田中さんだけ読める（新しいファイルには付かない）",
+  "user": "tanaka",
+  "op": "ls",
+  "path": "/srv/s/rep",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "4 ACL で田中さんだけ読める（新しいファイルには付かない）",
+  "user": "tanaka",
+  "op": "read",
+  "path": "/srv/s/rep/a.csv",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "4 ACL で田中さんだけ読める（新しいファイルには付かない）",
+  "user": "kuroda",
+  "op": "ls",
+  "path": "/srv/s/rep",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "5 既定の ACL で、新しいファイルにも付ける",
+  "user": "tanaka",
+  "op": "read",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "5 既定の ACL で、新しいファイルにも付ける",
+  "user": "tanaka",
+  "op": "write",
+  "path": "/srv/s/rep/a.csv",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "5 既定の ACL で、新しいファイルにも付ける",
+  "user": "yamada",
+  "op": "write",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "6 mask が名前付きの許可を削る",
+  "user": "tanaka",
+  "op": "read",
+  "path": "/srv/s/rep/a.csv",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "6 mask が名前付きの許可を削る",
+  "user": "tanaka",
+  "op": "write",
+  "path": "/srv/s/rep/a.csv",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "7 グループに当たると other には戻らない",
+  "user": "tanaka",
+  "op": "read",
+  "path": "/srv/s/menu.txt",
+  "real": false,
+  "model": false
+ },
+ {
+  "case": "7 グループに当たると other には戻らない",
+  "user": "kuroda",
+  "op": "read",
+  "path": "/srv/s/menu.txt",
+  "real": true,
+  "model": true
+ },
+ {
+  "case": "protected_regular",
+  "value": "2",
+  "append_allowed": false
+ }
+]

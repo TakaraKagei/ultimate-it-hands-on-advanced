@@ -1,0 +1,43 @@
+
+■ 1 ふつうの 770 のフォルダ
+  ✅ suzuki が umask 022 で作る → グループ suzuki、rw-r--r--
+  ✅ yamada  read   /srv/s/rep/a.csv       本物：できる
+  ✅ yamada  write  /srv/s/rep/a.csv       本物：できない
+  ✅ tanaka  ls     /srv/s/rep             本物：できない
+  ✅ kuroda  read   /srv/s/rep/a.csv       本物：できない
+
+■ 2 setgid でグループを引きつぐ
+  ✅ suzuki が umask 002 で作る → グループ data、rw-rw-r--
+  ✅ yamada  write  /srv/s/rep/a.csv       本物：できる
+  ✅ yamada  delete /srv/s/rep/a.csv       本物：できる
+
+■ 3 sticky で、ほかの人のファイルを消せない
+  ✅ suzuki が umask 002 で作る → グループ data、rw-rw-r--
+  ✅ yamada  write  /srv/s/rep/a.csv       本物：できる
+  ✅ yamada  delete /srv/s/rep/a.csv       本物：できない
+  ✅ suzuki  delete /srv/s/rep/a.csv       本物：できる
+
+■ 4 ACL で田中さんだけ読める（新しいファイルには付かない）
+  ✅ suzuki が umask 007 で作る → グループ data、rw-rw----
+  ✅ tanaka  ls     /srv/s/rep             本物：できる
+  ✅ tanaka  read   /srv/s/rep/a.csv       本物：できない
+  ✅ kuroda  ls     /srv/s/rep             本物：できない
+
+■ 5 既定の ACL で、新しいファイルにも付ける
+  ✅ suzuki が umask 077 で作る → グループ data、rw-rwx---、ACL {'tanaka': 5} mask rw-
+  ✅ tanaka  read   /srv/s/rep/a.csv       本物：できる
+  ✅ tanaka  write  /srv/s/rep/a.csv       本物：できない
+  ✅ yamada  write  /srv/s/rep/a.csv       本物：できる
+
+■ 6 mask が名前付きの許可を削る
+  ✅ tanaka  read   /srv/s/rep/a.csv       本物：できる
+  ✅ tanaka  write  /srv/s/rep/a.csv       本物：できない
+
+■ 7 グループに当たると other には戻らない
+  ✅ tanaka  read   /srv/s/menu.txt        本物：できない
+  ✅ kuroda  read   /srv/s/menu.txt        本物：できる
+
+24 / 24 が一致しました
+
+■ おまけ：fs.protected_regular = 2
+  yamada が sticky のフォルダで、鈴木さんのファイルに >> で書き足す：できない（>> はファイルを作るかもしれない開き方。モードでは書けるのに断られる）

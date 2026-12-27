@@ -1,0 +1,1 @@
+sudoedit の確かめ：SUDO_EDITOR に id -u を記録するスクリプトを指定して suzuki が sudo -e を実行 → 編集者は 1000（suzuki）で動き、/etc/uitho/nightly.conf は root のまま書きかわった

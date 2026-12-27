@@ -1,0 +1,9 @@
+# 山田さんの案：/etc/sudoers.d/uitho（役割ごとの sudo の決まり）
+Cmnd_Alias LOGS = /usr/bin/less /var/log/*
+Cmnd_Alias NIGHTLY = /usr/bin/systemctl * nightly*
+
+yamada  ALL=(ALL) NOPASSWD: ALL
+%data   ALL=(root) LOGS, NIGHTLY
+%data   ALL=(root) NOPASSWD: /usr/bin/find
+%store  ALL=(root) /srv/scripts/backup.sh
+kuroda  ALL=(ALL) ALL

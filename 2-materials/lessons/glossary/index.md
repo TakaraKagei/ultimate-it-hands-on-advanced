@@ -100,6 +100,12 @@
 | ☆`Persistent=` | 止まっていたあいだに逃した回を、起きたあと 1 回だけ取り戻す | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
 | ☆資格情報（credential） | 秘密を、環境変数ではなくファイルで、そのユニットにだけ渡す仕組み | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
 | ☆exposure level | `systemd-analyze security` が示す 0〜10 の数。高いほど、守りが少ない | [systemdを使いこなす（毎晩の集計を確実に動かす）](../advanced/02-os/04-systemd.md) |
+| <span class="term-star">★</span>ACL と mask | 特定の利用者・グループに許可を足す仕組み。mask が、その上限になる | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
+| <span class="term-star">★</span>setgid と sticky | フォルダのグループを引きつがせる印。自分のファイルだけ消せるようにする印 | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
+| <span class="term-star">★</span>最小の権限 | 仕事に必要な分だけを渡すこと。sudo は役割ごとに、命令を決めて渡す | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
+| ☆既定の ACL | フォルダに付ける ACL。中に新しく作ったものに引きつがれる | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
+| ☆シェルへの脱出 | less・vi・find など、許された道具から別の命令を動かし、root の力を使うこと | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
+| ☆sudoedit | ファイルの編集だけを、root の力で安全に許す仕組み | [権限の細かい設計（共有フォルダの事故を防ぐ）](../advanced/02-os/05-perms.md) |
 
 ## 03 ネットワーク
 
@@ -490,7 +496,6 @@
 | <span class="term-star">★</span>deny by default | 決まりに書いていないことは、すべて断ること | [認可の設計](../advanced/11-sec/04-authz.md) |
 | ☆ReBAC | 主体と対象の関係をたどって決める認可 | [認可の設計](../advanced/11-sec/04-authz.md) |
 | ☆BFLA | 機能のレベルの認可の穴。してはいけない操作を呼べる | [認可の設計](../advanced/11-sec/04-authz.md) |
-| ☆最小の権限 | 仕事に要る、いちばん少ない権限だけを渡すこと | [認可の設計](../advanced/11-sec/04-authz.md) |
 | <span class="term-star">★</span>SSH証明書 | CA が公開鍵に署名したもの。期限・principals・serial を持つ | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
 | <span class="term-star">★</span>踏み台 | 社内のサーバーへの入口を1つにするサーバー。通るだけで、作業はしない | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |
 | <span class="term-star">★</span>ProxyJump | 踏み台を通して、目的のサーバーへつなぐ ssh の機能（`-J`） | [SSHの証明書と踏み台](../advanced/11-sec/05-ssh.md) |

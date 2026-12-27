@@ -38,6 +38,7 @@ nav = [
       "advanced/02-os/02-memory.md",
       "advanced/02-os/03-fileio.md",
       "advanced/02-os/04-systemd.md",
+      "advanced/02-os/05-perms.md",
     ] },
     { "03 ネットワーク" = [
       "advanced/03-net/index.md",

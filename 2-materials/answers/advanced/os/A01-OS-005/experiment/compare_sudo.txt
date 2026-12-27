@@ -1,0 +1,46 @@
+
+■ 山田さんの案
+  ✅ suzuki  /usr/bin/systemctl restart nightly.service           本物：できる
+  ✅ suzuki  /usr/bin/systemctl stop nightly.service              本物：できる
+  ✅ suzuki  /usr/bin/systemctl restart nightly.service ssh.service 本物：できる
+  ✅ suzuki  /usr/bin/systemctl stop nightly.service --now        本物：できる
+  ✅ suzuki  /usr/bin/less /var/log/syslog                        本物：できる
+  ✅ suzuki  /usr/bin/less /var/log/../../etc/shadow              本物：できる
+  ✅ suzuki  /usr/bin/find /etc -name shadow                      本物：できる
+  ✅ tanaka  /srv/scripts/backup.sh                               本物：できる
+  ✅ tanaka  /usr/local/sbin/uitho-backup                         本物：できない
+  ✅ tanaka  /usr/local/sbin/uitho-backup --dest /etc             本物：できない
+  ✅ yamada  /usr/bin/bash                                        本物：できる
+  ✅ kuroda  /usr/bin/id                                          本物：できる
+  12 / 12 が一致
+
+■ 自分の render() の決まり
+  ✅ suzuki  /usr/bin/systemctl restart nightly.service           本物：できる
+  ✅ suzuki  /usr/bin/systemctl stop nightly.service              本物：できない
+  ✅ suzuki  /usr/bin/systemctl restart nightly.service ssh.service 本物：できない
+  ✅ suzuki  /usr/bin/systemctl stop nightly.service --now        本物：できない
+  ✅ suzuki  /usr/bin/less /var/log/syslog                        本物：できない
+  ✅ suzuki  /usr/bin/less /var/log/../../etc/shadow              本物：できない
+  ✅ suzuki  /usr/bin/find /etc -name shadow                      本物：できない
+  ✅ tanaka  /srv/scripts/backup.sh                               本物：できない
+  ✅ tanaka  /usr/local/sbin/uitho-backup                         本物：できる
+  ✅ tanaka  /usr/local/sbin/uitho-backup --dest /etc             本物：できない
+  ✅ yamada  /usr/bin/bash                                        本物：できない
+  ✅ kuroda  /usr/bin/id                                          本物：できない
+  12 / 12 が一致
+
+■ 山田さんの案で、データの係（suzuki）がパスワードなしで試す
+  sudo find … -exec id -u：終了コード 0、出力 0（0 は root）
+  店の係（tanaka）が /srv/scripts/backup.sh を書きかえられる：はい（書きかえた中身が root で動く）
+  sudo less /var/log/../../etc/shadow：終了コード 1、sudo: a password is required
+    （less はパスワードを聞く設定なので -n では断られる。パスワードを入れれば、/etc/shadow も読める）
+
+自分の決まり：
+# 役割ごとの sudo の決まり（visudo -cf で確かめてから置く）
+Cmnd_Alias DATA_CMDS = /usr/bin/systemctl restart nightly.service, /usr/bin/systemctl status nightly.service, /usr/bin/journalctl -u nightly.service, sudoedit /etc/uitho/nightly.conf
+%data ALL=(root) DATA_CMDS
+Cmnd_Alias STORE_CMDS = /usr/local/sbin/uitho-backup ""
+%store ALL=(root) STORE_CMDS
+
+自分の audit()：山田さんの案 → 5行目 nopasswd-all、6行目 shell-escape、6行目 wildcard-args、7行目 shell-escape、8行目 writable-path、9行目 all-commands
+               自分の決まり → 問題なし

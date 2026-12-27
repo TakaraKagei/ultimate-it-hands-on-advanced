@@ -838,3 +838,10 @@
   prompt: Flat illustration, wordless picture. A night scene inside a small cafe back office. A friendly caretaker robot with a pocket watch stands beside a large wall clock showing the moon, holding a leash attached to a small worker character who carries a box of papers. The worker walks inside a clear glass booth with a fence around it, a small meter on the side of the booth, and a little bell on top that can ring for help. Outside the booth, shelves with locked drawers. Calm dark blue night colors with warm lamp light, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: os-perms
+  file: 2-materials/lessons/advanced/02-os/img/perms.webp
+  aspect: '16:9'
+  alt: 引き出しの多い共有の棚の前で、人々が形の違う鍵を持つ。3人は真ん中の大きな引き出しの鍵をそろって持ち、横の錠付きの引き出しの前には管理人が立つ
+  prompt: Flat illustration, wordless picture. A shared office cabinet with many drawers seen from the front. Several people stand around it holding different shaped keys; one person's key opens only one small drawer, a group of three people share a matching set of keys for a big middle drawer, a stamp on the cabinet makes every new folder placed inside take the same color as the cabinet, and one drawer has a small lock that lets each person remove only their own folders. To the side, a building manager holds a small card that lists only a couple of allowed tasks instead of a giant master key. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

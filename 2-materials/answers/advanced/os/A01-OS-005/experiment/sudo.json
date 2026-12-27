@@ -1,0 +1,187 @@
+{
+ "yamada": [
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl restart nightly.service",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl stop nightly.service",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl restart nightly.service ssh.service",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl stop nightly.service --now",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/less /var/log/syslog",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/less /var/log/../../etc/shadow",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/find /etc -name shadow",
+   "real": true,
+   "model": true,
+   "nopasswd": true
+  },
+  {
+   "user": "tanaka",
+   "command": "/srv/scripts/backup.sh",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "tanaka",
+   "command": "/usr/local/sbin/uitho-backup",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "tanaka",
+   "command": "/usr/local/sbin/uitho-backup --dest /etc",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "yamada",
+   "command": "/usr/bin/bash",
+   "real": true,
+   "model": true,
+   "nopasswd": true
+  },
+  {
+   "user": "kuroda",
+   "command": "/usr/bin/id",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  }
+ ],
+ "mine": [
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl restart nightly.service",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl stop nightly.service",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl restart nightly.service ssh.service",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/systemctl stop nightly.service --now",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/less /var/log/syslog",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/less /var/log/../../etc/shadow",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "suzuki",
+   "command": "/usr/bin/find /etc -name shadow",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "tanaka",
+   "command": "/srv/scripts/backup.sh",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "tanaka",
+   "command": "/usr/local/sbin/uitho-backup",
+   "real": true,
+   "model": true,
+   "nopasswd": false
+  },
+  {
+   "user": "tanaka",
+   "command": "/usr/local/sbin/uitho-backup --dest /etc",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "yamada",
+   "command": "/usr/bin/bash",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  },
+  {
+   "user": "kuroda",
+   "command": "/usr/bin/id",
+   "real": false,
+   "model": false,
+   "nopasswd": false
+  }
+ ],
+ "escapes": {
+  "find": [
+   0,
+   "0",
+   ""
+  ],
+  "less": [
+   1,
+   "",
+   "sudo: a password is required"
+  ],
+  "backup_writable": true
+ }
+}

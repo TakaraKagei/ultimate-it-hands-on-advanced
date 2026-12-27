@@ -330,6 +330,65 @@ def l004():
     f.save(OUT / "systemd-persistent.svg", "パソコンが3晩止まっていたとき、Persistent=trueなら起きたあと1回だけ取り戻す。Persistentがなければ次の2時半まで待ち、3晩分が抜ける")
 
 
+# ---------------------------------------------------------------- 005 権限
+def l005():
+    sudo = json.loads((ANS / "A01-OS-005/experiment/sudo.json").read_text(encoding="utf-8"))
+
+    # 1. 判定の順番
+    f = Fig(1000, 480, "Linux は、上から順に 1 つだけ当てはめる（POSIX ACL の判定）")
+    steps = [("持ち主か？", "user:: の許可で決まる", C.TEAL_L, C.TEAL),
+             ("名前付きの利用者か？", "user:名前: と mask の両方にあれば許す", C.TEAL_L, C.TEAL),
+             ("グループに当たるか？", "当たったどれか（mask つき）にあれば許す。\nなければ断る。other には進まない", C.CORAL_L, C.CORAL),
+             ("どれでもない", "other:: の許可で決まる", C.MUSTARD_L, C.MUSTARD)]
+    for i, (q, a, fill, stroke) in enumerate(steps):
+        y = 60 + i * 102
+        f.box(40, y, 250, 64, q, fill=fill, stroke=stroke, size=13)
+        f.arrow(292, y + 32, 360, y + 32, label="はい", label_size=10)
+        f.box(362, y, 330, 64, "", fill=C.WHITE, stroke=stroke)
+        for j, part in enumerate(a.split("\n")):
+            f.text(527, y + (36 if "\n" not in a else 28 + j * 18), part, size=11)
+        if i < 3:
+            f.arrow(165, y + 66, 165, y + 100)
+            f.text(175, y + 88, "いいえ", size=10, anchor="start")
+    f.note(730, 70, 240, 130, "例：menu.txt\nモード 604・グループ store\n田中さん（store）→ グループに\n当たり、許可 0 → 読めない\n黒田さん → other で読める", size=10.5)
+    f.note(730, 230, 240, 110, "mask は、名前付きの利用者と\nグループの許可の上限。\nrw- を付けても mask が r-- なら\n読むだけ", size=10.5)
+    f.save(OUT / "perms-order.svg", "持ち主、名前付きの利用者、グループ、otherの順に1つだけ当てはめる。グループに当たって許可がなければ、otherには進まず断る")
+
+    # 2. 新しいファイル
+    f = Fig(1000, 380, "鈴木さんが共有フォルダに a.csv を作ると、どうなる？（本物の Linux で確かめた）")
+    cols = [("ふつうの 770", "umask 022", "グループ suzuki", "rw-r--r--", "山田さんは書けない", C.CORAL),
+            ("setgid（2770）", "umask 002", "グループ data", "rw-rw-r--", "データの係が書ける", C.TEAL),
+            ("既定の ACL", "umask 077", "グループ data", "rw-rwx---\n田中さん r-x・mask rw-", "umask は使われず、\n田中さんは読むだけ", C.TEAL)]
+    for i, (t, um, g, mode, res, col) in enumerate(cols):
+        x = 40 + i * 320
+        f.rect(x, 60, 290, 280, fill=C.WHITE, stroke=col, rx=8)
+        f.text(x + 145, 88, t, size=13.5, weight="bold", color=col)
+        f.text(x + 145, 118, um, size=11, color=C.GRAY_D)
+        f.text(x + 145, 160, g, size=12.5)
+        for j, part in enumerate(mode.split("\n")):
+            f.text(x + 145, 196 + j * 22, part, size=12, mono=True)
+        for j, part in enumerate(res.split("\n")):
+            f.text(x + 145, 270 + j * 20, part, size=11.5, color=col)
+    f.save(OUT / "perms-create.svg", "ふつうのフォルダではグループが作った人のものになり、setgidならフォルダのグループを引きつぐ。既定のACLがあるとumaskは使われず、田中さんの許可も付く")
+
+    # 3. sudo の判定
+    rows_y, rows_m = sudo["yamada"], sudo["mine"]
+    f = Fig(1000, 560, "sudo の決まりで、何が root でできるか（本物の sudo -l -U で確かめた）")
+    f.text(640, 62, "山田さんの案", size=12, weight="bold", color=C.CORAL)
+    f.text(830, 62, "役割ごとの決まり", size=12, weight="bold", color=C.TEAL)
+    for i, (a, b) in enumerate(zip(rows_y, rows_m)):
+        y = 76 + i * 34
+        f.text(40, y + 20, f"{a['user']}：", size=10.5, anchor="start", color=C.GRAY_D)
+        f.text(100, y + 20, a["command"].replace("/usr/bin/", "").replace("/usr/local/sbin/", ""), size=10.5, anchor="start", mono=True)
+        for x, r, col in ((640, a["real"], C.CORAL), (830, b["real"], C.TEAL)):
+            f.rect(x - 70, y + 4, 140, 24, fill=(C.CORAL_L if r else C.WHITE) if col == C.CORAL else (C.TEAL_L if r else C.WHITE),
+                   stroke=col, rx=4)
+            f.text(x, y + 21, "できる" if r else "できない", size=10.5)
+    f.text(40, 500, "山田さんの案では、データの係が sudo find … -exec id -u で root（0）になれた。* は空白にも合うので、", size=10.5, anchor="start", color=C.GRAY_D)
+    f.text(40, 520, "systemctl restart nightly.service ssh.service も、less /var/log/../../etc/shadow も許されてしまう", size=10.5, anchor="start", color=C.GRAY_D)
+    f.save(OUT / "perms-sudo.svg", "山田さんの案では、別のサービスの再起動やshadowの閲覧やbashまで許される。役割ごとの決まりでは、決めた1つの命令だけが許される")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["001"]:
         globals()[f"l{w}"]()
