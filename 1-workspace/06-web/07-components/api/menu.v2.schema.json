@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MenuResponse",
+  "type": "object",
+  "required": ["store", "items"],
+  "properties": {
+    "store": {"type": "integer"},
+    "items": {"type": "array", "items": {"$ref": "#/$defs/MenuItem"}}
+  },
+  "$defs": {
+    "MenuItem": {
+      "type": "object",
+      "required": ["id", "name", "priceYen", "tags", "size"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "priceYen": {"type": "integer"},
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "soldOut": {"type": "boolean"},
+        "note": {"type": ["string", "null"]},
+        "size": {"enum": ["S", "M", "L"]}
+      }
+    }
+  }
+}

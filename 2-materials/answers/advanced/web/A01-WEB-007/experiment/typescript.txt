@@ -1,0 +1,9 @@
+TypeScript 7.1.2・Node.js 24（node:24-slim のコンテナ）で確かめた結果
+
+1. v1 の schema から api.ts を作る → npx tsc --noEmit：誤りなし（rc=0）
+2. v2 の schema から api.ts を作り直す → breaking_changes：MenuItem.price removed
+   npx tsc --noEmit：src/components.ts(14,86): error TS2339: Property 'price' does not exist on type 'MenuItem'.（rc=2）
+   山田さんの部品（any）は、誤りとして出なかった
+3. components.ts の item.price を item.priceYen に直す → npx tsc --noEmit：誤りなし。node dist/main.js の出力：
+   型を共有した部品： <ul><li data-id="c1">ブレンド <span class="price">420円</span></li><li data-id="c2" aria-disabled="true">カフェラテ <span class="price">480円</span></li><li data-id="c3">&lt;b&gt;季節のケーキ&lt;/b&gt; <span class="price">550円</span></li></ul>
+   山田さんの部品　： <ul><li>ブレンド undefined円</li><li>カフェラテ undefined円</li><li><b>季節のケーキ</b> undefined円</li></ul>

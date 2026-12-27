@@ -297,6 +297,10 @@
 | <span class="term-star">★</span>Last-Event-ID | SSE でつなぎ直すとき、最後に受け取った番号を伝えるヘッダー | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
 | ☆ハートビート | 接続が生きているかを、決まった間隔で確かめること（ping・コメントの行） | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
 | ☆マスク | WebSocket で、クライアントが中身を4バイトの鍵で XOR すること | [リアルタイム通信（WebSocketとSSE）](../advanced/06-web/06-realtime.md) |
+| <span class="term-star">★</span>型の共有 | API の形（schema）から型を作り、画面とサーバーで同じものを使うこと | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
+| <span class="term-star">★</span>key | 一覧の項目に付ける、変わらない名前。並べかえても対応が取れる | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
+| ☆差分（diff） | 前の画面と後の画面の違いを、最小の操作にすること | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
+| ☆`any` | 型の確かめを止める型。使うと、変更の知らせが消える | [画面を部品に分ける（APIの型を共有する）](../advanced/06-web/07-components.md) |
 
 ## 07 データベース
 

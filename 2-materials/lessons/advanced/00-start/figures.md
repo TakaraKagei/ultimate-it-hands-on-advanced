@@ -1733,3 +1733,17 @@ Flat illustration, wordless picture. A shared office cabinet with many drawers s
 ```text
 Flat illustration, wordless picture. A workshop bench with a long stack of paper strips flowing in from the left. On the left half, a row of small simple hand tools connected by pipes passes the strips quickly from one tool to the next, but one strip with a torn edge jams a tool and a strip with a gap in it is cut in two. On the right half, a calm worker at a sturdy workbench with labeled drawers and a notebook sorts the same strips carefully, setting a torn strip aside in a small tray. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### web-components
+
+![作業台の上で、くぼみの形が合う木の札だけがメニューの板にはまる。形の違う札は人が止め、奥では色の札を付けた品が順番を変えて流れる](../06-web/img/components.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 06-web |
+| 表している場面 | 作業台の上で、くぼみの形が合う木の札だけがメニューの板にはまる。形の違う札は人が止め、奥では色の札を付けた品が順番を変えて流れる |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe menu board being assembled from interchangeable wooden tiles on a workbench. Each tile fits into the board only through a matching notch shape, like puzzle pieces, and one tile with the wrong notch shape is held back by a small gatekeeper figure before it reaches the board. In the background, a row of tiles slides smoothly into a new order, each tile carrying a small colored tag that travels with it. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

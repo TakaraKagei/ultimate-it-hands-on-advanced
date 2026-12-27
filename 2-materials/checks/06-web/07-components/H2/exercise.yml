@@ -1,0 +1,7 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-WEB-007-H2
+lesson: A01-WEB-007
+target: 06-web/07-components     # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/web/A01-WEB-007
+files:                           # 学習者が作るファイル
+  - vdom.py

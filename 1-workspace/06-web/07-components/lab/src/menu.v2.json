@@ -1,0 +1,5 @@
+{"store": 7, "items": [
+  {"id": "c1", "name": "ブレンド", "priceYen": 420, "tags": ["hot"], "size": "M", "note": null},
+  {"id": "c2", "name": "カフェラテ", "priceYen": 480, "tags": ["hot", "milk"], "size": "M", "soldOut": true, "note": "午後は品切れ"},
+  {"id": "c3", "name": "<b>季節のケーキ</b>", "priceYen": 550, "tags": [], "size": "S", "note": null}
+]}

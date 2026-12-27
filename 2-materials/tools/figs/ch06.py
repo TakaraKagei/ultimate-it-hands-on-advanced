@@ -501,6 +501,64 @@ def l001():
 
 
 
+# ---------------------------------------------------------------- 007 画面を部品に分ける
+def l007():
+    vd = json.loads((ANS / "A01-WEB-007/experiment/vdom.json").read_text(encoding="utf-8"))
+
+    # 1. 型を共有する流れ
+    f = Fig(1000, 440, "API の項目名が変わったとき、どこで気づけるか（TypeScript 7.1.2 で確かめた）")
+    f.box(30, 70, 170, 70, "menu.v2.schema", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=12, sub="price → priceYen")
+    f.arrow(202, 105, 262, 105, label="gen_types", label_size=10)
+    f.box(264, 70, 150, 70, "api.ts", fill=C.WHITE, stroke=C.GRAY_D, size=13, sub="MenuItem の型")
+    f.arrow(416, 92, 476, 92)
+    f.rect(478, 60, 490, 150, fill=C.TEAL_L, stroke=C.TEAL, rx=8)
+    f.text(494, 84, "型を共有した部品（components.ts）", size=12, anchor="start", weight="bold", color=C.TEAL)
+    f.text(494, 112, "tsc：components.ts(14,86) error TS2339", size=10.5, anchor="start", mono=True)
+    f.text(494, 132, "Property 'price' does not exist on type 'MenuItem'", size=10.5, anchor="start", mono=True)
+    f.text(494, 160, "→ 動かす前に、直す場所が 1 か所と分かる", size=11, anchor="start", color=C.TEAL)
+    f.text(494, 186, "直したあと：ブレンド 420円", size=11, anchor="start", mono=True)
+    f.rect(478, 230, 490, 150, fill=C.CORAL_L, stroke=C.CORAL, rx=8)
+    f.text(494, 254, "山田さんの部品（型を書き写して any）", size=12, anchor="start", weight="bold", color=C.CORAL)
+    f.text(494, 282, "tsc：誤りなし", size=10.5, anchor="start", mono=True)
+    f.text(494, 310, "→ 動かすと：ブレンド undefined円", size=11, anchor="start", color=C.CORAL, mono=True)
+    f.text(494, 336, "→ 名前の <b> がそのまま HTML に入る", size=11, anchor="start", color=C.CORAL)
+    f.text(494, 360, "（any は型の確かめを止める）", size=10.5, anchor="start", color=C.GRAY_D)
+    f.arrow(416, 118, 476, 300, dash="4,4")
+    f.note(30, 230, 400, 120, "型を schema から作り、画面とサーバーで同じものを使う。\n項目名が変わると、tsc が使っている場所を\nすべて教えてくれる。\nany や書き写した型は、この知らせを消す", size=11)
+    f.save(OUT / "comp-types.svg", "schemaから作った型を使う部品は、項目名の変更をtscが動かす前に知らせた。anyを使った山田さんの部品は誤りが出ず、動かすとundefined円と表示した")
+
+    # 2. key のあり・なし
+    f = Fig(1000, 380, "メニュー 100 行の並べかえで、画面に出す操作の数（自分の vdom.py で数えた）")
+    titles = list(vd)
+    for i, t in enumerate(titles):
+        y = 70 + i * 72
+        f.text(220, y + 30, t, size=11.5, anchor="end")
+        for j, (k, col, lab) in enumerate((("keyed", C.TEAL, "key あり"), ("index", C.CORAL, "key なし"))):
+            n = sum(vd[t][k].values())
+            w = max(3, n / 100 * 560)
+            yy = y + j * 26
+            f.rect(232, yy + 6, w, 20, fill=col, stroke=col, rx=3)
+            detail = "・".join(f"{a} {b}" for a, b in sorted(vd[t][k].items()))
+            f.text(240 + w, yy + 21, f"{lab}：{detail}", size=10.5, anchor="start")
+    f.save(OUT / "comp-keys.svg", "keyがあると、最後の1つを先頭へ動かしても操作は1回。keyがないと、100行の文字をすべて書きかえる")
+
+    # 3. 状態はどこに残るか
+    f = Fig(1000, 330, "チェックの印は、key があれば品と一緒に動く。key がなければ位置に残る")
+    def col_(x, title, names, checked, color):
+        f.text(x + 110, 64, title, size=12, weight="bold", color=color)
+        for i, nm in enumerate(names):
+            y = 80 + i * 44
+            f.rect(x, y, 220, 36, fill=C.WHITE, stroke=C.GRAY_D, rx=4)
+            f.rect(x + 10, y + 9, 18, 18, fill=C.TEAL if i == checked else C.WHITE, stroke=C.GRAY_D, rx=3)
+            f.text(x + 40, y + 24, nm, size=11.5, anchor="start")
+    col_(30, "前", ["メニュー 0", "メニュー 1", "メニュー 2", "…"], 0, C.INK)
+    col_(380, "key あり（要素ごと動かす）", ["メニュー 99", "メニュー 0", "メニュー 1", "…"], 1, C.TEAL)
+    col_(730, "key なし（文字だけ書きかえる）", ["メニュー 99", "メニュー 0", "メニュー 1", "…"], 0, C.CORAL)
+    f.arrow(262, 180, 368, 180, label="最後を先頭へ", label_size=10)
+    f.text(840, 290, "メニュー 0 に付けた印が、メニュー 99 に付いて見える", size=10.5, color=C.CORAL)
+    f.save(OUT / "comp-state.svg", "最後の品を先頭へ動かすと、keyありでは印がメニュー0と一緒に動く。keyなしでは印が1行目に残り、メニュー99に付いて見える")
+
+
 if __name__ == "__main__":
     for w in sys.argv[1:] or ["002"]:
         globals()[f"l{w}"]()

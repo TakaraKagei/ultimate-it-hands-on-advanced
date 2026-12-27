@@ -1,0 +1,36 @@
+{
+ "最後の 1 つを先頭へ": {
+  "keyed": {
+   "move": 1
+  },
+  "index": {
+   "set_text": 100
+  }
+ },
+ "先頭の 1 つを消す": {
+  "keyed": {
+   "remove": 1
+  },
+  "index": {
+   "set_text": 99,
+   "remove": 1
+  }
+ },
+ "真ん中に 1 つ足す": {
+  "keyed": {
+   "create": 1
+  },
+  "index": {
+   "set_text": 50,
+   "create": 1
+  }
+ },
+ "全部を逆の順に": {
+  "keyed": {
+   "move": 99
+  },
+  "index": {
+   "set_text": 100
+  }
+ }
+}
