@@ -61,6 +61,7 @@ sources:
 !!! analogy "例えると"
 
     開店前の厨房で、1人が皿洗いから盛りつけまで全部を順にやると、時間がかかります。
+
     - 料理人を増やして、同じくらいの量ずつ分ける（テストを、測った時間で分ける）
     - 毎朝作るソースを、作り置きの瓶から使う（キャッシュ）
     - 出口で旗を持つ人を1人決め、その旗で「開店してよい」を決める（必須のチェックは、いつも動く1つのジョブに）
@@ -130,7 +131,7 @@ GitHub の文書では、paths やブランチの条件でワークフローが�
 | `instances(wf)` | `{ジョブ名: [組み合わせ]}` |
 | `schedule(wf, seconds)` | ランナーは何台でもあるとして、各ジョブの終わる秒・全体の秒・いちばん長い道 |
 | `billed_usd(runs, prices)` | `[(ランナー, 秒)]` を、1 分の値段で足す |
-| `glob_re(pattern)`・`included(patterns, path)`・`runs(wf, event, branch, changed)` | paths の書き方（`**/`・`**`・`*`・`?`・`!`）と、そのワークフローが動くか |
+| `glob_re(pattern)`・`included(patterns, path)`・`runs(wf, event, branch, changed)` | paths の書き方（`<strong>/<code>・</code></strong>`・`*`・`?`・`!`）と、そのワークフローが動くか |
 <!-- /design -->
 
 ```bash
