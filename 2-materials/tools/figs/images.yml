@@ -985,3 +985,10 @@
   prompt: Flat illustration, wordless picture. A cafe counter where one barista serves customers. At the entrance stands a friendly doorkeeper with a small jar of round tokens, handing one token to each person who enters. One customer is frantically pushing a huge stack of paper order slips toward the door, but the doorkeeper gently holds up a hand to stop the extra slips, while other ordinary customers each with one slip walk in calmly and wait in a short tidy line. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: arch-shard
+  file: 2-materials/lessons/advanced/16-arch/img/shard.webp
+  aspect: '16:9'
+  alt: 丸い机の縁に色の違う印が不規則に並び、店員たちがかごでカードを受けている。左から新しい人がカードの束を持って加わり、右手前のかごにはカードが集まってあふれそう
+  prompt: Flat illustration, wordless picture. A large round wooden lazy-susan table seen from above at an angle, with colorful small markers placed at uneven spots around its rim, each marker in one of five colors. Five cafe staff stand around it, each in a matching color apron, catching small recipe cards that slide off the edge into their baskets. A new fifth staff member is just stepping in and placing new markers of their color between the existing ones. One basket overflows with cards because many people are throwing the same popular card toward it. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

@@ -190,6 +190,7 @@ nav = [
       "advanced/16-arch/05-clock.md",
       "advanced/16-arch/06-raft.md",
       "advanced/16-arch/07-ratelimit.md",
+      "advanced/16-arch/08-shard.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

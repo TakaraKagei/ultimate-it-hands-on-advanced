@@ -462,6 +462,82 @@ def l007():
     mpl_save(fig, OUT / "limit-result.svg")
 
 
+# ---------------------------------------------------------------- 008 シャーディング
+def l008():
+    import math
+    d = json.loads((ANS / "A01-ARCH-008/experiment/shards.json").read_text(encoding="utf-8"))
+
+    # 1. 輪
+    f = Fig(1000, 420, "一貫性ハッシュ：キーは時計回りで最初に出会う点の台へ。台を足すと、そのすぐ手前のキーだけが動く")
+    cols = {"db1": C.TEAL, "db2": C.MUSTARD, "db3": C.GRAY_D, "db4": C.CORAL, "db5": "#7a5ea8"}
+    def ring(cx, cy, r, pts, keys, title, new=None):
+        f.text(cx, cy - r - 30, title, size=13, weight="bold")
+        f.parts.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{C.GRAY}" stroke-width="3"/>')
+        for ang, n in pts:
+            x, y = cx + r * math.sin(math.radians(ang)), cy - r * math.cos(math.radians(ang))
+            f.parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11" fill="{cols[n]}" stroke="white" stroke-width="2"/>')
+            f.text(x + 22 * math.sin(math.radians(ang)), y - 22 * math.cos(math.radians(ang)) + 4, n, size=10.5, weight="bold", color=cols[n])
+        for ang, owner in keys:
+            x, y = cx + (r - 24) * math.sin(math.radians(ang)), cy - (r - 24) * math.cos(math.radians(ang))
+            c = cols[owner]
+            f.parts.append(f'<rect x="{x - 5:.1f}" y="{y - 5:.1f}" width="10" height="10" fill="{c}" opacity="0.75"/>')
+    base = [(20, "db1"), (110, "db2"), (200, "db3"), (290, "db4")]
+    ks = [5, 15, 40, 60, 80, 100, 130, 150, 170, 190, 215, 240, 260, 280, 305, 330, 350]
+    def owner(a, pts):
+        s = sorted(pts)
+        return next((n for p, n in s if p >= a), s[0][1])
+    ring(250, 230, 130, base, [(k, owner(k, base)) for k in ks], "4 台")
+    p5 = base + [(160, "db5")]
+    ring(720, 230, 130, p5, [(k, owner(k, p5)) for k in ks], "db5 を 160° に足す")
+    f.arrow(420, 230, 550, 230, color=C.TEAL, label="動くのは 110°〜160° のキーだけ", label_size=11)
+    f.note(40, 380, 920, 30, "■ はキー。点を台ごとに 100 個ずつ置く（仮想ノード）と、輪の上の受け持ちがそろう", size=11)
+    f.save(OUT / "shard-ring.svg", "4台の輪にdb5の点を足すと、db5の点のすぐ手前にあったキーだけがdb5に移り、ほかのキーは動かない")
+
+    # 2. 動く量と偏り
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.6))
+    names = list(d["add"])
+    short = ["余り", "一貫性 vnode 1", "一貫性 vnode 100"]
+    ax.bar(short, [100 * d["add"][n]["moved"] for n in names], color=[C.CORAL, C.MUSTARD, C.TEAL])
+    ax.axhline(20, color=C.GRAY_D, ls="--", lw=1)
+    ax.text(-0.38, 22, "理想 20%", ha="left", color=C.GRAY_D, fontsize=10)
+    for i, n in enumerate(names):
+        ax.text(i, 100 * d["add"][n]["moved"] + 2, f"{100 * d['add'][n]['moved']:.1f}%", ha="center", fontsize=10.5)
+    ax.set_ylim(0, 95)
+    ax.set_title("4 台 → 5 台で動いた会員（10 万人）", loc="left", fontsize=10.5)
+    vs = list(d["vnodes"])
+    ax2.plot([int(v) for v in vs], [d["vnodes"][v]["imbalance"] for v in vs], marker="o", color=C.TEAL, lw=2.4)
+    for v in vs:
+        ax2.text(int(v), d["vnodes"][v]["imbalance"] + 0.05, f"{d['vnodes'][v]['imbalance']:.2f}", ha="center", fontsize=10)
+    ax2.set_xscale("log")
+    ax2.set_xticks([1, 10, 100, 1000], ["1", "10", "100", "1000"])
+    ax2.set_xlabel("台ごとの仮想ノードの数")
+    ax2.set_ylim(0.9, 2.1)
+    ax2.set_title("5 台の偏り（いちばん多い台 ÷ 平均）", loc="left", fontsize=10.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "shard-move.svg")
+
+    # 3. 書きこみの集中
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.6))
+    o = d["orders"]
+    nodes = list(o["range"])
+    x = range(len(nodes))
+    ax.bar([i - 0.2 for i in x], [o["range"][n] for n in nodes], 0.4, color=C.CORAL, label="番号の範囲で分ける")
+    ax.bar([i + 0.2 for i in x], [o["hash"][n] for n in nodes], 0.4, color=C.TEAL, label="ハッシュで分ける")
+    ax.set_xticks(list(x), nodes)
+    ax.set_title("新しい注文 1 万件の行き先", loc="left", fontsize=10.5)
+    ax.legend(frameon=False, fontsize=9.5)
+    hot = d["hot"]
+    ns = list(hot)
+    ax2.bar([f"{n} 個" for n in ns], [hot[n]["imbalance"] for n in ns], color=[C.CORAL, C.MUSTARD, C.TEAL])
+    for i, n in enumerate(ns):
+        ax2.text(i, hot[n]["imbalance"] + 0.03, f"{hot[n]['imbalance']:.2f}\n読むのに {hot[n]['reads']} 回", ha="center", fontsize=10)
+    ax2.set_ylim(0, 2.7)
+    ax2.set_title("在庫のキーに書きこみの 30%：散らす数と偏り", loc="left", fontsize=10.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "shard-hot.svg")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

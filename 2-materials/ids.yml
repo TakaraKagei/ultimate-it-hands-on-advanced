@@ -125,5 +125,6 @@ lessons:
   A01-ARCH-005: 2-materials/lessons/advanced/16-arch/05-clock.md
   A01-ARCH-006: 2-materials/lessons/advanced/16-arch/06-raft.md
   A01-ARCH-007: 2-materials/lessons/advanced/16-arch/07-ratelimit.md
+  A01-ARCH-008: 2-materials/lessons/advanced/16-arch/08-shard.md
 
 renamed: {}

@@ -1,0 +1,10 @@
+# 動作確認の情報（2-materials/tools/runner.py が使う）
+id: A01-ARCH-008-H2
+lesson: A01-ARCH-008
+target: 16-arch/08-shard   # 1-workspace の中の、学習者のファイルを置くフォルダ
+solution: 2-materials/answers/advanced/arch/A01-ARCH-008
+files:                      # 学習者が作るファイル
+  - shard.py
+needs:                      # 動作確認に使う、ほかの演習のファイル
+  - file: ring.py
+    from: A01-ARCH-008-H1
