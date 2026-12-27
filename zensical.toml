@@ -175,6 +175,7 @@ nav = [
       "advanced/15-aidev/01-agent.md",
       "advanced/15-aidev/02-observe.md",
       "advanced/15-aidev/03-mcp.md",
+      "advanced/15-aidev/04-guard.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

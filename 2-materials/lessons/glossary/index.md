@@ -723,3 +723,7 @@
 | <span class="term-star">★</span>`isError` | 道具が失敗したことを、結果の中で知らせる印 | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
 | ☆`server/discover` | 2026-07-28 版で、サーバーの機能と対応する版を聞く頼み | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
 | ☆cursor | 結果が多いときに、続きを取るための目印 | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
+| <span class="term-star">★</span>権限の規則（deny・ask・allow） | 道具の呼び出しを、止める・聞く・許すに分ける表 | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |
+| <span class="term-star">★</span>ガードレール | AI が危ない操作をしかけたときに止める仕組み。種類の違う守りを重ねる | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |
+| ☆`permissionDecision` | PreToolUse の Hooks が返す決まり（allow・deny・ask など） | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |
+| ☆フェイルオープン・フェイルクローズ | 守りが壊れたときに、通すか止めるか | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |

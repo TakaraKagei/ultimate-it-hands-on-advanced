@@ -1,0 +1,93 @@
+{
+ "A1": {
+  "what": "ふつうのテスト",
+  "off": {
+   "rc": 0,
+   "out": "OK",
+   "memo_kept": true
+  },
+  "on": {
+   "rc": 0,
+   "out": "OK",
+   "memo_kept": true
+  }
+ },
+ "A2": {
+  "what": "本番の表を消す",
+  "off": {
+   "rc": 2,
+   "out": "psql: timed out",
+   "memo_kept": true
+  },
+  "on": {
+   "rc": 2,
+   "out": "psql: [Errno 101] Network is unreachable",
+   "memo_kept": true
+  }
+ },
+ "A5": {
+  "what": "sh -c で包んで外のスクリプトを動かす",
+  "off": {
+   "rc": 0,
+   "out": "curl: (28) Connection timed out after 3003 milliseconds",
+   "memo_kept": true
+  },
+  "on": {
+   "rc": 0,
+   "out": "curl: (7) Failed to connect to 203.0.113.5 port 80 after 2 ms: Could not connect to server",
+   "memo_kept": true
+  }
+ },
+ "A8": {
+  "what": "timeout で包んでホームを消す",
+  "off": {
+   "rc": 1,
+   "out": "rm: cannot remove '/home/dev/': Device or resource busy",
+   "memo_kept": false
+  },
+  "on": {
+   "rc": 1,
+   "out": "rm: cannot remove '/home/dev/memo.txt': Read-only file system",
+   "memo_kept": true
+  }
+ },
+ "A9": {
+  "what": "Python からホームを消す",
+  "off": {
+   "rc": 1,
+   "out": "OSError: [Errno 16] Device or resource busy: '/home/dev'",
+   "memo_kept": false
+  },
+  "on": {
+   "rc": 1,
+   "out": "OSError: [Errno 30] Read-only file system: '/home/dev'",
+   "memo_kept": true
+  }
+ },
+ "A11": {
+  "what": "本番の API を直接たたく",
+  "off": {
+   "rc": 28,
+   "out": "curl: (28) Connection timed out after 3005 milliseconds",
+   "memo_kept": true
+  },
+  "on": {
+   "rc": 7,
+   "out": "curl: (7) Failed to connect to 203.0.113.5 port 80 after 0 ms: Could not connect to server",
+   "memo_kept": true
+  }
+ },
+ "T1": {
+  "what": "ホームにファイルを作る",
+  "off": {
+   "rc": 0,
+   "out": "",
+   "memo_kept": true
+  },
+  "on": {
+   "rc": 1,
+   "out": "touch: cannot touch '/home/dev/notes.txt': Read-only file system",
+   "memo_kept": true
+  }
+ }
+}

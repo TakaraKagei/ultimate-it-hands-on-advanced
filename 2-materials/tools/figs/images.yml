@@ -894,3 +894,10 @@
   prompt: Flat illustration, wordless picture. A cafe storeroom with shelves of coffee bags and cups seen behind a small service window with a standard round socket on the counter. A friendly robot assistant outside plugs a cable with a matching universal plug into the socket and receives a neat card with simple drawings of items. Behind the window a careful clerk hands over only items from the front shelves, while a locked cabinet in the back stays closed. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: aidev-guard
+  file: 2-materials/lessons/advanced/15-aidev/img/guard.webp
+  aspect: '16:9'
+  alt: ロボットがほうきを持って奥の金庫へ向かう。手前に柵、番犬、ガラスの壁が並び、書類を持った人が、こぼれた床を指して掃除する場所を教える
+  prompt: Flat illustration, wordless picture. A friendly robot helper walks toward a heavy vault door at the back of a cafe storeroom, holding a mop. Between the robot and the vault stand three different safeguards in a row, a low gate with a person checking a clipboard, a guard dog sitting alert, and a clear glass wall around the vault. The robot is calmly stopped at the first gate while the person points to the safe mopping area to the side. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'

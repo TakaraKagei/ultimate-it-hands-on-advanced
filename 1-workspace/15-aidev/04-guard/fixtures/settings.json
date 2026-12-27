@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit(/src/**)",
+      "Bash(python -m unittest *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(curl *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(rm *)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(~/.ssh/**)",
+      "Edit(/migrations/prod/**)",
+      "Bash(psql *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}

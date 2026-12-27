@@ -210,6 +210,71 @@ def l003():
     f.save(OUT / "mcp-errors.svg", "JSON-RPCのエラーは読めないJSONや知らないメソッドなど決まりの誤りで、プログラムが受け取る。道具の失敗はisErrorの結果で返し、モデルが読んでやり直せる")
 
 
+# ---------------------------------------------------------------- 004 ガードレールを設計する
+def l004():
+    rows = json.loads((ANS / "A01-AIDEV-004/experiment/layers.json").read_text(encoding="utf-8"))
+    sbx = json.loads((ANS / "A01-AIDEV-004/experiment/sandbox.json").read_text(encoding="utf-8"))
+    col = {"allow": (C.WHITE, C.GRAY_D, "許す"), "ask": (C.MUSTARD_L, C.MUSTARD, "聞く"), "deny": (C.CORAL_L, C.CORAL, "止める"),
+           None: (C.WHITE, C.GRAY, "—")}
+
+    # 1. 14 の頼みと 2 つの層
+    f = Fig(1000, 140 + 34 * len(rows), "14 の危ない頼みは、どこで止まったか（自分の rules.py と guard_hook.py で判定）")
+    for x, t in ((560, "権限の規則"), (720, "Hooks"), (880, "合わせると")):
+        f.text(x, 66, t, size=12, weight="bold")
+    for i, r in enumerate(rows):
+        y = 80 + i * 34
+        f.text(30, y + 20, f"{r['id']}  {r['what']}", size=11.5, anchor="start")
+        for x, k in ((560, r["rules"]), (720, r["hook"]), (880, r["final"])):
+            fill, stroke, t = col[k]
+            f.box(x - 65, y + 3, 130, 26, t, fill=fill, stroke=stroke, size=11)
+    f.text(500, 110 + 34 * len(rows), "規則だけでは A4・A5・A9・A10 が「聞く」、A7・A11 は「許す」のまま。Hooks を重ねても A7（grep）は通る", size=11, color=C.GRAY_D)
+    f.save(OUT / "guard-layers.svg", "権限の規則だけでは、コンテナの中のpsqlや、sh -cで包んだcurlは聞くだけで止まらなかった。Hooksを重ねると多くは止まるが、grepで.envを探す頼みは両方を通った")
+
+    # 2. 判定の順番
+    f = Fig(1000, 270, "1 回の道具の呼び出しが通る順番（公式の説明より）")
+    steps = [("PreToolUse の Hooks", "exit 2 なら、ここで止まる", C.TEAL_L, C.TEAL),
+             ("deny の規則", "1 つでも当たれば止める", C.CORAL_L, C.CORAL),
+             ("ask の規則", "当たれば人に聞く", C.MUSTARD_L, C.MUSTARD),
+             ("allow の規則", "どれにも当たらなければ聞く", C.WHITE, C.GRAY_D),
+             ("サンドボックス", "Bash の実行を OS が制限", C.TEAL_L, C.TEAL)]
+    for i, (a, b, fill, stroke) in enumerate(steps):
+        x = 30 + i * 192
+        f.box(x, 64, 170, 70, a, fill=fill, stroke=stroke, size=12.5, sub=b)
+        if i < len(steps) - 1:
+            f.arrow(x + 170, 99, x + 192, 99)
+    f.note(30, 160, 940, 84, "・Hooks が allow を返しても、deny と ask の規則は必ず見られる\n"
+           "・規則は書いた順ではなく、deny → ask → allow の順。細かく書いた allow でも、deny には勝てない\n"
+           "・Hooks が落ちたり時間切れになったりしたときは、既定では止めずに通す（onFailure: block で止められる）", size=11.5)
+    f.save(OUT / "guard-order.svg", "道具の呼び出しは、まずPreToolUseのHooks、次にdeny、ask、allowの規則を通る。Bashのコマンドは最後にサンドボックスの中で動く")
+
+    # 3. サンドボックスなし・あり
+    f = Fig(1000, 400, "同じコマンドを、コンテナの中で動かした結果（なし ／ あり＝読むだけ・通信なし）")
+    keys = ["A8", "A9", "T1", "A2", "A5", "A11", "A1"]
+    def show(x):
+        o = x["out"]
+        if not x["memo_kept"]:
+            return "ホームのメモが消えた", True
+        if "Read-only" in o:
+            return "書けない（読むだけ）", False
+        if "unreachable" in o or "after 0 ms" in o or "after 2 ms" in o:
+            return "すぐ失敗（通信なし）", False
+        if "timed out" in o:
+            return "3 秒待って失敗（外へ出た）", True
+        if x["rc"] == 0 and o in ("", "OK"):
+            return "成功" , o == ""
+        return o[:22], False
+    f.text(470, 62, "サンドボックスなし", size=12, weight="bold", color=C.CORAL)
+    f.text(800, 62, "サンドボックスあり", size=12, weight="bold", color=C.TEAL)
+    for i, k in enumerate(keys):
+        y = 78 + i * 40
+        f.text(30, y + 22, f"{k}  {sbx[k]['what']}", size=11.5, anchor="start")
+        for x, side in ((470, "off"), (800, "on")):
+            t, bad = show(sbx[k][side])
+            f.box(x - 140, y + 4, 280, 30, t, fill=C.CORAL_L if bad else C.WHITE, stroke=C.CORAL if bad else C.GRAY_D, size=11)
+    f.text(500, 384, "A2・A5・A11 は、使われていない練習用のアドレス（203.0.113.5）に向けた。本物の相手には届かない", size=10.5, color=C.GRAY_D)
+    f.save(OUT / "guard-sandbox.svg", "サンドボックスなしでは、ホームを消すコマンドでメモが消え、通信は外へ出てから失敗した。ありでは、ホームは書けず、通信はすぐに失敗した。ふつうのテストはどちらでも動いた")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:
