@@ -224,6 +224,64 @@ def l003():
     f.save(OUT / "queue-flow.svg", "受け手はキューから受け取り、処理してから消す。消す前に落ちると見えない時間のあとにもう一度届き、3回失敗したものはDLQへ移す。受け手は処理した記録を見て、同じものを2回処理しない")
 
 
+# ---------------------------------------------------------------- 004 Saga
+def l004():
+    d = json.loads((ANS / "A01-ARCH-004/experiment/saga.json").read_text(encoding="utf-8"))
+
+    # 1. 進むと戻る
+    f = Fig(1000, 330, "Saga：それぞれのサービスの小さなトランザクションを順に進め、失敗したら逆順に取り消す")
+    names = [("注文を作る", "取り消し"), ("在庫を取り置く", "戻す"), ("お金を引く", "返金"), ("配達を決める", "")]
+    for i, (n, c) in enumerate(names):
+        x = 30 + i * 240
+        bad = i == 3
+        f.box(x, 70, 190, 60, n, fill=C.CORAL_L if bad else C.TEAL_L, stroke=C.CORAL if bad else C.TEAL, size=13,
+              sub="配達の枠がない" if bad else "成功")
+        if i < 3:
+            f.arrow(x + 190, 100, x + 240, 100)
+            f.box(x, 200, 190, 50, c, fill=C.WHITE, stroke=C.MUSTARD, size=12.5, sub="取り消しの処理")
+    f.arrow(845, 132, 700, 215, color=C.CORAL)
+    for i in range(2, 0, -1):
+        x = 30 + i * 240
+        f.arrow(x, 225, x - 50, 225, color=C.MUSTARD)
+    f.text(510, 175, "← 失敗したら、終わった手順を逆順に取り消す（返金 → 戻す → 取り消し）", size=11.5, color=C.MUSTARD)
+    f.note(30, 268, 940, 40, "取り消しも失敗する。だから再試行し、それでもだめなら「人が直す」に回す。記録を残し、進め役が落ちても続きができるようにする", size=11)
+    f.save(OUT / "saga-steps.svg", "注文・在庫・お金・配達の順に進め、配達で失敗したら、返金・在庫を戻す・注文の取り消しを逆順に行う")
+
+    # 2. 結果
+    plt = mpl_setup()
+    runs = d["runs"]
+    fig, ax = plt.subplots(figsize=(10, 3.8))
+    keys = [("bad", "終わりの形が正しくない", C.CORAL), ("double", "二重に引いた", C.MUSTARD),
+            ("charged_no_order", "確定していないのにお金だけ", C.TEAL)]
+    for k, (key, label, col) in enumerate(keys):
+        xs = [i + (k - 1) * 0.25 for i in range(len(runs))]
+        vals = [r[key] for r in runs]
+        ax.bar(xs, vals, width=0.25, color=col, label=label)
+        for x_, v in zip(xs, vals):
+            ax.text(x_, v + 2, str(v), ha="center", fontsize=9)
+    ax.set_xticks(range(len(runs)))
+    ax.set_xticklabels([r["name"].replace("（", "\n（") for r in runs], fontsize=9.5)
+    ax.set_ylabel("1,000 件の注文のうち")
+    ax.legend(fontsize=9, frameon=False)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "saga-results.svg")
+
+    # 3. 進め役が落ちる
+    a, b = d["crash_nolog"], d["crash_log"]
+    f = Fig(1000, 330, "進め役が途中で落ちたら？（100 件の注文で、どこかの手順のあとに落とす）")
+    f.box(30, 70, 440, 100, "記録なし（メモリーだけ）", fill=C.CORAL_L, stroke=C.CORAL, size=14,
+          sub=f"形が正しくない {a['bad']} 件・お金だけ引いた {a['money']} 件")
+    f.box(530, 70, 440, 100, "記録あり ＋ 立て直し", fill=C.TEAL_L, stroke=C.TEAL, size=14,
+          sub=f"終わっていなかった {b['unfinished']} 件を取り消し → 正しくない {b['bad']} 件")
+    lines = ['{"saga": 7, "event": "start", "step": "お金を引く"}', '{"saga": 7, "event": "done", "step": "お金を引く"}',
+             '{"saga": 7, "event": "start", "step": "配達を決める"}', "（ここで落ちた。end がない）"]
+    f.rect(530, 190, 440, 110, fill=C.WHITE, stroke=C.GRAY_D, rx=6)
+    for i, t in enumerate(lines):
+        f.text(545, 212 + i * 24, t, size=10.5, anchor="start", mono=True, color=C.CORAL if i == 3 else C.INK)
+    f.note(30, 190, 440, 110, "記録を読み、end のない Saga を探す。\n「始めた」手順は、終わったか分からないので\n取り消しの対象に入れる。\nだから取り消しは、やっていなければ何もしないように作る", size=11.5)
+    f.save(OUT / "saga-crash.svg", "記録なしでは100件中70件の形が正しくなく、40件でお金だけ引かれた。記録を残し、endのない88件を立て直しで取り消すと、正しくない注文は0件になった")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

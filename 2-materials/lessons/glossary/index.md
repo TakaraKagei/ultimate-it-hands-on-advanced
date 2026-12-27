@@ -762,3 +762,7 @@
 | <span class="term-star">★</span>DLQ | 何度やっても処理できないメッセージを移す、別のキュー（デッドレターキュー） | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
 | ☆見えない時間 | 受け取ったメッセージを、ほかの受け手から隠しておく時間（visibility timeout） | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
 | ☆ジッタ | 待ち時間に足す乱数。みんなの再試行の時刻をばらけさせる | [キューの上級（注文の順番が入れかわる）](../advanced/16-arch/03-queue.md) |
+| <span class="term-star">★</span>Saga | 各サービスの小さなトランザクションを順に進め、失敗したら取り消しで戻す仕組み | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |
+| <span class="term-star">★</span>補償トランザクション | 終わった手順を打ち消す、反対の処理（返金・在庫を戻す・取り消し） | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |
+| <span class="term-star">★</span>オーケストレーション | 進め役が、どの手順をいつ行うかを指示する進め方 | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |
+| ☆コレオグラフィ | 各サービスが出来事を出し、それを見た次のサービスが動く進め方 | [Saga（決済だけ成功した）](../advanced/16-arch/04-saga.md) |

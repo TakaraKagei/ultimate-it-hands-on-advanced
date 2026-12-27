@@ -121,5 +121,6 @@ lessons:
   A01-ARCH-001: 2-materials/lessons/advanced/16-arch/01-nfr.md
   A01-ARCH-002: 2-materials/lessons/advanced/16-arch/02-cache.md
   A01-ARCH-003: 2-materials/lessons/advanced/16-arch/03-queue.md
+  A01-ARCH-004: 2-materials/lessons/advanced/16-arch/04-saga.md
 
 renamed: {}

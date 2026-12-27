@@ -1943,3 +1943,17 @@ Flat illustration, wordless picture. Inside a cafe, a small display shelf near t
 ```text
 Flat illustration, wordless picture. A cafe kitchen with a long conveyor of order tickets shaped as plain colored cards with simple cup icons, flowing to four cooks working in parallel. Cards of the same color are kept in their own lane so they stay in sequence. One crumpled broken card is set aside into a small separate tray at the end, where a staff member examines it with a magnifying glass. A few waiting delivery riders outside the window come back at different moments rather than all at once. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### arch-saga
+
+![注文の窓口、倉庫の棚、レジ、配達の自転車の4つの小屋が道でつながっている。最後の小屋で箱が倒れ、店の人が道を戻って客にお金を返している。道の途中には、手順を書き残すノートが開いている](../16-arch/img/saga.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 16-arch |
+| 表している場面 | 注文の窓口、倉庫の棚、レジ、配達の自転車の4つの小屋が道でつながっている。最後の小屋で箱が倒れ、店の人が道を戻って客にお金を返している。道の途中には、手順を書き残すノートが開いている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A row of four small cafe service booths connected by a path, a order booth, a storage room with shelves, a cashier with a coin tray, and a delivery bicycle stand. A staff member with a clipboard walks along the path guiding the steps. At the last booth something has failed, shown by a toppled empty box, so the staff member walks back along the path, returning coins to a smiling customer and putting a reserved cake back on the shelf, in reverse order. A thick notebook lies open on a small table, recording every step. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
