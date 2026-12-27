@@ -150,6 +150,66 @@ def l002():
     f.save(OUT / "hooks-claim.svg", "AIはテストがすべて通ると言うが、記録を見るとテストの期待値を書きかえ、作業フォルダの外を読み、git pushを頼んでいた")
 
 
+# ---------------------------------------------------------------- 003 MCP サーバーを作る
+def l003():
+    pr = json.loads((ANS / "A01-AIDEV-003/experiment/probe.json").read_text(encoding="utf-8"))
+
+    # 1. やり取り
+    f = Fig(1000, 470, "SDK のクライアントと、自分のサーバーのやり取り（2026-07-28 版・1 行に 1 メッセージ）")
+    f.box(40, 56, 200, 50, "クライアント", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=13, sub="Claude Code など")
+    f.box(760, 56, 200, 50, "自分のサーバー", fill=C.TEAL_L, stroke=C.TEAL, size=13, sub="mcp_server.py（stdio）")
+    f.line(140, 106, 140, 450, color=C.GRAY, dash="4,4")
+    f.line(860, 106, 860, 450, color=C.GRAY, dash="4,4")
+    steps = [
+        ("server/discover", "capabilities: tools ／ supportedVersions"),
+        ("tools/list", "tools：名前・説明・inputSchema"),
+        ('tools/call get_item {"item_id":"c1","store":7}', "content と structuredContent・isError: false"),
+        ('tools/call get_item {"store":"7"}', "isError: true「store は整数にしてください」"),
+        ("tools/call delete_all", "error -32602 Unknown tool"),
+    ]
+    for i, (a, b) in enumerate(steps):
+        y = 130 + i * 62
+        f.arrow(142, y, 858, y, label=a, label_size=10.5)
+        col = C.CORAL if ("-32602" in b or "true" in b) else C.TEAL
+        f.arrow(858, y + 26, 142, y + 26, color=col, label=b, label_size=10.5)
+    f.text(500, 456, "どのリクエストにも _meta（protocolVersion・clientInfo・clientCapabilities）が付く", size=10.5, color=C.GRAY_D)
+    f.save(OUT / "mcp-wire.svg", "クライアントは機能を聞き、道具の一覧を受け取り、道具を呼ぶ。入力の誤りはisErrorの結果で返り、知らない道具はJSON-RPCのエラーで返る")
+
+    # 2. 自分のサーバーと SDK
+    mine, sdk = pr[0], pr[1]
+    f = Fig(1000, 440, "同じ頼みを、自分のサーバーと SDK のサーバーに送った結果（SDK のクライアントで確かめた）")
+    f.text(330, 62, f"自分のサーバー（つなぐまで {mine['connect_ms']} ミリ秒）", size=12, weight="bold", color=C.TEAL)
+    f.text(760, 62, f"SDK のサーバー（つなぐまで {sdk['connect_ms']} ミリ秒）", size=12, weight="bold", color=C.MUSTARD)
+    def short(c):
+        if c.get("raised"):
+            return "JSON-RPC のエラー（-32602）", True
+        if c["is_error"]:
+            return "isError：" + c["text"][:24], True
+        return c["summary"], False
+    for i, (cm, cs) in enumerate(zip(mine["calls"], sdk["calls"])):
+        y = 80 + i * 48
+        f.text(30, y + 25, f"{cm['name']} {json.dumps(cm['args'], ensure_ascii=False)}"[:40], size=10.5, anchor="start", mono=True)
+        for x, c in ((340, cm), (680, cs)):
+            t, bad = short(c)
+            f.box(x - 50 if x == 340 else x - 40, y + 4, 300, 34, t, fill=C.CORAL_L if bad else C.WHITE,
+                  stroke=C.CORAL if bad else C.GRAY_D, size=10.5)
+    f.save(OUT / "mcp-compare.svg", "自分のサーバーは店の番号が文字列や範囲の外のときにエラーを返した。SDKのサーバーは文字列の7を数に直して答え、99には空の結果を返した。つなぐまでの時間は自分のサーバーが短い")
+
+    # 3. 2 種類のエラー
+    f = Fig(1000, 300, "エラーは 2 種類：決まりの誤り と 道具の失敗")
+    f.rect(30, 60, 450, 210, fill=C.WHITE, stroke=C.GRAY_D, rx=10)
+    f.text(255, 88, "決まりの誤り（JSON-RPC のエラー）", size=12.5, weight="bold")
+    for i, t in enumerate(["-32700 JSON が読めない", "-32601 知らないメソッド", "-32602 知らない道具・_meta がない", "-32022 知らないプロトコルの版"]):
+        f.text(60, 124 + i * 28, t, size=11.5, anchor="start", mono=True)
+    f.text(255, 250, "クライアントのプログラムが受け取る", size=11, color=C.GRAY_D)
+    f.rect(520, 60, 450, 210, fill=C.TEAL_L, stroke=C.TEAL, rx=10)
+    f.text(745, 88, "道具の失敗（結果の isError: true）", size=12.5, weight="bold", color=C.TEAL)
+    for i, t in enumerate(["入力の型・範囲の誤り", "商品が見つからない", "→ 何が悪く、次に何をするかを文で返す", "→ モデルが読んで、やり直せる"]):
+        f.text(550, 124 + i * 28, t, size=11.5, anchor="start")
+    f.text(745, 250, "モデルにそのまま渡る", size=11, color=C.TEAL)
+    f.save(OUT / "mcp-errors.svg", "JSON-RPCのエラーは読めないJSONや知らないメソッドなど決まりの誤りで、プログラムが受け取る。道具の失敗はisErrorの結果で返し、モデルが読んでやり直せる")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:

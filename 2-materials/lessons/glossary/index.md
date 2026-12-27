@@ -718,3 +718,8 @@
 | <span class="term-star">★</span>観察できること | 本人の説明ではなく、記録から何が起きたかを確かめられること | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
 | ☆`tool_use_id` | 1 回の道具の呼び出しの名前。前とあとの記録を組にする | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
 | ☆秘密の隠し方 | 記録に鍵やパスワードを残さないよう、`***` にすること | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](../advanced/15-aidev/02-observe.md) |
+| <span class="term-star">★</span>MCP サーバー | 道具やデータを、決まった形で AI のアプリに渡すプログラム | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
+| <span class="term-star">★</span>`tools/list`・`tools/call` | 道具の一覧を聞く頼みと、道具を呼ぶ頼み | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
+| <span class="term-star">★</span>`isError` | 道具が失敗したことを、結果の中で知らせる印 | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
+| ☆`server/discover` | 2026-07-28 版で、サーバーの機能と対応する版を聞く頼み | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |
+| ☆cursor | 結果が多いときに、続きを取るための目印 | [MCPサーバーを作る（社内の在庫をAIに見せる）](../advanced/15-aidev/03-mcp.md) |

@@ -887,3 +887,10 @@
   prompt: Flat illustration, wordless picture. A friendly robot helper works at a cafe workbench, picking up tools one by one. Beside the bench stands a small black box recorder on a pedestal, quietly printing a long paper ribbon with simple colored blocks, one block for each tool the robot uses, one block tinted red. A person sits nearby calmly reading the ribbon with a cup of coffee, pointing at the red block. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: aidev-mcp
+  file: 2-materials/lessons/advanced/15-aidev/img/mcp.webp
+  aspect: '16:9'
+  alt: ロボットが決まった形のコンセントに線をつなぎ、店の人から商品の札を受け取る。店の人は手前の棚の品だけを渡し、奥の鍵のかかった棚は閉じたまま
+  prompt: Flat illustration, wordless picture. A cafe storeroom with shelves of coffee bags and cups seen behind a small service window with a standard round socket on the counter. A friendly robot assistant outside plugs a cable with a matching universal plug into the socket and receives a neat card with simple drawings of items. Behind the window a careful clerk hands over only items from the front shelves, while a locked cabinet in the back stays closed. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'
