@@ -72,4 +72,6 @@ flowchart LR
 
 ## まずはここから
 
+各レッスンの前提になる基礎は、[基礎の一覧](../basics/index.md)にまとめています。説明できない行があれば、初級編・中級編で確かめてから進みましょう。
+
 [00 上級の始め方へ進む](00-start/index.md){ .md-button .md-button--primary }

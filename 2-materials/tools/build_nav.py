@@ -37,7 +37,7 @@ def main() -> None:
         lines.append(f'    {{ "{title}" = [')
         lines += [f"      {p}," for p in pages]
         lines.append("    ] },")
-    lines += ["  ] },", '  { "用語辞典" = "glossary/index.md" },', "]"]
+    lines += ["  ] },", '  { "基礎の一覧" = "basics/index.md" },', '  { "用語辞典" = "glossary/index.md" },', "]"]
     new_nav = "\n".join(lines)
 
     text = CONFIG.read_text(encoding="utf-8")

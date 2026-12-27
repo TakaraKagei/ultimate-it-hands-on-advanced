@@ -204,6 +204,7 @@ nav = [
       "advanced/17-cap/07-ops.md",
     ] },
   ] },
+  { "基礎の一覧" = "basics/index.md" },
   { "用語辞典" = "glossary/index.md" },
 ]
 
