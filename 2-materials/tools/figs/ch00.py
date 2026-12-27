@@ -280,13 +280,43 @@ def bench_flow():
     f.save(OUT / "bench-flow.svg", "bench.py の処理。空回しの3回は捨て、8回測った時間を小さい順に並べ、真ん中の位置から中央値、95%の位置からp95を読む")
 
 
+def devcontainer():
+    f = Fig(860, 400, "Dev Container：コンテナの中で開発し、パソコンの Docker を借りる")
+    f.rect(30, 330, 800, 50, fill=C.GRAY, stroke=C.GRAY_D, rx=8)
+    f.text(430, 360, "あなたのパソコンの Docker（エンジン）", size=14, weight="bold")
+    f.box(40, 80, 250, 120, "devcontainer.json", fill=C.WHITE, stroke=C.INK, mono=True, size=13,
+          sub="image・features・postCreateCommand")
+    f.arrow(292, 140, 338, 140, color=C.INK)
+    f.text(315, 128, "作る", size=11.5, color=C.GRAY_D)
+    f.box(340, 70, 250, 240, "", fill=C.TEAL_L, stroke=C.TEAL, sw=2)
+    f.text(465, 96, "開発用のコンテナ", size=14, weight="bold", color=C.TEAL)
+    f.text(465, 130, "Python 3.14・Git\nVS Code（中で動く）\n1-workspace を見せる", size=12.5)
+    f.box(365, 210, 200, 70, "docker の命令", fill=C.WHITE, stroke=C.TEAL, size=12.5,
+          sub="docker-outside-of-docker")
+    f.box(620, 70, 200, 240, "", fill=C.CORAL_L, stroke=C.CORAL, sw=2)
+    f.text(720, 96, "パソコンの Docker が\n動かすコンテナ", size=13, weight="bold", color=C.CORAL)
+    f.box(640, 150, 160, 48, "uitho-lab", fill=C.WHITE, stroke=C.CORAL, size=12.5, mono=True)
+    f.box(640, 214, 160, 48, "postgres など", fill=C.WHITE, stroke=C.CORAL, size=12.5)
+    f.arrow(465, 282, 465, 328, color=C.TEAL)
+    f.text(475, 324, "頼む", size=11.5, color=C.TEAL, anchor="start")
+    f.arrow(720, 328, 720, 312, color=C.CORAL)
+    f.text(730, 326, "動かす", size=11.5, color=C.CORAL, anchor="start")
+    f.note(40, 220, 250, 90, "実験のコンテナは、開発用の\nコンテナの「中」ではなく、\nパソコンの上に「横並び」で動く", size=11.5)
+    f.save(OUT / "devcontainer.svg", "devcontainer.jsonから開発用のコンテナを作る。中で打ったdockerの命令はパソコンのDockerが受け、実験のコンテナを横に並べて動かす")
+
+
 if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["devcontainer"]:
+        devcontainer()
+        sys.exit()
     bench_flow()
     system()
     verify_loop()
     figure_kinds()
     noise_sources()
     env_layers()
+    devcontainer()
     peak, avg = day_curve()
     info = measure_figs()
     print(f"day: peak {peak:.0f}/min avg {avg:.1f}/min ratio {peak / avg:.1f}")

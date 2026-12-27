@@ -125,6 +125,9 @@ flowchart TD
 | `features` | 追加の部品。ここでは、コンテナの中から**パソコンのDocker**を使えるようにする |
 | `postCreateCommand` | コンテナを作ったあとに1回だけ実行するコマンド |
 
+![devcontainer.jsonから開発用のコンテナを作る。中で打ったdockerの命令はパソコンのDockerが受け、実験のコンテナを横に並べて動かす](img/devcontainer.svg)
+<p class="fig-caption">「コンテナの中から docker を使う」は、パソコンの Docker を借りること。実験のコンテナは横に並ぶ。</p>
+
 !!! warning "教材を作るときに、実際につまずいたこと"
 
     最初は `"moby": false` を書かずに試し、部品の取り付けに失敗しました。エラーには「`moby` はDebianのtrixieでは使えない」とありました。もとのイメージの版が上がると、部品の設定も変わることがあります。
