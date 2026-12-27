@@ -1,0 +1,2705 @@
+2026-12-26T13:00:02 INFO  gateway request ok path=/items ms=149
+2026-12-26T13:00:02 INFO  gateway cache hit key=3329
+2026-12-26T13:00:04 INFO  gateway job done id=9473
+2026-12-26T13:00:08 INFO  gateway health ok
+2026-12-26T13:00:25 INFO  gateway health ok
+2026-12-26T13:00:33 INFO  gateway request ok path=/cart ms=106
+2026-12-26T13:00:34 INFO  gateway job done id=8280
+2026-12-26T13:00:35 INFO  gateway health ok
+2026-12-26T13:00:37 INFO  gateway job done id=2601
+2026-12-26T13:00:37 INFO  gateway cache hit key=9975
+2026-12-26T13:00:40 INFO  gateway request ok path=/me ms=34
+2026-12-26T13:00:44 INFO  gateway request ok path=/orders ms=131
+2026-12-26T13:00:44 INFO  gateway request ok path=/orders ms=169
+2026-12-26T13:00:44 INFO  gateway request ok path=/cart ms=7
+2026-12-26T13:00:48 INFO  gateway request ok path=/cart ms=56
+2026-12-26T13:00:49 INFO  gateway request ok path=/items ms=38
+2026-12-26T13:00:57 INFO  gateway health ok
+2026-12-26T13:00:57 INFO  gateway job done id=6104
+2026-12-26T13:01:02 INFO  gateway health ok
+2026-12-26T13:01:06 INFO  gateway request ok path=/items ms=23
+2026-12-26T13:01:08 INFO  gateway request ok path=/orders ms=170
+2026-12-26T13:01:08 INFO  gateway request ok path=/cart ms=10
+2026-12-26T13:01:09 INFO  gateway job done id=8513
+2026-12-26T13:01:11 INFO  gateway health ok
+2026-12-26T13:01:13 INFO  gateway request ok path=/orders ms=15
+2026-12-26T13:01:15 INFO  gateway job done id=3581
+2026-12-26T13:01:18 INFO  gateway health ok
+2026-12-26T13:01:21 INFO  gateway cache hit key=8436
+2026-12-26T13:01:26 INFO  gateway job done id=4190
+2026-12-26T13:01:27 INFO  gateway health ok
+2026-12-26T13:01:30 INFO  gateway cache hit key=3167
+2026-12-26T13:01:35 INFO  gateway request ok path=/orders ms=99
+2026-12-26T13:01:37 INFO  gateway request ok path=/cart ms=78
+2026-12-26T13:01:39 INFO  gateway request ok path=/orders ms=175
+2026-12-26T13:01:40 INFO  gateway cache hit key=1408
+2026-12-26T13:01:51 INFO  gateway request ok path=/orders ms=161
+2026-12-26T13:01:51 INFO  gateway cache hit key=3484
+2026-12-26T13:01:55 INFO  gateway health ok
+2026-12-26T13:01:56 INFO  gateway health ok
+2026-12-26T13:01:58 INFO  gateway job done id=7282
+2026-12-26T13:01:58 INFO  gateway cache hit key=8977
+2026-12-26T13:02:00 INFO  gateway request ok path=/me ms=8
+2026-12-26T13:02:01 INFO  gateway cache hit key=6701
+2026-12-26T13:02:05 INFO  gateway health ok
+2026-12-26T13:02:07 INFO  gateway request ok path=/me ms=147
+2026-12-26T13:02:08 INFO  gateway job done id=3572
+2026-12-26T13:02:08 INFO  gateway health ok
+2026-12-26T13:02:11 INFO  gateway health ok
+2026-12-26T13:02:13 INFO  gateway request ok path=/orders ms=142
+2026-12-26T13:02:18 INFO  gateway health ok
+2026-12-26T13:02:24 INFO  gateway cache hit key=5269
+2026-12-26T13:02:34 INFO  gateway health ok
+2026-12-26T13:02:36 INFO  gateway health ok
+2026-12-26T13:02:47 INFO  gateway cache hit key=9146
+2026-12-26T13:02:48 INFO  gateway job done id=3335
+2026-12-26T13:02:51 INFO  gateway request ok path=/items ms=115
+2026-12-26T13:02:52 INFO  gateway request ok path=/cart ms=40
+2026-12-26T13:02:53 INFO  gateway cache hit key=7839
+2026-12-26T13:02:54 INFO  gateway cache hit key=8500
+2026-12-26T13:02:55 INFO  gateway job done id=8918
+2026-12-26T13:02:56 INFO  gateway health ok
+2026-12-26T13:03:00 INFO  gateway request ok path=/orders ms=115
+2026-12-26T13:03:02 INFO  gateway job done id=8669
+2026-12-26T13:03:04 INFO  gateway request ok path=/orders ms=73
+2026-12-26T13:03:06 INFO  gateway request ok path=/cart ms=112
+2026-12-26T13:03:09 INFO  gateway request ok path=/orders ms=147
+2026-12-26T13:03:14 INFO  gateway health ok
+2026-12-26T13:03:18 INFO  gateway health ok
+2026-12-26T13:03:18 INFO  gateway job done id=7303
+2026-12-26T13:03:19 INFO  gateway cache hit key=5341
+2026-12-26T13:03:20 INFO  gateway health ok
+2026-12-26T13:03:32 INFO  gateway health ok
+2026-12-26T13:03:37 INFO  gateway cache hit key=1201
+2026-12-26T13:03:40 INFO  gateway job done id=1990
+2026-12-26T13:03:41 INFO  gateway cache hit key=8934
+2026-12-26T13:03:42 INFO  gateway cache hit key=1759
+2026-12-26T13:03:43 INFO  gateway request ok path=/orders ms=15
+2026-12-26T13:03:45 INFO  gateway job done id=3068
+2026-12-26T13:03:47 INFO  gateway request ok path=/items ms=22
+2026-12-26T13:03:48 INFO  gateway health ok
+2026-12-26T13:03:55 INFO  gateway request ok path=/me ms=35
+2026-12-26T13:03:56 INFO  gateway job done id=8008
+2026-12-26T13:04:06 INFO  gateway request ok path=/cart ms=117
+2026-12-26T13:04:08 INFO  gateway job done id=1400
+2026-12-26T13:04:09 INFO  gateway request ok path=/cart ms=166
+2026-12-26T13:04:09 INFO  gateway job done id=8710
+2026-12-26T13:04:12 INFO  gateway cache hit key=5295
+2026-12-26T13:04:18 INFO  gateway job done id=6302
+2026-12-26T13:04:21 INFO  gateway request ok path=/items ms=105
+2026-12-26T13:04:26 INFO  gateway request ok path=/orders ms=8
+2026-12-26T13:04:30 INFO  gateway health ok
+2026-12-26T13:04:31 INFO  gateway request ok path=/items ms=56
+2026-12-26T13:04:36 INFO  gateway request ok path=/orders ms=166
+2026-12-26T13:04:39 INFO  gateway cache hit key=4668
+2026-12-26T13:04:41 INFO  gateway cache hit key=4208
+2026-12-26T13:04:44 INFO  gateway request ok path=/me ms=166
+2026-12-26T13:04:44 INFO  gateway request ok path=/me ms=37
+2026-12-26T13:04:45 INFO  gateway request ok path=/me ms=23
+2026-12-26T13:04:46 INFO  gateway request ok path=/orders ms=69
+2026-12-26T13:04:48 INFO  gateway request ok path=/me ms=96
+2026-12-26T13:04:48 INFO  gateway request ok path=/me ms=135
+2026-12-26T13:04:50 INFO  gateway cache hit key=1418
+2026-12-26T13:04:54 INFO  gateway cache hit key=9501
+2026-12-26T13:04:55 INFO  gateway job done id=5916
+2026-12-26T13:05:00 INFO  gateway cache hit key=2241
+2026-12-26T13:05:04 INFO  gateway request ok path=/items ms=167
+2026-12-26T13:05:04 INFO  gateway cache hit key=3886
+2026-12-26T13:05:06 INFO  gateway job done id=5407
+2026-12-26T13:05:15 INFO  gateway job done id=5536
+2026-12-26T13:05:16 INFO  gateway request ok path=/cart ms=57
+2026-12-26T13:05:18 INFO  gateway request ok path=/cart ms=170
+2026-12-26T13:05:20 INFO  gateway request ok path=/cart ms=38
+2026-12-26T13:05:24 INFO  gateway job done id=7579
+2026-12-26T13:05:25 INFO  gateway cache hit key=1257
+2026-12-26T13:05:34 INFO  gateway request ok path=/items ms=75
+2026-12-26T13:05:37 INFO  gateway job done id=4891
+2026-12-26T13:05:38 INFO  gateway job done id=9849
+2026-12-26T13:05:46 INFO  gateway request ok path=/cart ms=155
+2026-12-26T13:05:53 INFO  gateway request ok path=/orders ms=61
+2026-12-26T13:05:57 INFO  gateway job done id=3667
+2026-12-26T13:05:59 INFO  gateway cache hit key=2264
+2026-12-26T13:06:02 INFO  gateway job done id=3352
+2026-12-26T13:06:05 INFO  gateway job done id=4213
+2026-12-26T13:06:05 INFO  gateway request ok path=/orders ms=90
+2026-12-26T13:06:07 INFO  gateway health ok
+2026-12-26T13:06:09 INFO  gateway health ok
+2026-12-26T13:06:14 INFO  gateway request ok path=/items ms=146
+2026-12-26T13:06:14 INFO  gateway cache hit key=2211
+2026-12-26T13:06:17 INFO  gateway health ok
+2026-12-26T13:06:18 INFO  gateway health ok
+2026-12-26T13:06:22 INFO  gateway request ok path=/me ms=154
+2026-12-26T13:06:23 INFO  gateway cache hit key=9202
+2026-12-26T13:06:25 INFO  gateway health ok
+2026-12-26T13:06:27 INFO  gateway job done id=3456
+2026-12-26T13:06:32 INFO  gateway job done id=9872
+2026-12-26T13:06:34 INFO  gateway health ok
+2026-12-26T13:06:37 INFO  gateway request ok path=/me ms=95
+2026-12-26T13:06:38 INFO  gateway request ok path=/orders ms=100
+2026-12-26T13:06:40 INFO  gateway health ok
+2026-12-26T13:06:45 INFO  gateway job done id=8527
+2026-12-26T13:06:49 INFO  gateway health ok
+2026-12-26T13:06:55 INFO  gateway request ok path=/cart ms=116
+2026-12-26T13:06:59 INFO  gateway job done id=1391
+2026-12-26T13:06:59 INFO  gateway request ok path=/items ms=6
+2026-12-26T13:07:00 INFO  gateway request ok path=/cart ms=164
+2026-12-26T13:07:03 INFO  gateway health ok
+2026-12-26T13:07:05 INFO  gateway request ok path=/cart ms=17
+2026-12-26T13:07:06 INFO  gateway request ok path=/items ms=139
+2026-12-26T13:07:07 INFO  gateway request ok path=/cart ms=158
+2026-12-26T13:07:09 INFO  gateway request ok path=/cart ms=43
+2026-12-26T13:07:10 INFO  gateway job done id=4570
+2026-12-26T13:07:11 INFO  gateway job done id=4117
+2026-12-26T13:07:12 INFO  gateway request ok path=/me ms=26
+2026-12-26T13:07:13 INFO  gateway job done id=3985
+2026-12-26T13:07:13 INFO  gateway cache hit key=8072
+2026-12-26T13:07:15 INFO  gateway cache hit key=8759
+2026-12-26T13:07:20 INFO  gateway job done id=3203
+2026-12-26T13:07:28 INFO  gateway job done id=9536
+2026-12-26T13:07:32 INFO  gateway cache hit key=7930
+2026-12-26T13:07:33 INFO  gateway request ok path=/me ms=63
+2026-12-26T13:07:36 INFO  gateway request ok path=/cart ms=147
+2026-12-26T13:07:38 INFO  gateway health ok
+2026-12-26T13:07:47 INFO  gateway request ok path=/items ms=163
+2026-12-26T13:07:48 INFO  gateway request ok path=/orders ms=64
+2026-12-26T13:07:48 INFO  gateway request ok path=/items ms=109
+2026-12-26T13:07:52 INFO  gateway job done id=6624
+2026-12-26T13:07:56 INFO  gateway health ok
+2026-12-26T13:08:00 INFO  gateway request ok path=/me ms=41
+2026-12-26T13:08:01 INFO  gateway request ok path=/cart ms=17
+2026-12-26T13:08:02 INFO  gateway health ok
+2026-12-26T13:08:03 INFO  gateway request ok path=/items ms=82
+2026-12-26T13:08:07 INFO  gateway request ok path=/orders ms=63
+2026-12-26T13:08:09 INFO  gateway cache hit key=4884
+2026-12-26T13:08:11 INFO  gateway cache hit key=1683
+2026-12-26T13:08:11 INFO  gateway request ok path=/items ms=47
+2026-12-26T13:08:18 INFO  gateway job done id=9797
+2026-12-26T13:08:19 INFO  gateway health ok
+2026-12-26T13:08:19 INFO  gateway health ok
+2026-12-26T13:08:19 INFO  gateway job done id=8160
+2026-12-26T13:08:21 INFO  gateway request ok path=/cart ms=173
+2026-12-26T13:08:21 INFO  gateway request ok path=/me ms=82
+2026-12-26T13:08:21 INFO  gateway job done id=5822
+2026-12-26T13:08:22 INFO  gateway job done id=3687
+2026-12-26T13:08:27 INFO  gateway job done id=8142
+2026-12-26T13:08:30 INFO  gateway request ok path=/me ms=174
+2026-12-26T13:08:32 INFO  gateway job done id=4967
+2026-12-26T13:08:35 INFO  gateway request ok path=/orders ms=45
+2026-12-26T13:08:36 INFO  gateway job done id=3625
+2026-12-26T13:08:40 INFO  gateway cache hit key=1754
+2026-12-26T13:08:44 INFO  gateway request ok path=/orders ms=103
+2026-12-26T13:08:46 INFO  gateway job done id=4881
+2026-12-26T13:08:50 INFO  gateway health ok
+2026-12-26T13:08:50 INFO  gateway job done id=5368
+2026-12-26T13:08:50 INFO  gateway health ok
+2026-12-26T13:08:51 INFO  gateway request ok path=/me ms=51
+2026-12-26T13:08:53 INFO  gateway job done id=4363
+2026-12-26T13:08:59 INFO  gateway request ok path=/orders ms=166
+2026-12-26T13:09:02 INFO  gateway request ok path=/items ms=11
+2026-12-26T13:09:14 INFO  gateway health ok
+2026-12-26T13:09:15 INFO  gateway job done id=8302
+2026-12-26T13:09:18 INFO  gateway request ok path=/items ms=74
+2026-12-26T13:09:22 INFO  gateway request ok path=/me ms=6
+2026-12-26T13:09:27 INFO  gateway cache hit key=8165
+2026-12-26T13:09:27 INFO  gateway cache hit key=3375
+2026-12-26T13:09:29 INFO  gateway request ok path=/me ms=25
+2026-12-26T13:09:29 INFO  gateway health ok
+2026-12-26T13:09:32 INFO  gateway request ok path=/me ms=166
+2026-12-26T13:09:34 INFO  gateway request ok path=/orders ms=179
+2026-12-26T13:09:36 INFO  gateway job done id=2310
+2026-12-26T13:09:39 INFO  gateway request ok path=/items ms=81
+2026-12-26T13:09:40 INFO  gateway job done id=5153
+2026-12-26T13:09:40 INFO  gateway request ok path=/orders ms=40
+2026-12-26T13:09:41 INFO  gateway health ok
+2026-12-26T13:09:43 INFO  gateway health ok
+2026-12-26T13:09:43 INFO  gateway job done id=4923
+2026-12-26T13:09:44 INFO  gateway health ok
+2026-12-26T13:09:46 INFO  gateway job done id=3944
+2026-12-26T13:09:49 INFO  gateway request ok path=/me ms=123
+2026-12-26T13:09:52 INFO  gateway job done id=5055
+2026-12-26T13:09:55 INFO  gateway job done id=6440
+2026-12-26T13:10:00 INFO  gateway cache hit key=1051
+2026-12-26T13:10:01 INFO  gateway job done id=8365
+2026-12-26T13:10:02 INFO  gateway request ok path=/orders ms=33
+2026-12-26T13:10:05 INFO  gateway health ok
+2026-12-26T13:10:05 INFO  gateway health ok
+2026-12-26T13:10:05 INFO  gateway health ok
+2026-12-26T13:10:07 INFO  gateway request ok path=/me ms=63
+2026-12-26T13:10:09 INFO  gateway job done id=7623
+2026-12-26T13:10:12 INFO  gateway job done id=5528
+2026-12-26T13:10:17 INFO  gateway request ok path=/cart ms=28
+2026-12-26T13:10:17 INFO  gateway request ok path=/cart ms=17
+2026-12-26T13:10:25 INFO  gateway request ok path=/orders ms=135
+2026-12-26T13:10:26 INFO  gateway job done id=7199
+2026-12-26T13:10:41 INFO  gateway request ok path=/cart ms=25
+2026-12-26T13:10:44 INFO  gateway job done id=6812
+2026-12-26T13:10:47 INFO  gateway health ok
+2026-12-26T13:10:48 INFO  gateway health ok
+2026-12-26T13:10:49 INFO  gateway cache hit key=2660
+2026-12-26T13:10:53 INFO  gateway health ok
+2026-12-26T13:10:56 INFO  gateway job done id=6732
+2026-12-26T13:10:59 INFO  gateway request ok path=/orders ms=18
+2026-12-26T13:11:00 INFO  gateway cache hit key=3795
+2026-12-26T13:11:01 INFO  gateway request ok path=/orders ms=164
+2026-12-26T13:11:01 INFO  gateway request ok path=/cart ms=156
+2026-12-26T13:11:06 INFO  gateway cache hit key=9018
+2026-12-26T13:11:15 INFO  gateway request ok path=/orders ms=164
+2026-12-26T13:11:19 INFO  gateway job done id=2098
+2026-12-26T13:11:21 INFO  gateway request ok path=/me ms=11
+2026-12-26T13:11:25 INFO  gateway job done id=3762
+2026-12-26T13:11:30 INFO  gateway health ok
+2026-12-26T13:11:32 INFO  gateway request ok path=/items ms=97
+2026-12-26T13:11:33 INFO  gateway request ok path=/orders ms=149
+2026-12-26T13:11:33 INFO  gateway request ok path=/me ms=61
+2026-12-26T13:11:34 INFO  gateway cache hit key=2715
+2026-12-26T13:11:38 INFO  gateway health ok
+2026-12-26T13:11:42 INFO  gateway request ok path=/cart ms=170
+2026-12-26T13:11:45 INFO  gateway job done id=7162
+2026-12-26T13:11:46 INFO  gateway health ok
+2026-12-26T13:11:47 INFO  gateway request ok path=/me ms=167
+2026-12-26T13:11:49 INFO  gateway request ok path=/items ms=175
+2026-12-26T13:11:50 INFO  gateway job done id=6998
+2026-12-26T13:11:53 INFO  gateway cache hit key=2711
+2026-12-26T13:11:53 INFO  gateway health ok
+2026-12-26T13:11:58 INFO  gateway health ok
+2026-12-26T13:11:59 INFO  gateway job done id=8860
+2026-12-26T13:11:59 INFO  gateway health ok
+2026-12-26T13:12:01 INFO  gateway request ok path=/cart ms=103
+2026-12-26T13:12:02 INFO  gateway request ok path=/me ms=94
+2026-12-26T13:12:02 INFO  gateway health ok
+2026-12-26T13:12:05 INFO  gateway health ok
+2026-12-26T13:12:14 INFO  gateway job done id=7861
+2026-12-26T13:12:14 INFO  gateway request ok path=/cart ms=119
+2026-12-26T13:12:16 INFO  gateway job done id=9949
+2026-12-26T13:12:17 INFO  gateway request ok path=/orders ms=147
+2026-12-26T13:12:19 INFO  gateway job done id=7196
+2026-12-26T13:12:20 INFO  gateway request ok path=/items ms=81
+2026-12-26T13:12:22 INFO  gateway job done id=2577
+2026-12-26T13:12:23 INFO  gateway cache hit key=2926
+2026-12-26T13:12:24 INFO  gateway request ok path=/me ms=13
+2026-12-26T13:12:24 INFO  gateway cache hit key=9319
+2026-12-26T13:12:27 INFO  gateway job done id=7132
+2026-12-26T13:12:35 INFO  gateway request ok path=/items ms=129
+2026-12-26T13:12:35 INFO  gateway health ok
+2026-12-26T13:12:47 INFO  gateway job done id=8210
+2026-12-26T13:12:51 INFO  gateway health ok
+2026-12-26T13:12:54 INFO  gateway health ok
+2026-12-26T13:13:04 INFO  gateway health ok
+2026-12-26T13:13:05 INFO  gateway request ok path=/me ms=118
+2026-12-26T13:13:06 INFO  gateway cache hit key=8099
+2026-12-26T13:13:10 INFO  gateway cache hit key=6680
+2026-12-26T13:13:13 INFO  gateway cache hit key=3447
+2026-12-26T13:13:18 INFO  gateway cache hit key=7574
+2026-12-26T13:13:19 INFO  gateway cache hit key=4729
+2026-12-26T13:13:20 INFO  gateway request ok path=/me ms=68
+2026-12-26T13:13:27 INFO  gateway cache hit key=6667
+2026-12-26T13:13:34 INFO  gateway health ok
+2026-12-26T13:13:34 INFO  gateway cache hit key=6769
+2026-12-26T13:13:35 INFO  gateway request ok path=/items ms=17
+2026-12-26T13:13:36 INFO  gateway health ok
+2026-12-26T13:13:38 INFO  gateway request ok path=/me ms=128
+2026-12-26T13:13:38 INFO  gateway request ok path=/me ms=65
+2026-12-26T13:13:42 INFO  gateway request ok path=/cart ms=174
+2026-12-26T13:13:43 INFO  gateway health ok
+2026-12-26T13:13:45 INFO  gateway request ok path=/me ms=85
+2026-12-26T13:13:48 INFO  gateway request ok path=/items ms=94
+2026-12-26T13:13:50 INFO  gateway cache hit key=2367
+2026-12-26T13:13:55 INFO  gateway job done id=9556
+2026-12-26T13:13:58 INFO  gateway request ok path=/cart ms=26
+2026-12-26T13:13:59 INFO  gateway health ok
+2026-12-26T13:14:00 INFO  gateway request ok path=/orders ms=153
+2026-12-26T13:14:01 INFO  gateway health ok
+2026-12-26T13:14:02 INFO  gateway job done id=7541
+2026-12-26T13:14:04 INFO  gateway job done id=3227
+2026-12-26T13:14:06 INFO  gateway request ok path=/me ms=29
+2026-12-26T13:14:20 INFO  gateway request ok path=/items ms=11
+2026-12-26T13:14:20 INFO  gateway cache hit key=8129
+2026-12-26T13:14:28 INFO  gateway request ok path=/cart ms=48
+2026-12-26T13:14:29 INFO  gateway job done id=1403
+2026-12-26T13:14:29 INFO  gateway request ok path=/cart ms=123
+2026-12-26T13:14:33 INFO  gateway request ok path=/me ms=154
+2026-12-26T13:14:36 INFO  gateway health ok
+2026-12-26T13:14:39 INFO  gateway health ok
+2026-12-26T13:14:39 INFO  gateway request ok path=/orders ms=14
+2026-12-26T13:14:42 INFO  gateway cache hit key=4508
+2026-12-26T13:14:44 INFO  gateway request ok path=/items ms=28
+2026-12-26T13:14:44 INFO  gateway health ok
+2026-12-26T13:14:44 INFO  gateway request ok path=/orders ms=160
+2026-12-26T13:14:46 INFO  gateway request ok path=/items ms=80
+2026-12-26T13:14:47 INFO  gateway request ok path=/orders ms=39
+2026-12-26T13:14:51 INFO  gateway cache hit key=1071
+2026-12-26T13:14:56 INFO  gateway request ok path=/cart ms=170
+2026-12-26T13:15:05 INFO  gateway request ok path=/cart ms=159
+2026-12-26T13:15:06 INFO  gateway request ok path=/me ms=111
+2026-12-26T13:15:07 INFO  gateway job done id=4434
+2026-12-26T13:15:09 INFO  gateway request ok path=/me ms=168
+2026-12-26T13:15:11 INFO  gateway health ok
+2026-12-26T13:15:12 INFO  gateway request ok path=/me ms=104
+2026-12-26T13:15:17 INFO  gateway job done id=4528
+2026-12-26T13:15:17 INFO  gateway health ok
+2026-12-26T13:15:18 INFO  gateway health ok
+2026-12-26T13:15:18 INFO  gateway cache hit key=5962
+2026-12-26T13:15:19 INFO  gateway request ok path=/items ms=31
+2026-12-26T13:15:20 INFO  gateway request ok path=/cart ms=149
+2026-12-26T13:15:21 INFO  gateway request ok path=/orders ms=148
+2026-12-26T13:15:22 INFO  gateway request ok path=/cart ms=101
+2026-12-26T13:15:22 INFO  gateway cache hit key=8077
+2026-12-26T13:15:22 INFO  gateway request ok path=/orders ms=35
+2026-12-26T13:15:25 INFO  gateway job done id=9222
+2026-12-26T13:15:27 INFO  gateway request ok path=/orders ms=92
+2026-12-26T13:15:30 INFO  gateway request ok path=/items ms=57
+2026-12-26T13:15:36 INFO  gateway request ok path=/items ms=54
+2026-12-26T13:15:49 INFO  gateway request ok path=/orders ms=119
+2026-12-26T13:15:49 INFO  gateway job done id=1785
+2026-12-26T13:15:52 INFO  gateway job done id=2061
+2026-12-26T13:15:52 INFO  gateway job done id=4748
+2026-12-26T13:15:53 INFO  gateway cache hit key=2164
+2026-12-26T13:15:53 INFO  gateway job done id=7418
+2026-12-26T13:15:54 INFO  gateway request ok path=/cart ms=168
+2026-12-26T13:15:54 INFO  gateway request ok path=/me ms=117
+2026-12-26T13:15:58 INFO  gateway cache hit key=7865
+2026-12-26T13:16:03 INFO  gateway job done id=7477
+2026-12-26T13:16:08 INFO  gateway cache hit key=2935
+2026-12-26T13:16:09 INFO  gateway cache hit key=3994
+2026-12-26T13:16:09 INFO  gateway request ok path=/cart ms=114
+2026-12-26T13:16:10 INFO  gateway job done id=4623
+2026-12-26T13:16:13 INFO  gateway cache hit key=2564
+2026-12-26T13:16:16 INFO  gateway cache hit key=3775
+2026-12-26T13:16:26 INFO  gateway job done id=5892
+2026-12-26T13:16:28 INFO  gateway request ok path=/orders ms=9
+2026-12-26T13:16:28 INFO  gateway cache hit key=5489
+2026-12-26T13:16:32 INFO  gateway request ok path=/items ms=127
+2026-12-26T13:16:32 INFO  gateway request ok path=/me ms=160
+2026-12-26T13:16:35 INFO  gateway request ok path=/me ms=129
+2026-12-26T13:16:35 INFO  gateway job done id=1724
+2026-12-26T13:16:45 INFO  gateway request ok path=/orders ms=91
+2026-12-26T13:16:45 INFO  gateway request ok path=/me ms=10
+2026-12-26T13:16:47 INFO  gateway cache hit key=2989
+2026-12-26T13:16:49 INFO  gateway request ok path=/me ms=17
+2026-12-26T13:16:51 INFO  gateway request ok path=/cart ms=91
+2026-12-26T13:16:51 INFO  gateway request ok path=/items ms=135
+2026-12-26T13:16:52 INFO  gateway request ok path=/items ms=48
+2026-12-26T13:16:52 INFO  gateway cache hit key=6509
+2026-12-26T13:16:57 INFO  gateway job done id=1110
+2026-12-26T13:16:57 INFO  gateway job done id=1581
+2026-12-26T13:16:58 INFO  gateway cache hit key=3299
+2026-12-26T13:17:03 INFO  gateway request ok path=/me ms=39
+2026-12-26T13:17:05 INFO  gateway cache hit key=4152
+2026-12-26T13:17:07 INFO  gateway cache hit key=7750
+2026-12-26T13:17:14 INFO  gateway health ok
+2026-12-26T13:17:16 INFO  gateway health ok
+2026-12-26T13:17:17 INFO  gateway health ok
+2026-12-26T13:17:19 INFO  gateway cache hit key=3259
+2026-12-26T13:17:21 INFO  gateway request ok path=/orders ms=176
+2026-12-26T13:17:22 INFO  gateway cache hit key=7228
+2026-12-26T13:17:22 INFO  gateway job done id=1215
+2026-12-26T13:17:24 INFO  gateway request ok path=/me ms=157
+2026-12-26T13:17:24 INFO  gateway health ok
+2026-12-26T13:17:26 INFO  gateway cache hit key=8230
+2026-12-26T13:17:26 INFO  gateway job done id=8715
+2026-12-26T13:17:26 INFO  gateway health ok
+2026-12-26T13:17:28 INFO  gateway request ok path=/items ms=179
+2026-12-26T13:17:32 INFO  gateway request ok path=/items ms=45
+2026-12-26T13:17:32 INFO  gateway cache hit key=4246
+2026-12-26T13:17:36 INFO  gateway request ok path=/orders ms=75
+2026-12-26T13:17:38 INFO  gateway cache hit key=7536
+2026-12-26T13:17:39 INFO  gateway cache hit key=3048
+2026-12-26T13:17:46 INFO  gateway request ok path=/cart ms=104
+2026-12-26T13:17:47 INFO  gateway health ok
+2026-12-26T13:17:47 INFO  gateway health ok
+2026-12-26T13:17:47 INFO  gateway health ok
+2026-12-26T13:17:48 INFO  gateway cache hit key=7744
+2026-12-26T13:17:48 INFO  gateway request ok path=/orders ms=111
+2026-12-26T13:17:49 INFO  gateway request ok path=/items ms=58
+2026-12-26T13:17:50 INFO  gateway request ok path=/orders ms=69
+2026-12-26T13:17:52 INFO  gateway request ok path=/orders ms=111
+2026-12-26T13:17:52 INFO  gateway request ok path=/me ms=66
+2026-12-26T13:17:53 INFO  gateway request ok path=/cart ms=71
+2026-12-26T13:17:53 INFO  gateway request ok path=/cart ms=52
+2026-12-26T13:17:55 INFO  gateway request ok path=/orders ms=88
+2026-12-26T13:17:55 INFO  gateway health ok
+2026-12-26T13:17:56 INFO  gateway health ok
+2026-12-26T13:17:57 INFO  gateway request ok path=/cart ms=84
+2026-12-26T13:17:58 INFO  gateway request ok path=/cart ms=108
+2026-12-26T13:17:58 INFO  gateway request ok path=/orders ms=112
+2026-12-26T13:17:58 INFO  gateway request ok path=/cart ms=24
+2026-12-26T13:17:58 INFO  gateway cache hit key=4682
+2026-12-26T13:18:00 INFO  gateway cache hit key=1165
+2026-12-26T13:18:01 INFO  gateway job done id=1335
+2026-12-26T13:18:03 INFO  gateway cache hit key=9827
+2026-12-26T13:18:06 INFO  gateway request ok path=/cart ms=149
+2026-12-26T13:18:06 INFO  gateway request ok path=/orders ms=165
+2026-12-26T13:18:07 INFO  gateway request ok path=/cart ms=141
+2026-12-26T13:18:08 INFO  gateway cache hit key=9374
+2026-12-26T13:18:12 INFO  gateway request ok path=/items ms=138
+2026-12-26T13:18:14 INFO  gateway health ok
+2026-12-26T13:18:19 INFO  gateway request ok path=/orders ms=63
+2026-12-26T13:18:19 INFO  gateway job done id=4443
+2026-12-26T13:18:19 INFO  gateway cache hit key=9998
+2026-12-26T13:18:26 INFO  gateway health ok
+2026-12-26T13:18:28 INFO  gateway health ok
+2026-12-26T13:18:28 INFO  gateway request ok path=/me ms=73
+2026-12-26T13:18:29 INFO  gateway cache hit key=2229
+2026-12-26T13:18:29 INFO  gateway health ok
+2026-12-26T13:18:31 INFO  gateway request ok path=/orders ms=46
+2026-12-26T13:18:38 INFO  gateway health ok
+2026-12-26T13:18:43 INFO  gateway request ok path=/orders ms=129
+2026-12-26T13:18:48 INFO  gateway request ok path=/me ms=108
+2026-12-26T13:19:03 INFO  gateway request ok path=/me ms=54
+2026-12-26T13:19:04 INFO  gateway cache hit key=3536
+2026-12-26T13:19:06 INFO  gateway job done id=5853
+2026-12-26T13:19:06 INFO  gateway request ok path=/orders ms=143
+2026-12-26T13:19:09 INFO  gateway health ok
+2026-12-26T13:19:12 INFO  gateway request ok path=/items ms=95
+2026-12-26T13:19:12 INFO  gateway request ok path=/me ms=108
+2026-12-26T13:19:15 INFO  gateway request ok path=/items ms=101
+2026-12-26T13:19:16 INFO  gateway request ok path=/items ms=22
+2026-12-26T13:19:17 INFO  gateway request ok path=/cart ms=21
+2026-12-26T13:19:19 INFO  gateway health ok
+2026-12-26T13:19:21 INFO  gateway request ok path=/cart ms=144
+2026-12-26T13:19:21 INFO  gateway health ok
+2026-12-26T13:19:22 INFO  gateway health ok
+2026-12-26T13:19:35 INFO  gateway cache hit key=5681
+2026-12-26T13:19:35 INFO  gateway request ok path=/me ms=112
+2026-12-26T13:19:36 INFO  gateway request ok path=/cart ms=119
+2026-12-26T13:19:38 INFO  gateway job done id=3583
+2026-12-26T13:19:38 INFO  gateway cache hit key=2311
+2026-12-26T13:19:41 INFO  gateway request ok path=/me ms=178
+2026-12-26T13:19:43 INFO  gateway health ok
+2026-12-26T13:19:44 INFO  gateway cache hit key=8019
+2026-12-26T13:19:48 INFO  gateway cache hit key=7171
+2026-12-26T13:19:48 INFO  gateway request ok path=/orders ms=47
+2026-12-26T13:19:51 INFO  gateway request ok path=/cart ms=12
+2026-12-26T13:19:57 INFO  gateway cache hit key=9818
+2026-12-26T13:19:58 INFO  gateway health ok
+2026-12-26T13:19:58 INFO  gateway cache hit key=8051
+2026-12-26T13:19:59 INFO  gateway request ok path=/cart ms=113
+2026-12-26T13:20:02 INFO  gateway health ok
+2026-12-26T13:20:05 INFO  gateway cache hit key=8599
+2026-12-26T13:20:05 INFO  gateway request ok path=/orders ms=47
+2026-12-26T13:20:06 INFO  gateway cache hit key=7571
+2026-12-26T13:20:07 INFO  gateway cache hit key=4504
+2026-12-26T13:20:11 INFO  gateway cache hit key=2995
+2026-12-26T13:20:16 INFO  gateway job done id=1493
+2026-12-26T13:20:17 INFO  gateway health ok
+2026-12-26T13:20:19 INFO  gateway health ok
+2026-12-26T13:20:21 INFO  gateway request ok path=/orders ms=56
+2026-12-26T13:20:28 INFO  gateway health ok
+2026-12-26T13:20:29 INFO  gateway request ok path=/orders ms=115
+2026-12-26T13:20:29 INFO  gateway cache hit key=1311
+2026-12-26T13:20:33 INFO  gateway health ok
+2026-12-26T13:20:34 INFO  gateway request ok path=/cart ms=10
+2026-12-26T13:20:36 INFO  gateway health ok
+2026-12-26T13:20:38 INFO  gateway cache hit key=2817
+2026-12-26T13:20:40 INFO  gateway cache hit key=3055
+2026-12-26T13:20:40 INFO  gateway request ok path=/me ms=93
+2026-12-26T13:20:40 INFO  gateway request ok path=/me ms=114
+2026-12-26T13:20:40 INFO  gateway request ok path=/cart ms=80
+2026-12-26T13:20:42 INFO  gateway job done id=5652
+2026-12-26T13:20:43 INFO  gateway health ok
+2026-12-26T13:20:43 INFO  gateway request ok path=/me ms=177
+2026-12-26T13:20:45 INFO  gateway health ok
+2026-12-26T13:20:50 INFO  gateway request ok path=/items ms=71
+2026-12-26T13:20:50 INFO  gateway request ok path=/orders ms=84
+2026-12-26T13:20:52 INFO  gateway cache hit key=6341
+2026-12-26T13:20:53 INFO  gateway request ok path=/me ms=63
+2026-12-26T13:20:54 INFO  gateway health ok
+2026-12-26T13:20:54 INFO  gateway job done id=8202
+2026-12-26T13:21:02 INFO  gateway health ok
+2026-12-26T13:21:03 INFO  gateway health ok
+2026-12-26T13:21:07 INFO  gateway cache hit key=7204
+2026-12-26T13:21:07 INFO  gateway request ok path=/orders ms=57
+2026-12-26T13:21:12 INFO  gateway job done id=2927
+2026-12-26T13:21:23 INFO  gateway request ok path=/cart ms=55
+2026-12-26T13:21:25 INFO  gateway request ok path=/cart ms=38
+2026-12-26T13:21:29 INFO  gateway job done id=7070
+2026-12-26T13:21:36 INFO  gateway job done id=5813
+2026-12-26T13:21:37 INFO  gateway health ok
+2026-12-26T13:21:39 INFO  gateway health ok
+2026-12-26T13:21:41 INFO  gateway request ok path=/cart ms=126
+2026-12-26T13:21:41 INFO  gateway health ok
+2026-12-26T13:21:42 INFO  gateway job done id=1321
+2026-12-26T13:21:49 INFO  gateway job done id=9280
+2026-12-26T13:21:53 INFO  gateway request ok path=/cart ms=24
+2026-12-26T13:21:54 INFO  gateway cache hit key=1044
+2026-12-26T13:21:55 INFO  gateway request ok path=/items ms=66
+2026-12-26T13:21:56 INFO  gateway job done id=8611
+2026-12-26T13:21:57 INFO  gateway request ok path=/orders ms=172
+2026-12-26T13:22:03 INFO  gateway cache hit key=9289
+2026-12-26T13:22:06 INFO  gateway cache hit key=9143
+2026-12-26T13:22:13 INFO  gateway job done id=7220
+2026-12-26T13:22:14 INFO  gateway cache hit key=6627
+2026-12-26T13:22:16 INFO  gateway request ok path=/orders ms=50
+2026-12-26T13:22:19 INFO  gateway request ok path=/me ms=148
+2026-12-26T13:22:22 INFO  gateway request ok path=/cart ms=10
+2026-12-26T13:22:27 INFO  gateway request ok path=/items ms=169
+2026-12-26T13:22:32 INFO  gateway request ok path=/me ms=142
+2026-12-26T13:22:33 INFO  gateway request ok path=/cart ms=178
+2026-12-26T13:22:36 INFO  gateway request ok path=/orders ms=172
+2026-12-26T13:22:38 INFO  gateway job done id=6311
+2026-12-26T13:22:42 INFO  gateway health ok
+2026-12-26T13:22:44 INFO  gateway request ok path=/cart ms=111
+2026-12-26T13:22:47 INFO  gateway job done id=5211
+2026-12-26T13:22:48 INFO  gateway request ok path=/me ms=72
+2026-12-26T13:22:51 INFO  gateway health ok
+2026-12-26T13:22:52 INFO  gateway health ok
+2026-12-26T13:22:54 INFO  gateway health ok
+2026-12-26T13:22:55 INFO  gateway job done id=5213
+2026-12-26T13:22:59 INFO  gateway request ok path=/cart ms=72
+2026-12-26T13:23:01 INFO  gateway job done id=8981
+2026-12-26T13:23:02 INFO  gateway job done id=2533
+2026-12-26T13:23:04 INFO  gateway request ok path=/orders ms=31
+2026-12-26T13:23:06 INFO  gateway cache hit key=7568
+2026-12-26T13:23:08 INFO  gateway request ok path=/orders ms=160
+2026-12-26T13:23:16 INFO  gateway health ok
+2026-12-26T13:23:17 INFO  gateway job done id=3901
+2026-12-26T13:23:21 INFO  gateway health ok
+2026-12-26T13:23:21 INFO  gateway health ok
+2026-12-26T13:23:22 INFO  gateway cache hit key=8527
+2026-12-26T13:23:24 INFO  gateway health ok
+2026-12-26T13:23:24 INFO  gateway cache hit key=3777
+2026-12-26T13:23:26 INFO  gateway health ok
+2026-12-26T13:23:27 INFO  gateway request ok path=/orders ms=136
+2026-12-26T13:23:33 INFO  gateway health ok
+2026-12-26T13:23:35 INFO  gateway health ok
+2026-12-26T13:23:38 INFO  gateway request ok path=/orders ms=46
+2026-12-26T13:23:40 INFO  gateway request ok path=/cart ms=50
+2026-12-26T13:23:41 INFO  gateway health ok
+2026-12-26T13:23:46 INFO  gateway request ok path=/items ms=139
+2026-12-26T13:23:52 INFO  gateway request ok path=/me ms=42
+2026-12-26T13:23:53 INFO  gateway health ok
+2026-12-26T13:23:58 INFO  gateway job done id=8922
+2026-12-26T13:23:58 INFO  gateway job done id=8057
+2026-12-26T13:23:58 INFO  gateway health ok
+2026-12-26T13:24:04 INFO  gateway request ok path=/me ms=69
+2026-12-26T13:24:05 INFO  gateway job done id=1621
+2026-12-26T13:24:07 INFO  gateway health ok
+2026-12-26T13:24:14 INFO  gateway health ok
+2026-12-26T13:24:15 INFO  gateway cache hit key=3274
+2026-12-26T13:24:15 INFO  gateway job done id=2026
+2026-12-26T13:24:16 INFO  gateway cache hit key=5583
+2026-12-26T13:24:17 INFO  gateway request ok path=/items ms=160
+2026-12-26T13:24:20 INFO  gateway health ok
+2026-12-26T13:24:22 INFO  gateway request ok path=/me ms=149
+2026-12-26T13:24:24 INFO  gateway job done id=1728
+2026-12-26T13:24:24 INFO  gateway job done id=5561
+2026-12-26T13:24:27 INFO  gateway request ok path=/orders ms=134
+2026-12-26T13:24:31 INFO  gateway health ok
+2026-12-26T13:24:32 INFO  gateway cache hit key=5246
+2026-12-26T13:24:34 INFO  gateway cache hit key=5604
+2026-12-26T13:24:44 INFO  gateway cache hit key=7416
+2026-12-26T13:24:45 INFO  gateway request ok path=/cart ms=118
+2026-12-26T13:24:52 INFO  gateway request ok path=/cart ms=25
+2026-12-26T13:24:56 INFO  gateway cache hit key=6418
+2026-12-26T13:24:58 INFO  gateway request ok path=/me ms=56
+2026-12-26T13:25:00 INFO  gateway request ok path=/me ms=135
+2026-12-26T13:25:02 INFO  gateway cache hit key=8415
+2026-12-26T13:25:02 INFO  gateway health ok
+2026-12-26T13:25:04 INFO  gateway health ok
+2026-12-26T13:25:06 INFO  gateway job done id=8271
+2026-12-26T13:25:08 INFO  gateway request ok path=/me ms=141
+2026-12-26T13:25:09 INFO  gateway health ok
+2026-12-26T13:25:11 INFO  gateway health ok
+2026-12-26T13:25:13 INFO  gateway request ok path=/items ms=121
+2026-12-26T13:25:14 INFO  gateway job done id=5674
+2026-12-26T13:25:15 INFO  gateway request ok path=/orders ms=64
+2026-12-26T13:25:19 INFO  gateway cache hit key=7224
+2026-12-26T13:25:22 INFO  gateway cache hit key=5922
+2026-12-26T13:25:32 INFO  gateway cache hit key=6272
+2026-12-26T13:25:34 INFO  gateway job done id=2937
+2026-12-26T13:25:36 INFO  gateway request ok path=/orders ms=137
+2026-12-26T13:25:38 INFO  gateway cache hit key=5591
+2026-12-26T13:25:39 INFO  gateway health ok
+2026-12-26T13:25:42 INFO  gateway job done id=8780
+2026-12-26T13:25:45 INFO  gateway request ok path=/me ms=122
+2026-12-26T13:25:53 INFO  gateway request ok path=/me ms=66
+2026-12-26T13:25:53 INFO  gateway job done id=6548
+2026-12-26T13:26:05 INFO  gateway request ok path=/cart ms=19
+2026-12-26T13:26:05 INFO  gateway job done id=4762
+2026-12-26T13:26:09 INFO  gateway health ok
+2026-12-26T13:26:14 INFO  gateway cache hit key=5571
+2026-12-26T13:26:14 INFO  gateway health ok
+2026-12-26T13:26:17 INFO  gateway health ok
+2026-12-26T13:26:19 INFO  gateway health ok
+2026-12-26T13:26:26 INFO  gateway request ok path=/items ms=92
+2026-12-26T13:26:34 INFO  gateway health ok
+2026-12-26T13:26:36 INFO  gateway job done id=9806
+2026-12-26T13:26:38 INFO  gateway job done id=2091
+2026-12-26T13:26:39 INFO  gateway cache hit key=5782
+2026-12-26T13:26:43 INFO  gateway health ok
+2026-12-26T13:26:49 INFO  gateway request ok path=/orders ms=8
+2026-12-26T13:26:49 INFO  gateway request ok path=/orders ms=170
+2026-12-26T13:26:52 INFO  gateway request ok path=/items ms=30
+2026-12-26T13:27:10 INFO  gateway health ok
+2026-12-26T13:27:11 INFO  gateway request ok path=/cart ms=96
+2026-12-26T13:27:16 INFO  gateway job done id=5146
+2026-12-26T13:27:17 INFO  gateway request ok path=/cart ms=68
+2026-12-26T13:27:22 INFO  gateway health ok
+2026-12-26T13:27:24 INFO  gateway cache hit key=2805
+2026-12-26T13:27:31 INFO  gateway cache hit key=1670
+2026-12-26T13:27:31 INFO  gateway request ok path=/orders ms=68
+2026-12-26T13:27:32 INFO  gateway health ok
+2026-12-26T13:27:40 INFO  gateway request ok path=/cart ms=180
+2026-12-26T13:27:41 INFO  gateway health ok
+2026-12-26T13:27:41 INFO  gateway request ok path=/orders ms=47
+2026-12-26T13:27:43 INFO  gateway cache hit key=7839
+2026-12-26T13:27:45 INFO  gateway request ok path=/items ms=36
+2026-12-26T13:27:45 INFO  gateway request ok path=/cart ms=93
+2026-12-26T13:27:46 INFO  gateway request ok path=/cart ms=168
+2026-12-26T13:27:50 INFO  gateway health ok
+2026-12-26T13:27:52 INFO  gateway request ok path=/items ms=146
+2026-12-26T13:28:01 INFO  gateway health ok
+2026-12-26T13:28:03 INFO  gateway health ok
+2026-12-26T13:28:05 INFO  gateway health ok
+2026-12-26T13:28:06 INFO  gateway health ok
+2026-12-26T13:28:07 INFO  gateway request ok path=/me ms=72
+2026-12-26T13:28:09 INFO  gateway health ok
+2026-12-26T13:28:12 INFO  gateway health ok
+2026-12-26T13:28:13 INFO  gateway cache hit key=7864
+2026-12-26T13:28:15 INFO  gateway request ok path=/orders ms=136
+2026-12-26T13:28:22 INFO  gateway request ok path=/items ms=30
+2026-12-26T13:28:23 INFO  gateway cache hit key=6259
+2026-12-26T13:28:23 INFO  gateway job done id=3413
+2026-12-26T13:28:26 INFO  gateway health ok
+2026-12-26T13:28:28 INFO  gateway cache hit key=8370
+2026-12-26T13:28:28 INFO  gateway job done id=8091
+2026-12-26T13:28:29 INFO  gateway cache hit key=4590
+2026-12-26T13:28:39 INFO  gateway request ok path=/items ms=163
+2026-12-26T13:28:42 INFO  gateway health ok
+2026-12-26T13:28:45 INFO  gateway request ok path=/items ms=127
+2026-12-26T13:28:47 INFO  gateway request ok path=/cart ms=153
+2026-12-26T13:28:47 INFO  gateway job done id=3881
+2026-12-26T13:28:47 INFO  gateway job done id=6657
+2026-12-26T13:28:50 INFO  gateway job done id=8971
+2026-12-26T13:28:53 INFO  gateway request ok path=/items ms=135
+2026-12-26T13:28:56 INFO  gateway cache hit key=2642
+2026-12-26T13:28:59 INFO  gateway request ok path=/items ms=84
+2026-12-26T13:29:00 INFO  gateway request ok path=/orders ms=177
+2026-12-26T13:29:02 INFO  gateway health ok
+2026-12-26T13:29:03 INFO  gateway cache hit key=1852
+2026-12-26T13:29:03 INFO  gateway cache hit key=1856
+2026-12-26T13:29:04 INFO  gateway request ok path=/me ms=127
+2026-12-26T13:29:09 INFO  gateway cache hit key=2504
+2026-12-26T13:29:11 INFO  gateway cache hit key=5030
+2026-12-26T13:29:11 INFO  gateway request ok path=/items ms=133
+2026-12-26T13:29:12 INFO  gateway request ok path=/orders ms=170
+2026-12-26T13:29:14 INFO  gateway request ok path=/me ms=96
+2026-12-26T13:29:15 INFO  gateway request ok path=/items ms=43
+2026-12-26T13:29:17 INFO  gateway job done id=7923
+2026-12-26T13:29:17 INFO  gateway cache hit key=7718
+2026-12-26T13:29:18 INFO  gateway cache hit key=6998
+2026-12-26T13:29:18 INFO  gateway request ok path=/orders ms=145
+2026-12-26T13:29:18 INFO  gateway request ok path=/cart ms=50
+2026-12-26T13:29:19 INFO  gateway request ok path=/me ms=31
+2026-12-26T13:29:22 INFO  gateway job done id=3463
+2026-12-26T13:29:26 INFO  gateway health ok
+2026-12-26T13:29:28 INFO  gateway request ok path=/cart ms=36
+2026-12-26T13:29:28 INFO  gateway health ok
+2026-12-26T13:29:30 INFO  gateway request ok path=/orders ms=29
+2026-12-26T13:29:34 INFO  gateway health ok
+2026-12-26T13:29:34 INFO  gateway request ok path=/orders ms=76
+2026-12-26T13:29:38 INFO  gateway request ok path=/me ms=152
+2026-12-26T13:29:41 INFO  gateway health ok
+2026-12-26T13:29:42 INFO  gateway request ok path=/items ms=106
+2026-12-26T13:29:44 INFO  gateway job done id=2441
+2026-12-26T13:29:47 INFO  gateway request ok path=/orders ms=48
+2026-12-26T13:29:51 INFO  gateway job done id=8249
+2026-12-26T13:29:53 INFO  gateway job done id=5850
+2026-12-26T13:29:53 INFO  gateway health ok
+2026-12-26T13:29:55 INFO  gateway health ok
+2026-12-26T13:30:01 INFO  gateway request ok path=/cart ms=102
+2026-12-26T13:30:05 INFO  gateway cache hit key=5848
+2026-12-26T13:30:06 INFO  gateway request ok path=/orders ms=92
+2026-12-26T13:30:07 INFO  gateway request ok path=/orders ms=70
+2026-12-26T13:30:10 INFO  gateway cache hit key=1875
+2026-12-26T13:30:11 INFO  gateway job done id=9152
+2026-12-26T13:30:15 INFO  gateway request ok path=/orders ms=38
+2026-12-26T13:30:18 INFO  gateway health ok
+2026-12-26T13:30:18 INFO  gateway request ok path=/cart ms=92
+2026-12-26T13:30:27 INFO  gateway health ok
+2026-12-26T13:30:30 INFO  gateway cache hit key=1509
+2026-12-26T13:30:37 INFO  gateway request ok path=/orders ms=12
+2026-12-26T13:30:37 INFO  gateway request ok path=/orders ms=17
+2026-12-26T13:30:38 INFO  gateway cache hit key=4455
+2026-12-26T13:30:41 INFO  gateway request ok path=/me ms=64
+2026-12-26T13:30:43 INFO  gateway job done id=6245
+2026-12-26T13:30:46 INFO  gateway request ok path=/me ms=173
+2026-12-26T13:30:56 INFO  gateway request ok path=/cart ms=59
+2026-12-26T13:30:57 INFO  gateway cache hit key=8952
+2026-12-26T13:30:59 INFO  gateway cache hit key=5338
+2026-12-26T13:30:59 INFO  gateway cache hit key=1751
+2026-12-26T13:30:59 INFO  gateway request ok path=/cart ms=148
+2026-12-26T13:31:01 INFO  gateway request ok path=/cart ms=165
+2026-12-26T13:31:03 INFO  gateway request ok path=/me ms=171
+2026-12-26T13:31:05 INFO  gateway job done id=6746
+2026-12-26T13:31:05 INFO  gateway request ok path=/orders ms=174
+2026-12-26T13:31:07 INFO  gateway health ok
+2026-12-26T13:31:10 INFO  gateway cache hit key=3924
+2026-12-26T13:31:16 INFO  gateway cache hit key=8180
+2026-12-26T13:31:18 INFO  gateway job done id=8324
+2026-12-26T13:31:18 INFO  gateway health ok
+2026-12-26T13:31:25 INFO  gateway request ok path=/items ms=6
+2026-12-26T13:31:30 INFO  gateway health ok
+2026-12-26T13:31:33 INFO  gateway request ok path=/orders ms=114
+2026-12-26T13:31:33 INFO  gateway job done id=2776
+2026-12-26T13:31:37 INFO  gateway request ok path=/orders ms=167
+2026-12-26T13:31:39 INFO  gateway health ok
+2026-12-26T13:31:45 INFO  gateway request ok path=/me ms=120
+2026-12-26T13:31:50 INFO  gateway cache hit key=3065
+2026-12-26T13:31:51 INFO  gateway health ok
+2026-12-26T13:31:54 INFO  gateway health ok
+2026-12-26T13:31:58 INFO  gateway request ok path=/me ms=160
+2026-12-26T13:32:10 INFO  gateway cache hit key=2431
+2026-12-26T13:32:11 INFO  gateway health ok
+2026-12-26T13:32:21 INFO  gateway request ok path=/orders ms=54
+2026-12-26T13:32:21 INFO  gateway cache hit key=6369
+2026-12-26T13:32:23 INFO  gateway job done id=8319
+2026-12-26T13:32:38 INFO  gateway job done id=7241
+2026-12-26T13:32:41 INFO  gateway job done id=8112
+2026-12-26T13:32:43 INFO  gateway request ok path=/items ms=78
+2026-12-26T13:32:51 INFO  gateway request ok path=/items ms=50
+2026-12-26T13:32:57 INFO  gateway request ok path=/items ms=130
+2026-12-26T13:33:00 INFO  gateway request ok path=/orders ms=67
+2026-12-26T13:33:13 INFO  gateway request ok path=/cart ms=61
+2026-12-26T13:33:19 INFO  gateway request ok path=/items ms=61
+2026-12-26T13:33:20 INFO  gateway health ok
+2026-12-26T13:33:30 INFO  gateway health ok
+2026-12-26T13:33:37 INFO  gateway job done id=8006
+2026-12-26T13:33:37 INFO  gateway health ok
+2026-12-26T13:33:41 INFO  gateway request ok path=/cart ms=100
+2026-12-26T13:33:47 INFO  gateway cache hit key=1539
+2026-12-26T13:33:50 INFO  gateway cache hit key=9486
+2026-12-26T13:33:51 INFO  gateway health ok
+2026-12-26T13:33:53 INFO  gateway cache hit key=4606
+2026-12-26T13:33:54 INFO  gateway cache hit key=6458
+2026-12-26T13:33:59 INFO  gateway request ok path=/me ms=38
+2026-12-26T13:33:59 INFO  gateway health ok
+2026-12-26T13:34:00 INFO  gateway job done id=8608
+2026-12-26T13:34:01 INFO  gateway job done id=5261
+2026-12-26T13:34:01 INFO  gateway request ok path=/cart ms=70
+2026-12-26T13:34:01 INFO  gateway job done id=9793
+2026-12-26T13:34:09 INFO  gateway job done id=5737
+2026-12-26T13:34:10 INFO  gateway job done id=5904
+2026-12-26T13:34:11 INFO  gateway health ok
+2026-12-26T13:34:12 INFO  gateway request ok path=/items ms=127
+2026-12-26T13:34:12 INFO  gateway request ok path=/cart ms=55
+2026-12-26T13:34:14 INFO  gateway cache hit key=9292
+2026-12-26T13:34:15 INFO  gateway request ok path=/items ms=163
+2026-12-26T13:34:19 INFO  gateway request ok path=/cart ms=45
+2026-12-26T13:34:20 INFO  gateway job done id=5760
+2026-12-26T13:34:23 INFO  gateway job done id=4737
+2026-12-26T13:34:27 INFO  gateway request ok path=/items ms=180
+2026-12-26T13:34:27 INFO  gateway health ok
+2026-12-26T13:34:28 INFO  gateway health ok
+2026-12-26T13:34:31 INFO  gateway job done id=2357
+2026-12-26T13:34:35 INFO  gateway request ok path=/cart ms=4
+2026-12-26T13:34:36 INFO  gateway request ok path=/items ms=136
+2026-12-26T13:34:37 INFO  gateway request ok path=/me ms=148
+2026-12-26T13:34:37 INFO  gateway cache hit key=8017
+2026-12-26T13:34:38 INFO  gateway request ok path=/orders ms=164
+2026-12-26T13:34:41 INFO  gateway request ok path=/cart ms=111
+2026-12-26T13:34:49 INFO  gateway health ok
+2026-12-26T13:34:55 INFO  gateway health ok
+2026-12-26T13:34:59 INFO  gateway request ok path=/cart ms=155
+2026-12-26T13:35:01 INFO  gateway request ok path=/orders ms=120
+2026-12-26T13:35:02 INFO  gateway request ok path=/orders ms=165
+2026-12-26T13:35:04 INFO  gateway request ok path=/orders ms=36
+2026-12-26T13:35:09 INFO  gateway request ok path=/cart ms=44
+2026-12-26T13:35:11 INFO  gateway health ok
+2026-12-26T13:35:18 INFO  gateway request ok path=/items ms=97
+2026-12-26T13:35:20 INFO  gateway job done id=1746
+2026-12-26T13:35:26 INFO  gateway health ok
+2026-12-26T13:35:27 INFO  gateway request ok path=/items ms=88
+2026-12-26T13:35:27 INFO  gateway job done id=2939
+2026-12-26T13:35:31 INFO  gateway request ok path=/items ms=177
+2026-12-26T13:35:33 INFO  gateway request ok path=/me ms=92
+2026-12-26T13:35:34 INFO  gateway cache hit key=8979
+2026-12-26T13:35:34 INFO  gateway job done id=6708
+2026-12-26T13:35:38 INFO  gateway request ok path=/me ms=14
+2026-12-26T13:35:39 INFO  gateway cache hit key=5173
+2026-12-26T13:35:47 INFO  gateway health ok
+2026-12-26T13:35:51 INFO  gateway request ok path=/items ms=71
+2026-12-26T13:35:53 INFO  gateway cache hit key=4348
+2026-12-26T13:35:55 INFO  gateway cache hit key=2443
+2026-12-26T13:35:55 INFO  gateway cache hit key=8369
+2026-12-26T13:35:58 INFO  gateway job done id=8514
+2026-12-26T13:36:00 INFO  gateway cache hit key=8262
+2026-12-26T13:36:08 INFO  gateway request ok path=/cart ms=35
+2026-12-26T13:36:13 INFO  gateway request ok path=/cart ms=41
+2026-12-26T13:36:18 INFO  gateway job done id=5839
+2026-12-26T13:36:18 INFO  gateway job done id=4125
+2026-12-26T13:36:24 INFO  gateway cache hit key=8640
+2026-12-26T13:36:25 INFO  gateway job done id=5565
+2026-12-26T13:36:25 INFO  gateway request ok path=/orders ms=134
+2026-12-26T13:36:30 INFO  gateway health ok
+2026-12-26T13:36:31 INFO  gateway request ok path=/orders ms=106
+2026-12-26T13:36:34 INFO  gateway request ok path=/items ms=21
+2026-12-26T13:36:36 INFO  gateway request ok path=/cart ms=99
+2026-12-26T13:36:39 INFO  gateway request ok path=/items ms=13
+2026-12-26T13:36:41 INFO  gateway request ok path=/cart ms=179
+2026-12-26T13:36:42 INFO  gateway health ok
+2026-12-26T13:36:45 INFO  gateway request ok path=/cart ms=179
+2026-12-26T13:36:47 INFO  gateway request ok path=/orders ms=23
+2026-12-26T13:36:48 INFO  gateway health ok
+2026-12-26T13:36:48 INFO  gateway cache hit key=2683
+2026-12-26T13:36:50 INFO  gateway job done id=3614
+2026-12-26T13:36:55 INFO  gateway job done id=4726
+2026-12-26T13:37:02 INFO  gateway request ok path=/cart ms=29
+2026-12-26T13:37:05 INFO  gateway health ok
+2026-12-26T13:37:16 INFO  gateway job done id=8912
+2026-12-26T13:37:22 INFO  gateway job done id=6105
+2026-12-26T13:37:27 INFO  gateway job done id=5362
+2026-12-26T13:37:40 INFO  gateway request ok path=/cart ms=166
+2026-12-26T13:37:43 INFO  gateway request ok path=/cart ms=99
+2026-12-26T13:37:44 INFO  gateway cache hit key=4351
+2026-12-26T13:37:51 INFO  gateway job done id=3656
+2026-12-26T13:37:52 INFO  gateway job done id=6784
+2026-12-26T13:37:52 INFO  gateway health ok
+2026-12-26T13:38:00 INFO  gateway health ok
+2026-12-26T13:38:01 INFO  gateway request ok path=/orders ms=139
+2026-12-26T13:38:07 INFO  gateway cache hit key=2354
+2026-12-26T13:38:08 INFO  gateway request ok path=/cart ms=62
+2026-12-26T13:38:11 INFO  gateway job done id=8621
+2026-12-26T13:38:15 INFO  gateway request ok path=/items ms=98
+2026-12-26T13:38:15 INFO  gateway job done id=9593
+2026-12-26T13:38:17 INFO  gateway request ok path=/items ms=39
+2026-12-26T13:38:19 INFO  gateway cache hit key=9749
+2026-12-26T13:38:20 INFO  gateway request ok path=/orders ms=170
+2026-12-26T13:38:32 INFO  gateway job done id=3163
+2026-12-26T13:38:35 INFO  gateway cache hit key=3623
+2026-12-26T13:38:42 INFO  gateway request ok path=/orders ms=70
+2026-12-26T13:38:42 INFO  gateway job done id=2359
+2026-12-26T13:38:43 INFO  gateway job done id=3488
+2026-12-26T13:38:43 INFO  gateway request ok path=/orders ms=80
+2026-12-26T13:38:44 INFO  gateway health ok
+2026-12-26T13:38:46 INFO  gateway health ok
+2026-12-26T13:38:49 INFO  gateway request ok path=/orders ms=116
+2026-12-26T13:38:51 INFO  gateway job done id=3500
+2026-12-26T13:38:52 INFO  gateway request ok path=/orders ms=121
+2026-12-26T13:38:55 INFO  gateway cache hit key=6114
+2026-12-26T13:38:57 INFO  gateway health ok
+2026-12-26T13:38:57 INFO  gateway request ok path=/me ms=129
+2026-12-26T13:38:57 INFO  gateway request ok path=/me ms=80
+2026-12-26T13:39:01 INFO  gateway cache hit key=8557
+2026-12-26T13:39:01 INFO  gateway request ok path=/cart ms=41
+2026-12-26T13:39:02 INFO  gateway request ok path=/items ms=52
+2026-12-26T13:39:21 INFO  gateway job done id=8990
+2026-12-26T13:39:21 INFO  gateway request ok path=/cart ms=165
+2026-12-26T13:39:28 INFO  gateway request ok path=/cart ms=153
+2026-12-26T13:39:31 INFO  gateway request ok path=/me ms=17
+2026-12-26T13:39:33 INFO  gateway job done id=7686
+2026-12-26T13:39:35 INFO  gateway job done id=4266
+2026-12-26T13:39:35 INFO  gateway request ok path=/me ms=37
+2026-12-26T13:39:40 INFO  gateway request ok path=/orders ms=15
+2026-12-26T13:39:40 INFO  gateway request ok path=/orders ms=99
+2026-12-26T13:39:43 INFO  gateway health ok
+2026-12-26T13:39:44 INFO  gateway request ok path=/cart ms=129
+2026-12-26T13:39:47 INFO  gateway health ok
+2026-12-26T13:39:54 INFO  gateway request ok path=/cart ms=3
+2026-12-26T13:39:56 INFO  gateway request ok path=/cart ms=126
+2026-12-26T13:40:00 INFO  gateway cache hit key=5277
+2026-12-26T13:40:02 INFO  gateway health ok
+2026-12-26T13:40:03 INFO  gateway cache hit key=6842
+2026-12-26T13:40:04 INFO  gateway cache hit key=6240
+2026-12-26T13:40:07 INFO  gateway health ok
+2026-12-26T13:40:07 INFO  gateway cache hit key=2966
+2026-12-26T13:40:16 INFO  gateway job done id=5443
+2026-12-26T13:40:21 INFO  gateway request ok path=/cart ms=112
+2026-12-26T13:40:21 INFO  gateway request ok path=/items ms=177
+2026-12-26T13:40:29 INFO  gateway health ok
+2026-12-26T13:40:37 INFO  gateway health ok
+2026-12-26T13:40:40 INFO  gateway request ok path=/items ms=32
+2026-12-26T13:40:41 INFO  gateway request ok path=/cart ms=151
+2026-12-26T13:40:41 INFO  gateway request ok path=/items ms=10
+2026-12-26T13:40:44 INFO  gateway health ok
+2026-12-26T13:40:46 INFO  gateway cache hit key=2311
+2026-12-26T13:40:46 INFO  gateway health ok
+2026-12-26T13:40:47 INFO  gateway job done id=8204
+2026-12-26T13:40:54 INFO  gateway request ok path=/cart ms=101
+2026-12-26T13:40:57 INFO  gateway health ok
+2026-12-26T13:40:58 INFO  gateway request ok path=/cart ms=24
+2026-12-26T13:40:58 INFO  gateway job done id=6235
+2026-12-26T13:40:58 INFO  gateway health ok
+2026-12-26T13:41:00 INFO  gateway request ok path=/items ms=83
+2026-12-26T13:41:10 INFO  gateway request ok path=/orders ms=48
+2026-12-26T13:41:11 INFO  gateway job done id=3315
+2026-12-26T13:41:11 INFO  gateway health ok
+2026-12-26T13:41:14 INFO  gateway job done id=7449
+2026-12-26T13:41:17 INFO  gateway job done id=1064
+2026-12-26T13:41:17 INFO  gateway cache hit key=8390
+2026-12-26T13:41:18 INFO  gateway cache hit key=1038
+2026-12-26T13:41:22 INFO  gateway request ok path=/cart ms=89
+2026-12-26T13:41:42 INFO  gateway job done id=2856
+2026-12-26T13:41:46 INFO  gateway cache hit key=2975
+2026-12-26T13:41:47 INFO  gateway request ok path=/cart ms=72
+2026-12-26T13:41:47 INFO  gateway cache hit key=5574
+2026-12-26T13:41:55 INFO  gateway request ok path=/items ms=111
+2026-12-26T13:41:57 INFO  gateway job done id=4167
+2026-12-26T13:41:58 INFO  gateway job done id=4598
+2026-12-26T13:42:01 INFO  gateway request ok path=/me ms=173
+2026-12-26T13:42:02 INFO  gateway request ok path=/cart ms=128
+2026-12-26T13:42:10 INFO  gateway health ok
+2026-12-26T13:42:16 INFO  gateway cache hit key=4661
+2026-12-26T13:42:19 INFO  gateway cache hit key=2115
+2026-12-26T13:42:21 INFO  gateway health ok
+2026-12-26T13:42:23 INFO  gateway job done id=8013
+2026-12-26T13:42:23 INFO  gateway request ok path=/items ms=147
+2026-12-26T13:42:23 INFO  gateway health ok
+2026-12-26T13:42:27 INFO  gateway job done id=4714
+2026-12-26T13:42:29 INFO  gateway request ok path=/items ms=130
+2026-12-26T13:42:31 INFO  gateway health ok
+2026-12-26T13:42:32 INFO  gateway health ok
+2026-12-26T13:42:34 INFO  gateway request ok path=/items ms=60
+2026-12-26T13:42:36 INFO  gateway request ok path=/me ms=34
+2026-12-26T13:42:39 INFO  gateway request ok path=/items ms=83
+2026-12-26T13:42:45 INFO  gateway request ok path=/me ms=44
+2026-12-26T13:42:46 INFO  gateway health ok
+2026-12-26T13:42:52 INFO  gateway cache hit key=5637
+2026-12-26T13:42:54 INFO  gateway cache hit key=8486
+2026-12-26T13:42:55 INFO  gateway request ok path=/orders ms=49
+2026-12-26T13:42:57 INFO  gateway request ok path=/orders ms=32
+2026-12-26T13:42:59 INFO  gateway request ok path=/me ms=71
+2026-12-26T13:43:13 INFO  gateway request ok path=/items ms=141
+2026-12-26T13:43:16 INFO  gateway health ok
+2026-12-26T13:43:17 INFO  gateway health ok
+2026-12-26T13:43:17 INFO  gateway request ok path=/orders ms=56
+2026-12-26T13:43:18 INFO  gateway request ok path=/me ms=115
+2026-12-26T13:43:20 INFO  gateway job done id=3995
+2026-12-26T13:43:21 INFO  gateway cache hit key=5938
+2026-12-26T13:43:23 INFO  gateway health ok
+2026-12-26T13:43:28 INFO  gateway request ok path=/cart ms=159
+2026-12-26T13:43:28 INFO  gateway request ok path=/cart ms=76
+2026-12-26T13:43:28 INFO  gateway request ok path=/items ms=100
+2026-12-26T13:43:29 INFO  gateway job done id=4265
+2026-12-26T13:43:32 INFO  gateway health ok
+2026-12-26T13:43:32 INFO  gateway cache hit key=5535
+2026-12-26T13:43:32 INFO  gateway request ok path=/me ms=97
+2026-12-26T13:43:35 INFO  gateway request ok path=/items ms=118
+2026-12-26T13:43:37 INFO  gateway health ok
+2026-12-26T13:43:48 INFO  gateway cache hit key=7429
+2026-12-26T13:43:48 INFO  gateway request ok path=/orders ms=92
+2026-12-26T13:43:49 INFO  gateway request ok path=/me ms=25
+2026-12-26T13:43:49 INFO  gateway job done id=1552
+2026-12-26T13:43:53 INFO  gateway job done id=7935
+2026-12-26T13:44:09 INFO  gateway health ok
+2026-12-26T13:44:11 INFO  gateway job done id=4430
+2026-12-26T13:44:13 INFO  gateway cache hit key=8400
+2026-12-26T13:44:15 INFO  gateway request ok path=/items ms=18
+2026-12-26T13:44:17 INFO  gateway job done id=5425
+2026-12-26T13:44:22 INFO  gateway request ok path=/items ms=42
+2026-12-26T13:44:22 INFO  gateway job done id=3970
+2026-12-26T13:44:22 INFO  gateway health ok
+2026-12-26T13:44:24 INFO  gateway job done id=9261
+2026-12-26T13:44:26 INFO  gateway job done id=6022
+2026-12-26T13:44:29 INFO  gateway request ok path=/me ms=10
+2026-12-26T13:44:38 INFO  gateway job done id=6301
+2026-12-26T13:44:41 INFO  gateway health ok
+2026-12-26T13:44:43 INFO  gateway request ok path=/cart ms=27
+2026-12-26T13:44:48 INFO  gateway health ok
+2026-12-26T13:44:50 INFO  gateway request ok path=/items ms=132
+2026-12-26T13:44:52 INFO  gateway health ok
+2026-12-26T13:44:52 INFO  gateway cache hit key=5047
+2026-12-26T13:44:58 INFO  gateway job done id=4743
+2026-12-26T13:45:05 INFO  gateway request ok path=/cart ms=99
+2026-12-26T13:45:08 INFO  gateway request ok path=/cart ms=23
+2026-12-26T13:45:11 INFO  gateway job done id=6466
+2026-12-26T13:45:15 INFO  gateway request ok path=/me ms=34
+2026-12-26T13:45:15 INFO  gateway request ok path=/me ms=12
+2026-12-26T13:45:17 INFO  gateway request ok path=/cart ms=179
+2026-12-26T13:45:19 INFO  gateway request ok path=/items ms=5
+2026-12-26T13:45:22 INFO  gateway health ok
+2026-12-26T13:45:24 INFO  gateway job done id=5815
+2026-12-26T13:45:30 INFO  gateway request ok path=/cart ms=4
+2026-12-26T13:45:32 INFO  gateway job done id=6663
+2026-12-26T13:45:35 INFO  gateway job done id=4703
+2026-12-26T13:45:37 INFO  gateway cache hit key=3108
+2026-12-26T13:45:41 INFO  gateway request ok path=/orders ms=35
+2026-12-26T13:45:41 INFO  gateway cache hit key=2207
+2026-12-26T13:45:48 INFO  gateway request ok path=/items ms=137
+2026-12-26T13:45:49 INFO  gateway request ok path=/cart ms=100
+2026-12-26T13:45:50 INFO  gateway request ok path=/cart ms=83
+2026-12-26T13:45:51 INFO  gateway job done id=8728
+2026-12-26T13:45:52 INFO  gateway cache hit key=1807
+2026-12-26T13:45:55 INFO  gateway request ok path=/orders ms=145
+2026-12-26T13:45:58 INFO  gateway request ok path=/me ms=63
+2026-12-26T13:45:59 INFO  gateway job done id=6874
+2026-12-26T13:46:09 INFO  gateway job done id=1859
+2026-12-26T13:46:11 INFO  gateway request ok path=/cart ms=17
+2026-12-26T13:46:21 INFO  gateway request ok path=/orders ms=63
+2026-12-26T13:46:24 INFO  gateway request ok path=/orders ms=118
+2026-12-26T13:46:25 INFO  gateway request ok path=/cart ms=103
+2026-12-26T13:46:26 INFO  gateway cache hit key=8791
+2026-12-26T13:46:28 INFO  gateway request ok path=/items ms=49
+2026-12-26T13:46:28 INFO  gateway cache hit key=2523
+2026-12-26T13:46:29 INFO  gateway request ok path=/items ms=19
+2026-12-26T13:46:31 INFO  gateway request ok path=/orders ms=142
+2026-12-26T13:46:34 INFO  gateway job done id=3201
+2026-12-26T13:46:37 INFO  gateway cache hit key=1670
+2026-12-26T13:46:40 INFO  gateway request ok path=/items ms=17
+2026-12-26T13:46:51 INFO  gateway request ok path=/cart ms=87
+2026-12-26T13:46:54 INFO  gateway cache hit key=8758
+2026-12-26T13:46:55 INFO  gateway request ok path=/me ms=65
+2026-12-26T13:47:05 INFO  gateway job done id=2302
+2026-12-26T13:47:06 INFO  gateway request ok path=/items ms=157
+2026-12-26T13:47:08 INFO  gateway request ok path=/orders ms=45
+2026-12-26T13:47:09 INFO  gateway health ok
+2026-12-26T13:47:13 INFO  gateway job done id=2817
+2026-12-26T13:47:18 INFO  gateway request ok path=/orders ms=157
+2026-12-26T13:47:19 INFO  gateway request ok path=/me ms=25
+2026-12-26T13:47:22 INFO  gateway cache hit key=3689
+2026-12-26T13:47:24 INFO  gateway cache hit key=9329
+2026-12-26T13:47:27 INFO  gateway request ok path=/items ms=125
+2026-12-26T13:47:29 INFO  gateway cache hit key=2293
+2026-12-26T13:47:35 INFO  gateway request ok path=/me ms=173
+2026-12-26T13:47:38 INFO  gateway request ok path=/orders ms=15
+2026-12-26T13:47:39 INFO  gateway health ok
+2026-12-26T13:47:39 INFO  gateway request ok path=/cart ms=12
+2026-12-26T13:47:39 INFO  gateway job done id=5619
+2026-12-26T13:47:39 INFO  gateway job done id=8106
+2026-12-26T13:47:41 INFO  gateway cache hit key=8059
+2026-12-26T13:47:42 INFO  gateway request ok path=/items ms=19
+2026-12-26T13:47:43 INFO  gateway health ok
+2026-12-26T13:47:47 INFO  gateway job done id=3360
+2026-12-26T13:47:49 INFO  gateway job done id=4545
+2026-12-26T13:47:49 INFO  gateway cache hit key=9335
+2026-12-26T13:47:50 INFO  gateway request ok path=/me ms=8
+2026-12-26T13:47:55 INFO  gateway job done id=3067
+2026-12-26T13:47:59 INFO  gateway request ok path=/cart ms=94
+2026-12-26T13:48:00 INFO  gateway health ok
+2026-12-26T13:48:01 INFO  gateway request ok path=/items ms=49
+2026-12-26T13:48:01 INFO  gateway request ok path=/cart ms=81
+2026-12-26T13:48:04 INFO  gateway request ok path=/cart ms=159
+2026-12-26T13:48:07 INFO  gateway request ok path=/cart ms=103
+2026-12-26T13:48:08 INFO  gateway request ok path=/cart ms=124
+2026-12-26T13:48:13 INFO  gateway request ok path=/me ms=112
+2026-12-26T13:48:14 INFO  gateway request ok path=/orders ms=141
+2026-12-26T13:48:17 INFO  gateway request ok path=/orders ms=163
+2026-12-26T13:48:26 INFO  gateway health ok
+2026-12-26T13:48:31 INFO  gateway health ok
+2026-12-26T13:48:32 INFO  gateway request ok path=/orders ms=151
+2026-12-26T13:48:34 INFO  gateway cache hit key=5755
+2026-12-26T13:48:35 INFO  gateway cache hit key=1237
+2026-12-26T13:48:36 INFO  gateway health ok
+2026-12-26T13:48:38 INFO  gateway job done id=8438
+2026-12-26T13:48:40 INFO  gateway job done id=2969
+2026-12-26T13:48:47 INFO  gateway job done id=8693
+2026-12-26T13:48:49 INFO  gateway health ok
+2026-12-26T13:48:56 INFO  gateway health ok
+2026-12-26T13:49:00 INFO  gateway request ok path=/items ms=61
+2026-12-26T13:49:02 INFO  gateway request ok path=/orders ms=162
+2026-12-26T13:49:03 INFO  gateway request ok path=/orders ms=60
+2026-12-26T13:49:06 INFO  gateway job done id=8409
+2026-12-26T13:49:09 INFO  gateway request ok path=/items ms=27
+2026-12-26T13:49:19 INFO  gateway health ok
+2026-12-26T13:49:23 INFO  gateway health ok
+2026-12-26T13:49:26 INFO  gateway health ok
+2026-12-26T13:49:28 INFO  gateway request ok path=/orders ms=66
+2026-12-26T13:49:28 INFO  gateway request ok path=/orders ms=174
+2026-12-26T13:49:29 INFO  gateway request ok path=/items ms=127
+2026-12-26T13:49:30 INFO  gateway health ok
+2026-12-26T13:49:31 INFO  gateway cache hit key=6183
+2026-12-26T13:49:31 INFO  gateway request ok path=/me ms=50
+2026-12-26T13:49:34 INFO  gateway request ok path=/cart ms=6
+2026-12-26T13:49:36 INFO  gateway cache hit key=1327
+2026-12-26T13:49:42 INFO  gateway request ok path=/orders ms=97
+2026-12-26T13:49:43 INFO  gateway request ok path=/me ms=167
+2026-12-26T13:49:43 INFO  gateway job done id=9582
+2026-12-26T13:49:45 INFO  gateway request ok path=/me ms=14
+2026-12-26T13:49:49 INFO  gateway cache hit key=8180
+2026-12-26T13:49:51 INFO  gateway request ok path=/me ms=179
+2026-12-26T13:49:52 INFO  gateway request ok path=/items ms=32
+2026-12-26T13:49:52 INFO  gateway health ok
+2026-12-26T13:49:53 INFO  gateway health ok
+2026-12-26T13:49:54 INFO  gateway job done id=6393
+2026-12-26T13:49:54 INFO  gateway request ok path=/orders ms=23
+2026-12-26T13:49:58 INFO  gateway job done id=9209
+2026-12-26T13:50:04 INFO  gateway job done id=4922
+2026-12-26T13:50:13 INFO  gateway cache hit key=9727
+2026-12-26T13:50:14 INFO  gateway health ok
+2026-12-26T13:50:18 INFO  gateway job done id=7290
+2026-12-26T13:50:18 INFO  gateway request ok path=/me ms=61
+2026-12-26T13:50:21 INFO  gateway request ok path=/me ms=12
+2026-12-26T13:50:24 INFO  gateway request ok path=/me ms=29
+2026-12-26T13:50:25 INFO  gateway job done id=9927
+2026-12-26T13:50:26 INFO  gateway cache hit key=9635
+2026-12-26T13:50:29 INFO  gateway request ok path=/orders ms=80
+2026-12-26T13:50:30 INFO  gateway request ok path=/orders ms=40
+2026-12-26T13:50:30 INFO  gateway health ok
+2026-12-26T13:50:32 INFO  gateway health ok
+2026-12-26T13:50:35 INFO  gateway job done id=8159
+2026-12-26T13:50:37 INFO  gateway cache hit key=2781
+2026-12-26T13:50:50 INFO  gateway job done id=7980
+2026-12-26T13:50:57 INFO  gateway request ok path=/cart ms=16
+2026-12-26T13:50:59 INFO  gateway job done id=7640
+2026-12-26T13:51:01 INFO  gateway job done id=9827
+2026-12-26T13:51:02 INFO  gateway request ok path=/orders ms=127
+2026-12-26T13:51:04 INFO  gateway request ok path=/items ms=77
+2026-12-26T13:51:05 INFO  gateway cache hit key=2348
+2026-12-26T13:51:05 INFO  gateway request ok path=/cart ms=106
+2026-12-26T13:51:08 INFO  gateway health ok
+2026-12-26T13:51:08 INFO  gateway health ok
+2026-12-26T13:51:13 INFO  gateway request ok path=/me ms=85
+2026-12-26T13:51:13 INFO  gateway cache hit key=8309
+2026-12-26T13:51:17 INFO  gateway health ok
+2026-12-26T13:51:18 INFO  gateway health ok
+2026-12-26T13:51:23 INFO  gateway request ok path=/cart ms=130
+2026-12-26T13:51:23 INFO  gateway health ok
+2026-12-26T13:51:23 INFO  gateway request ok path=/orders ms=98
+2026-12-26T13:51:25 INFO  gateway job done id=4456
+2026-12-26T13:51:30 INFO  gateway job done id=7044
+2026-12-26T13:51:35 INFO  gateway cache hit key=2186
+2026-12-26T13:51:37 INFO  gateway request ok path=/orders ms=95
+2026-12-26T13:51:38 INFO  gateway request ok path=/items ms=78
+2026-12-26T13:51:40 INFO  gateway health ok
+2026-12-26T13:51:47 INFO  gateway request ok path=/items ms=61
+2026-12-26T13:51:52 INFO  gateway cache hit key=2751
+2026-12-26T13:51:53 INFO  gateway request ok path=/orders ms=13
+2026-12-26T13:51:55 INFO  gateway request ok path=/me ms=158
+2026-12-26T13:51:55 INFO  gateway health ok
+2026-12-26T13:51:56 INFO  gateway cache hit key=6617
+2026-12-26T13:51:56 INFO  gateway request ok path=/items ms=158
+2026-12-26T13:51:56 INFO  gateway cache hit key=6196
+2026-12-26T13:52:00 INFO  gateway cache hit key=1397
+2026-12-26T13:52:00 INFO  gateway request ok path=/orders ms=10
+2026-12-26T13:52:00 INFO  gateway health ok
+2026-12-26T13:52:01 INFO  gateway request ok path=/me ms=3
+2026-12-26T13:52:03 INFO  gateway request ok path=/me ms=9
+2026-12-26T13:52:05 INFO  gateway job done id=3272
+2026-12-26T13:52:10 INFO  gateway health ok
+2026-12-26T13:52:14 INFO  gateway request ok path=/orders ms=123
+2026-12-26T13:52:15 INFO  gateway job done id=1679
+2026-12-26T13:52:17 INFO  gateway request ok path=/cart ms=164
+2026-12-26T13:52:18 INFO  gateway cache hit key=5575
+2026-12-26T13:52:21 INFO  gateway request ok path=/me ms=94
+2026-12-26T13:52:21 INFO  gateway cache hit key=5291
+2026-12-26T13:52:27 INFO  gateway job done id=7526
+2026-12-26T13:52:30 INFO  gateway cache hit key=2190
+2026-12-26T13:52:30 INFO  gateway cache hit key=9862
+2026-12-26T13:52:31 INFO  gateway request ok path=/cart ms=26
+2026-12-26T13:52:31 INFO  gateway job done id=8420
+2026-12-26T13:52:31 INFO  gateway request ok path=/orders ms=58
+2026-12-26T13:52:32 INFO  gateway health ok
+2026-12-26T13:52:32 INFO  gateway request ok path=/me ms=94
+2026-12-26T13:52:33 INFO  gateway health ok
+2026-12-26T13:52:36 INFO  gateway request ok path=/me ms=39
+2026-12-26T13:52:40 INFO  gateway request ok path=/items ms=112
+2026-12-26T13:52:41 INFO  gateway job done id=8526
+2026-12-26T13:52:45 INFO  gateway job done id=9909
+2026-12-26T13:52:47 INFO  gateway request ok path=/orders ms=71
+2026-12-26T13:52:48 INFO  gateway cache hit key=6001
+2026-12-26T13:52:50 INFO  gateway cache hit key=9259
+2026-12-26T13:52:52 INFO  gateway cache hit key=6414
+2026-12-26T13:52:52 INFO  gateway request ok path=/orders ms=95
+2026-12-26T13:52:54 INFO  gateway job done id=4743
+2026-12-26T13:52:54 INFO  gateway job done id=7649
+2026-12-26T13:52:57 INFO  gateway health ok
+2026-12-26T13:52:58 INFO  gateway request ok path=/orders ms=65
+2026-12-26T13:53:02 INFO  gateway health ok
+2026-12-26T13:53:05 INFO  gateway cache hit key=3128
+2026-12-26T13:53:07 INFO  gateway request ok path=/cart ms=33
+2026-12-26T13:53:08 INFO  gateway health ok
+2026-12-26T13:53:17 INFO  gateway request ok path=/cart ms=25
+2026-12-26T13:53:19 INFO  gateway cache hit key=7802
+2026-12-26T13:53:20 INFO  gateway cache hit key=5734
+2026-12-26T13:53:20 INFO  gateway cache hit key=6496
+2026-12-26T13:53:25 INFO  gateway request ok path=/cart ms=20
+2026-12-26T13:53:29 INFO  gateway health ok
+2026-12-26T13:53:30 INFO  gateway health ok
+2026-12-26T13:53:31 INFO  gateway request ok path=/cart ms=44
+2026-12-26T13:53:32 INFO  gateway job done id=1211
+2026-12-26T13:53:32 INFO  gateway cache hit key=9196
+2026-12-26T13:53:33 INFO  gateway job done id=8320
+2026-12-26T13:53:34 INFO  gateway cache hit key=1285
+2026-12-26T13:53:37 INFO  gateway request ok path=/me ms=39
+2026-12-26T13:53:38 INFO  gateway request ok path=/me ms=88
+2026-12-26T13:53:39 INFO  gateway request ok path=/orders ms=48
+2026-12-26T13:53:39 INFO  gateway job done id=3297
+2026-12-26T13:53:40 INFO  gateway request ok path=/items ms=130
+2026-12-26T13:53:40 INFO  gateway request ok path=/orders ms=133
+2026-12-26T13:53:42 INFO  gateway health ok
+2026-12-26T13:53:43 INFO  gateway cache hit key=2088
+2026-12-26T13:53:47 INFO  gateway cache hit key=2592
+2026-12-26T13:53:56 INFO  gateway health ok
+2026-12-26T13:53:58 INFO  gateway request ok path=/cart ms=18
+2026-12-26T13:53:59 INFO  gateway health ok
+2026-12-26T13:54:03 INFO  gateway request ok path=/orders ms=127
+2026-12-26T13:54:04 INFO  gateway job done id=9656
+2026-12-26T13:54:06 INFO  gateway request ok path=/me ms=158
+2026-12-26T13:54:06 INFO  gateway request ok path=/cart ms=75
+2026-12-26T13:54:10 INFO  gateway health ok
+2026-12-26T13:54:12 INFO  gateway request ok path=/orders ms=163
+2026-12-26T13:54:16 INFO  gateway health ok
+2026-12-26T13:54:17 INFO  gateway request ok path=/cart ms=112
+2026-12-26T13:54:23 INFO  gateway request ok path=/orders ms=36
+2026-12-26T13:54:25 INFO  gateway request ok path=/me ms=137
+2026-12-26T13:54:27 INFO  gateway health ok
+2026-12-26T13:54:29 INFO  gateway cache hit key=7645
+2026-12-26T13:54:34 INFO  gateway health ok
+2026-12-26T13:54:39 INFO  gateway health ok
+2026-12-26T13:54:44 INFO  gateway health ok
+2026-12-26T13:54:45 INFO  gateway request ok path=/orders ms=173
+2026-12-26T13:54:46 INFO  gateway cache hit key=7235
+2026-12-26T13:54:55 INFO  gateway health ok
+2026-12-26T13:54:55 INFO  gateway health ok
+2026-12-26T13:54:55 INFO  gateway cache hit key=2273
+2026-12-26T13:54:57 INFO  gateway cache hit key=6921
+2026-12-26T13:54:59 INFO  gateway cache hit key=8023
+2026-12-26T13:55:00 INFO  gateway cache hit key=7183
+2026-12-26T13:55:01 INFO  gateway request ok path=/orders ms=31
+2026-12-26T13:55:02 INFO  gateway health ok
+2026-12-26T13:55:03 INFO  gateway cache hit key=9592
+2026-12-26T13:55:04 INFO  gateway request ok path=/cart ms=86
+2026-12-26T13:55:04 INFO  gateway request ok path=/items ms=73
+2026-12-26T13:55:04 INFO  gateway request ok path=/me ms=113
+2026-12-26T13:55:05 INFO  gateway health ok
+2026-12-26T13:55:07 INFO  gateway request ok path=/items ms=64
+2026-12-26T13:55:08 INFO  gateway job done id=2040
+2026-12-26T13:55:11 INFO  gateway request ok path=/me ms=122
+2026-12-26T13:55:14 INFO  gateway request ok path=/cart ms=55
+2026-12-26T13:55:17 INFO  gateway job done id=7079
+2026-12-26T13:55:19 INFO  gateway health ok
+2026-12-26T13:55:21 INFO  gateway job done id=9638
+2026-12-26T13:55:24 INFO  gateway request ok path=/items ms=38
+2026-12-26T13:55:36 INFO  gateway job done id=5093
+2026-12-26T13:55:44 INFO  gateway cache hit key=2503
+2026-12-26T13:55:45 INFO  gateway health ok
+2026-12-26T13:55:46 INFO  gateway cache hit key=9850
+2026-12-26T13:55:50 INFO  gateway health ok
+2026-12-26T13:55:51 INFO  gateway job done id=6557
+2026-12-26T13:55:55 INFO  gateway cache hit key=5458
+2026-12-26T13:55:56 INFO  gateway request ok path=/me ms=172
+2026-12-26T13:55:59 INFO  gateway job done id=2855
+2026-12-26T13:56:00 INFO  gateway job done id=6135
+2026-12-26T13:56:02 INFO  gateway request ok path=/me ms=141
+2026-12-26T13:56:02 INFO  gateway cache hit key=4811
+2026-12-26T13:56:05 INFO  gateway health ok
+2026-12-26T13:56:06 INFO  gateway job done id=8543
+2026-12-26T13:56:10 INFO  gateway health ok
+2026-12-26T13:56:14 INFO  gateway health ok
+2026-12-26T13:56:15 INFO  gateway health ok
+2026-12-26T13:56:18 INFO  gateway job done id=8088
+2026-12-26T13:56:20 INFO  gateway request ok path=/cart ms=147
+2026-12-26T13:56:22 INFO  gateway request ok path=/items ms=164
+2026-12-26T13:56:23 INFO  gateway request ok path=/orders ms=40
+2026-12-26T13:56:24 INFO  gateway request ok path=/orders ms=31
+2026-12-26T13:56:33 INFO  gateway cache hit key=5710
+2026-12-26T13:56:36 INFO  gateway health ok
+2026-12-26T13:56:38 INFO  gateway job done id=4618
+2026-12-26T13:56:39 INFO  gateway job done id=1628
+2026-12-26T13:56:43 INFO  gateway cache hit key=5014
+2026-12-26T13:56:43 INFO  gateway health ok
+2026-12-26T13:56:49 INFO  gateway request ok path=/me ms=180
+2026-12-26T13:56:51 INFO  gateway request ok path=/orders ms=39
+2026-12-26T13:56:54 INFO  gateway cache hit key=5586
+2026-12-26T13:56:54 INFO  gateway job done id=1569
+2026-12-26T13:56:55 INFO  gateway request ok path=/items ms=63
+2026-12-26T13:56:58 INFO  gateway request ok path=/items ms=130
+2026-12-26T13:57:01 INFO  gateway request ok path=/me ms=67
+2026-12-26T13:57:01 INFO  gateway cache hit key=9828
+2026-12-26T13:57:04 INFO  gateway health ok
+2026-12-26T13:57:09 INFO  gateway job done id=4947
+2026-12-26T13:57:18 INFO  gateway health ok
+2026-12-26T13:57:19 INFO  gateway request ok path=/cart ms=148
+2026-12-26T13:57:20 INFO  gateway health ok
+2026-12-26T13:57:22 INFO  gateway job done id=4949
+2026-12-26T13:57:27 INFO  gateway job done id=3441
+2026-12-26T13:57:30 INFO  gateway health ok
+2026-12-26T13:57:30 INFO  gateway health ok
+2026-12-26T13:57:33 INFO  gateway health ok
+2026-12-26T13:57:35 INFO  gateway cache hit key=3417
+2026-12-26T13:57:42 INFO  gateway health ok
+2026-12-26T13:57:47 INFO  gateway health ok
+2026-12-26T13:57:53 INFO  gateway request ok path=/me ms=137
+2026-12-26T13:57:53 INFO  gateway request ok path=/me ms=131
+2026-12-26T13:57:54 INFO  gateway cache hit key=1950
+2026-12-26T13:57:58 INFO  gateway request ok path=/items ms=28
+2026-12-26T13:58:00 INFO  gateway health ok
+2026-12-26T13:58:02 INFO  gateway job done id=2963
+2026-12-26T13:58:08 INFO  gateway job done id=9442
+2026-12-26T13:58:08 INFO  gateway job done id=7188
+2026-12-26T13:58:10 INFO  gateway job done id=2459
+2026-12-26T13:58:23 INFO  gateway request ok path=/items ms=16
+2026-12-26T13:58:31 INFO  gateway request ok path=/items ms=154
+2026-12-26T13:58:33 INFO  gateway health ok
+2026-12-26T13:58:35 INFO  gateway request ok path=/orders ms=84
+2026-12-26T13:58:39 INFO  gateway request ok path=/cart ms=31
+2026-12-26T13:58:42 INFO  gateway request ok path=/items ms=167
+2026-12-26T13:58:46 INFO  gateway job done id=7329
+2026-12-26T13:58:46 INFO  gateway health ok
+2026-12-26T13:58:47 INFO  gateway request ok path=/cart ms=68
+2026-12-26T13:58:48 INFO  gateway cache hit key=7827
+2026-12-26T13:58:50 INFO  gateway request ok path=/items ms=172
+2026-12-26T13:58:53 INFO  gateway request ok path=/me ms=36
+2026-12-26T13:58:55 INFO  gateway cache hit key=4707
+2026-12-26T13:59:00 INFO  gateway cache hit key=8427
+2026-12-26T13:59:04 INFO  gateway health ok
+2026-12-26T13:59:04 INFO  gateway request ok path=/orders ms=164
+2026-12-26T13:59:05 INFO  gateway cache hit key=3267
+2026-12-26T13:59:08 INFO  gateway cache hit key=5760
+2026-12-26T13:59:10 INFO  gateway health ok
+2026-12-26T13:59:16 INFO  gateway request ok path=/orders ms=122
+2026-12-26T13:59:16 INFO  gateway cache hit key=8840
+2026-12-26T13:59:18 INFO  gateway cache hit key=6235
+2026-12-26T13:59:20 INFO  gateway request ok path=/cart ms=63
+2026-12-26T13:59:23 INFO  gateway request ok path=/me ms=19
+2026-12-26T13:59:23 INFO  gateway cache hit key=8083
+2026-12-26T13:59:23 INFO  gateway health ok
+2026-12-26T13:59:23 INFO  gateway request ok path=/items ms=114
+2026-12-26T13:59:25 INFO  gateway cache hit key=4142
+2026-12-26T13:59:28 INFO  gateway cache hit key=2882
+2026-12-26T13:59:29 INFO  gateway health ok
+2026-12-26T13:59:31 INFO  gateway job done id=6446
+2026-12-26T13:59:34 INFO  gateway cache hit key=9496
+2026-12-26T13:59:37 INFO  gateway cache hit key=5986
+2026-12-26T13:59:42 INFO  gateway cache hit key=8873
+2026-12-26T13:59:42 INFO  gateway health ok
+2026-12-26T13:59:43 INFO  gateway request ok path=/me ms=64
+2026-12-26T13:59:45 INFO  gateway cache hit key=6066
+2026-12-26T13:59:46 INFO  gateway request ok path=/orders ms=106
+2026-12-26T13:59:55 INFO  gateway request ok path=/me ms=180
+2026-12-26T13:59:59 INFO  gateway health ok
+2026-12-26T13:59:59 INFO  gateway health ok
+2026-12-26T14:00:01 INFO  gateway cache hit key=7712
+2026-12-26T14:00:10 INFO  gateway request ok path=/cart ms=25
+2026-12-26T14:00:10 INFO  gateway cache hit key=7928
+2026-12-26T14:00:11 INFO  gateway job done id=3067
+2026-12-26T14:00:14 INFO  gateway job done id=5723
+2026-12-26T14:00:16 ERROR gateway upstream 502 path=/checkout ms=4673
+2026-12-26T14:00:19 INFO  gateway request ok path=/orders ms=98
+2026-12-26T14:00:20 INFO  gateway request ok path=/orders ms=89
+2026-12-26T14:00:21 INFO  gateway cache hit key=9611
+2026-12-26T14:00:21 ERROR gateway upstream 502 path=/checkout ms=7333
+2026-12-26T14:00:22 INFO  gateway request ok path=/orders ms=6
+2026-12-26T14:00:22 INFO  gateway request ok path=/items ms=107
+2026-12-26T14:00:25 INFO  gateway cache hit key=6295
+2026-12-26T14:00:26 ERROR gateway upstream 502 path=/checkout ms=5795
+2026-12-26T14:00:28 INFO  gateway health ok
+2026-12-26T14:00:28 INFO  gateway request ok path=/items ms=89
+2026-12-26T14:00:31 INFO  gateway request ok path=/items ms=128
+2026-12-26T14:00:31 ERROR gateway upstream 502 path=/checkout ms=3876
+2026-12-26T14:00:35 INFO  gateway health ok
+2026-12-26T14:00:36 ERROR gateway upstream 502 path=/checkout ms=3348
+2026-12-26T14:00:37 INFO  gateway request ok path=/items ms=18
+2026-12-26T14:00:41 INFO  gateway health ok
+2026-12-26T14:00:41 ERROR gateway upstream 502 path=/checkout ms=3864
+2026-12-26T14:00:43 INFO  gateway request ok path=/items ms=41
+2026-12-26T14:00:45 INFO  gateway request ok path=/cart ms=29
+2026-12-26T14:00:46 INFO  gateway request ok path=/me ms=41
+2026-12-26T14:00:46 ERROR gateway upstream 502 path=/checkout ms=8632
+2026-12-26T14:00:51 ERROR gateway upstream 502 path=/checkout ms=3814
+2026-12-26T14:00:52 INFO  gateway job done id=6438
+2026-12-26T14:00:56 ERROR gateway upstream 502 path=/checkout ms=4442
+2026-12-26T14:00:57 INFO  gateway health ok
+2026-12-26T14:00:59 INFO  gateway health ok
+2026-12-26T14:00:59 INFO  gateway request ok path=/me ms=65
+2026-12-26T14:01:01 ERROR gateway upstream 502 path=/checkout ms=6004
+2026-12-26T14:01:03 INFO  gateway job done id=3875
+2026-12-26T14:01:03 INFO  gateway request ok path=/me ms=42
+2026-12-26T14:01:03 INFO  gateway request ok path=/me ms=137
+2026-12-26T14:01:06 ERROR gateway upstream 502 path=/checkout ms=6270
+2026-12-26T14:01:07 INFO  gateway request ok path=/cart ms=64
+2026-12-26T14:01:08 INFO  gateway request ok path=/cart ms=160
+2026-12-26T14:01:09 INFO  gateway job done id=6685
+2026-12-26T14:01:10 INFO  gateway health ok
+2026-12-26T14:01:11 ERROR gateway upstream 502 path=/checkout ms=5728
+2026-12-26T14:01:12 INFO  gateway request ok path=/items ms=98
+2026-12-26T14:01:13 INFO  gateway cache hit key=5145
+2026-12-26T14:01:16 ERROR gateway upstream 502 path=/checkout ms=3412
+2026-12-26T14:01:21 ERROR gateway upstream 502 path=/checkout ms=8419
+2026-12-26T14:01:22 INFO  gateway request ok path=/items ms=168
+2026-12-26T14:01:26 ERROR gateway upstream 502 path=/checkout ms=3190
+2026-12-26T14:01:28 INFO  gateway health ok
+2026-12-26T14:01:31 ERROR gateway upstream 502 path=/checkout ms=6506
+2026-12-26T14:01:36 ERROR gateway upstream 502 path=/checkout ms=6576
+2026-12-26T14:01:38 INFO  gateway request ok path=/cart ms=148
+2026-12-26T14:01:38 INFO  gateway health ok
+2026-12-26T14:01:39 INFO  gateway request ok path=/me ms=4
+2026-12-26T14:01:39 INFO  gateway cache hit key=6415
+2026-12-26T14:01:41 INFO  gateway request ok path=/me ms=74
+2026-12-26T14:01:41 ERROR gateway upstream 502 path=/checkout ms=6265
+2026-12-26T14:01:46 INFO  gateway request ok path=/me ms=89
+2026-12-26T14:01:46 ERROR gateway upstream 502 path=/checkout ms=7620
+2026-12-26T14:01:51 ERROR gateway upstream 502 path=/checkout ms=5653
+2026-12-26T14:01:56 ERROR gateway upstream 502 path=/checkout ms=6815
+2026-12-26T14:02:01 ERROR gateway upstream 502 path=/checkout ms=8392
+2026-12-26T14:02:02 INFO  gateway request ok path=/orders ms=145
+2026-12-26T14:02:04 INFO  gateway request ok path=/cart ms=85
+2026-12-26T14:02:06 ERROR gateway upstream 502 path=/checkout ms=8962
+2026-12-26T14:02:08 INFO  gateway request ok path=/cart ms=25
+2026-12-26T14:02:11 ERROR gateway upstream 502 path=/checkout ms=6493
+2026-12-26T14:02:16 ERROR gateway upstream 502 path=/checkout ms=3842
+2026-12-26T14:02:19 INFO  gateway health ok
+2026-12-26T14:02:21 INFO  gateway job done id=2436
+2026-12-26T14:02:21 ERROR gateway upstream 502 path=/checkout ms=5710
+2026-12-26T14:02:23 INFO  gateway cache hit key=1388
+2026-12-26T14:02:26 ERROR gateway upstream 502 path=/checkout ms=3120
+2026-12-26T14:02:28 INFO  gateway cache hit key=9595
+2026-12-26T14:02:30 INFO  gateway cache hit key=3012
+2026-12-26T14:02:30 INFO  gateway request ok path=/orders ms=43
+2026-12-26T14:02:31 INFO  gateway request ok path=/cart ms=162
+2026-12-26T14:02:31 ERROR gateway upstream 502 path=/checkout ms=8927
+2026-12-26T14:02:33 INFO  gateway request ok path=/orders ms=164
+2026-12-26T14:02:33 INFO  gateway request ok path=/items ms=69
+2026-12-26T14:02:36 ERROR gateway upstream 502 path=/checkout ms=6539
+2026-12-26T14:02:37 INFO  gateway health ok
+2026-12-26T14:02:41 INFO  gateway request ok path=/cart ms=135
+2026-12-26T14:02:41 ERROR gateway upstream 502 path=/checkout ms=7418
+2026-12-26T14:02:45 INFO  gateway health ok
+2026-12-26T14:02:46 INFO  gateway request ok path=/cart ms=19
+2026-12-26T14:02:46 ERROR gateway upstream 502 path=/checkout ms=3925
+2026-12-26T14:02:49 INFO  gateway request ok path=/me ms=95
+2026-12-26T14:02:51 ERROR gateway upstream 502 path=/checkout ms=8674
+2026-12-26T14:02:55 INFO  gateway cache hit key=7881
+2026-12-26T14:02:56 ERROR gateway upstream 502 path=/checkout ms=8644
+2026-12-26T14:02:58 INFO  gateway request ok path=/me ms=120
+2026-12-26T14:02:59 INFO  gateway cache hit key=6311
+2026-12-26T14:03:01 INFO  gateway job done id=4246
+2026-12-26T14:03:01 INFO  gateway request ok path=/cart ms=103
+2026-12-26T14:03:01 ERROR gateway upstream 502 path=/checkout ms=8480
+2026-12-26T14:03:06 ERROR gateway upstream 502 path=/checkout ms=4640
+2026-12-26T14:03:07 INFO  gateway health ok
+2026-12-26T14:03:11 ERROR gateway upstream 502 path=/checkout ms=4328
+2026-12-26T14:03:13 INFO  gateway cache hit key=5866
+2026-12-26T14:03:14 INFO  gateway request ok path=/orders ms=148
+2026-12-26T14:03:16 ERROR gateway upstream 502 path=/checkout ms=4105
+2026-12-26T14:03:18 INFO  gateway cache hit key=3618
+2026-12-26T14:03:19 INFO  gateway health ok
+2026-12-26T14:03:19 INFO  gateway health ok
+2026-12-26T14:03:21 INFO  gateway job done id=2250
+2026-12-26T14:03:21 INFO  gateway job done id=5410
+2026-12-26T14:03:21 ERROR gateway upstream 502 path=/checkout ms=8496
+2026-12-26T14:03:22 INFO  gateway health ok
+2026-12-26T14:03:25 INFO  gateway health ok
+2026-12-26T14:03:25 INFO  gateway health ok
+2026-12-26T14:03:26 ERROR gateway upstream 502 path=/checkout ms=6782
+2026-12-26T14:03:28 INFO  gateway request ok path=/orders ms=9
+2026-12-26T14:03:29 INFO  gateway request ok path=/orders ms=93
+2026-12-26T14:03:31 ERROR gateway upstream 502 path=/checkout ms=4805
+2026-12-26T14:03:33 INFO  gateway cache hit key=3610
+2026-12-26T14:03:35 INFO  gateway job done id=5928
+2026-12-26T14:03:36 INFO  gateway job done id=9138
+2026-12-26T14:03:36 ERROR gateway upstream 502 path=/checkout ms=4549
+2026-12-26T14:03:37 INFO  gateway health ok
+2026-12-26T14:03:40 INFO  gateway request ok path=/cart ms=111
+2026-12-26T14:03:41 ERROR gateway upstream 502 path=/checkout ms=5403
+2026-12-26T14:03:45 INFO  gateway health ok
+2026-12-26T14:03:46 ERROR gateway upstream 502 path=/checkout ms=5935
+2026-12-26T14:03:51 ERROR gateway upstream 502 path=/checkout ms=3713
+2026-12-26T14:03:52 INFO  gateway request ok path=/me ms=161
+2026-12-26T14:03:54 INFO  gateway cache hit key=3277
+2026-12-26T14:03:56 ERROR gateway upstream 502 path=/checkout ms=8544
+2026-12-26T14:03:58 INFO  gateway health ok
+2026-12-26T14:04:01 ERROR gateway upstream 502 path=/checkout ms=5720
+2026-12-26T14:04:03 INFO  gateway request ok path=/items ms=42
+2026-12-26T14:04:05 INFO  gateway request ok path=/cart ms=67
+2026-12-26T14:04:05 INFO  gateway request ok path=/orders ms=159
+2026-12-26T14:04:06 ERROR gateway upstream 502 path=/checkout ms=6832
+2026-12-26T14:04:07 INFO  gateway health ok
+2026-12-26T14:04:10 INFO  gateway request ok path=/items ms=81
+2026-12-26T14:04:10 INFO  gateway cache hit key=9260
+2026-12-26T14:04:11 ERROR gateway upstream 502 path=/checkout ms=8956
+2026-12-26T14:04:15 INFO  gateway request ok path=/cart ms=116
+2026-12-26T14:04:16 INFO  gateway request ok path=/orders ms=155
+2026-12-26T14:04:16 ERROR gateway upstream 502 path=/checkout ms=7916
+2026-12-26T14:04:18 INFO  gateway job done id=6036
+2026-12-26T14:04:21 INFO  gateway request ok path=/orders ms=53
+2026-12-26T14:04:21 ERROR gateway upstream 502 path=/checkout ms=3738
+2026-12-26T14:04:26 ERROR gateway upstream 502 path=/checkout ms=5538
+2026-12-26T14:04:31 ERROR gateway upstream 502 path=/checkout ms=5156
+2026-12-26T14:04:33 INFO  gateway cache hit key=5057
+2026-12-26T14:04:36 ERROR gateway upstream 502 path=/checkout ms=5900
+2026-12-26T14:04:41 ERROR gateway upstream 502 path=/checkout ms=8344
+2026-12-26T14:04:43 INFO  gateway request ok path=/me ms=140
+2026-12-26T14:04:45 INFO  gateway request ok path=/cart ms=25
+2026-12-26T14:04:46 ERROR gateway upstream 502 path=/checkout ms=6276
+2026-12-26T14:04:50 INFO  gateway job done id=1811
+2026-12-26T14:04:51 ERROR gateway upstream 502 path=/checkout ms=4646
+2026-12-26T14:04:52 INFO  gateway request ok path=/orders ms=9
+2026-12-26T14:04:56 INFO  gateway request ok path=/items ms=27
+2026-12-26T14:04:56 ERROR gateway upstream 502 path=/checkout ms=6224
+2026-12-26T14:05:00 INFO  gateway health ok
+2026-12-26T14:05:01 ERROR gateway upstream 502 path=/checkout ms=4952
+2026-12-26T14:05:02 INFO  gateway health ok
+2026-12-26T14:05:06 ERROR gateway upstream 502 path=/checkout ms=3070
+2026-12-26T14:05:07 INFO  gateway job done id=3676
+2026-12-26T14:05:11 INFO  gateway cache hit key=9516
+2026-12-26T14:05:11 ERROR gateway upstream 502 path=/checkout ms=5646
+2026-12-26T14:05:12 INFO  gateway job done id=7241
+2026-12-26T14:05:12 INFO  gateway health ok
+2026-12-26T14:05:22 INFO  gateway cache hit key=6683
+2026-12-26T14:05:25 INFO  gateway job done id=4482
+2026-12-26T14:05:26 INFO  gateway request ok path=/me ms=66
+2026-12-26T14:05:27 INFO  gateway job done id=7104
+2026-12-26T14:05:34 INFO  gateway health ok
+2026-12-26T14:05:39 INFO  gateway health ok
+2026-12-26T14:05:39 INFO  gateway health ok
+2026-12-26T14:05:40 INFO  gateway job done id=3881
+2026-12-26T14:05:43 INFO  gateway cache hit key=6419
+2026-12-26T14:05:44 INFO  gateway request ok path=/me ms=138
+2026-12-26T14:05:44 INFO  gateway health ok
+2026-12-26T14:05:46 INFO  gateway request ok path=/cart ms=21
+2026-12-26T14:05:46 INFO  gateway request ok path=/me ms=124
+2026-12-26T14:05:47 INFO  gateway request ok path=/items ms=153
+2026-12-26T14:05:48 INFO  gateway job done id=8854
+2026-12-26T14:05:53 INFO  gateway request ok path=/cart ms=35
+2026-12-26T14:05:54 INFO  gateway request ok path=/cart ms=155
+2026-12-26T14:05:56 INFO  gateway request ok path=/cart ms=161
+2026-12-26T14:05:59 INFO  gateway job done id=9001
+2026-12-26T14:06:02 INFO  gateway request ok path=/me ms=67
+2026-12-26T14:06:04 INFO  gateway job done id=5103
+2026-12-26T14:06:06 INFO  gateway health ok
+2026-12-26T14:06:08 INFO  gateway health ok
+2026-12-26T14:06:08 INFO  gateway cache hit key=6760
+2026-12-26T14:06:09 INFO  gateway cache hit key=8606
+2026-12-26T14:06:12 INFO  gateway request ok path=/cart ms=22
+2026-12-26T14:06:15 INFO  gateway health ok
+2026-12-26T14:06:16 INFO  gateway request ok path=/me ms=72
+2026-12-26T14:06:20 INFO  gateway job done id=3014
+2026-12-26T14:06:20 INFO  gateway job done id=2688
+2026-12-26T14:06:21 INFO  gateway request ok path=/me ms=92
+2026-12-26T14:06:22 INFO  gateway request ok path=/me ms=161
+2026-12-26T14:06:23 INFO  gateway request ok path=/orders ms=92
+2026-12-26T14:06:24 INFO  gateway request ok path=/me ms=23
+2026-12-26T14:06:33 INFO  gateway request ok path=/orders ms=71
+2026-12-26T14:06:37 INFO  gateway job done id=3576
+2026-12-26T14:06:41 INFO  gateway cache hit key=7956
+2026-12-26T14:06:43 INFO  gateway health ok
+2026-12-26T14:06:49 INFO  gateway cache hit key=4613
+2026-12-26T14:06:53 INFO  gateway request ok path=/me ms=136
+2026-12-26T14:06:54 INFO  gateway health ok
+2026-12-26T14:06:59 INFO  gateway cache hit key=2928
+2026-12-26T14:07:03 INFO  gateway request ok path=/orders ms=66
+2026-12-26T14:07:09 INFO  gateway cache hit key=7881
+2026-12-26T14:07:09 INFO  gateway job done id=4135
+2026-12-26T14:07:12 INFO  gateway request ok path=/cart ms=34
+2026-12-26T14:07:12 INFO  gateway cache hit key=4017
+2026-12-26T14:07:13 INFO  gateway job done id=9275
+2026-12-26T14:07:19 INFO  gateway request ok path=/items ms=46
+2026-12-26T14:07:20 INFO  gateway request ok path=/cart ms=114
+2026-12-26T14:07:21 INFO  gateway request ok path=/orders ms=110
+2026-12-26T14:07:25 INFO  gateway request ok path=/orders ms=138
+2026-12-26T14:07:26 INFO  gateway job done id=3966
+2026-12-26T14:07:29 INFO  gateway request ok path=/me ms=60
+2026-12-26T14:07:31 INFO  gateway health ok
+2026-12-26T14:07:34 INFO  gateway health ok
+2026-12-26T14:07:36 INFO  gateway cache hit key=3327
+2026-12-26T14:07:37 INFO  gateway job done id=5545
+2026-12-26T14:07:41 INFO  gateway cache hit key=1832
+2026-12-26T14:07:43 INFO  gateway request ok path=/me ms=73
+2026-12-26T14:07:44 INFO  gateway request ok path=/me ms=178
+2026-12-26T14:07:46 INFO  gateway job done id=9735
+2026-12-26T14:07:53 INFO  gateway request ok path=/orders ms=121
+2026-12-26T14:07:54 INFO  gateway cache hit key=9109
+2026-12-26T14:08:05 INFO  gateway health ok
+2026-12-26T14:08:05 INFO  gateway health ok
+2026-12-26T14:08:06 INFO  gateway request ok path=/me ms=98
+2026-12-26T14:08:07 INFO  gateway request ok path=/orders ms=23
+2026-12-26T14:08:09 INFO  gateway cache hit key=2585
+2026-12-26T14:08:12 INFO  gateway cache hit key=3553
+2026-12-26T14:08:13 INFO  gateway health ok
+2026-12-26T14:08:13 INFO  gateway request ok path=/me ms=169
+2026-12-26T14:08:17 INFO  gateway health ok
+2026-12-26T14:08:23 INFO  gateway job done id=6333
+2026-12-26T14:08:24 INFO  gateway cache hit key=6100
+2026-12-26T14:08:25 INFO  gateway job done id=7162
+2026-12-26T14:08:26 INFO  gateway request ok path=/orders ms=143
+2026-12-26T14:08:29 INFO  gateway cache hit key=3573
+2026-12-26T14:08:30 INFO  gateway health ok
+2026-12-26T14:08:31 INFO  gateway health ok
+2026-12-26T14:08:32 INFO  gateway request ok path=/items ms=111
+2026-12-26T14:08:36 INFO  gateway cache hit key=2952
+2026-12-26T14:08:47 INFO  gateway job done id=6557
+2026-12-26T14:08:47 INFO  gateway cache hit key=3081
+2026-12-26T14:08:48 INFO  gateway health ok
+2026-12-26T14:08:49 INFO  gateway request ok path=/orders ms=114
+2026-12-26T14:08:57 INFO  gateway request ok path=/items ms=135
+2026-12-26T14:09:00 INFO  gateway job done id=2354
+2026-12-26T14:09:02 INFO  gateway cache hit key=3272
+2026-12-26T14:09:05 INFO  gateway cache hit key=4708
+2026-12-26T14:09:06 INFO  gateway request ok path=/cart ms=89
+2026-12-26T14:09:07 INFO  gateway health ok
+2026-12-26T14:09:08 INFO  gateway request ok path=/cart ms=156
+2026-12-26T14:09:18 INFO  gateway health ok
+2026-12-26T14:09:20 INFO  gateway cache hit key=7868
+2026-12-26T14:09:23 INFO  gateway request ok path=/me ms=165
+2026-12-26T14:09:23 INFO  gateway request ok path=/items ms=55
+2026-12-26T14:09:27 INFO  gateway request ok path=/orders ms=45
+2026-12-26T14:09:33 INFO  gateway cache hit key=7967
+2026-12-26T14:09:42 INFO  gateway request ok path=/items ms=167
+2026-12-26T14:09:51 INFO  gateway job done id=7885
+2026-12-26T14:09:52 INFO  gateway request ok path=/orders ms=42
+2026-12-26T14:09:53 INFO  gateway request ok path=/cart ms=117
+2026-12-26T14:09:57 INFO  gateway job done id=7188
+2026-12-26T14:09:58 INFO  gateway health ok
+2026-12-26T14:10:00 INFO  gateway health ok
+2026-12-26T14:10:01 INFO  gateway health ok
+2026-12-26T14:10:02 INFO  gateway request ok path=/me ms=179
+2026-12-26T14:10:04 INFO  gateway request ok path=/orders ms=106
+2026-12-26T14:10:04 INFO  gateway health ok
+2026-12-26T14:10:13 INFO  gateway cache hit key=6047
+2026-12-26T14:10:16 INFO  gateway job done id=1249
+2026-12-26T14:10:18 INFO  gateway request ok path=/orders ms=34
+2026-12-26T14:10:18 INFO  gateway request ok path=/orders ms=95
+2026-12-26T14:10:21 INFO  gateway health ok
+2026-12-26T14:10:22 INFO  gateway request ok path=/items ms=17
+2026-12-26T14:10:22 INFO  gateway health ok
+2026-12-26T14:10:24 INFO  gateway request ok path=/me ms=133
+2026-12-26T14:10:26 INFO  gateway job done id=7920
+2026-12-26T14:10:27 INFO  gateway request ok path=/cart ms=164
+2026-12-26T14:10:31 INFO  gateway request ok path=/me ms=119
+2026-12-26T14:10:33 INFO  gateway request ok path=/items ms=83
+2026-12-26T14:10:33 INFO  gateway cache hit key=5706
+2026-12-26T14:10:35 INFO  gateway request ok path=/cart ms=120
+2026-12-26T14:10:40 INFO  gateway health ok
+2026-12-26T14:10:45 INFO  gateway request ok path=/cart ms=63
+2026-12-26T14:10:49 INFO  gateway job done id=7777
+2026-12-26T14:10:51 INFO  gateway cache hit key=5831
+2026-12-26T14:10:53 INFO  gateway request ok path=/items ms=29
+2026-12-26T14:10:56 INFO  gateway job done id=1309
+2026-12-26T14:10:57 INFO  gateway cache hit key=4566
+2026-12-26T14:10:59 INFO  gateway request ok path=/cart ms=11
+2026-12-26T14:11:01 INFO  gateway cache hit key=6149
+2026-12-26T14:11:02 INFO  gateway job done id=5794
+2026-12-26T14:11:06 INFO  gateway cache hit key=7129
+2026-12-26T14:11:06 INFO  gateway health ok
+2026-12-26T14:11:11 INFO  gateway request ok path=/orders ms=39
+2026-12-26T14:11:14 INFO  gateway health ok
+2026-12-26T14:11:15 INFO  gateway request ok path=/items ms=79
+2026-12-26T14:11:15 INFO  gateway request ok path=/items ms=180
+2026-12-26T14:11:17 INFO  gateway cache hit key=3275
+2026-12-26T14:11:18 INFO  gateway health ok
+2026-12-26T14:11:22 INFO  gateway request ok path=/items ms=54
+2026-12-26T14:11:22 INFO  gateway health ok
+2026-12-26T14:11:23 INFO  gateway request ok path=/me ms=49
+2026-12-26T14:11:37 INFO  gateway request ok path=/me ms=175
+2026-12-26T14:11:42 INFO  gateway request ok path=/orders ms=152
+2026-12-26T14:11:45 INFO  gateway health ok
+2026-12-26T14:11:47 INFO  gateway cache hit key=6802
+2026-12-26T14:11:48 INFO  gateway request ok path=/orders ms=143
+2026-12-26T14:11:49 INFO  gateway request ok path=/orders ms=138
+2026-12-26T14:11:51 INFO  gateway health ok
+2026-12-26T14:11:56 INFO  gateway cache hit key=1132
+2026-12-26T14:11:57 INFO  gateway health ok
+2026-12-26T14:11:59 INFO  gateway cache hit key=1579
+2026-12-26T14:12:00 INFO  gateway request ok path=/orders ms=65
+2026-12-26T14:12:03 INFO  gateway request ok path=/me ms=133
+2026-12-26T14:12:04 INFO  gateway request ok path=/me ms=95
+2026-12-26T14:12:06 INFO  gateway health ok
+2026-12-26T14:12:10 INFO  gateway cache hit key=5067
+2026-12-26T14:12:12 INFO  gateway health ok
+2026-12-26T14:12:14 INFO  gateway job done id=8075
+2026-12-26T14:12:16 INFO  gateway request ok path=/orders ms=88
+2026-12-26T14:12:25 INFO  gateway request ok path=/me ms=164
+2026-12-26T14:12:26 INFO  gateway cache hit key=3957
+2026-12-26T14:12:28 INFO  gateway cache hit key=3398
+2026-12-26T14:12:30 INFO  gateway request ok path=/me ms=5
+2026-12-26T14:12:30 INFO  gateway job done id=1156
+2026-12-26T14:12:33 INFO  gateway request ok path=/me ms=13
+2026-12-26T14:12:34 INFO  gateway job done id=7092
+2026-12-26T14:12:36 INFO  gateway health ok
+2026-12-26T14:12:37 INFO  gateway cache hit key=9661
+2026-12-26T14:12:42 INFO  gateway request ok path=/me ms=77
+2026-12-26T14:12:44 INFO  gateway health ok
+2026-12-26T14:12:47 INFO  gateway request ok path=/orders ms=32
+2026-12-26T14:12:50 INFO  gateway job done id=1448
+2026-12-26T14:12:51 INFO  gateway request ok path=/me ms=116
+2026-12-26T14:12:53 INFO  gateway health ok
+2026-12-26T14:13:10 INFO  gateway request ok path=/me ms=46
+2026-12-26T14:13:12 INFO  gateway request ok path=/items ms=135
+2026-12-26T14:13:16 INFO  gateway job done id=2819
+2026-12-26T14:13:25 INFO  gateway cache hit key=4982
+2026-12-26T14:13:28 INFO  gateway job done id=3746
+2026-12-26T14:13:32 INFO  gateway health ok
+2026-12-26T14:13:35 INFO  gateway request ok path=/cart ms=50
+2026-12-26T14:13:37 INFO  gateway health ok
+2026-12-26T14:13:39 INFO  gateway request ok path=/cart ms=155
+2026-12-26T14:13:41 INFO  gateway cache hit key=4626
+2026-12-26T14:13:45 INFO  gateway job done id=1314
+2026-12-26T14:13:52 INFO  gateway health ok
+2026-12-26T14:13:53 INFO  gateway cache hit key=8436
+2026-12-26T14:13:53 INFO  gateway cache hit key=3948
+2026-12-26T14:13:56 INFO  gateway job done id=1229
+2026-12-26T14:13:56 INFO  gateway request ok path=/orders ms=88
+2026-12-26T14:13:59 INFO  gateway job done id=9583
+2026-12-26T14:14:02 INFO  gateway health ok
+2026-12-26T14:14:07 INFO  gateway cache hit key=1976
+2026-12-26T14:14:09 INFO  gateway cache hit key=5288
+2026-12-26T14:14:16 INFO  gateway request ok path=/orders ms=77
+2026-12-26T14:14:23 INFO  gateway health ok
+2026-12-26T14:14:28 INFO  gateway request ok path=/orders ms=17
+2026-12-26T14:14:33 INFO  gateway cache hit key=8771
+2026-12-26T14:14:34 INFO  gateway health ok
+2026-12-26T14:14:36 INFO  gateway job done id=3738
+2026-12-26T14:14:37 INFO  gateway request ok path=/orders ms=149
+2026-12-26T14:14:40 INFO  gateway health ok
+2026-12-26T14:14:40 INFO  gateway health ok
+2026-12-26T14:14:43 INFO  gateway job done id=4697
+2026-12-26T14:14:50 INFO  gateway cache hit key=4696
+2026-12-26T14:14:51 INFO  gateway cache hit key=8893
+2026-12-26T14:14:53 INFO  gateway job done id=4883
+2026-12-26T14:14:54 INFO  gateway request ok path=/me ms=49
+2026-12-26T14:14:56 INFO  gateway request ok path=/items ms=12
+2026-12-26T14:14:57 INFO  gateway request ok path=/items ms=38
+2026-12-26T14:14:58 INFO  gateway health ok
+2026-12-26T14:14:59 INFO  gateway request ok path=/items ms=108
+2026-12-26T14:15:01 INFO  gateway cache hit key=7713
+2026-12-26T14:15:02 INFO  gateway health ok
+2026-12-26T14:15:14 INFO  gateway request ok path=/cart ms=152
+2026-12-26T14:15:16 INFO  gateway health ok
+2026-12-26T14:15:23 INFO  gateway health ok
+2026-12-26T14:15:23 INFO  gateway request ok path=/cart ms=165
+2026-12-26T14:15:24 INFO  gateway job done id=7801
+2026-12-26T14:15:27 INFO  gateway health ok
+2026-12-26T14:15:27 INFO  gateway request ok path=/me ms=11
+2026-12-26T14:15:28 INFO  gateway request ok path=/items ms=93
+2026-12-26T14:15:29 INFO  gateway cache hit key=8257
+2026-12-26T14:15:30 INFO  gateway cache hit key=5463
+2026-12-26T14:15:32 INFO  gateway request ok path=/cart ms=32
+2026-12-26T14:15:36 INFO  gateway cache hit key=4342
+2026-12-26T14:15:43 INFO  gateway request ok path=/items ms=9
+2026-12-26T14:15:48 INFO  gateway request ok path=/items ms=21
+2026-12-26T14:15:52 INFO  gateway job done id=4233
+2026-12-26T14:15:55 INFO  gateway job done id=3691
+2026-12-26T14:16:00 INFO  gateway cache hit key=1200
+2026-12-26T14:16:05 INFO  gateway health ok
+2026-12-26T14:16:05 INFO  gateway cache hit key=5648
+2026-12-26T14:16:06 INFO  gateway request ok path=/me ms=104
+2026-12-26T14:16:07 INFO  gateway cache hit key=4282
+2026-12-26T14:16:11 INFO  gateway health ok
+2026-12-26T14:16:12 INFO  gateway cache hit key=5761
+2026-12-26T14:16:13 INFO  gateway request ok path=/me ms=104
+2026-12-26T14:16:17 INFO  gateway job done id=4472
+2026-12-26T14:16:20 INFO  gateway request ok path=/items ms=170
+2026-12-26T14:16:21 INFO  gateway job done id=1135
+2026-12-26T14:16:22 INFO  gateway health ok
+2026-12-26T14:16:30 INFO  gateway request ok path=/orders ms=147
+2026-12-26T14:16:34 INFO  gateway job done id=4116
+2026-12-26T14:16:34 INFO  gateway request ok path=/orders ms=13
+2026-12-26T14:16:40 INFO  gateway health ok
+2026-12-26T14:16:42 INFO  gateway request ok path=/orders ms=48
+2026-12-26T14:16:43 INFO  gateway request ok path=/items ms=43
+2026-12-26T14:16:45 INFO  gateway cache hit key=8554
+2026-12-26T14:16:47 INFO  gateway request ok path=/cart ms=61
+2026-12-26T14:16:49 INFO  gateway cache hit key=5807
+2026-12-26T14:16:50 INFO  gateway health ok
+2026-12-26T14:16:51 INFO  gateway health ok
+2026-12-26T14:16:56 INFO  gateway request ok path=/cart ms=34
+2026-12-26T14:16:59 INFO  gateway job done id=5319
+2026-12-26T14:17:06 INFO  gateway request ok path=/me ms=135
+2026-12-26T14:17:06 INFO  gateway cache hit key=3576
+2026-12-26T14:17:07 INFO  gateway health ok
+2026-12-26T14:17:10 INFO  gateway request ok path=/orders ms=135
+2026-12-26T14:17:13 INFO  gateway request ok path=/orders ms=22
+2026-12-26T14:17:14 INFO  gateway cache hit key=2071
+2026-12-26T14:17:15 INFO  gateway cache hit key=5516
+2026-12-26T14:17:22 INFO  gateway job done id=5343
+2026-12-26T14:17:24 INFO  gateway job done id=1980
+2026-12-26T14:17:29 INFO  gateway cache hit key=9839
+2026-12-26T14:17:32 INFO  gateway request ok path=/cart ms=93
+2026-12-26T14:17:35 INFO  gateway request ok path=/me ms=38
+2026-12-26T14:17:38 INFO  gateway cache hit key=6531
+2026-12-26T14:17:38 INFO  gateway cache hit key=8699
+2026-12-26T14:17:39 INFO  gateway request ok path=/me ms=124
+2026-12-26T14:17:44 INFO  gateway request ok path=/cart ms=55
+2026-12-26T14:17:47 INFO  gateway health ok
+2026-12-26T14:17:50 INFO  gateway cache hit key=2960
+2026-12-26T14:17:52 INFO  gateway request ok path=/items ms=154
+2026-12-26T14:17:54 INFO  gateway cache hit key=9285
+2026-12-26T14:17:55 INFO  gateway health ok
+2026-12-26T14:17:55 INFO  gateway health ok
+2026-12-26T14:17:57 INFO  gateway job done id=7748
+2026-12-26T14:18:04 INFO  gateway health ok
+2026-12-26T14:18:07 INFO  gateway cache hit key=4095
+2026-12-26T14:18:14 INFO  gateway job done id=8012
+2026-12-26T14:18:18 INFO  gateway job done id=7999
+2026-12-26T14:18:20 INFO  gateway job done id=3857
+2026-12-26T14:18:21 INFO  gateway job done id=8304
+2026-12-26T14:18:22 INFO  gateway cache hit key=6914
+2026-12-26T14:18:22 INFO  gateway request ok path=/items ms=63
+2026-12-26T14:18:23 INFO  gateway request ok path=/orders ms=9
+2026-12-26T14:18:25 INFO  gateway health ok
+2026-12-26T14:18:26 INFO  gateway request ok path=/items ms=114
+2026-12-26T14:18:31 INFO  gateway job done id=9258
+2026-12-26T14:18:32 INFO  gateway health ok
+2026-12-26T14:18:34 INFO  gateway health ok
+2026-12-26T14:18:38 INFO  gateway job done id=2259
+2026-12-26T14:18:41 INFO  gateway health ok
+2026-12-26T14:18:42 INFO  gateway request ok path=/cart ms=43
+2026-12-26T14:18:42 INFO  gateway request ok path=/items ms=17
+2026-12-26T14:18:45 INFO  gateway health ok
+2026-12-26T14:18:46 INFO  gateway health ok
+2026-12-26T14:18:48 INFO  gateway job done id=7361
+2026-12-26T14:18:51 INFO  gateway cache hit key=7486
+2026-12-26T14:18:51 INFO  gateway request ok path=/orders ms=63
+2026-12-26T14:18:55 INFO  gateway health ok
+2026-12-26T14:18:56 INFO  gateway health ok
+2026-12-26T14:18:56 INFO  gateway request ok path=/orders ms=117
+2026-12-26T14:18:59 INFO  gateway request ok path=/me ms=40
+2026-12-26T14:19:03 INFO  gateway health ok
+2026-12-26T14:19:04 INFO  gateway request ok path=/items ms=95
+2026-12-26T14:19:05 INFO  gateway health ok
+2026-12-26T14:19:05 INFO  gateway request ok path=/cart ms=75
+2026-12-26T14:19:05 INFO  gateway job done id=6109
+2026-12-26T14:19:06 INFO  gateway cache hit key=4889
+2026-12-26T14:19:11 INFO  gateway request ok path=/me ms=170
+2026-12-26T14:19:16 INFO  gateway request ok path=/cart ms=3
+2026-12-26T14:19:16 INFO  gateway request ok path=/orders ms=130
+2026-12-26T14:19:24 INFO  gateway request ok path=/me ms=23
+2026-12-26T14:19:27 INFO  gateway job done id=5854
+2026-12-26T14:19:29 INFO  gateway job done id=4900
+2026-12-26T14:19:29 INFO  gateway cache hit key=4489
+2026-12-26T14:19:30 INFO  gateway request ok path=/orders ms=128
+2026-12-26T14:19:31 INFO  gateway request ok path=/items ms=167
+2026-12-26T14:19:32 INFO  gateway request ok path=/cart ms=100
+2026-12-26T14:19:33 INFO  gateway request ok path=/orders ms=113
+2026-12-26T14:19:36 INFO  gateway cache hit key=3628
+2026-12-26T14:19:37 INFO  gateway job done id=3976
+2026-12-26T14:19:41 INFO  gateway request ok path=/me ms=46
+2026-12-26T14:20:00 INFO  gateway cache hit key=4093
+2026-12-26T14:20:04 INFO  gateway request ok path=/me ms=55
+2026-12-26T14:20:11 INFO  gateway job done id=6769
+2026-12-26T14:20:14 INFO  gateway cache hit key=5811
+2026-12-26T14:20:16 INFO  gateway request ok path=/items ms=27
+2026-12-26T14:20:29 INFO  gateway job done id=6054
+2026-12-26T14:20:29 INFO  gateway cache hit key=6606
+2026-12-26T14:20:29 INFO  gateway job done id=4859
+2026-12-26T14:20:31 INFO  gateway request ok path=/orders ms=71
+2026-12-26T14:20:33 INFO  gateway job done id=9331
+2026-12-26T14:20:34 INFO  gateway cache hit key=9723
+2026-12-26T14:20:34 INFO  gateway request ok path=/orders ms=27
+2026-12-26T14:20:34 INFO  gateway request ok path=/cart ms=112
+2026-12-26T14:20:38 INFO  gateway health ok
+2026-12-26T14:20:39 INFO  gateway job done id=6219
+2026-12-26T14:20:39 INFO  gateway request ok path=/orders ms=155
+2026-12-26T14:20:40 INFO  gateway cache hit key=8960
+2026-12-26T14:20:42 INFO  gateway request ok path=/items ms=17
+2026-12-26T14:20:45 INFO  gateway request ok path=/orders ms=70
+2026-12-26T14:20:47 INFO  gateway job done id=6683
+2026-12-26T14:20:51 INFO  gateway job done id=8775
+2026-12-26T14:20:54 INFO  gateway request ok path=/me ms=30
+2026-12-26T14:20:55 INFO  gateway health ok
+2026-12-26T14:20:55 INFO  gateway request ok path=/me ms=135
+2026-12-26T14:20:58 INFO  gateway cache hit key=2456
+2026-12-26T14:21:00 INFO  gateway cache hit key=4939
+2026-12-26T14:21:02 INFO  gateway job done id=8643
+2026-12-26T14:21:03 INFO  gateway request ok path=/cart ms=155
+2026-12-26T14:21:09 INFO  gateway health ok
+2026-12-26T14:21:12 INFO  gateway job done id=6461
+2026-12-26T14:21:13 INFO  gateway job done id=8076
+2026-12-26T14:21:16 INFO  gateway request ok path=/items ms=171
+2026-12-26T14:21:21 INFO  gateway job done id=8539
+2026-12-26T14:21:33 INFO  gateway cache hit key=1541
+2026-12-26T14:21:34 INFO  gateway health ok
+2026-12-26T14:21:37 INFO  gateway job done id=5723
+2026-12-26T14:21:40 INFO  gateway cache hit key=1649
+2026-12-26T14:21:47 INFO  gateway request ok path=/orders ms=42
+2026-12-26T14:21:56 INFO  gateway job done id=3744
+2026-12-26T14:22:01 INFO  gateway request ok path=/items ms=123
+2026-12-26T14:22:01 INFO  gateway job done id=4001
+2026-12-26T14:22:06 INFO  gateway health ok
+2026-12-26T14:22:08 INFO  gateway health ok
+2026-12-26T14:22:09 INFO  gateway cache hit key=9233
+2026-12-26T14:22:10 INFO  gateway health ok
+2026-12-26T14:22:15 INFO  gateway cache hit key=1828
+2026-12-26T14:22:21 INFO  gateway job done id=8504
+2026-12-26T14:22:26 INFO  gateway request ok path=/cart ms=113
+2026-12-26T14:22:27 INFO  gateway request ok path=/me ms=176
+2026-12-26T14:22:29 INFO  gateway job done id=2191
+2026-12-26T14:22:29 INFO  gateway request ok path=/cart ms=91
+2026-12-26T14:22:30 INFO  gateway request ok path=/items ms=27
+2026-12-26T14:22:30 INFO  gateway health ok
+2026-12-26T14:22:32 INFO  gateway request ok path=/me ms=27
+2026-12-26T14:22:38 INFO  gateway cache hit key=1996
+2026-12-26T14:22:38 INFO  gateway request ok path=/me ms=139
+2026-12-26T14:22:41 INFO  gateway request ok path=/orders ms=173
+2026-12-26T14:22:44 INFO  gateway request ok path=/items ms=82
+2026-12-26T14:22:56 INFO  gateway request ok path=/me ms=85
+2026-12-26T14:22:56 INFO  gateway cache hit key=2546
+2026-12-26T14:23:02 INFO  gateway health ok
+2026-12-26T14:23:05 INFO  gateway job done id=3039
+2026-12-26T14:23:05 INFO  gateway health ok
+2026-12-26T14:23:07 INFO  gateway job done id=2305
+2026-12-26T14:23:12 INFO  gateway job done id=7083
+2026-12-26T14:23:21 INFO  gateway request ok path=/me ms=29
+2026-12-26T14:23:23 INFO  gateway job done id=9971
+2026-12-26T14:23:27 INFO  gateway request ok path=/cart ms=91
+2026-12-26T14:23:27 INFO  gateway request ok path=/orders ms=130
+2026-12-26T14:23:32 INFO  gateway job done id=2922
+2026-12-26T14:23:34 INFO  gateway request ok path=/cart ms=75
+2026-12-26T14:23:38 INFO  gateway job done id=7040
+2026-12-26T14:23:39 INFO  gateway cache hit key=2681
+2026-12-26T14:23:40 INFO  gateway job done id=5038
+2026-12-26T14:23:44 INFO  gateway job done id=7635
+2026-12-26T14:23:47 INFO  gateway job done id=1837
+2026-12-26T14:23:51 INFO  gateway request ok path=/orders ms=16
+2026-12-26T14:23:51 INFO  gateway request ok path=/items ms=180
+2026-12-26T14:24:00 INFO  gateway health ok
+2026-12-26T14:24:02 INFO  gateway request ok path=/orders ms=74
+2026-12-26T14:24:06 INFO  gateway health ok
+2026-12-26T14:24:06 INFO  gateway health ok
+2026-12-26T14:24:08 INFO  gateway cache hit key=7417
+2026-12-26T14:24:09 INFO  gateway health ok
+2026-12-26T14:24:13 INFO  gateway health ok
+2026-12-26T14:24:19 INFO  gateway job done id=6211
+2026-12-26T14:24:22 INFO  gateway job done id=2567
+2026-12-26T14:24:22 INFO  gateway request ok path=/orders ms=13
+2026-12-26T14:24:29 INFO  gateway request ok path=/me ms=179
+2026-12-26T14:24:39 INFO  gateway job done id=7481
+2026-12-26T14:24:43 INFO  gateway job done id=1489
+2026-12-26T14:24:46 INFO  gateway request ok path=/cart ms=179
+2026-12-26T14:24:52 INFO  gateway health ok
+2026-12-26T14:24:52 INFO  gateway health ok
+2026-12-26T14:24:57 INFO  gateway request ok path=/cart ms=173
+2026-12-26T14:24:59 INFO  gateway request ok path=/orders ms=149
+2026-12-26T14:25:04 INFO  gateway health ok
+2026-12-26T14:25:04 INFO  gateway request ok path=/orders ms=171
+2026-12-26T14:25:05 INFO  gateway request ok path=/cart ms=40
+2026-12-26T14:25:07 INFO  gateway cache hit key=2038
+2026-12-26T14:25:08 INFO  gateway cache hit key=6880
+2026-12-26T14:25:09 INFO  gateway health ok
+2026-12-26T14:25:10 INFO  gateway health ok
+2026-12-26T14:25:16 INFO  gateway cache hit key=4445
+2026-12-26T14:25:16 INFO  gateway request ok path=/cart ms=123
+2026-12-26T14:25:17 INFO  gateway request ok path=/items ms=27
+2026-12-26T14:25:18 INFO  gateway request ok path=/cart ms=96
+2026-12-26T14:25:23 INFO  gateway job done id=5361
+2026-12-26T14:25:25 INFO  gateway cache hit key=5417
+2026-12-26T14:25:26 INFO  gateway health ok
+2026-12-26T14:25:27 INFO  gateway request ok path=/orders ms=69
+2026-12-26T14:25:28 INFO  gateway job done id=7726
+2026-12-26T14:25:32 INFO  gateway cache hit key=3613
+2026-12-26T14:25:37 INFO  gateway cache hit key=4507
+2026-12-26T14:25:39 INFO  gateway job done id=6663
+2026-12-26T14:25:42 INFO  gateway cache hit key=2672
+2026-12-26T14:25:44 INFO  gateway job done id=9110
+2026-12-26T14:25:45 INFO  gateway health ok
+2026-12-26T14:25:48 INFO  gateway request ok path=/me ms=31
+2026-12-26T14:25:48 INFO  gateway request ok path=/cart ms=5
+2026-12-26T14:25:50 INFO  gateway health ok
+2026-12-26T14:25:55 INFO  gateway health ok
+2026-12-26T14:25:56 INFO  gateway health ok
+2026-12-26T14:25:58 INFO  gateway request ok path=/cart ms=169
+2026-12-26T14:26:02 INFO  gateway health ok
+2026-12-26T14:26:05 INFO  gateway request ok path=/orders ms=97
+2026-12-26T14:26:06 INFO  gateway cache hit key=3497
+2026-12-26T14:26:07 INFO  gateway health ok
+2026-12-26T14:26:09 INFO  gateway request ok path=/cart ms=26
+2026-12-26T14:26:14 INFO  gateway job done id=4174
+2026-12-26T14:26:15 INFO  gateway request ok path=/me ms=71
+2026-12-26T14:26:16 INFO  gateway health ok
+2026-12-26T14:26:16 INFO  gateway job done id=4140
+2026-12-26T14:26:16 INFO  gateway job done id=3034
+2026-12-26T14:26:21 INFO  gateway request ok path=/items ms=39
+2026-12-26T14:26:22 INFO  gateway request ok path=/orders ms=91
+2026-12-26T14:26:23 INFO  gateway request ok path=/items ms=67
+2026-12-26T14:26:24 INFO  gateway cache hit key=2791
+2026-12-26T14:26:30 INFO  gateway health ok
+2026-12-26T14:26:32 INFO  gateway request ok path=/orders ms=10
+2026-12-26T14:26:32 INFO  gateway cache hit key=3901
+2026-12-26T14:26:43 INFO  gateway request ok path=/me ms=126
+2026-12-26T14:26:46 INFO  gateway request ok path=/me ms=133
+2026-12-26T14:26:47 INFO  gateway health ok
+2026-12-26T14:26:48 INFO  gateway health ok
+2026-12-26T14:26:48 INFO  gateway health ok
+2026-12-26T14:26:51 INFO  gateway health ok
+2026-12-26T14:26:51 INFO  gateway request ok path=/me ms=103
+2026-12-26T14:26:56 INFO  gateway cache hit key=2829
+2026-12-26T14:27:03 INFO  gateway cache hit key=6875
+2026-12-26T14:27:05 INFO  gateway request ok path=/me ms=115
+2026-12-26T14:27:13 INFO  gateway request ok path=/items ms=158
+2026-12-26T14:27:14 INFO  gateway request ok path=/items ms=166
+2026-12-26T14:27:20 INFO  gateway request ok path=/me ms=39
+2026-12-26T14:27:27 INFO  gateway cache hit key=1698
+2026-12-26T14:27:27 INFO  gateway health ok
+2026-12-26T14:27:29 INFO  gateway request ok path=/cart ms=135
+2026-12-26T14:27:29 INFO  gateway health ok
+2026-12-26T14:27:29 INFO  gateway health ok
+2026-12-26T14:27:31 INFO  gateway health ok
+2026-12-26T14:27:38 INFO  gateway request ok path=/cart ms=179
+2026-12-26T14:27:38 INFO  gateway cache hit key=5554
+2026-12-26T14:27:40 INFO  gateway cache hit key=8339
+2026-12-26T14:27:41 INFO  gateway health ok
+2026-12-26T14:27:41 INFO  gateway request ok path=/items ms=131
+2026-12-26T14:27:45 INFO  gateway health ok
+2026-12-26T14:27:50 INFO  gateway request ok path=/cart ms=31
+2026-12-26T14:27:52 INFO  gateway health ok
+2026-12-26T14:27:53 INFO  gateway request ok path=/items ms=136
+2026-12-26T14:27:55 INFO  gateway job done id=6789
+2026-12-26T14:27:57 INFO  gateway request ok path=/orders ms=128
+2026-12-26T14:28:01 INFO  gateway request ok path=/items ms=137
+2026-12-26T14:28:06 INFO  gateway job done id=5602
+2026-12-26T14:28:06 INFO  gateway health ok
+2026-12-26T14:28:07 INFO  gateway job done id=5907
+2026-12-26T14:28:08 INFO  gateway request ok path=/me ms=127
+2026-12-26T14:28:10 INFO  gateway request ok path=/items ms=153
+2026-12-26T14:28:13 INFO  gateway cache hit key=4253
+2026-12-26T14:28:13 INFO  gateway health ok
+2026-12-26T14:28:14 INFO  gateway request ok path=/orders ms=85
+2026-12-26T14:28:14 INFO  gateway cache hit key=6236
+2026-12-26T14:28:25 INFO  gateway cache hit key=3036
+2026-12-26T14:28:28 INFO  gateway job done id=6679
+2026-12-26T14:28:34 INFO  gateway cache hit key=9546
+2026-12-26T14:28:37 INFO  gateway request ok path=/cart ms=153
+2026-12-26T14:28:41 INFO  gateway health ok
+2026-12-26T14:28:47 INFO  gateway job done id=9384
+2026-12-26T14:28:47 INFO  gateway request ok path=/items ms=91
+2026-12-26T14:28:49 INFO  gateway request ok path=/me ms=177
+2026-12-26T14:28:50 INFO  gateway health ok
+2026-12-26T14:28:52 INFO  gateway request ok path=/items ms=35
+2026-12-26T14:28:54 INFO  gateway request ok path=/cart ms=41
+2026-12-26T14:29:07 INFO  gateway health ok
+2026-12-26T14:29:13 INFO  gateway cache hit key=8039
+2026-12-26T14:29:14 INFO  gateway request ok path=/orders ms=93
+2026-12-26T14:29:16 INFO  gateway health ok
+2026-12-26T14:29:17 INFO  gateway request ok path=/items ms=22
+2026-12-26T14:29:17 INFO  gateway request ok path=/orders ms=35
+2026-12-26T14:29:20 INFO  gateway cache hit key=7109
+2026-12-26T14:29:21 INFO  gateway job done id=3434
+2026-12-26T14:29:36 INFO  gateway job done id=7367
+2026-12-26T14:29:37 INFO  gateway request ok path=/cart ms=136
+2026-12-26T14:29:41 INFO  gateway cache hit key=4284
+2026-12-26T14:29:42 INFO  gateway request ok path=/items ms=80
+2026-12-26T14:29:44 INFO  gateway request ok path=/cart ms=132
+2026-12-26T14:29:46 INFO  gateway request ok path=/me ms=142
+2026-12-26T14:29:53 INFO  gateway request ok path=/items ms=4
+2026-12-26T14:29:59 INFO  gateway request ok path=/cart ms=172
+2026-12-26T14:30:01 INFO  gateway request ok path=/orders ms=26
+2026-12-26T14:30:01 INFO  gateway request ok path=/orders ms=20
+2026-12-26T14:30:03 INFO  gateway request ok path=/me ms=177
+2026-12-26T14:30:08 INFO  gateway job done id=4468
+2026-12-26T14:30:12 INFO  gateway request ok path=/orders ms=49
+2026-12-26T14:30:12 INFO  gateway health ok
+2026-12-26T14:30:14 INFO  gateway request ok path=/items ms=104
+2026-12-26T14:30:27 INFO  gateway cache hit key=5557
+2026-12-26T14:30:30 INFO  gateway job done id=9858
+2026-12-26T14:30:43 INFO  gateway request ok path=/orders ms=83
+2026-12-26T14:30:43 INFO  gateway job done id=2676
+2026-12-26T14:30:43 INFO  gateway health ok
+2026-12-26T14:30:44 INFO  gateway request ok path=/items ms=75
+2026-12-26T14:30:46 INFO  gateway job done id=4974
+2026-12-26T14:30:47 INFO  gateway request ok path=/items ms=55
+2026-12-26T14:30:57 INFO  gateway request ok path=/me ms=4
+2026-12-26T14:30:58 INFO  gateway request ok path=/cart ms=101
+2026-12-26T14:30:58 INFO  gateway request ok path=/cart ms=127
+2026-12-26T14:30:59 INFO  gateway job done id=3796
+2026-12-26T14:31:00 INFO  gateway cache hit key=5666
+2026-12-26T14:31:00 INFO  gateway health ok
+2026-12-26T14:31:01 INFO  gateway request ok path=/cart ms=142
+2026-12-26T14:31:05 INFO  gateway job done id=5238
+2026-12-26T14:31:06 INFO  gateway health ok
+2026-12-26T14:31:07 INFO  gateway cache hit key=1037
+2026-12-26T14:31:07 INFO  gateway cache hit key=8008
+2026-12-26T14:31:09 INFO  gateway request ok path=/cart ms=99
+2026-12-26T14:31:11 INFO  gateway request ok path=/items ms=170
+2026-12-26T14:31:22 INFO  gateway health ok
+2026-12-26T14:31:22 INFO  gateway cache hit key=1230
+2026-12-26T14:31:24 INFO  gateway request ok path=/cart ms=96
+2026-12-26T14:31:29 INFO  gateway job done id=6008
+2026-12-26T14:31:29 INFO  gateway cache hit key=9690
+2026-12-26T14:31:30 INFO  gateway job done id=1845
+2026-12-26T14:31:36 INFO  gateway request ok path=/me ms=177
+2026-12-26T14:31:41 INFO  gateway health ok
+2026-12-26T14:31:42 INFO  gateway cache hit key=3308
+2026-12-26T14:31:51 INFO  gateway job done id=5462
+2026-12-26T14:31:51 INFO  gateway request ok path=/me ms=177
+2026-12-26T14:31:51 INFO  gateway health ok
+2026-12-26T14:31:55 INFO  gateway cache hit key=5060
+2026-12-26T14:31:56 INFO  gateway health ok
+2026-12-26T14:31:57 INFO  gateway request ok path=/orders ms=168
+2026-12-26T14:31:58 INFO  gateway health ok
+2026-12-26T14:31:59 INFO  gateway health ok
+2026-12-26T14:32:00 INFO  gateway request ok path=/items ms=147
+2026-12-26T14:32:01 INFO  gateway job done id=8917
+2026-12-26T14:32:01 INFO  gateway cache hit key=3730
+2026-12-26T14:32:01 INFO  gateway cache hit key=8940
+2026-12-26T14:32:02 INFO  gateway health ok
+2026-12-26T14:32:04 INFO  gateway health ok
+2026-12-26T14:32:09 INFO  gateway request ok path=/orders ms=162
+2026-12-26T14:32:13 INFO  gateway request ok path=/me ms=119
+2026-12-26T14:32:14 INFO  gateway request ok path=/orders ms=153
+2026-12-26T14:32:16 INFO  gateway request ok path=/me ms=11
+2026-12-26T14:32:18 INFO  gateway cache hit key=1668
+2026-12-26T14:32:19 INFO  gateway request ok path=/cart ms=179
+2026-12-26T14:32:25 INFO  gateway cache hit key=1718
+2026-12-26T14:32:26 INFO  gateway request ok path=/items ms=20
+2026-12-26T14:32:26 INFO  gateway request ok path=/orders ms=74
+2026-12-26T14:32:27 INFO  gateway health ok
+2026-12-26T14:32:28 INFO  gateway health ok
+2026-12-26T14:32:32 INFO  gateway request ok path=/items ms=28
+2026-12-26T14:32:43 INFO  gateway cache hit key=4962
+2026-12-26T14:32:48 INFO  gateway request ok path=/items ms=82
+2026-12-26T14:32:51 INFO  gateway request ok path=/me ms=64
+2026-12-26T14:32:58 INFO  gateway request ok path=/cart ms=37
+2026-12-26T14:33:00 INFO  gateway health ok
+2026-12-26T14:33:04 INFO  gateway request ok path=/cart ms=110
+2026-12-26T14:33:04 INFO  gateway request ok path=/items ms=143
+2026-12-26T14:33:05 INFO  gateway job done id=6762
+2026-12-26T14:33:06 INFO  gateway request ok path=/cart ms=121
+2026-12-26T14:33:09 INFO  gateway job done id=8478
+2026-12-26T14:33:12 INFO  gateway request ok path=/orders ms=180
+2026-12-26T14:33:12 INFO  gateway request ok path=/cart ms=93
+2026-12-26T14:33:13 INFO  gateway health ok
+2026-12-26T14:33:15 INFO  gateway request ok path=/items ms=144
+2026-12-26T14:33:16 INFO  gateway request ok path=/me ms=43
+2026-12-26T14:33:20 INFO  gateway request ok path=/cart ms=138
+2026-12-26T14:33:20 INFO  gateway job done id=6615
+2026-12-26T14:33:27 INFO  gateway job done id=9952
+2026-12-26T14:33:33 INFO  gateway health ok
+2026-12-26T14:33:35 INFO  gateway health ok
+2026-12-26T14:33:35 INFO  gateway request ok path=/cart ms=33
+2026-12-26T14:33:35 INFO  gateway request ok path=/items ms=66
+2026-12-26T14:33:37 INFO  gateway request ok path=/cart ms=160
+2026-12-26T14:33:42 INFO  gateway cache hit key=3007
+2026-12-26T14:33:42 INFO  gateway health ok
+2026-12-26T14:33:45 INFO  gateway request ok path=/orders ms=11
+2026-12-26T14:33:48 INFO  gateway request ok path=/cart ms=130
+2026-12-26T14:33:50 INFO  gateway request ok path=/orders ms=128
+2026-12-26T14:34:04 INFO  gateway job done id=7217
+2026-12-26T14:34:06 INFO  gateway job done id=6803
+2026-12-26T14:34:15 INFO  gateway request ok path=/me ms=89
+2026-12-26T14:34:18 INFO  gateway request ok path=/orders ms=76
+2026-12-26T14:34:19 INFO  gateway request ok path=/orders ms=160
+2026-12-26T14:34:21 INFO  gateway health ok
+2026-12-26T14:34:24 INFO  gateway cache hit key=1509
+2026-12-26T14:34:25 INFO  gateway health ok
+2026-12-26T14:34:31 INFO  gateway cache hit key=2791
+2026-12-26T14:34:32 INFO  gateway request ok path=/me ms=151
+2026-12-26T14:34:36 INFO  gateway cache hit key=8428
+2026-12-26T14:34:36 INFO  gateway job done id=2427
+2026-12-26T14:34:37 INFO  gateway cache hit key=1026
+2026-12-26T14:34:41 INFO  gateway request ok path=/orders ms=8
+2026-12-26T14:34:42 INFO  gateway job done id=4840
+2026-12-26T14:34:51 INFO  gateway request ok path=/cart ms=125
+2026-12-26T14:34:52 INFO  gateway request ok path=/cart ms=172
+2026-12-26T14:34:53 INFO  gateway request ok path=/cart ms=82
+2026-12-26T14:34:55 INFO  gateway cache hit key=7352
+2026-12-26T14:35:06 INFO  gateway request ok path=/items ms=45
+2026-12-26T14:35:07 INFO  gateway cache hit key=1481
+2026-12-26T14:35:07 INFO  gateway request ok path=/orders ms=76
+2026-12-26T14:35:08 INFO  gateway job done id=4142
+2026-12-26T14:35:10 INFO  gateway health ok
+2026-12-26T14:35:11 INFO  gateway request ok path=/me ms=114
+2026-12-26T14:35:12 INFO  gateway request ok path=/cart ms=158
+2026-12-26T14:35:14 INFO  gateway job done id=1373
+2026-12-26T14:35:18 INFO  gateway request ok path=/cart ms=69
+2026-12-26T14:35:20 INFO  gateway request ok path=/items ms=135
+2026-12-26T14:35:23 INFO  gateway request ok path=/cart ms=96
+2026-12-26T14:35:23 INFO  gateway job done id=7817
+2026-12-26T14:35:35 INFO  gateway cache hit key=3129
+2026-12-26T14:35:38 INFO  gateway request ok path=/cart ms=129
+2026-12-26T14:35:39 INFO  gateway cache hit key=7195
+2026-12-26T14:35:40 INFO  gateway cache hit key=8022
+2026-12-26T14:35:46 INFO  gateway request ok path=/cart ms=46
+2026-12-26T14:35:46 INFO  gateway job done id=7018
+2026-12-26T14:35:50 INFO  gateway cache hit key=8525
+2026-12-26T14:35:52 INFO  gateway job done id=8348
+2026-12-26T14:35:54 INFO  gateway health ok
+2026-12-26T14:35:56 INFO  gateway request ok path=/items ms=121
+2026-12-26T14:35:58 INFO  gateway health ok
+2026-12-26T14:35:58 INFO  gateway cache hit key=2591
+2026-12-26T14:36:00 INFO  gateway health ok
+2026-12-26T14:36:02 INFO  gateway health ok
+2026-12-26T14:36:03 INFO  gateway request ok path=/me ms=88
+2026-12-26T14:36:03 INFO  gateway request ok path=/cart ms=86
+2026-12-26T14:36:08 INFO  gateway job done id=3067
+2026-12-26T14:36:12 INFO  gateway job done id=9180
+2026-12-26T14:36:14 INFO  gateway request ok path=/me ms=84
+2026-12-26T14:36:15 INFO  gateway job done id=5866
+2026-12-26T14:36:17 INFO  gateway request ok path=/me ms=163
+2026-12-26T14:36:22 INFO  gateway request ok path=/cart ms=141
+2026-12-26T14:36:30 INFO  gateway health ok
+2026-12-26T14:36:31 INFO  gateway request ok path=/me ms=94
+2026-12-26T14:36:32 INFO  gateway request ok path=/items ms=178
+2026-12-26T14:36:34 INFO  gateway request ok path=/items ms=80
+2026-12-26T14:36:37 INFO  gateway job done id=5715
+2026-12-26T14:36:37 INFO  gateway cache hit key=3803
+2026-12-26T14:36:41 INFO  gateway request ok path=/orders ms=27
+2026-12-26T14:36:46 INFO  gateway cache hit key=5327
+2026-12-26T14:36:48 INFO  gateway job done id=1463
+2026-12-26T14:36:50 INFO  gateway job done id=5919
+2026-12-26T14:36:51 INFO  gateway request ok path=/orders ms=99
+2026-12-26T14:36:52 INFO  gateway job done id=2049
+2026-12-26T14:36:54 INFO  gateway request ok path=/me ms=49
+2026-12-26T14:36:54 INFO  gateway request ok path=/cart ms=43
+2026-12-26T14:36:54 INFO  gateway job done id=7779
+2026-12-26T14:36:58 INFO  gateway health ok
+2026-12-26T14:37:04 INFO  gateway health ok
+2026-12-26T14:37:06 INFO  gateway request ok path=/orders ms=117
+2026-12-26T14:37:07 INFO  gateway request ok path=/me ms=78
+2026-12-26T14:37:07 INFO  gateway job done id=8930
+2026-12-26T14:37:08 INFO  gateway request ok path=/items ms=29
+2026-12-26T14:37:21 INFO  gateway job done id=3131
+2026-12-26T14:37:26 INFO  gateway health ok
+2026-12-26T14:37:28 INFO  gateway health ok
+2026-12-26T14:37:32 INFO  gateway request ok path=/orders ms=158
+2026-12-26T14:37:37 INFO  gateway request ok path=/me ms=134
+2026-12-26T14:37:39 INFO  gateway request ok path=/orders ms=110
+2026-12-26T14:37:40 INFO  gateway cache hit key=8877
+2026-12-26T14:37:41 INFO  gateway cache hit key=5667
+2026-12-26T14:37:41 INFO  gateway job done id=5851
+2026-12-26T14:37:41 INFO  gateway job done id=3131
+2026-12-26T14:37:44 INFO  gateway health ok
+2026-12-26T14:37:44 INFO  gateway cache hit key=8508
+2026-12-26T14:37:45 INFO  gateway job done id=5602
+2026-12-26T14:37:49 INFO  gateway health ok
+2026-12-26T14:38:03 INFO  gateway job done id=7338
+2026-12-26T14:38:06 INFO  gateway health ok
+2026-12-26T14:38:16 INFO  gateway job done id=9064
+2026-12-26T14:38:17 INFO  gateway health ok
+2026-12-26T14:38:18 INFO  gateway request ok path=/cart ms=16
+2026-12-26T14:38:20 INFO  gateway job done id=1520
+2026-12-26T14:38:21 INFO  gateway health ok
+2026-12-26T14:38:42 INFO  gateway health ok
+2026-12-26T14:38:42 INFO  gateway request ok path=/cart ms=77
+2026-12-26T14:38:43 INFO  gateway request ok path=/items ms=97
+2026-12-26T14:38:44 INFO  gateway job done id=8366
+2026-12-26T14:38:44 INFO  gateway request ok path=/cart ms=96
+2026-12-26T14:38:51 INFO  gateway health ok
+2026-12-26T14:38:55 INFO  gateway request ok path=/items ms=122
+2026-12-26T14:38:56 INFO  gateway request ok path=/cart ms=175
+2026-12-26T14:38:57 INFO  gateway request ok path=/orders ms=150
+2026-12-26T14:39:02 INFO  gateway cache hit key=6909
+2026-12-26T14:39:07 INFO  gateway job done id=1848
+2026-12-26T14:39:08 INFO  gateway cache hit key=4701
+2026-12-26T14:39:08 INFO  gateway cache hit key=4582
+2026-12-26T14:39:12 INFO  gateway health ok
+2026-12-26T14:39:13 INFO  gateway cache hit key=6925
+2026-12-26T14:39:23 INFO  gateway cache hit key=1173
+2026-12-26T14:39:25 INFO  gateway cache hit key=2094
+2026-12-26T14:39:30 INFO  gateway job done id=4731
+2026-12-26T14:39:33 INFO  gateway request ok path=/items ms=82
+2026-12-26T14:39:34 INFO  gateway job done id=3461
+2026-12-26T14:39:37 INFO  gateway job done id=7319
+2026-12-26T14:39:40 INFO  gateway job done id=9457
+2026-12-26T14:39:43 INFO  gateway health ok
+2026-12-26T14:39:46 INFO  gateway cache hit key=3663
+2026-12-26T14:39:47 INFO  gateway request ok path=/cart ms=22
+2026-12-26T14:39:48 INFO  gateway health ok
+2026-12-26T14:39:50 INFO  gateway health ok
+2026-12-26T14:39:50 INFO  gateway job done id=3918
+2026-12-26T14:39:51 INFO  gateway request ok path=/items ms=75
+2026-12-26T14:39:54 INFO  gateway job done id=4504
+2026-12-26T14:39:56 INFO  gateway cache hit key=4471
+2026-12-26T14:40:00 INFO  gateway job done id=2820
+2026-12-26T14:40:02 INFO  gateway cache hit key=7713
+2026-12-26T14:40:05 INFO  gateway health ok
+2026-12-26T14:40:11 INFO  gateway request ok path=/me ms=146
+2026-12-26T14:40:14 INFO  gateway cache hit key=1751
+2026-12-26T14:40:15 INFO  gateway request ok path=/me ms=150
+2026-12-26T14:40:15 INFO  gateway health ok
+2026-12-26T14:40:16 INFO  gateway request ok path=/items ms=103
+2026-12-26T14:40:17 INFO  gateway job done id=5124
+2026-12-26T14:40:22 INFO  gateway job done id=1458
+2026-12-26T14:40:23 INFO  gateway request ok path=/items ms=106
+2026-12-26T14:40:24 INFO  gateway request ok path=/items ms=108
+2026-12-26T14:40:27 INFO  gateway request ok path=/me ms=114
+2026-12-26T14:40:38 INFO  gateway request ok path=/items ms=12
+2026-12-26T14:40:41 INFO  gateway request ok path=/items ms=54
+2026-12-26T14:40:46 INFO  gateway cache hit key=6828
+2026-12-26T14:40:47 INFO  gateway cache hit key=3008
+2026-12-26T14:40:53 INFO  gateway request ok path=/me ms=55
+2026-12-26T14:40:56 INFO  gateway health ok
+2026-12-26T14:40:58 INFO  gateway health ok
+2026-12-26T14:41:01 INFO  gateway request ok path=/items ms=36
+2026-12-26T14:41:04 INFO  gateway job done id=3791
+2026-12-26T14:41:07 INFO  gateway cache hit key=6787
+2026-12-26T14:41:13 INFO  gateway request ok path=/cart ms=7
+2026-12-26T14:41:15 INFO  gateway cache hit key=8185
+2026-12-26T14:41:16 INFO  gateway request ok path=/me ms=176
+2026-12-26T14:41:20 INFO  gateway request ok path=/cart ms=3
+2026-12-26T14:41:20 INFO  gateway request ok path=/orders ms=104
+2026-12-26T14:41:26 INFO  gateway request ok path=/cart ms=19
+2026-12-26T14:41:26 INFO  gateway request ok path=/me ms=100
+2026-12-26T14:41:31 INFO  gateway health ok
+2026-12-26T14:41:31 INFO  gateway cache hit key=5992
+2026-12-26T14:41:40 INFO  gateway health ok
+2026-12-26T14:41:40 INFO  gateway request ok path=/me ms=178
+2026-12-26T14:41:41 INFO  gateway request ok path=/me ms=84
+2026-12-26T14:41:41 INFO  gateway request ok path=/orders ms=111
+2026-12-26T14:41:43 INFO  gateway request ok path=/orders ms=89
+2026-12-26T14:41:44 INFO  gateway cache hit key=5276
+2026-12-26T14:41:54 INFO  gateway job done id=2260
+2026-12-26T14:41:58 INFO  gateway cache hit key=6131
+2026-12-26T14:42:14 INFO  gateway job done id=6522
+2026-12-26T14:42:17 INFO  gateway request ok path=/cart ms=90
+2026-12-26T14:42:20 INFO  gateway cache hit key=7494
+2026-12-26T14:42:24 INFO  gateway cache hit key=7423
+2026-12-26T14:42:28 INFO  gateway request ok path=/items ms=36
+2026-12-26T14:42:28 INFO  gateway job done id=3724
+2026-12-26T14:42:31 INFO  gateway request ok path=/me ms=56
+2026-12-26T14:42:34 INFO  gateway cache hit key=6711
+2026-12-26T14:42:36 INFO  gateway cache hit key=2037
+2026-12-26T14:42:36 INFO  gateway cache hit key=6456
+2026-12-26T14:42:39 INFO  gateway request ok path=/me ms=126
+2026-12-26T14:42:39 INFO  gateway request ok path=/orders ms=129
+2026-12-26T14:42:41 INFO  gateway request ok path=/orders ms=75
+2026-12-26T14:42:44 INFO  gateway cache hit key=6787
+2026-12-26T14:42:45 INFO  gateway health ok
+2026-12-26T14:42:45 INFO  gateway job done id=1695
+2026-12-26T14:42:53 INFO  gateway job done id=7477
+2026-12-26T14:42:54 INFO  gateway request ok path=/cart ms=28
+2026-12-26T14:42:55 INFO  gateway job done id=5883
+2026-12-26T14:42:59 INFO  gateway request ok path=/cart ms=130
+2026-12-26T14:43:00 INFO  gateway job done id=9225
+2026-12-26T14:43:00 INFO  gateway request ok path=/items ms=28
+2026-12-26T14:43:01 INFO  gateway job done id=5598
+2026-12-26T14:43:08 INFO  gateway request ok path=/orders ms=119
+2026-12-26T14:43:11 INFO  gateway request ok path=/cart ms=27
+2026-12-26T14:43:13 INFO  gateway request ok path=/cart ms=160
+2026-12-26T14:43:13 INFO  gateway request ok path=/orders ms=12
+2026-12-26T14:43:14 INFO  gateway job done id=5987
+2026-12-26T14:43:19 INFO  gateway job done id=9849
+2026-12-26T14:43:23 INFO  gateway request ok path=/orders ms=20
+2026-12-26T14:43:24 INFO  gateway health ok
+2026-12-26T14:43:24 INFO  gateway health ok
+2026-12-26T14:43:25 INFO  gateway health ok
+2026-12-26T14:43:31 INFO  gateway request ok path=/me ms=73
+2026-12-26T14:43:31 INFO  gateway request ok path=/orders ms=54
+2026-12-26T14:43:33 INFO  gateway health ok
+2026-12-26T14:43:35 INFO  gateway cache hit key=2436
+2026-12-26T14:43:38 INFO  gateway health ok
+2026-12-26T14:43:40 INFO  gateway request ok path=/cart ms=61
+2026-12-26T14:43:44 INFO  gateway request ok path=/items ms=21
+2026-12-26T14:43:44 INFO  gateway request ok path=/items ms=83
+2026-12-26T14:43:46 INFO  gateway health ok
+2026-12-26T14:43:50 INFO  gateway job done id=1770
+2026-12-26T14:43:54 INFO  gateway request ok path=/orders ms=100
+2026-12-26T14:43:55 INFO  gateway health ok
+2026-12-26T14:43:56 INFO  gateway cache hit key=4382
+2026-12-26T14:44:00 INFO  gateway request ok path=/items ms=93
+2026-12-26T14:44:02 INFO  gateway request ok path=/orders ms=122
+2026-12-26T14:44:03 INFO  gateway job done id=9152
+2026-12-26T14:44:04 INFO  gateway request ok path=/items ms=80
+2026-12-26T14:44:10 INFO  gateway job done id=1764
+2026-12-26T14:44:12 INFO  gateway request ok path=/orders ms=18
+2026-12-26T14:44:17 INFO  gateway cache hit key=5573
+2026-12-26T14:44:19 INFO  gateway cache hit key=2889
+2026-12-26T14:44:20 INFO  gateway health ok
+2026-12-26T14:44:21 INFO  gateway request ok path=/me ms=35
+2026-12-26T14:44:23 INFO  gateway cache hit key=2616
+2026-12-26T14:44:24 INFO  gateway request ok path=/orders ms=125
+2026-12-26T14:44:25 INFO  gateway request ok path=/cart ms=173
+2026-12-26T14:44:25 INFO  gateway health ok
+2026-12-26T14:44:26 INFO  gateway health ok
+2026-12-26T14:44:29 INFO  gateway job done id=8112
+2026-12-26T14:44:29 INFO  gateway cache hit key=8109
+2026-12-26T14:44:32 INFO  gateway job done id=8124
+2026-12-26T14:44:33 INFO  gateway cache hit key=7441
+2026-12-26T14:44:34 INFO  gateway cache hit key=8214
+2026-12-26T14:44:36 INFO  gateway health ok
+2026-12-26T14:44:38 INFO  gateway request ok path=/orders ms=143
+2026-12-26T14:44:40 INFO  gateway job done id=6426
+2026-12-26T14:44:41 INFO  gateway request ok path=/cart ms=102
+2026-12-26T14:44:42 INFO  gateway health ok
+2026-12-26T14:44:42 INFO  gateway cache hit key=3967
+2026-12-26T14:44:49 INFO  gateway request ok path=/me ms=176
+2026-12-26T14:44:49 INFO  gateway request ok path=/items ms=61
+2026-12-26T14:44:53 INFO  gateway job done id=2478
+2026-12-26T14:44:54 INFO  gateway cache hit key=1827
+2026-12-26T14:44:54 INFO  gateway job done id=7642
+2026-12-26T14:44:56 INFO  gateway health ok
+2026-12-26T14:44:56 INFO  gateway request ok path=/cart ms=54
+2026-12-26T14:44:58 INFO  gateway request ok path=/cart ms=74
+2026-12-26T14:45:00 INFO  gateway request ok path=/cart ms=62
+2026-12-26T14:45:02 INFO  gateway health ok
+2026-12-26T14:45:02 INFO  gateway cache hit key=7196
+2026-12-26T14:45:04 INFO  gateway request ok path=/me ms=134
+2026-12-26T14:45:14 INFO  gateway request ok path=/items ms=65
+2026-12-26T14:45:16 INFO  gateway request ok path=/orders ms=23
+2026-12-26T14:45:18 INFO  gateway request ok path=/orders ms=162
+2026-12-26T14:45:19 INFO  gateway request ok path=/items ms=150
+2026-12-26T14:45:24 INFO  gateway job done id=3317
+2026-12-26T14:45:26 INFO  gateway request ok path=/me ms=29
+2026-12-26T14:45:31 INFO  gateway request ok path=/items ms=158
+2026-12-26T14:45:32 INFO  gateway cache hit key=5741
+2026-12-26T14:45:38 INFO  gateway cache hit key=9860
+2026-12-26T14:45:39 INFO  gateway cache hit key=4890
+2026-12-26T14:45:40 INFO  gateway request ok path=/orders ms=122
+2026-12-26T14:45:41 INFO  gateway cache hit key=3193
+2026-12-26T14:45:43 INFO  gateway cache hit key=5072
+2026-12-26T14:45:46 INFO  gateway request ok path=/cart ms=137
+2026-12-26T14:45:50 INFO  gateway request ok path=/items ms=91
+2026-12-26T14:45:51 INFO  gateway job done id=2343
+2026-12-26T14:45:53 INFO  gateway health ok
+2026-12-26T14:45:58 INFO  gateway health ok
+2026-12-26T14:46:02 INFO  gateway health ok
+2026-12-26T14:46:03 INFO  gateway request ok path=/me ms=121
+2026-12-26T14:46:06 INFO  gateway request ok path=/items ms=92
+2026-12-26T14:46:09 INFO  gateway request ok path=/cart ms=135
+2026-12-26T14:46:10 INFO  gateway request ok path=/items ms=85
+2026-12-26T14:46:19 INFO  gateway request ok path=/items ms=48
+2026-12-26T14:46:23 INFO  gateway request ok path=/orders ms=175
+2026-12-26T14:46:28 INFO  gateway request ok path=/orders ms=88
+2026-12-26T14:46:31 INFO  gateway health ok
+2026-12-26T14:46:32 INFO  gateway job done id=3998
+2026-12-26T14:46:37 INFO  gateway health ok
+2026-12-26T14:46:37 INFO  gateway health ok
+2026-12-26T14:46:39 INFO  gateway cache hit key=1267
+2026-12-26T14:46:42 INFO  gateway health ok
+2026-12-26T14:46:42 INFO  gateway health ok
+2026-12-26T14:46:47 INFO  gateway cache hit key=8275
+2026-12-26T14:46:48 INFO  gateway job done id=2547
+2026-12-26T14:46:53 INFO  gateway request ok path=/items ms=72
+2026-12-26T14:46:55 INFO  gateway health ok
+2026-12-26T14:47:06 INFO  gateway request ok path=/orders ms=103
+2026-12-26T14:47:11 INFO  gateway cache hit key=6999
+2026-12-26T14:47:22 INFO  gateway request ok path=/items ms=20
+2026-12-26T14:47:31 INFO  gateway job done id=9832
+2026-12-26T14:47:32 INFO  gateway health ok
+2026-12-26T14:47:34 INFO  gateway cache hit key=5070
+2026-12-26T14:47:35 INFO  gateway request ok path=/orders ms=98
+2026-12-26T14:47:35 INFO  gateway health ok
+2026-12-26T14:47:38 INFO  gateway cache hit key=5283
+2026-12-26T14:47:43 INFO  gateway request ok path=/cart ms=38
+2026-12-26T14:47:48 INFO  gateway cache hit key=5476
+2026-12-26T14:47:54 INFO  gateway job done id=3828
+2026-12-26T14:47:59 INFO  gateway cache hit key=7038
+2026-12-26T14:47:59 INFO  gateway cache hit key=4964
+2026-12-26T14:48:02 INFO  gateway job done id=6850
+2026-12-26T14:48:06 INFO  gateway job done id=4626
+2026-12-26T14:48:08 INFO  gateway job done id=4798
+2026-12-26T14:48:17 INFO  gateway request ok path=/orders ms=43
+2026-12-26T14:48:20 INFO  gateway request ok path=/cart ms=4
+2026-12-26T14:48:22 INFO  gateway request ok path=/me ms=91
+2026-12-26T14:48:24 INFO  gateway cache hit key=7239
+2026-12-26T14:48:24 INFO  gateway request ok path=/orders ms=14
+2026-12-26T14:48:26 INFO  gateway health ok
+2026-12-26T14:48:27 INFO  gateway request ok path=/cart ms=17
+2026-12-26T14:48:30 INFO  gateway job done id=5868
+2026-12-26T14:48:31 INFO  gateway request ok path=/cart ms=109
+2026-12-26T14:48:32 INFO  gateway request ok path=/me ms=60
+2026-12-26T14:48:36 INFO  gateway cache hit key=1766
+2026-12-26T14:48:36 INFO  gateway request ok path=/cart ms=176
+2026-12-26T14:48:38 INFO  gateway request ok path=/me ms=103
+2026-12-26T14:48:38 INFO  gateway job done id=9770
+2026-12-26T14:48:38 INFO  gateway request ok path=/cart ms=112
+2026-12-26T14:48:45 INFO  gateway cache hit key=2807
+2026-12-26T14:48:48 INFO  gateway request ok path=/cart ms=155
+2026-12-26T14:48:51 INFO  gateway health ok
+2026-12-26T14:48:54 INFO  gateway job done id=7835
+2026-12-26T14:48:54 INFO  gateway cache hit key=4885
+2026-12-26T14:48:59 INFO  gateway request ok path=/items ms=103
+2026-12-26T14:49:07 INFO  gateway request ok path=/items ms=171
+2026-12-26T14:49:07 INFO  gateway cache hit key=1748
+2026-12-26T14:49:09 INFO  gateway request ok path=/me ms=43
+2026-12-26T14:49:11 INFO  gateway job done id=1102
+2026-12-26T14:49:12 INFO  gateway cache hit key=1780
+2026-12-26T14:49:15 INFO  gateway cache hit key=1215
+2026-12-26T14:49:15 INFO  gateway request ok path=/cart ms=66
+2026-12-26T14:49:17 INFO  gateway health ok
+2026-12-26T14:49:19 INFO  gateway job done id=9072
+2026-12-26T14:49:19 INFO  gateway health ok
+2026-12-26T14:49:21 INFO  gateway cache hit key=8495
+2026-12-26T14:49:21 INFO  gateway job done id=1193
+2026-12-26T14:49:26 INFO  gateway request ok path=/me ms=9
+2026-12-26T14:49:29 INFO  gateway job done id=8659
+2026-12-26T14:49:29 INFO  gateway job done id=1478
+2026-12-26T14:49:42 INFO  gateway request ok path=/me ms=177
+2026-12-26T14:49:52 INFO  gateway request ok path=/me ms=155
+2026-12-26T14:49:56 INFO  gateway job done id=5123
+2026-12-26T14:50:00 INFO  gateway job done id=6306
+2026-12-26T14:50:05 INFO  gateway request ok path=/orders ms=142
+2026-12-26T14:50:05 INFO  gateway request ok path=/orders ms=7
+2026-12-26T14:50:13 INFO  gateway cache hit key=9987
+2026-12-26T14:50:14 INFO  gateway request ok path=/me ms=85
+2026-12-26T14:50:19 INFO  gateway job done id=2196
+2026-12-26T14:50:19 INFO  gateway request ok path=/me ms=149
+2026-12-26T14:50:20 INFO  gateway request ok path=/me ms=17
+2026-12-26T14:50:21 INFO  gateway cache hit key=3022
+2026-12-26T14:50:24 INFO  gateway request ok path=/orders ms=114
+2026-12-26T14:50:24 INFO  gateway request ok path=/cart ms=138
+2026-12-26T14:50:25 INFO  gateway health ok
+2026-12-26T14:50:26 INFO  gateway cache hit key=9353
+2026-12-26T14:50:29 INFO  gateway request ok path=/items ms=138
+2026-12-26T14:50:32 INFO  gateway health ok
+2026-12-26T14:50:35 INFO  gateway cache hit key=5752
+2026-12-26T14:50:35 INFO  gateway cache hit key=1154
+2026-12-26T14:50:37 INFO  gateway request ok path=/items ms=10
+2026-12-26T14:50:41 INFO  gateway request ok path=/me ms=39
+2026-12-26T14:50:43 INFO  gateway request ok path=/me ms=90
+2026-12-26T14:50:51 INFO  gateway request ok path=/orders ms=10
+2026-12-26T14:50:53 INFO  gateway request ok path=/me ms=67
+2026-12-26T14:50:59 INFO  gateway request ok path=/cart ms=8
+2026-12-26T14:51:05 INFO  gateway cache hit key=2903
+2026-12-26T14:51:06 INFO  gateway cache hit key=6705
+2026-12-26T14:51:12 INFO  gateway health ok
+2026-12-26T14:51:14 INFO  gateway job done id=8221
+2026-12-26T14:51:15 INFO  gateway request ok path=/items ms=153
+2026-12-26T14:51:17 INFO  gateway job done id=2054
+2026-12-26T14:51:17 INFO  gateway cache hit key=3362
+2026-12-26T14:51:20 INFO  gateway cache hit key=3960
+2026-12-26T14:51:21 INFO  gateway request ok path=/cart ms=122
+2026-12-26T14:51:21 INFO  gateway request ok path=/me ms=118
+2026-12-26T14:51:21 INFO  gateway cache hit key=4471
+2026-12-26T14:51:22 INFO  gateway request ok path=/cart ms=36
+2026-12-26T14:51:22 INFO  gateway cache hit key=9474
+2026-12-26T14:51:24 INFO  gateway health ok
+2026-12-26T14:51:25 INFO  gateway cache hit key=4542
+2026-12-26T14:51:26 INFO  gateway request ok path=/orders ms=22
+2026-12-26T14:51:32 INFO  gateway health ok
+2026-12-26T14:51:36 INFO  gateway cache hit key=9644
+2026-12-26T14:51:37 INFO  gateway job done id=2343
+2026-12-26T14:51:37 INFO  gateway request ok path=/cart ms=94
+2026-12-26T14:51:39 INFO  gateway request ok path=/me ms=18
+2026-12-26T14:51:40 INFO  gateway job done id=8757
+2026-12-26T14:51:40 INFO  gateway request ok path=/me ms=114
+2026-12-26T14:51:41 INFO  gateway request ok path=/items ms=67
+2026-12-26T14:51:48 INFO  gateway request ok path=/orders ms=160
+2026-12-26T14:51:48 INFO  gateway job done id=5148
+2026-12-26T14:51:50 INFO  gateway health ok
+2026-12-26T14:51:57 INFO  gateway job done id=4378
+2026-12-26T14:52:02 INFO  gateway request ok path=/orders ms=146
+2026-12-26T14:52:05 INFO  gateway request ok path=/me ms=98
+2026-12-26T14:52:10 INFO  gateway request ok path=/cart ms=132
+2026-12-26T14:52:13 INFO  gateway cache hit key=8300
+2026-12-26T14:52:16 INFO  gateway job done id=2225
+2026-12-26T14:52:17 INFO  gateway job done id=7585
+2026-12-26T14:52:19 INFO  gateway job done id=6992
+2026-12-26T14:52:20 INFO  gateway job done id=2362
+2026-12-26T14:52:23 INFO  gateway cache hit key=5628
+2026-12-26T14:52:24 INFO  gateway request ok path=/cart ms=78
+2026-12-26T14:52:25 INFO  gateway health ok
+2026-12-26T14:52:27 INFO  gateway cache hit key=4048
+2026-12-26T14:52:39 INFO  gateway request ok path=/items ms=148
+2026-12-26T14:52:43 INFO  gateway cache hit key=8648
+2026-12-26T14:52:43 INFO  gateway job done id=5115
+2026-12-26T14:52:45 INFO  gateway cache hit key=7923
+2026-12-26T14:52:47 INFO  gateway cache hit key=1527
+2026-12-26T14:52:55 INFO  gateway cache hit key=8941
+2026-12-26T14:52:56 INFO  gateway job done id=3993
+2026-12-26T14:52:56 INFO  gateway health ok
+2026-12-26T14:53:01 INFO  gateway cache hit key=9440
+2026-12-26T14:53:02 INFO  gateway cache hit key=1997
+2026-12-26T14:53:03 INFO  gateway cache hit key=4467
+2026-12-26T14:53:07 INFO  gateway health ok
+2026-12-26T14:53:09 INFO  gateway request ok path=/me ms=131
+2026-12-26T14:53:16 INFO  gateway request ok path=/me ms=124
+2026-12-26T14:53:22 INFO  gateway request ok path=/orders ms=17
+2026-12-26T14:53:34 INFO  gateway cache hit key=8894
+2026-12-26T14:53:34 INFO  gateway health ok
+2026-12-26T14:53:34 INFO  gateway cache hit key=3545
+2026-12-26T14:53:36 INFO  gateway cache hit key=4139
+2026-12-26T14:53:36 INFO  gateway job done id=7291
+2026-12-26T14:53:40 INFO  gateway job done id=5515
+2026-12-26T14:53:40 INFO  gateway request ok path=/orders ms=46
+2026-12-26T14:53:45 INFO  gateway health ok
+2026-12-26T14:53:46 INFO  gateway request ok path=/orders ms=134
+2026-12-26T14:53:49 INFO  gateway request ok path=/cart ms=102
+2026-12-26T14:53:50 INFO  gateway job done id=7918
+2026-12-26T14:53:50 INFO  gateway cache hit key=4934
+2026-12-26T14:53:57 INFO  gateway cache hit key=4130
+2026-12-26T14:53:58 INFO  gateway request ok path=/orders ms=77
+2026-12-26T14:54:05 INFO  gateway request ok path=/cart ms=174
+2026-12-26T14:54:07 INFO  gateway job done id=8933
+2026-12-26T14:54:08 INFO  gateway job done id=9981
+2026-12-26T14:54:09 INFO  gateway job done id=7857
+2026-12-26T14:54:13 INFO  gateway cache hit key=5894
+2026-12-26T14:54:15 INFO  gateway health ok
+2026-12-26T14:54:16 INFO  gateway cache hit key=3655
+2026-12-26T14:54:17 INFO  gateway health ok
+2026-12-26T14:54:20 INFO  gateway health ok
+2026-12-26T14:54:22 INFO  gateway cache hit key=5573
+2026-12-26T14:54:26 INFO  gateway request ok path=/cart ms=145
+2026-12-26T14:54:26 INFO  gateway request ok path=/me ms=171
+2026-12-26T14:54:27 INFO  gateway request ok path=/me ms=33
+2026-12-26T14:54:36 INFO  gateway job done id=5501
+2026-12-26T14:54:38 INFO  gateway cache hit key=9768
+2026-12-26T14:54:38 INFO  gateway request ok path=/me ms=78
+2026-12-26T14:54:43 INFO  gateway job done id=8926
+2026-12-26T14:54:46 INFO  gateway job done id=7953
+2026-12-26T14:54:48 INFO  gateway job done id=9519
+2026-12-26T14:54:48 INFO  gateway cache hit key=3116
+2026-12-26T14:54:49 INFO  gateway cache hit key=3131
+2026-12-26T14:54:50 INFO  gateway health ok
+2026-12-26T14:54:53 INFO  gateway cache hit key=4815
+2026-12-26T14:54:59 INFO  gateway health ok
+2026-12-26T14:55:10 INFO  gateway request ok path=/orders ms=63
+2026-12-26T14:55:10 INFO  gateway request ok path=/orders ms=36
+2026-12-26T14:55:13 INFO  gateway request ok path=/orders ms=107
+2026-12-26T14:55:15 INFO  gateway request ok path=/cart ms=46
+2026-12-26T14:55:31 INFO  gateway health ok
+2026-12-26T14:55:31 INFO  gateway job done id=9201
+2026-12-26T14:55:37 INFO  gateway cache hit key=4868
+2026-12-26T14:55:39 INFO  gateway request ok path=/orders ms=161
+2026-12-26T14:55:40 INFO  gateway health ok
+2026-12-26T14:55:49 INFO  gateway health ok
+2026-12-26T14:55:51 INFO  gateway request ok path=/items ms=31
+2026-12-26T14:55:54 INFO  gateway job done id=5368
+2026-12-26T14:55:55 INFO  gateway request ok path=/items ms=109
+2026-12-26T14:55:57 INFO  gateway health ok
+2026-12-26T14:56:01 INFO  gateway cache hit key=4244
+2026-12-26T14:56:02 INFO  gateway job done id=4037
+2026-12-26T14:56:07 INFO  gateway cache hit key=9713
+2026-12-26T14:56:08 INFO  gateway cache hit key=4612
+2026-12-26T14:56:13 INFO  gateway health ok
+2026-12-26T14:56:16 INFO  gateway health ok
+2026-12-26T14:56:16 INFO  gateway request ok path=/cart ms=80
+2026-12-26T14:56:17 INFO  gateway job done id=8327
+2026-12-26T14:56:19 INFO  gateway health ok
+2026-12-26T14:56:20 INFO  gateway request ok path=/cart ms=10
+2026-12-26T14:56:20 INFO  gateway cache hit key=7230
+2026-12-26T14:56:21 INFO  gateway request ok path=/cart ms=25
+2026-12-26T14:56:21 INFO  gateway request ok path=/cart ms=8
+2026-12-26T14:56:27 INFO  gateway request ok path=/orders ms=38
+2026-12-26T14:56:31 INFO  gateway request ok path=/orders ms=147
+2026-12-26T14:56:32 INFO  gateway job done id=1773
+2026-12-26T14:56:38 INFO  gateway health ok
+2026-12-26T14:56:38 INFO  gateway health ok
+2026-12-26T14:56:39 INFO  gateway request ok path=/items ms=47
+2026-12-26T14:56:40 INFO  gateway request ok path=/items ms=4
+2026-12-26T14:56:45 INFO  gateway request ok path=/orders ms=172
+2026-12-26T14:56:45 INFO  gateway request ok path=/me ms=101
+2026-12-26T14:56:53 INFO  gateway request ok path=/cart ms=166
+2026-12-26T14:57:01 INFO  gateway request ok path=/cart ms=46
+2026-12-26T14:57:03 INFO  gateway cache hit key=3367
+2026-12-26T14:57:06 INFO  gateway request ok path=/orders ms=45
+2026-12-26T14:57:07 INFO  gateway job done id=2626
+2026-12-26T14:57:12 INFO  gateway cache hit key=3630
+2026-12-26T14:57:12 INFO  gateway job done id=9439
+2026-12-26T14:57:20 INFO  gateway request ok path=/cart ms=96
+2026-12-26T14:57:23 INFO  gateway request ok path=/orders ms=32
+2026-12-26T14:57:31 INFO  gateway health ok
+2026-12-26T14:57:31 INFO  gateway job done id=6533
+2026-12-26T14:57:32 INFO  gateway cache hit key=2085
+2026-12-26T14:57:35 INFO  gateway request ok path=/cart ms=169
+2026-12-26T14:57:36 INFO  gateway request ok path=/items ms=35
+2026-12-26T14:57:38 INFO  gateway request ok path=/me ms=138
+2026-12-26T14:57:41 INFO  gateway job done id=8860
+2026-12-26T14:57:42 INFO  gateway request ok path=/items ms=159
+2026-12-26T14:57:42 INFO  gateway cache hit key=3610
+2026-12-26T14:57:43 INFO  gateway health ok
+2026-12-26T14:57:43 INFO  gateway request ok path=/me ms=64
+2026-12-26T14:57:45 INFO  gateway job done id=6753
+2026-12-26T14:57:50 INFO  gateway request ok path=/me ms=46
+2026-12-26T14:57:51 INFO  gateway request ok path=/me ms=167
+2026-12-26T14:57:58 INFO  gateway request ok path=/orders ms=144
+2026-12-26T14:58:00 INFO  gateway job done id=2256
+2026-12-26T14:58:06 INFO  gateway request ok path=/orders ms=71
+2026-12-26T14:58:08 INFO  gateway cache hit key=6603
+2026-12-26T14:58:18 INFO  gateway job done id=9759
+2026-12-26T14:58:22 INFO  gateway health ok
+2026-12-26T14:58:26 INFO  gateway cache hit key=5800
+2026-12-26T14:58:28 INFO  gateway job done id=8985
+2026-12-26T14:58:30 INFO  gateway request ok path=/items ms=99
+2026-12-26T14:58:37 INFO  gateway request ok path=/cart ms=98
+2026-12-26T14:58:39 INFO  gateway job done id=1107
+2026-12-26T14:58:39 INFO  gateway cache hit key=6337
+2026-12-26T14:58:42 INFO  gateway request ok path=/cart ms=120
+2026-12-26T14:58:57 INFO  gateway job done id=1666
+2026-12-26T14:58:58 INFO  gateway health ok
+2026-12-26T14:58:59 INFO  gateway request ok path=/items ms=100
+2026-12-26T14:58:59 INFO  gateway request ok path=/orders ms=172
+2026-12-26T14:59:06 INFO  gateway cache hit key=5716
+2026-12-26T14:59:07 INFO  gateway job done id=3044
+2026-12-26T14:59:07 INFO  gateway request ok path=/cart ms=161
+2026-12-26T14:59:10 INFO  gateway cache hit key=6059
+2026-12-26T14:59:12 INFO  gateway request ok path=/items ms=129
+2026-12-26T14:59:29 INFO  gateway job done id=9863
+2026-12-26T14:59:31 INFO  gateway request ok path=/cart ms=65
+2026-12-26T14:59:31 INFO  gateway request ok path=/me ms=158
+2026-12-26T14:59:37 INFO  gateway request ok path=/orders ms=50
+2026-12-26T14:59:42 INFO  gateway request ok path=/me ms=92
+2026-12-26T14:59:47 INFO  gateway request ok path=/items ms=138
+2026-12-26T14:59:50 INFO  gateway job done id=5584
+2026-12-26T14:59:55 INFO  gateway cache hit key=4722
+2026-12-26T14:59:56 INFO  gateway health ok

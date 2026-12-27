@@ -1831,3 +1831,17 @@ Flat illustration, wordless picture. A cafe storeroom with shelves of coffee bag
 ```text
 Flat illustration, wordless picture. A friendly robot helper walks toward a heavy vault door at the back of a cafe storeroom, holding a mop. Between the robot and the vault stand three different safeguards in a row, a low gate with a person checking a clipboard, a guard dog sitting alert, and a clear glass wall around the vault. The robot is calmly stopped at the first gate while the person points to the safe mopping area to the side. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### aidev-subagent
+
+![まとめ役のロボットが短いメモだけを受け取り、まわりの4体の助手は、それぞれ紙の山を虫めがねで読む。1体はメモを元の紙と見比べている](../15-aidev/img/subagent.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 15-aidev |
+| 表している場面 | まとめ役のロボットが短いメモだけを受け取り、まわりの4体の助手は、それぞれ紙の山を虫めがねで読む。1体はメモを元の紙と見比べている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. In a cafe back office, a calm manager robot sits at a tidy small desk holding only a few short note cards. Around it, four small helper robots each work at their own separate table buried in tall stacks of paper rolls, reading with magnifying glasses. One helper hands a short note card to the manager, while a second helper beside the manager holds up a magnifying glass to compare the card with an original paper roll. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

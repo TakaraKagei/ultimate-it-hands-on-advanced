@@ -1,0 +1,3026 @@
+2026-12-26T13:00:02 INFO  shipping health ok
+2026-12-26T13:00:02 INFO  shipping health ok
+2026-12-26T13:00:04 INFO  shipping request ok path=/cart ms=113
+2026-12-26T13:00:05 INFO  shipping job done id=6946
+2026-12-26T13:00:05 INFO  shipping request ok path=/orders ms=60
+2026-12-26T13:00:06 INFO  shipping job done id=7992
+2026-12-26T13:00:09 INFO  shipping health ok
+2026-12-26T13:00:09 INFO  shipping health ok
+2026-12-26T13:00:11 INFO  shipping health ok
+2026-12-26T13:00:11 INFO  shipping request ok path=/cart ms=176
+2026-12-26T13:00:12 INFO  shipping request ok path=/cart ms=116
+2026-12-26T13:00:13 INFO  shipping request ok path=/orders ms=68
+2026-12-26T13:00:14 INFO  shipping cache hit key=9911
+2026-12-26T13:00:17 INFO  shipping request ok path=/orders ms=64
+2026-12-26T13:00:17 INFO  shipping request ok path=/cart ms=34
+2026-12-26T13:00:18 INFO  shipping request ok path=/cart ms=30
+2026-12-26T13:00:18 INFO  shipping request ok path=/me ms=74
+2026-12-26T13:00:20 INFO  shipping request ok path=/me ms=58
+2026-12-26T13:00:21 INFO  shipping request ok path=/orders ms=96
+2026-12-26T13:00:23 INFO  shipping job done id=8160
+2026-12-26T13:00:23 INFO  shipping cache hit key=2236
+2026-12-26T13:00:24 INFO  shipping job done id=7039
+2026-12-26T13:00:24 INFO  shipping job done id=1161
+2026-12-26T13:00:31 INFO  shipping job done id=2750
+2026-12-26T13:00:33 INFO  shipping health ok
+2026-12-26T13:00:34 INFO  shipping request ok path=/items ms=40
+2026-12-26T13:00:34 INFO  shipping request ok path=/me ms=170
+2026-12-26T13:00:36 INFO  shipping request ok path=/items ms=49
+2026-12-26T13:00:38 INFO  shipping health ok
+2026-12-26T13:00:40 INFO  shipping job done id=5739
+2026-12-26T13:00:41 INFO  shipping job done id=2826
+2026-12-26T13:00:43 INFO  shipping request ok path=/me ms=139
+2026-12-26T13:00:46 INFO  shipping health ok
+2026-12-26T13:00:48 INFO  shipping health ok
+2026-12-26T13:00:50 INFO  shipping job done id=5598
+2026-12-26T13:00:50 INFO  shipping request ok path=/orders ms=133
+2026-12-26T13:00:52 INFO  shipping job done id=1322
+2026-12-26T13:00:55 INFO  shipping request ok path=/orders ms=175
+2026-12-26T13:00:56 INFO  shipping request ok path=/cart ms=92
+2026-12-26T13:00:56 INFO  shipping request ok path=/cart ms=168
+2026-12-26T13:00:58 INFO  shipping job done id=9478
+2026-12-26T13:00:58 INFO  shipping health ok
+2026-12-26T13:00:59 INFO  shipping request ok path=/orders ms=145
+2026-12-26T13:00:59 INFO  shipping request ok path=/orders ms=154
+2026-12-26T13:01:01 INFO  shipping cache hit key=2012
+2026-12-26T13:01:02 INFO  shipping cache hit key=5014
+2026-12-26T13:01:02 INFO  shipping request ok path=/me ms=18
+2026-12-26T13:01:03 INFO  shipping health ok
+2026-12-26T13:01:06 INFO  shipping request ok path=/items ms=152
+2026-12-26T13:01:10 INFO  shipping request ok path=/items ms=84
+2026-12-26T13:01:11 INFO  shipping health ok
+2026-12-26T13:01:14 INFO  shipping job done id=4480
+2026-12-26T13:01:15 INFO  shipping request ok path=/orders ms=150
+2026-12-26T13:01:16 INFO  shipping request ok path=/cart ms=18
+2026-12-26T13:01:17 INFO  shipping request ok path=/me ms=96
+2026-12-26T13:01:18 INFO  shipping job done id=6018
+2026-12-26T13:01:20 INFO  shipping job done id=3569
+2026-12-26T13:01:21 INFO  shipping health ok
+2026-12-26T13:01:22 INFO  shipping cache hit key=8121
+2026-12-26T13:01:25 INFO  shipping request ok path=/items ms=43
+2026-12-26T13:01:26 INFO  shipping job done id=2799
+2026-12-26T13:01:30 INFO  shipping health ok
+2026-12-26T13:01:33 INFO  shipping request ok path=/items ms=165
+2026-12-26T13:01:37 INFO  shipping job done id=3153
+2026-12-26T13:01:39 INFO  shipping job done id=4541
+2026-12-26T13:01:40 INFO  shipping request ok path=/cart ms=7
+2026-12-26T13:01:44 INFO  shipping request ok path=/me ms=33
+2026-12-26T13:01:48 INFO  shipping health ok
+2026-12-26T13:01:51 INFO  shipping job done id=6234
+2026-12-26T13:01:56 INFO  shipping health ok
+2026-12-26T13:01:58 INFO  shipping cache hit key=2088
+2026-12-26T13:02:01 INFO  shipping health ok
+2026-12-26T13:02:08 INFO  shipping request ok path=/cart ms=179
+2026-12-26T13:02:09 INFO  shipping request ok path=/cart ms=74
+2026-12-26T13:02:20 INFO  shipping request ok path=/me ms=139
+2026-12-26T13:02:21 INFO  shipping job done id=4974
+2026-12-26T13:02:22 INFO  shipping request ok path=/items ms=21
+2026-12-26T13:02:22 INFO  shipping cache hit key=9988
+2026-12-26T13:02:22 INFO  shipping request ok path=/cart ms=8
+2026-12-26T13:02:24 INFO  shipping request ok path=/items ms=59
+2026-12-26T13:02:26 INFO  shipping health ok
+2026-12-26T13:02:28 INFO  shipping cache hit key=1823
+2026-12-26T13:02:29 INFO  shipping cache hit key=6371
+2026-12-26T13:02:31 INFO  shipping cache hit key=1331
+2026-12-26T13:02:33 INFO  shipping request ok path=/cart ms=46
+2026-12-26T13:02:33 INFO  shipping health ok
+2026-12-26T13:02:36 INFO  shipping cache hit key=9942
+2026-12-26T13:02:41 INFO  shipping cache hit key=5288
+2026-12-26T13:02:42 INFO  shipping health ok
+2026-12-26T13:02:46 INFO  shipping cache hit key=9789
+2026-12-26T13:02:46 INFO  shipping health ok
+2026-12-26T13:02:46 INFO  shipping health ok
+2026-12-26T13:02:47 INFO  shipping request ok path=/orders ms=38
+2026-12-26T13:02:52 INFO  shipping health ok
+2026-12-26T13:02:53 INFO  shipping request ok path=/me ms=69
+2026-12-26T13:02:55 INFO  shipping job done id=1689
+2026-12-26T13:02:56 INFO  shipping job done id=1186
+2026-12-26T13:02:57 INFO  shipping request ok path=/cart ms=88
+2026-12-26T13:02:58 INFO  shipping request ok path=/items ms=49
+2026-12-26T13:03:01 INFO  shipping request ok path=/me ms=172
+2026-12-26T13:03:04 INFO  shipping health ok
+2026-12-26T13:03:07 INFO  shipping request ok path=/orders ms=5
+2026-12-26T13:03:09 INFO  shipping request ok path=/items ms=49
+2026-12-26T13:03:12 INFO  shipping request ok path=/me ms=12
+2026-12-26T13:03:16 INFO  shipping request ok path=/me ms=50
+2026-12-26T13:03:16 INFO  shipping request ok path=/orders ms=155
+2026-12-26T13:03:17 INFO  shipping health ok
+2026-12-26T13:03:29 INFO  shipping health ok
+2026-12-26T13:03:29 INFO  shipping health ok
+2026-12-26T13:03:32 INFO  shipping health ok
+2026-12-26T13:03:32 INFO  shipping health ok
+2026-12-26T13:03:33 INFO  shipping job done id=7327
+2026-12-26T13:03:34 INFO  shipping cache hit key=3978
+2026-12-26T13:03:34 INFO  shipping request ok path=/me ms=96
+2026-12-26T13:03:39 INFO  shipping health ok
+2026-12-26T13:03:45 INFO  shipping request ok path=/me ms=33
+2026-12-26T13:03:50 INFO  shipping request ok path=/orders ms=38
+2026-12-26T13:03:54 INFO  shipping health ok
+2026-12-26T13:03:56 INFO  shipping request ok path=/orders ms=177
+2026-12-26T13:03:57 INFO  shipping job done id=6849
+2026-12-26T13:03:58 INFO  shipping request ok path=/orders ms=173
+2026-12-26T13:03:58 INFO  shipping health ok
+2026-12-26T13:04:01 INFO  shipping cache hit key=9955
+2026-12-26T13:04:01 INFO  shipping request ok path=/items ms=134
+2026-12-26T13:04:02 INFO  shipping request ok path=/me ms=59
+2026-12-26T13:04:03 INFO  shipping request ok path=/orders ms=151
+2026-12-26T13:04:07 INFO  shipping job done id=8455
+2026-12-26T13:04:09 INFO  shipping health ok
+2026-12-26T13:04:11 INFO  shipping cache hit key=2565
+2026-12-26T13:04:12 INFO  shipping request ok path=/orders ms=56
+2026-12-26T13:04:14 INFO  shipping job done id=7230
+2026-12-26T13:04:15 INFO  shipping cache hit key=5820
+2026-12-26T13:04:16 INFO  shipping cache hit key=2861
+2026-12-26T13:04:19 INFO  shipping cache hit key=6346
+2026-12-26T13:04:20 INFO  shipping health ok
+2026-12-26T13:04:20 INFO  shipping job done id=8415
+2026-12-26T13:04:20 INFO  shipping health ok
+2026-12-26T13:04:21 INFO  shipping job done id=7396
+2026-12-26T13:04:22 INFO  shipping request ok path=/items ms=93
+2026-12-26T13:04:24 INFO  shipping health ok
+2026-12-26T13:04:26 INFO  shipping request ok path=/me ms=14
+2026-12-26T13:04:28 INFO  shipping request ok path=/items ms=152
+2026-12-26T13:04:30 INFO  shipping job done id=1316
+2026-12-26T13:04:33 INFO  shipping request ok path=/me ms=174
+2026-12-26T13:04:42 INFO  shipping request ok path=/me ms=22
+2026-12-26T13:04:42 INFO  shipping health ok
+2026-12-26T13:04:43 INFO  shipping cache hit key=7657
+2026-12-26T13:04:44 INFO  shipping job done id=1249
+2026-12-26T13:04:49 INFO  shipping job done id=7581
+2026-12-26T13:04:49 INFO  shipping request ok path=/me ms=81
+2026-12-26T13:04:50 INFO  shipping health ok
+2026-12-26T13:04:50 INFO  shipping request ok path=/orders ms=133
+2026-12-26T13:04:51 INFO  shipping request ok path=/items ms=72
+2026-12-26T13:04:56 INFO  shipping job done id=5276
+2026-12-26T13:04:56 INFO  shipping job done id=8752
+2026-12-26T13:05:01 INFO  shipping health ok
+2026-12-26T13:05:08 INFO  shipping request ok path=/cart ms=32
+2026-12-26T13:05:13 INFO  shipping cache hit key=5066
+2026-12-26T13:05:15 INFO  shipping cache hit key=5600
+2026-12-26T13:05:18 INFO  shipping job done id=4607
+2026-12-26T13:05:18 INFO  shipping job done id=6851
+2026-12-26T13:05:23 INFO  shipping job done id=9334
+2026-12-26T13:05:25 INFO  shipping cache hit key=4526
+2026-12-26T13:05:27 INFO  shipping request ok path=/items ms=140
+2026-12-26T13:05:33 INFO  shipping request ok path=/cart ms=65
+2026-12-26T13:05:36 INFO  shipping health ok
+2026-12-26T13:05:36 INFO  shipping request ok path=/orders ms=66
+2026-12-26T13:05:43 INFO  shipping cache hit key=5707
+2026-12-26T13:05:51 INFO  shipping health ok
+2026-12-26T13:05:51 INFO  shipping request ok path=/me ms=147
+2026-12-26T13:05:59 INFO  shipping request ok path=/cart ms=135
+2026-12-26T13:06:03 INFO  shipping request ok path=/orders ms=50
+2026-12-26T13:06:05 INFO  shipping request ok path=/orders ms=122
+2026-12-26T13:06:08 INFO  shipping request ok path=/items ms=144
+2026-12-26T13:06:12 INFO  shipping request ok path=/items ms=120
+2026-12-26T13:06:15 INFO  shipping job done id=9813
+2026-12-26T13:06:22 INFO  shipping health ok
+2026-12-26T13:06:32 INFO  shipping job done id=7448
+2026-12-26T13:06:36 INFO  shipping health ok
+2026-12-26T13:06:39 INFO  shipping health ok
+2026-12-26T13:06:40 INFO  shipping health ok
+2026-12-26T13:06:47 INFO  shipping job done id=9804
+2026-12-26T13:06:47 INFO  shipping cache hit key=7942
+2026-12-26T13:06:48 INFO  shipping health ok
+2026-12-26T13:06:48 INFO  shipping health ok
+2026-12-26T13:06:50 INFO  shipping cache hit key=9529
+2026-12-26T13:06:51 INFO  shipping request ok path=/orders ms=119
+2026-12-26T13:06:53 INFO  shipping job done id=6851
+2026-12-26T13:06:56 INFO  shipping job done id=6469
+2026-12-26T13:06:57 INFO  shipping health ok
+2026-12-26T13:06:58 INFO  shipping request ok path=/me ms=89
+2026-12-26T13:06:59 INFO  shipping job done id=2755
+2026-12-26T13:07:01 INFO  shipping job done id=9213
+2026-12-26T13:07:02 INFO  shipping request ok path=/me ms=142
+2026-12-26T13:07:03 INFO  shipping job done id=7340
+2026-12-26T13:07:06 INFO  shipping request ok path=/orders ms=130
+2026-12-26T13:07:08 INFO  shipping cache hit key=4054
+2026-12-26T13:07:08 INFO  shipping cache hit key=7634
+2026-12-26T13:07:09 INFO  shipping request ok path=/items ms=47
+2026-12-26T13:07:09 INFO  shipping request ok path=/orders ms=21
+2026-12-26T13:07:10 INFO  shipping health ok
+2026-12-26T13:07:12 INFO  shipping request ok path=/cart ms=28
+2026-12-26T13:07:14 INFO  shipping request ok path=/items ms=76
+2026-12-26T13:07:15 INFO  shipping request ok path=/me ms=60
+2026-12-26T13:07:15 INFO  shipping job done id=8841
+2026-12-26T13:07:24 INFO  shipping cache hit key=1553
+2026-12-26T13:07:26 INFO  shipping health ok
+2026-12-26T13:07:28 INFO  shipping request ok path=/cart ms=73
+2026-12-26T13:07:28 INFO  shipping request ok path=/cart ms=16
+2026-12-26T13:07:31 INFO  shipping request ok path=/me ms=84
+2026-12-26T13:07:32 INFO  shipping health ok
+2026-12-26T13:07:35 INFO  shipping job done id=7070
+2026-12-26T13:07:36 INFO  shipping health ok
+2026-12-26T13:07:39 INFO  shipping health ok
+2026-12-26T13:07:39 INFO  shipping request ok path=/cart ms=165
+2026-12-26T13:07:49 INFO  shipping job done id=6621
+2026-12-26T13:07:50 INFO  shipping health ok
+2026-12-26T13:07:56 INFO  shipping request ok path=/items ms=52
+2026-12-26T13:08:02 INFO  shipping cache hit key=2441
+2026-12-26T13:08:03 INFO  shipping job done id=9596
+2026-12-26T13:08:05 INFO  shipping request ok path=/cart ms=50
+2026-12-26T13:08:06 INFO  shipping cache hit key=8655
+2026-12-26T13:08:10 INFO  shipping cache hit key=3337
+2026-12-26T13:08:11 INFO  shipping request ok path=/me ms=150
+2026-12-26T13:08:11 INFO  shipping cache hit key=4234
+2026-12-26T13:08:11 INFO  shipping request ok path=/cart ms=87
+2026-12-26T13:08:13 INFO  shipping cache hit key=3820
+2026-12-26T13:08:16 INFO  shipping request ok path=/me ms=62
+2026-12-26T13:08:19 INFO  shipping request ok path=/orders ms=93
+2026-12-26T13:08:22 INFO  shipping request ok path=/items ms=8
+2026-12-26T13:08:23 INFO  shipping health ok
+2026-12-26T13:08:27 INFO  shipping job done id=8000
+2026-12-26T13:08:30 INFO  shipping request ok path=/orders ms=99
+2026-12-26T13:08:30 INFO  shipping job done id=4618
+2026-12-26T13:08:32 INFO  shipping health ok
+2026-12-26T13:08:34 INFO  shipping health ok
+2026-12-26T13:08:36 INFO  shipping request ok path=/orders ms=96
+2026-12-26T13:08:40 INFO  shipping cache hit key=7717
+2026-12-26T13:08:41 INFO  shipping request ok path=/cart ms=22
+2026-12-26T13:08:50 INFO  shipping request ok path=/cart ms=172
+2026-12-26T13:08:52 INFO  shipping job done id=5683
+2026-12-26T13:08:52 INFO  shipping job done id=2660
+2026-12-26T13:08:53 INFO  shipping cache hit key=6693
+2026-12-26T13:08:55 INFO  shipping job done id=6625
+2026-12-26T13:08:55 INFO  shipping cache hit key=5349
+2026-12-26T13:08:56 INFO  shipping job done id=7848
+2026-12-26T13:09:00 INFO  shipping request ok path=/items ms=139
+2026-12-26T13:09:05 INFO  shipping request ok path=/orders ms=81
+2026-12-26T13:09:05 INFO  shipping request ok path=/items ms=109
+2026-12-26T13:09:08 INFO  shipping request ok path=/me ms=103
+2026-12-26T13:09:15 INFO  shipping cache hit key=3592
+2026-12-26T13:09:16 INFO  shipping job done id=6826
+2026-12-26T13:09:16 INFO  shipping request ok path=/items ms=109
+2026-12-26T13:09:17 INFO  shipping request ok path=/items ms=40
+2026-12-26T13:09:19 INFO  shipping request ok path=/orders ms=112
+2026-12-26T13:09:19 INFO  shipping request ok path=/orders ms=166
+2026-12-26T13:09:21 INFO  shipping health ok
+2026-12-26T13:09:22 INFO  shipping request ok path=/me ms=60
+2026-12-26T13:09:22 INFO  shipping health ok
+2026-12-26T13:09:24 INFO  shipping request ok path=/orders ms=152
+2026-12-26T13:09:25 INFO  shipping health ok
+2026-12-26T13:09:33 INFO  shipping cache hit key=4003
+2026-12-26T13:09:34 INFO  shipping job done id=8306
+2026-12-26T13:09:37 INFO  shipping request ok path=/me ms=95
+2026-12-26T13:09:40 INFO  shipping request ok path=/me ms=54
+2026-12-26T13:09:44 INFO  shipping health ok
+2026-12-26T13:09:47 INFO  shipping request ok path=/items ms=159
+2026-12-26T13:09:48 INFO  shipping cache hit key=4169
+2026-12-26T13:09:53 INFO  shipping health ok
+2026-12-26T13:09:58 INFO  shipping request ok path=/orders ms=51
+2026-12-26T13:09:59 INFO  shipping request ok path=/me ms=156
+2026-12-26T13:10:00 INFO  shipping request ok path=/items ms=13
+2026-12-26T13:10:02 INFO  shipping request ok path=/items ms=121
+2026-12-26T13:10:02 INFO  shipping job done id=5315
+2026-12-26T13:10:03 INFO  shipping request ok path=/items ms=109
+2026-12-26T13:10:03 INFO  shipping request ok path=/me ms=61
+2026-12-26T13:10:04 INFO  shipping health ok
+2026-12-26T13:10:06 INFO  shipping cache hit key=7458
+2026-12-26T13:10:07 INFO  shipping cache hit key=8649
+2026-12-26T13:10:10 INFO  shipping request ok path=/cart ms=27
+2026-12-26T13:10:12 INFO  shipping request ok path=/me ms=59
+2026-12-26T13:10:13 INFO  shipping cache hit key=5375
+2026-12-26T13:10:13 INFO  shipping request ok path=/me ms=63
+2026-12-26T13:10:15 INFO  shipping cache hit key=2286
+2026-12-26T13:10:19 INFO  shipping request ok path=/orders ms=176
+2026-12-26T13:10:24 INFO  shipping cache hit key=8939
+2026-12-26T13:10:29 INFO  shipping cache hit key=1100
+2026-12-26T13:10:32 INFO  shipping cache hit key=3137
+2026-12-26T13:10:32 INFO  shipping job done id=3812
+2026-12-26T13:10:34 INFO  shipping request ok path=/cart ms=88
+2026-12-26T13:10:36 INFO  shipping job done id=8389
+2026-12-26T13:10:37 INFO  shipping health ok
+2026-12-26T13:10:37 INFO  shipping cache hit key=7278
+2026-12-26T13:10:37 INFO  shipping request ok path=/items ms=49
+2026-12-26T13:10:46 INFO  shipping job done id=6072
+2026-12-26T13:10:48 INFO  shipping health ok
+2026-12-26T13:10:50 INFO  shipping request ok path=/items ms=28
+2026-12-26T13:10:50 INFO  shipping job done id=7682
+2026-12-26T13:10:53 INFO  shipping request ok path=/items ms=81
+2026-12-26T13:10:54 INFO  shipping job done id=6792
+2026-12-26T13:10:55 INFO  shipping request ok path=/cart ms=91
+2026-12-26T13:10:56 INFO  shipping request ok path=/me ms=7
+2026-12-26T13:11:04 INFO  shipping health ok
+2026-12-26T13:11:06 INFO  shipping request ok path=/orders ms=74
+2026-12-26T13:11:08 INFO  shipping health ok
+2026-12-26T13:11:11 INFO  shipping request ok path=/cart ms=178
+2026-12-26T13:11:16 INFO  shipping cache hit key=4554
+2026-12-26T13:11:18 INFO  shipping health ok
+2026-12-26T13:11:18 INFO  shipping health ok
+2026-12-26T13:11:18 INFO  shipping cache hit key=6623
+2026-12-26T13:11:25 INFO  shipping cache hit key=1203
+2026-12-26T13:11:27 INFO  shipping request ok path=/cart ms=24
+2026-12-26T13:11:27 INFO  shipping request ok path=/me ms=66
+2026-12-26T13:11:28 INFO  shipping health ok
+2026-12-26T13:11:31 INFO  shipping cache hit key=5283
+2026-12-26T13:11:33 INFO  shipping request ok path=/orders ms=101
+2026-12-26T13:11:35 INFO  shipping health ok
+2026-12-26T13:11:39 INFO  shipping job done id=3908
+2026-12-26T13:11:40 INFO  shipping request ok path=/items ms=16
+2026-12-26T13:11:43 INFO  shipping health ok
+2026-12-26T13:11:43 INFO  shipping request ok path=/cart ms=132
+2026-12-26T13:11:44 INFO  shipping cache hit key=1637
+2026-12-26T13:11:46 INFO  shipping job done id=1187
+2026-12-26T13:11:48 INFO  shipping job done id=7737
+2026-12-26T13:11:51 INFO  shipping request ok path=/items ms=128
+2026-12-26T13:11:53 INFO  shipping request ok path=/me ms=63
+2026-12-26T13:11:53 INFO  shipping health ok
+2026-12-26T13:11:59 INFO  shipping health ok
+2026-12-26T13:11:59 INFO  shipping health ok
+2026-12-26T13:12:00 INFO  shipping cache hit key=5622
+2026-12-26T13:12:06 INFO  shipping job done id=9970
+2026-12-26T13:12:06 INFO  shipping job done id=1839
+2026-12-26T13:12:06 INFO  shipping health ok
+2026-12-26T13:12:10 INFO  shipping cache hit key=2037
+2026-12-26T13:12:10 INFO  shipping cache hit key=9783
+2026-12-26T13:12:11 INFO  shipping request ok path=/items ms=152
+2026-12-26T13:12:15 INFO  shipping health ok
+2026-12-26T13:12:15 INFO  shipping job done id=3913
+2026-12-26T13:12:19 INFO  shipping request ok path=/orders ms=79
+2026-12-26T13:12:22 INFO  shipping request ok path=/orders ms=55
+2026-12-26T13:12:23 INFO  shipping request ok path=/cart ms=75
+2026-12-26T13:12:23 INFO  shipping health ok
+2026-12-26T13:12:27 INFO  shipping request ok path=/cart ms=107
+2026-12-26T13:12:32 INFO  shipping request ok path=/items ms=113
+2026-12-26T13:12:33 INFO  shipping cache hit key=8062
+2026-12-26T13:12:36 INFO  shipping request ok path=/me ms=160
+2026-12-26T13:12:37 INFO  shipping request ok path=/items ms=138
+2026-12-26T13:12:39 INFO  shipping request ok path=/items ms=55
+2026-12-26T13:12:40 INFO  shipping health ok
+2026-12-26T13:12:40 INFO  shipping health ok
+2026-12-26T13:12:56 INFO  shipping health ok
+2026-12-26T13:12:59 INFO  shipping request ok path=/me ms=68
+2026-12-26T13:13:05 INFO  shipping cache hit key=1067
+2026-12-26T13:13:07 INFO  shipping job done id=1698
+2026-12-26T13:13:14 INFO  shipping request ok path=/items ms=27
+2026-12-26T13:13:15 INFO  shipping cache hit key=3613
+2026-12-26T13:13:17 INFO  shipping health ok
+2026-12-26T13:13:19 INFO  shipping job done id=9300
+2026-12-26T13:13:20 INFO  shipping request ok path=/me ms=12
+2026-12-26T13:13:26 INFO  shipping request ok path=/me ms=49
+2026-12-26T13:13:27 INFO  shipping health ok
+2026-12-26T13:13:29 INFO  shipping job done id=8864
+2026-12-26T13:13:29 INFO  shipping request ok path=/items ms=42
+2026-12-26T13:13:32 INFO  shipping request ok path=/orders ms=86
+2026-12-26T13:13:32 INFO  shipping request ok path=/items ms=39
+2026-12-26T13:13:34 INFO  shipping request ok path=/items ms=175
+2026-12-26T13:13:37 INFO  shipping request ok path=/me ms=104
+2026-12-26T13:13:38 INFO  shipping request ok path=/items ms=166
+2026-12-26T13:13:41 INFO  shipping cache hit key=2056
+2026-12-26T13:13:41 INFO  shipping job done id=5322
+2026-12-26T13:13:43 INFO  shipping health ok
+2026-12-26T13:13:50 INFO  shipping request ok path=/orders ms=122
+2026-12-26T13:13:54 INFO  shipping job done id=9948
+2026-12-26T13:13:56 INFO  shipping cache hit key=9798
+2026-12-26T13:13:57 INFO  shipping job done id=5117
+2026-12-26T13:13:58 INFO  shipping cache hit key=5186
+2026-12-26T13:13:59 INFO  shipping request ok path=/me ms=34
+2026-12-26T13:14:07 INFO  shipping job done id=2695
+2026-12-26T13:14:07 INFO  shipping health ok
+2026-12-26T13:14:09 INFO  shipping health ok
+2026-12-26T13:14:12 INFO  shipping request ok path=/items ms=126
+2026-12-26T13:14:18 INFO  shipping health ok
+2026-12-26T13:14:18 INFO  shipping request ok path=/orders ms=131
+2026-12-26T13:14:19 INFO  shipping job done id=2235
+2026-12-26T13:14:19 INFO  shipping health ok
+2026-12-26T13:14:19 INFO  shipping cache hit key=5862
+2026-12-26T13:14:33 INFO  shipping cache hit key=8352
+2026-12-26T13:14:33 INFO  shipping job done id=7382
+2026-12-26T13:14:38 INFO  shipping health ok
+2026-12-26T13:14:38 INFO  shipping request ok path=/me ms=112
+2026-12-26T13:14:39 INFO  shipping request ok path=/items ms=38
+2026-12-26T13:14:41 INFO  shipping request ok path=/cart ms=12
+2026-12-26T13:14:42 INFO  shipping job done id=3195
+2026-12-26T13:14:49 INFO  shipping health ok
+2026-12-26T13:14:50 INFO  shipping request ok path=/cart ms=84
+2026-12-26T13:14:51 INFO  shipping job done id=3889
+2026-12-26T13:14:52 INFO  shipping job done id=3567
+2026-12-26T13:14:55 INFO  shipping health ok
+2026-12-26T13:14:58 INFO  shipping request ok path=/orders ms=54
+2026-12-26T13:15:02 INFO  shipping cache hit key=8897
+2026-12-26T13:15:03 INFO  shipping health ok
+2026-12-26T13:15:04 INFO  shipping job done id=8051
+2026-12-26T13:15:05 INFO  shipping cache hit key=3482
+2026-12-26T13:15:08 INFO  shipping health ok
+2026-12-26T13:15:11 INFO  shipping request ok path=/orders ms=159
+2026-12-26T13:15:14 INFO  shipping job done id=8117
+2026-12-26T13:15:16 INFO  shipping request ok path=/me ms=50
+2026-12-26T13:15:17 INFO  shipping health ok
+2026-12-26T13:15:24 INFO  shipping health ok
+2026-12-26T13:15:26 INFO  shipping health ok
+2026-12-26T13:15:27 INFO  shipping job done id=5196
+2026-12-26T13:15:38 INFO  shipping health ok
+2026-12-26T13:15:39 INFO  shipping health ok
+2026-12-26T13:15:49 INFO  shipping job done id=7123
+2026-12-26T13:15:52 INFO  shipping request ok path=/cart ms=4
+2026-12-26T13:15:56 INFO  shipping cache hit key=4031
+2026-12-26T13:15:58 INFO  shipping request ok path=/cart ms=66
+2026-12-26T13:15:59 INFO  shipping request ok path=/orders ms=136
+2026-12-26T13:16:00 INFO  shipping request ok path=/cart ms=124
+2026-12-26T13:16:01 INFO  shipping cache hit key=8860
+2026-12-26T13:16:02 INFO  shipping cache hit key=2927
+2026-12-26T13:16:07 INFO  shipping request ok path=/orders ms=14
+2026-12-26T13:16:09 INFO  shipping cache hit key=8566
+2026-12-26T13:16:10 INFO  shipping request ok path=/cart ms=16
+2026-12-26T13:16:12 INFO  shipping request ok path=/orders ms=120
+2026-12-26T13:16:14 INFO  shipping request ok path=/items ms=50
+2026-12-26T13:16:18 INFO  shipping request ok path=/me ms=93
+2026-12-26T13:16:21 INFO  shipping request ok path=/cart ms=176
+2026-12-26T13:16:22 INFO  shipping health ok
+2026-12-26T13:16:23 INFO  shipping request ok path=/items ms=64
+2026-12-26T13:16:27 INFO  shipping cache hit key=1694
+2026-12-26T13:16:29 INFO  shipping request ok path=/orders ms=78
+2026-12-26T13:16:33 INFO  shipping cache hit key=7987
+2026-12-26T13:16:33 INFO  shipping request ok path=/orders ms=84
+2026-12-26T13:16:33 INFO  shipping health ok
+2026-12-26T13:16:37 INFO  shipping job done id=7465
+2026-12-26T13:16:39 INFO  shipping health ok
+2026-12-26T13:16:48 INFO  shipping request ok path=/orders ms=136
+2026-12-26T13:16:49 INFO  shipping job done id=4647
+2026-12-26T13:16:49 INFO  shipping cache hit key=1764
+2026-12-26T13:16:50 INFO  shipping request ok path=/items ms=71
+2026-12-26T13:16:55 INFO  shipping job done id=7264
+2026-12-26T13:16:57 INFO  shipping health ok
+2026-12-26T13:17:00 INFO  shipping health ok
+2026-12-26T13:17:07 INFO  shipping health ok
+2026-12-26T13:17:07 INFO  shipping health ok
+2026-12-26T13:17:11 INFO  shipping cache hit key=6846
+2026-12-26T13:17:14 INFO  shipping cache hit key=9424
+2026-12-26T13:17:15 INFO  shipping request ok path=/items ms=60
+2026-12-26T13:17:17 INFO  shipping health ok
+2026-12-26T13:17:17 INFO  shipping request ok path=/me ms=155
+2026-12-26T13:17:19 INFO  shipping request ok path=/orders ms=141
+2026-12-26T13:17:19 INFO  shipping job done id=9912
+2026-12-26T13:17:20 INFO  shipping request ok path=/orders ms=78
+2026-12-26T13:17:21 INFO  shipping cache hit key=8931
+2026-12-26T13:17:26 INFO  shipping health ok
+2026-12-26T13:17:27 INFO  shipping request ok path=/items ms=124
+2026-12-26T13:17:33 INFO  shipping cache hit key=5942
+2026-12-26T13:17:42 INFO  shipping request ok path=/items ms=91
+2026-12-26T13:17:44 INFO  shipping health ok
+2026-12-26T13:17:49 INFO  shipping request ok path=/orders ms=146
+2026-12-26T13:17:52 INFO  shipping request ok path=/orders ms=95
+2026-12-26T13:17:54 INFO  shipping request ok path=/orders ms=56
+2026-12-26T13:17:56 INFO  shipping request ok path=/items ms=41
+2026-12-26T13:17:58 INFO  shipping request ok path=/items ms=152
+2026-12-26T13:18:02 INFO  shipping job done id=3618
+2026-12-26T13:18:11 INFO  shipping job done id=1574
+2026-12-26T13:18:18 INFO  shipping request ok path=/me ms=18
+2026-12-26T13:18:23 INFO  shipping request ok path=/orders ms=14
+2026-12-26T13:18:23 INFO  shipping health ok
+2026-12-26T13:18:25 INFO  shipping request ok path=/me ms=4
+2026-12-26T13:18:28 INFO  shipping job done id=1026
+2026-12-26T13:18:30 INFO  shipping job done id=9910
+2026-12-26T13:18:31 INFO  shipping cache hit key=5301
+2026-12-26T13:18:31 INFO  shipping cache hit key=3337
+2026-12-26T13:18:34 INFO  shipping job done id=8355
+2026-12-26T13:18:36 INFO  shipping cache hit key=7217
+2026-12-26T13:18:37 INFO  shipping request ok path=/items ms=113
+2026-12-26T13:18:42 INFO  shipping job done id=8493
+2026-12-26T13:18:44 INFO  shipping request ok path=/orders ms=144
+2026-12-26T13:18:50 INFO  shipping health ok
+2026-12-26T13:18:53 INFO  shipping cache hit key=9000
+2026-12-26T13:18:55 INFO  shipping request ok path=/me ms=87
+2026-12-26T13:18:56 INFO  shipping health ok
+2026-12-26T13:18:57 INFO  shipping request ok path=/cart ms=67
+2026-12-26T13:18:58 INFO  shipping job done id=2241
+2026-12-26T13:19:04 INFO  shipping cache hit key=8323
+2026-12-26T13:19:05 INFO  shipping job done id=5636
+2026-12-26T13:19:07 INFO  shipping health ok
+2026-12-26T13:19:15 INFO  shipping health ok
+2026-12-26T13:19:16 INFO  shipping request ok path=/orders ms=7
+2026-12-26T13:19:22 INFO  shipping job done id=3185
+2026-12-26T13:19:23 INFO  shipping health ok
+2026-12-26T13:19:23 INFO  shipping health ok
+2026-12-26T13:19:24 INFO  shipping cache hit key=3579
+2026-12-26T13:19:26 INFO  shipping request ok path=/orders ms=13
+2026-12-26T13:19:27 INFO  shipping request ok path=/items ms=7
+2026-12-26T13:19:34 INFO  shipping job done id=1640
+2026-12-26T13:19:37 INFO  shipping request ok path=/cart ms=5
+2026-12-26T13:19:40 INFO  shipping job done id=1557
+2026-12-26T13:19:42 INFO  shipping cache hit key=6282
+2026-12-26T13:19:45 INFO  shipping health ok
+2026-12-26T13:19:46 INFO  shipping cache hit key=5180
+2026-12-26T13:19:47 INFO  shipping request ok path=/orders ms=165
+2026-12-26T13:19:49 INFO  shipping request ok path=/me ms=88
+2026-12-26T13:19:58 INFO  shipping health ok
+2026-12-26T13:20:00 INFO  shipping job done id=2344
+2026-12-26T13:20:00 INFO  shipping job done id=3997
+2026-12-26T13:20:01 INFO  shipping health ok
+2026-12-26T13:20:01 INFO  shipping cache hit key=7920
+2026-12-26T13:20:02 INFO  shipping request ok path=/cart ms=13
+2026-12-26T13:20:07 INFO  shipping job done id=4753
+2026-12-26T13:20:07 INFO  shipping health ok
+2026-12-26T13:20:09 INFO  shipping request ok path=/orders ms=67
+2026-12-26T13:20:11 INFO  shipping request ok path=/cart ms=68
+2026-12-26T13:20:14 INFO  shipping job done id=6459
+2026-12-26T13:20:16 INFO  shipping request ok path=/orders ms=81
+2026-12-26T13:20:19 INFO  shipping job done id=4265
+2026-12-26T13:20:19 INFO  shipping health ok
+2026-12-26T13:20:23 INFO  shipping request ok path=/me ms=19
+2026-12-26T13:20:24 INFO  shipping cache hit key=4130
+2026-12-26T13:20:28 INFO  shipping health ok
+2026-12-26T13:20:32 INFO  shipping request ok path=/me ms=176
+2026-12-26T13:20:32 INFO  shipping cache hit key=2154
+2026-12-26T13:20:38 INFO  shipping cache hit key=9599
+2026-12-26T13:20:38 INFO  shipping cache hit key=2139
+2026-12-26T13:20:39 INFO  shipping request ok path=/items ms=73
+2026-12-26T13:20:40 INFO  shipping request ok path=/items ms=146
+2026-12-26T13:20:44 INFO  shipping cache hit key=5925
+2026-12-26T13:20:45 INFO  shipping job done id=6666
+2026-12-26T13:20:45 INFO  shipping request ok path=/orders ms=31
+2026-12-26T13:20:48 INFO  shipping request ok path=/me ms=101
+2026-12-26T13:20:51 INFO  shipping cache hit key=6813
+2026-12-26T13:20:51 INFO  shipping job done id=7750
+2026-12-26T13:20:58 INFO  shipping request ok path=/me ms=71
+2026-12-26T13:21:00 INFO  shipping job done id=8775
+2026-12-26T13:21:02 INFO  shipping request ok path=/cart ms=180
+2026-12-26T13:21:04 INFO  shipping job done id=6620
+2026-12-26T13:21:09 INFO  shipping job done id=2502
+2026-12-26T13:21:12 INFO  shipping request ok path=/cart ms=141
+2026-12-26T13:21:12 INFO  shipping job done id=7172
+2026-12-26T13:21:14 INFO  shipping health ok
+2026-12-26T13:21:15 INFO  shipping request ok path=/orders ms=113
+2026-12-26T13:21:15 INFO  shipping cache hit key=2630
+2026-12-26T13:21:15 INFO  shipping job done id=8452
+2026-12-26T13:21:16 INFO  shipping request ok path=/orders ms=136
+2026-12-26T13:21:17 INFO  shipping request ok path=/orders ms=21
+2026-12-26T13:21:24 INFO  shipping request ok path=/items ms=21
+2026-12-26T13:21:25 INFO  shipping request ok path=/orders ms=10
+2026-12-26T13:21:28 INFO  shipping cache hit key=8568
+2026-12-26T13:21:34 INFO  shipping request ok path=/me ms=69
+2026-12-26T13:21:35 INFO  shipping cache hit key=3708
+2026-12-26T13:21:36 INFO  shipping request ok path=/cart ms=116
+2026-12-26T13:21:41 INFO  shipping cache hit key=7694
+2026-12-26T13:21:42 INFO  shipping request ok path=/orders ms=177
+2026-12-26T13:21:45 INFO  shipping job done id=2514
+2026-12-26T13:21:46 INFO  shipping job done id=4787
+2026-12-26T13:21:47 INFO  shipping request ok path=/orders ms=177
+2026-12-26T13:21:48 INFO  shipping request ok path=/orders ms=26
+2026-12-26T13:21:48 INFO  shipping health ok
+2026-12-26T13:21:50 INFO  shipping request ok path=/me ms=119
+2026-12-26T13:21:51 INFO  shipping request ok path=/me ms=46
+2026-12-26T13:21:51 INFO  shipping job done id=9575
+2026-12-26T13:21:55 INFO  shipping request ok path=/items ms=12
+2026-12-26T13:21:57 INFO  shipping request ok path=/cart ms=78
+2026-12-26T13:22:04 INFO  shipping health ok
+2026-12-26T13:22:07 INFO  shipping request ok path=/items ms=110
+2026-12-26T13:22:13 INFO  shipping health ok
+2026-12-26T13:22:13 INFO  shipping request ok path=/me ms=69
+2026-12-26T13:22:15 INFO  shipping request ok path=/me ms=97
+2026-12-26T13:22:15 INFO  shipping cache hit key=5425
+2026-12-26T13:22:16 INFO  shipping request ok path=/items ms=54
+2026-12-26T13:22:22 INFO  shipping request ok path=/me ms=52
+2026-12-26T13:22:23 INFO  shipping request ok path=/cart ms=112
+2026-12-26T13:22:25 INFO  shipping cache hit key=5317
+2026-12-26T13:22:25 INFO  shipping request ok path=/orders ms=14
+2026-12-26T13:22:34 INFO  shipping request ok path=/orders ms=61
+2026-12-26T13:22:37 INFO  shipping request ok path=/orders ms=173
+2026-12-26T13:22:38 INFO  shipping health ok
+2026-12-26T13:22:38 INFO  shipping request ok path=/items ms=86
+2026-12-26T13:22:40 INFO  shipping request ok path=/orders ms=49
+2026-12-26T13:22:40 INFO  shipping request ok path=/items ms=20
+2026-12-26T13:22:42 INFO  shipping request ok path=/items ms=104
+2026-12-26T13:22:47 INFO  shipping request ok path=/items ms=101
+2026-12-26T13:22:51 INFO  shipping request ok path=/me ms=99
+2026-12-26T13:22:57 INFO  shipping job done id=5636
+2026-12-26T13:23:03 INFO  shipping job done id=3828
+2026-12-26T13:23:05 INFO  shipping request ok path=/cart ms=36
+2026-12-26T13:23:11 INFO  shipping job done id=7141
+2026-12-26T13:23:11 INFO  shipping cache hit key=4626
+2026-12-26T13:23:12 INFO  shipping request ok path=/orders ms=62
+2026-12-26T13:23:14 INFO  shipping job done id=1827
+2026-12-26T13:23:15 INFO  shipping cache hit key=5351
+2026-12-26T13:23:20 INFO  shipping health ok
+2026-12-26T13:23:22 INFO  shipping health ok
+2026-12-26T13:23:23 INFO  shipping job done id=4775
+2026-12-26T13:23:23 INFO  shipping request ok path=/items ms=158
+2026-12-26T13:23:27 INFO  shipping cache hit key=5749
+2026-12-26T13:23:27 INFO  shipping request ok path=/cart ms=100
+2026-12-26T13:23:29 INFO  shipping job done id=3590
+2026-12-26T13:23:29 INFO  shipping request ok path=/me ms=9
+2026-12-26T13:23:32 INFO  shipping job done id=2673
+2026-12-26T13:23:33 INFO  shipping cache hit key=2301
+2026-12-26T13:23:36 INFO  shipping request ok path=/items ms=60
+2026-12-26T13:23:36 INFO  shipping job done id=9544
+2026-12-26T13:23:37 INFO  shipping job done id=4468
+2026-12-26T13:23:38 INFO  shipping job done id=2742
+2026-12-26T13:23:39 INFO  shipping cache hit key=6532
+2026-12-26T13:23:39 INFO  shipping cache hit key=5592
+2026-12-26T13:23:42 INFO  shipping request ok path=/items ms=130
+2026-12-26T13:23:43 INFO  shipping request ok path=/orders ms=114
+2026-12-26T13:23:46 INFO  shipping health ok
+2026-12-26T13:23:47 INFO  shipping health ok
+2026-12-26T13:23:47 INFO  shipping request ok path=/items ms=136
+2026-12-26T13:23:47 INFO  shipping request ok path=/orders ms=102
+2026-12-26T13:23:48 INFO  shipping health ok
+2026-12-26T13:23:50 INFO  shipping cache hit key=1650
+2026-12-26T13:23:52 INFO  shipping health ok
+2026-12-26T13:23:54 INFO  shipping job done id=2476
+2026-12-26T13:23:57 INFO  shipping cache hit key=1271
+2026-12-26T13:23:57 INFO  shipping request ok path=/orders ms=32
+2026-12-26T13:23:59 INFO  shipping request ok path=/items ms=180
+2026-12-26T13:24:01 INFO  shipping request ok path=/items ms=145
+2026-12-26T13:24:02 INFO  shipping job done id=5067
+2026-12-26T13:24:02 INFO  shipping health ok
+2026-12-26T13:24:02 INFO  shipping health ok
+2026-12-26T13:24:02 INFO  shipping health ok
+2026-12-26T13:24:07 INFO  shipping cache hit key=1910
+2026-12-26T13:24:12 INFO  shipping health ok
+2026-12-26T13:24:13 INFO  shipping health ok
+2026-12-26T13:24:14 INFO  shipping job done id=7181
+2026-12-26T13:24:17 INFO  shipping health ok
+2026-12-26T13:24:18 INFO  shipping request ok path=/me ms=67
+2026-12-26T13:24:18 INFO  shipping cache hit key=8017
+2026-12-26T13:24:29 INFO  shipping request ok path=/orders ms=173
+2026-12-26T13:24:31 INFO  shipping job done id=4145
+2026-12-26T13:24:37 INFO  shipping job done id=3909
+2026-12-26T13:24:40 INFO  shipping job done id=8977
+2026-12-26T13:24:41 INFO  shipping request ok path=/cart ms=104
+2026-12-26T13:24:49 INFO  shipping request ok path=/orders ms=49
+2026-12-26T13:24:52 INFO  shipping cache hit key=2619
+2026-12-26T13:24:53 INFO  shipping health ok
+2026-12-26T13:24:56 INFO  shipping request ok path=/cart ms=111
+2026-12-26T13:24:58 INFO  shipping request ok path=/orders ms=45
+2026-12-26T13:24:59 INFO  shipping request ok path=/orders ms=67
+2026-12-26T13:25:04 INFO  shipping job done id=4267
+2026-12-26T13:25:04 INFO  shipping health ok
+2026-12-26T13:25:13 INFO  shipping health ok
+2026-12-26T13:25:14 INFO  shipping health ok
+2026-12-26T13:25:15 INFO  shipping cache hit key=8088
+2026-12-26T13:25:16 INFO  shipping health ok
+2026-12-26T13:25:17 INFO  shipping health ok
+2026-12-26T13:25:17 INFO  shipping cache hit key=1411
+2026-12-26T13:25:18 INFO  shipping request ok path=/me ms=53
+2026-12-26T13:25:22 INFO  shipping health ok
+2026-12-26T13:25:22 INFO  shipping job done id=4541
+2026-12-26T13:25:26 INFO  shipping request ok path=/me ms=76
+2026-12-26T13:25:26 INFO  shipping request ok path=/orders ms=85
+2026-12-26T13:25:31 INFO  shipping request ok path=/orders ms=73
+2026-12-26T13:25:35 INFO  shipping request ok path=/orders ms=174
+2026-12-26T13:25:36 INFO  shipping job done id=4617
+2026-12-26T13:25:41 INFO  shipping request ok path=/items ms=55
+2026-12-26T13:25:49 INFO  shipping health ok
+2026-12-26T13:25:49 INFO  shipping job done id=7303
+2026-12-26T13:25:49 INFO  shipping job done id=9427
+2026-12-26T13:25:50 INFO  shipping request ok path=/orders ms=93
+2026-12-26T13:25:55 INFO  shipping request ok path=/items ms=36
+2026-12-26T13:25:58 INFO  shipping cache hit key=7769
+2026-12-26T13:26:06 INFO  shipping health ok
+2026-12-26T13:26:08 INFO  shipping request ok path=/cart ms=76
+2026-12-26T13:26:10 INFO  shipping cache hit key=2423
+2026-12-26T13:26:14 INFO  shipping health ok
+2026-12-26T13:26:14 INFO  shipping request ok path=/me ms=54
+2026-12-26T13:26:15 INFO  shipping job done id=1057
+2026-12-26T13:26:23 INFO  shipping health ok
+2026-12-26T13:26:25 INFO  shipping job done id=2803
+2026-12-26T13:26:27 INFO  shipping request ok path=/orders ms=14
+2026-12-26T13:26:33 INFO  shipping request ok path=/items ms=71
+2026-12-26T13:26:35 INFO  shipping job done id=6790
+2026-12-26T13:26:36 INFO  shipping request ok path=/items ms=3
+2026-12-26T13:26:43 INFO  shipping job done id=1016
+2026-12-26T13:26:45 INFO  shipping job done id=5221
+2026-12-26T13:26:45 INFO  shipping request ok path=/orders ms=32
+2026-12-26T13:26:46 INFO  shipping request ok path=/orders ms=177
+2026-12-26T13:26:46 INFO  shipping request ok path=/orders ms=57
+2026-12-26T13:26:47 INFO  shipping request ok path=/items ms=170
+2026-12-26T13:26:49 INFO  shipping request ok path=/orders ms=103
+2026-12-26T13:26:51 INFO  shipping cache hit key=5296
+2026-12-26T13:26:55 INFO  shipping job done id=4172
+2026-12-26T13:26:55 INFO  shipping cache hit key=6848
+2026-12-26T13:26:56 INFO  shipping health ok
+2026-12-26T13:26:59 INFO  shipping request ok path=/me ms=168
+2026-12-26T13:27:02 INFO  shipping cache hit key=6721
+2026-12-26T13:27:05 INFO  shipping request ok path=/items ms=161
+2026-12-26T13:27:05 INFO  shipping request ok path=/orders ms=148
+2026-12-26T13:27:06 INFO  shipping job done id=8660
+2026-12-26T13:27:07 INFO  shipping cache hit key=7730
+2026-12-26T13:27:07 INFO  shipping cache hit key=4785
+2026-12-26T13:27:07 INFO  shipping request ok path=/items ms=114
+2026-12-26T13:27:07 INFO  shipping cache hit key=3770
+2026-12-26T13:27:07 INFO  shipping request ok path=/orders ms=162
+2026-12-26T13:27:07 INFO  shipping request ok path=/cart ms=81
+2026-12-26T13:27:09 INFO  shipping request ok path=/me ms=155
+2026-12-26T13:27:24 INFO  shipping cache hit key=8343
+2026-12-26T13:27:26 INFO  shipping request ok path=/orders ms=112
+2026-12-26T13:27:27 INFO  shipping job done id=9685
+2026-12-26T13:27:27 INFO  shipping request ok path=/orders ms=132
+2026-12-26T13:27:28 INFO  shipping cache hit key=9815
+2026-12-26T13:27:31 INFO  shipping health ok
+2026-12-26T13:27:38 INFO  shipping cache hit key=9314
+2026-12-26T13:27:38 INFO  shipping job done id=5276
+2026-12-26T13:27:39 INFO  shipping request ok path=/orders ms=79
+2026-12-26T13:27:39 INFO  shipping request ok path=/cart ms=148
+2026-12-26T13:27:40 INFO  shipping request ok path=/me ms=132
+2026-12-26T13:27:43 INFO  shipping cache hit key=9783
+2026-12-26T13:27:47 INFO  shipping cache hit key=5018
+2026-12-26T13:27:47 INFO  shipping request ok path=/items ms=106
+2026-12-26T13:27:50 INFO  shipping cache hit key=2728
+2026-12-26T13:27:50 INFO  shipping health ok
+2026-12-26T13:27:52 INFO  shipping request ok path=/orders ms=54
+2026-12-26T13:27:54 INFO  shipping request ok path=/orders ms=62
+2026-12-26T13:27:56 INFO  shipping request ok path=/orders ms=101
+2026-12-26T13:27:58 INFO  shipping job done id=1214
+2026-12-26T13:28:02 INFO  shipping cache hit key=5952
+2026-12-26T13:28:06 INFO  shipping cache hit key=9533
+2026-12-26T13:28:08 INFO  shipping cache hit key=8307
+2026-12-26T13:28:08 INFO  shipping health ok
+2026-12-26T13:28:12 INFO  shipping health ok
+2026-12-26T13:28:18 INFO  shipping request ok path=/cart ms=132
+2026-12-26T13:28:19 INFO  shipping health ok
+2026-12-26T13:28:20 INFO  shipping job done id=7772
+2026-12-26T13:28:24 INFO  shipping request ok path=/orders ms=3
+2026-12-26T13:28:25 INFO  shipping request ok path=/cart ms=5
+2026-12-26T13:28:28 INFO  shipping cache hit key=2651
+2026-12-26T13:28:29 INFO  shipping job done id=6129
+2026-12-26T13:28:31 INFO  shipping request ok path=/orders ms=12
+2026-12-26T13:28:33 INFO  shipping request ok path=/cart ms=136
+2026-12-26T13:28:35 INFO  shipping request ok path=/items ms=142
+2026-12-26T13:28:36 INFO  shipping health ok
+2026-12-26T13:28:37 INFO  shipping job done id=7788
+2026-12-26T13:28:37 INFO  shipping cache hit key=1186
+2026-12-26T13:28:37 INFO  shipping health ok
+2026-12-26T13:28:40 INFO  shipping health ok
+2026-12-26T13:28:40 INFO  shipping health ok
+2026-12-26T13:28:40 INFO  shipping cache hit key=2033
+2026-12-26T13:28:41 INFO  shipping health ok
+2026-12-26T13:28:52 INFO  shipping job done id=6799
+2026-12-26T13:28:58 INFO  shipping request ok path=/cart ms=161
+2026-12-26T13:29:10 INFO  shipping cache hit key=9228
+2026-12-26T13:29:13 INFO  shipping request ok path=/me ms=74
+2026-12-26T13:29:16 INFO  shipping health ok
+2026-12-26T13:29:17 INFO  shipping job done id=1005
+2026-12-26T13:29:18 INFO  shipping request ok path=/orders ms=145
+2026-12-26T13:29:18 INFO  shipping request ok path=/cart ms=79
+2026-12-26T13:29:20 INFO  shipping request ok path=/orders ms=134
+2026-12-26T13:29:23 INFO  shipping health ok
+2026-12-26T13:29:25 INFO  shipping health ok
+2026-12-26T13:29:28 INFO  shipping health ok
+2026-12-26T13:29:29 INFO  shipping job done id=5753
+2026-12-26T13:29:33 INFO  shipping request ok path=/orders ms=164
+2026-12-26T13:29:34 INFO  shipping request ok path=/orders ms=136
+2026-12-26T13:29:34 INFO  shipping cache hit key=9412
+2026-12-26T13:29:40 INFO  shipping cache hit key=6647
+2026-12-26T13:29:40 INFO  shipping request ok path=/cart ms=25
+2026-12-26T13:29:42 INFO  shipping request ok path=/cart ms=136
+2026-12-26T13:29:42 INFO  shipping health ok
+2026-12-26T13:29:44 INFO  shipping job done id=5101
+2026-12-26T13:29:44 INFO  shipping job done id=2064
+2026-12-26T13:29:51 INFO  shipping job done id=9634
+2026-12-26T13:29:53 INFO  shipping job done id=3640
+2026-12-26T13:30:00 INFO  shipping cache hit key=1785
+2026-12-26T13:30:01 INFO  shipping cache hit key=4521
+2026-12-26T13:30:01 INFO  shipping request ok path=/items ms=125
+2026-12-26T13:30:02 INFO  shipping health ok
+2026-12-26T13:30:02 INFO  shipping request ok path=/orders ms=16
+2026-12-26T13:30:09 INFO  shipping request ok path=/items ms=143
+2026-12-26T13:30:09 INFO  shipping request ok path=/items ms=149
+2026-12-26T13:30:09 INFO  shipping cache hit key=3547
+2026-12-26T13:30:11 INFO  shipping request ok path=/me ms=19
+2026-12-26T13:30:12 INFO  shipping health ok
+2026-12-26T13:30:15 INFO  shipping job done id=3947
+2026-12-26T13:30:22 INFO  shipping request ok path=/items ms=106
+2026-12-26T13:30:23 INFO  shipping health ok
+2026-12-26T13:30:24 INFO  shipping cache hit key=7762
+2026-12-26T13:30:24 INFO  shipping cache hit key=2740
+2026-12-26T13:30:30 INFO  shipping request ok path=/me ms=66
+2026-12-26T13:30:32 INFO  shipping cache hit key=7859
+2026-12-26T13:30:32 INFO  shipping request ok path=/orders ms=45
+2026-12-26T13:30:36 INFO  shipping cache hit key=5559
+2026-12-26T13:30:38 INFO  shipping job done id=9571
+2026-12-26T13:30:38 INFO  shipping health ok
+2026-12-26T13:30:40 INFO  shipping cache hit key=7466
+2026-12-26T13:30:42 INFO  shipping job done id=5490
+2026-12-26T13:30:44 INFO  shipping request ok path=/cart ms=123
+2026-12-26T13:30:49 INFO  shipping job done id=5912
+2026-12-26T13:30:51 INFO  shipping request ok path=/items ms=13
+2026-12-26T13:30:54 INFO  shipping request ok path=/orders ms=82
+2026-12-26T13:30:55 INFO  shipping cache hit key=3497
+2026-12-26T13:30:57 INFO  shipping health ok
+2026-12-26T13:30:57 INFO  shipping health ok
+2026-12-26T13:30:58 INFO  shipping request ok path=/cart ms=153
+2026-12-26T13:31:00 INFO  shipping cache hit key=4239
+2026-12-26T13:31:01 INFO  shipping request ok path=/items ms=110
+2026-12-26T13:31:01 INFO  shipping request ok path=/items ms=99
+2026-12-26T13:31:02 INFO  shipping request ok path=/items ms=5
+2026-12-26T13:31:02 INFO  shipping job done id=7229
+2026-12-26T13:31:03 INFO  shipping request ok path=/orders ms=165
+2026-12-26T13:31:04 INFO  shipping request ok path=/cart ms=176
+2026-12-26T13:31:04 INFO  shipping job done id=2775
+2026-12-26T13:31:08 INFO  shipping request ok path=/cart ms=125
+2026-12-26T13:31:09 INFO  shipping job done id=6428
+2026-12-26T13:31:10 INFO  shipping health ok
+2026-12-26T13:31:11 INFO  shipping cache hit key=1943
+2026-12-26T13:31:12 INFO  shipping cache hit key=2846
+2026-12-26T13:31:14 INFO  shipping job done id=3287
+2026-12-26T13:31:15 INFO  shipping request ok path=/items ms=7
+2026-12-26T13:31:15 INFO  shipping cache hit key=7088
+2026-12-26T13:31:19 INFO  shipping job done id=3573
+2026-12-26T13:31:26 INFO  shipping request ok path=/me ms=154
+2026-12-26T13:31:26 INFO  shipping job done id=1035
+2026-12-26T13:31:29 INFO  shipping cache hit key=7750
+2026-12-26T13:31:29 INFO  shipping request ok path=/items ms=174
+2026-12-26T13:31:29 INFO  shipping request ok path=/orders ms=3
+2026-12-26T13:31:34 INFO  shipping job done id=6169
+2026-12-26T13:31:36 INFO  shipping job done id=3637
+2026-12-26T13:31:36 INFO  shipping job done id=2511
+2026-12-26T13:31:38 INFO  shipping request ok path=/cart ms=28
+2026-12-26T13:31:41 INFO  shipping request ok path=/me ms=22
+2026-12-26T13:31:47 INFO  shipping job done id=7141
+2026-12-26T13:31:47 INFO  shipping request ok path=/me ms=122
+2026-12-26T13:31:47 INFO  shipping request ok path=/items ms=149
+2026-12-26T13:31:48 INFO  shipping request ok path=/cart ms=107
+2026-12-26T13:31:49 INFO  shipping health ok
+2026-12-26T13:31:49 INFO  shipping job done id=3614
+2026-12-26T13:31:50 INFO  shipping request ok path=/me ms=27
+2026-12-26T13:31:52 INFO  shipping job done id=2911
+2026-12-26T13:31:53 INFO  shipping request ok path=/me ms=64
+2026-12-26T13:31:56 INFO  shipping cache hit key=1864
+2026-12-26T13:31:56 INFO  shipping request ok path=/items ms=169
+2026-12-26T13:31:58 INFO  shipping request ok path=/me ms=13
+2026-12-26T13:32:04 INFO  shipping request ok path=/me ms=174
+2026-12-26T13:32:08 INFO  shipping health ok
+2026-12-26T13:32:09 INFO  shipping request ok path=/me ms=139
+2026-12-26T13:32:14 INFO  shipping request ok path=/orders ms=47
+2026-12-26T13:32:19 INFO  shipping job done id=5836
+2026-12-26T13:32:20 INFO  shipping request ok path=/cart ms=20
+2026-12-26T13:32:20 INFO  shipping request ok path=/items ms=101
+2026-12-26T13:32:21 INFO  shipping job done id=5015
+2026-12-26T13:32:22 INFO  shipping cache hit key=5260
+2026-12-26T13:32:27 INFO  shipping job done id=1234
+2026-12-26T13:32:31 INFO  shipping request ok path=/cart ms=83
+2026-12-26T13:32:34 INFO  shipping cache hit key=4451
+2026-12-26T13:32:35 INFO  shipping request ok path=/orders ms=135
+2026-12-26T13:32:37 INFO  shipping job done id=7362
+2026-12-26T13:32:38 INFO  shipping cache hit key=6377
+2026-12-26T13:32:43 INFO  shipping request ok path=/items ms=141
+2026-12-26T13:32:45 INFO  shipping request ok path=/orders ms=104
+2026-12-26T13:32:46 INFO  shipping health ok
+2026-12-26T13:32:47 INFO  shipping job done id=1953
+2026-12-26T13:32:50 INFO  shipping job done id=8554
+2026-12-26T13:32:53 INFO  shipping cache hit key=1048
+2026-12-26T13:32:55 INFO  shipping health ok
+2026-12-26T13:32:58 INFO  shipping cache hit key=8500
+2026-12-26T13:33:01 INFO  shipping request ok path=/items ms=144
+2026-12-26T13:33:01 INFO  shipping health ok
+2026-12-26T13:33:04 INFO  shipping health ok
+2026-12-26T13:33:05 INFO  shipping request ok path=/cart ms=154
+2026-12-26T13:33:06 INFO  shipping cache hit key=9993
+2026-12-26T13:33:09 INFO  shipping request ok path=/items ms=15
+2026-12-26T13:33:15 INFO  shipping request ok path=/items ms=86
+2026-12-26T13:33:16 INFO  shipping job done id=7086
+2026-12-26T13:33:22 INFO  shipping cache hit key=2751
+2026-12-26T13:33:24 INFO  shipping job done id=8848
+2026-12-26T13:33:32 INFO  shipping request ok path=/me ms=7
+2026-12-26T13:33:32 INFO  shipping request ok path=/items ms=77
+2026-12-26T13:33:33 INFO  shipping job done id=9916
+2026-12-26T13:33:34 INFO  shipping request ok path=/items ms=174
+2026-12-26T13:33:35 INFO  shipping request ok path=/orders ms=71
+2026-12-26T13:33:37 INFO  shipping cache hit key=7990
+2026-12-26T13:33:37 INFO  shipping request ok path=/orders ms=94
+2026-12-26T13:33:43 INFO  shipping request ok path=/cart ms=119
+2026-12-26T13:33:47 INFO  shipping cache hit key=6659
+2026-12-26T13:33:47 INFO  shipping job done id=5352
+2026-12-26T13:33:47 INFO  shipping health ok
+2026-12-26T13:33:52 INFO  shipping job done id=6428
+2026-12-26T13:34:01 INFO  shipping job done id=6181
+2026-12-26T13:34:03 INFO  shipping request ok path=/orders ms=46
+2026-12-26T13:34:06 INFO  shipping job done id=4297
+2026-12-26T13:34:07 INFO  shipping cache hit key=9285
+2026-12-26T13:34:07 INFO  shipping request ok path=/cart ms=82
+2026-12-26T13:34:09 INFO  shipping request ok path=/orders ms=10
+2026-12-26T13:34:11 INFO  shipping cache hit key=4591
+2026-12-26T13:34:12 INFO  shipping health ok
+2026-12-26T13:34:15 INFO  shipping request ok path=/orders ms=148
+2026-12-26T13:34:17 INFO  shipping request ok path=/orders ms=135
+2026-12-26T13:34:18 INFO  shipping job done id=6454
+2026-12-26T13:34:21 INFO  shipping request ok path=/items ms=51
+2026-12-26T13:34:23 INFO  shipping health ok
+2026-12-26T13:34:24 INFO  shipping cache hit key=2281
+2026-12-26T13:34:26 INFO  shipping health ok
+2026-12-26T13:34:28 INFO  shipping request ok path=/orders ms=175
+2026-12-26T13:34:29 INFO  shipping cache hit key=6201
+2026-12-26T13:34:32 INFO  shipping request ok path=/cart ms=25
+2026-12-26T13:34:34 INFO  shipping cache hit key=8395
+2026-12-26T13:34:35 INFO  shipping request ok path=/orders ms=143
+2026-12-26T13:34:36 INFO  shipping request ok path=/cart ms=51
+2026-12-26T13:34:41 INFO  shipping health ok
+2026-12-26T13:34:52 INFO  shipping request ok path=/items ms=6
+2026-12-26T13:34:54 INFO  shipping cache hit key=1103
+2026-12-26T13:34:56 INFO  shipping job done id=4921
+2026-12-26T13:34:56 INFO  shipping health ok
+2026-12-26T13:34:57 INFO  shipping request ok path=/me ms=167
+2026-12-26T13:34:58 INFO  shipping job done id=4300
+2026-12-26T13:34:58 INFO  shipping job done id=4901
+2026-12-26T13:35:06 INFO  shipping job done id=6805
+2026-12-26T13:35:07 INFO  shipping request ok path=/items ms=174
+2026-12-26T13:35:09 INFO  shipping request ok path=/me ms=40
+2026-12-26T13:35:10 INFO  shipping health ok
+2026-12-26T13:35:14 INFO  shipping request ok path=/items ms=104
+2026-12-26T13:35:15 INFO  shipping job done id=9743
+2026-12-26T13:35:17 INFO  shipping health ok
+2026-12-26T13:35:18 INFO  shipping request ok path=/me ms=117
+2026-12-26T13:35:21 INFO  shipping job done id=2983
+2026-12-26T13:35:23 INFO  shipping request ok path=/items ms=89
+2026-12-26T13:35:25 INFO  shipping job done id=2233
+2026-12-26T13:35:27 INFO  shipping request ok path=/items ms=160
+2026-12-26T13:35:27 INFO  shipping request ok path=/orders ms=6
+2026-12-26T13:35:28 INFO  shipping cache hit key=5118
+2026-12-26T13:35:33 INFO  shipping request ok path=/cart ms=71
+2026-12-26T13:35:42 INFO  shipping job done id=3522
+2026-12-26T13:35:42 INFO  shipping request ok path=/me ms=20
+2026-12-26T13:35:43 INFO  shipping health ok
+2026-12-26T13:35:46 INFO  shipping cache hit key=6639
+2026-12-26T13:36:01 INFO  shipping request ok path=/orders ms=93
+2026-12-26T13:36:05 INFO  shipping request ok path=/me ms=146
+2026-12-26T13:36:06 INFO  shipping request ok path=/items ms=129
+2026-12-26T13:36:08 INFO  shipping health ok
+2026-12-26T13:36:09 INFO  shipping health ok
+2026-12-26T13:36:15 INFO  shipping job done id=7665
+2026-12-26T13:36:16 INFO  shipping cache hit key=6673
+2026-12-26T13:36:19 INFO  shipping cache hit key=9340
+2026-12-26T13:36:27 INFO  shipping cache hit key=2998
+2026-12-26T13:36:30 INFO  shipping request ok path=/orders ms=24
+2026-12-26T13:36:30 INFO  shipping request ok path=/me ms=3
+2026-12-26T13:36:32 INFO  shipping job done id=9469
+2026-12-26T13:36:34 INFO  shipping health ok
+2026-12-26T13:36:35 INFO  shipping job done id=4515
+2026-12-26T13:36:37 INFO  shipping cache hit key=6517
+2026-12-26T13:36:39 INFO  shipping job done id=2214
+2026-12-26T13:36:43 INFO  shipping job done id=2848
+2026-12-26T13:36:46 INFO  shipping cache hit key=6767
+2026-12-26T13:36:50 INFO  shipping request ok path=/items ms=90
+2026-12-26T13:36:51 INFO  shipping cache hit key=9018
+2026-12-26T13:36:56 INFO  shipping cache hit key=9680
+2026-12-26T13:36:58 INFO  shipping request ok path=/me ms=142
+2026-12-26T13:36:59 INFO  shipping job done id=4792
+2026-12-26T13:36:59 INFO  shipping request ok path=/orders ms=141
+2026-12-26T13:37:00 INFO  shipping cache hit key=4111
+2026-12-26T13:37:02 INFO  shipping cache hit key=6515
+2026-12-26T13:37:03 INFO  shipping cache hit key=3731
+2026-12-26T13:37:07 INFO  shipping job done id=9127
+2026-12-26T13:37:09 INFO  shipping request ok path=/me ms=56
+2026-12-26T13:37:09 INFO  shipping cache hit key=8518
+2026-12-26T13:37:09 INFO  shipping cache hit key=3535
+2026-12-26T13:37:11 INFO  shipping health ok
+2026-12-26T13:37:13 INFO  shipping cache hit key=8556
+2026-12-26T13:37:15 INFO  shipping health ok
+2026-12-26T13:37:17 INFO  shipping job done id=6610
+2026-12-26T13:37:17 INFO  shipping request ok path=/orders ms=17
+2026-12-26T13:37:18 INFO  shipping request ok path=/items ms=87
+2026-12-26T13:37:19 INFO  shipping health ok
+2026-12-26T13:37:20 INFO  shipping cache hit key=3147
+2026-12-26T13:37:21 INFO  shipping health ok
+2026-12-26T13:37:21 INFO  shipping job done id=5331
+2026-12-26T13:37:25 INFO  shipping cache hit key=4374
+2026-12-26T13:37:27 INFO  shipping cache hit key=1153
+2026-12-26T13:37:30 INFO  shipping job done id=9461
+2026-12-26T13:37:35 INFO  shipping job done id=1435
+2026-12-26T13:37:35 INFO  shipping job done id=5537
+2026-12-26T13:37:36 INFO  shipping health ok
+2026-12-26T13:37:39 INFO  shipping request ok path=/me ms=175
+2026-12-26T13:37:47 INFO  shipping request ok path=/cart ms=46
+2026-12-26T13:37:48 INFO  shipping health ok
+2026-12-26T13:37:51 INFO  shipping cache hit key=7196
+2026-12-26T13:37:53 INFO  shipping health ok
+2026-12-26T13:37:56 INFO  shipping cache hit key=5813
+2026-12-26T13:37:58 INFO  shipping job done id=2715
+2026-12-26T13:38:05 INFO  shipping request ok path=/items ms=87
+2026-12-26T13:38:08 INFO  shipping request ok path=/orders ms=92
+2026-12-26T13:38:15 INFO  shipping cache hit key=9979
+2026-12-26T13:38:16 INFO  shipping health ok
+2026-12-26T13:38:17 INFO  shipping request ok path=/me ms=48
+2026-12-26T13:38:19 INFO  shipping request ok path=/orders ms=78
+2026-12-26T13:38:19 INFO  shipping cache hit key=1003
+2026-12-26T13:38:20 INFO  shipping health ok
+2026-12-26T13:38:21 INFO  shipping request ok path=/orders ms=104
+2026-12-26T13:38:27 INFO  shipping job done id=1443
+2026-12-26T13:38:29 INFO  shipping request ok path=/cart ms=5
+2026-12-26T13:38:30 INFO  shipping cache hit key=3871
+2026-12-26T13:38:30 INFO  shipping job done id=9583
+2026-12-26T13:38:34 INFO  shipping request ok path=/orders ms=92
+2026-12-26T13:38:36 INFO  shipping cache hit key=5174
+2026-12-26T13:38:38 INFO  shipping job done id=2744
+2026-12-26T13:38:38 INFO  shipping health ok
+2026-12-26T13:38:38 INFO  shipping cache hit key=1606
+2026-12-26T13:38:43 INFO  shipping request ok path=/cart ms=153
+2026-12-26T13:38:46 INFO  shipping cache hit key=6180
+2026-12-26T13:38:47 INFO  shipping request ok path=/orders ms=52
+2026-12-26T13:38:49 INFO  shipping cache hit key=4875
+2026-12-26T13:38:54 INFO  shipping health ok
+2026-12-26T13:38:55 INFO  shipping health ok
+2026-12-26T13:39:03 INFO  shipping cache hit key=5098
+2026-12-26T13:39:06 INFO  shipping health ok
+2026-12-26T13:39:06 INFO  shipping job done id=7790
+2026-12-26T13:39:08 INFO  shipping cache hit key=1115
+2026-12-26T13:39:09 INFO  shipping request ok path=/items ms=168
+2026-12-26T13:39:09 INFO  shipping request ok path=/orders ms=43
+2026-12-26T13:39:09 INFO  shipping cache hit key=1239
+2026-12-26T13:39:11 INFO  shipping request ok path=/items ms=11
+2026-12-26T13:39:15 INFO  shipping cache hit key=6912
+2026-12-26T13:39:17 INFO  shipping request ok path=/me ms=63
+2026-12-26T13:39:19 INFO  shipping job done id=1993
+2026-12-26T13:39:23 INFO  shipping request ok path=/me ms=82
+2026-12-26T13:39:27 INFO  shipping health ok
+2026-12-26T13:39:37 INFO  shipping cache hit key=9851
+2026-12-26T13:39:38 INFO  shipping cache hit key=6539
+2026-12-26T13:39:40 INFO  shipping request ok path=/me ms=93
+2026-12-26T13:39:40 INFO  shipping request ok path=/orders ms=161
+2026-12-26T13:39:52 INFO  shipping job done id=3311
+2026-12-26T13:39:53 INFO  shipping health ok
+2026-12-26T13:39:54 INFO  shipping health ok
+2026-12-26T13:39:55 INFO  shipping cache hit key=5790
+2026-12-26T13:39:55 INFO  shipping job done id=6290
+2026-12-26T13:39:58 INFO  shipping job done id=2214
+2026-12-26T13:40:05 INFO  shipping request ok path=/orders ms=94
+2026-12-26T13:40:07 INFO  shipping request ok path=/orders ms=103
+2026-12-26T13:40:13 INFO  shipping cache hit key=8890
+2026-12-26T13:40:16 INFO  shipping health ok
+2026-12-26T13:40:16 INFO  shipping cache hit key=3492
+2026-12-26T13:40:17 INFO  shipping health ok
+2026-12-26T13:40:19 INFO  shipping job done id=2400
+2026-12-26T13:40:20 INFO  shipping request ok path=/me ms=63
+2026-12-26T13:40:26 INFO  shipping request ok path=/orders ms=55
+2026-12-26T13:40:31 INFO  shipping request ok path=/me ms=140
+2026-12-26T13:40:33 INFO  shipping request ok path=/cart ms=150
+2026-12-26T13:40:34 INFO  shipping cache hit key=2548
+2026-12-26T13:40:47 INFO  shipping request ok path=/cart ms=156
+2026-12-26T13:40:48 INFO  shipping request ok path=/items ms=21
+2026-12-26T13:40:56 INFO  shipping request ok path=/me ms=68
+2026-12-26T13:41:02 INFO  shipping job done id=6363
+2026-12-26T13:41:06 INFO  shipping cache hit key=5338
+2026-12-26T13:41:08 INFO  shipping job done id=3149
+2026-12-26T13:41:09 INFO  shipping cache hit key=8790
+2026-12-26T13:41:09 INFO  shipping cache hit key=5629
+2026-12-26T13:41:11 INFO  shipping health ok
+2026-12-26T13:41:15 INFO  shipping job done id=1032
+2026-12-26T13:41:15 INFO  shipping job done id=5548
+2026-12-26T13:41:16 INFO  shipping request ok path=/me ms=123
+2026-12-26T13:41:17 INFO  shipping health ok
+2026-12-26T13:41:28 INFO  shipping request ok path=/me ms=147
+2026-12-26T13:41:30 INFO  shipping request ok path=/me ms=113
+2026-12-26T13:41:34 INFO  shipping request ok path=/orders ms=67
+2026-12-26T13:41:35 INFO  shipping cache hit key=5496
+2026-12-26T13:41:36 INFO  shipping health ok
+2026-12-26T13:41:38 INFO  shipping request ok path=/cart ms=133
+2026-12-26T13:41:40 INFO  shipping request ok path=/items ms=132
+2026-12-26T13:41:47 INFO  shipping job done id=9298
+2026-12-26T13:41:47 INFO  shipping health ok
+2026-12-26T13:41:48 INFO  shipping request ok path=/cart ms=172
+2026-12-26T13:41:49 INFO  shipping cache hit key=6505
+2026-12-26T13:41:52 INFO  shipping request ok path=/orders ms=116
+2026-12-26T13:41:53 INFO  shipping request ok path=/orders ms=104
+2026-12-26T13:42:01 INFO  shipping job done id=2883
+2026-12-26T13:42:02 INFO  shipping health ok
+2026-12-26T13:42:02 INFO  shipping request ok path=/items ms=74
+2026-12-26T13:42:05 INFO  shipping health ok
+2026-12-26T13:42:06 INFO  shipping health ok
+2026-12-26T13:42:09 INFO  shipping job done id=8164
+2026-12-26T13:42:14 INFO  shipping request ok path=/me ms=170
+2026-12-26T13:42:18 INFO  shipping cache hit key=4268
+2026-12-26T13:42:27 INFO  shipping request ok path=/cart ms=119
+2026-12-26T13:42:28 INFO  shipping health ok
+2026-12-26T13:42:31 INFO  shipping cache hit key=5768
+2026-12-26T13:42:32 INFO  shipping cache hit key=9218
+2026-12-26T13:42:32 INFO  shipping request ok path=/orders ms=136
+2026-12-26T13:42:45 INFO  shipping request ok path=/orders ms=61
+2026-12-26T13:42:51 INFO  shipping request ok path=/orders ms=104
+2026-12-26T13:42:52 INFO  shipping cache hit key=9046
+2026-12-26T13:43:00 INFO  shipping health ok
+2026-12-26T13:43:01 INFO  shipping request ok path=/items ms=102
+2026-12-26T13:43:05 INFO  shipping job done id=4466
+2026-12-26T13:43:07 INFO  shipping request ok path=/orders ms=18
+2026-12-26T13:43:07 INFO  shipping request ok path=/cart ms=84
+2026-12-26T13:43:09 INFO  shipping request ok path=/me ms=172
+2026-12-26T13:43:11 INFO  shipping cache hit key=6098
+2026-12-26T13:43:12 INFO  shipping request ok path=/cart ms=47
+2026-12-26T13:43:15 INFO  shipping cache hit key=5337
+2026-12-26T13:43:16 INFO  shipping cache hit key=7831
+2026-12-26T13:43:18 INFO  shipping request ok path=/orders ms=28
+2026-12-26T13:43:24 INFO  shipping cache hit key=2744
+2026-12-26T13:43:26 INFO  shipping request ok path=/orders ms=123
+2026-12-26T13:43:29 INFO  shipping job done id=6598
+2026-12-26T13:43:32 INFO  shipping health ok
+2026-12-26T13:43:33 INFO  shipping health ok
+2026-12-26T13:43:37 INFO  shipping job done id=3618
+2026-12-26T13:43:44 INFO  shipping job done id=6753
+2026-12-26T13:43:44 INFO  shipping cache hit key=3622
+2026-12-26T13:43:44 INFO  shipping request ok path=/items ms=74
+2026-12-26T13:43:45 INFO  shipping request ok path=/cart ms=100
+2026-12-26T13:43:46 INFO  shipping cache hit key=4500
+2026-12-26T13:43:46 INFO  shipping job done id=7152
+2026-12-26T13:43:48 INFO  shipping job done id=9883
+2026-12-26T13:43:49 INFO  shipping cache hit key=5981
+2026-12-26T13:43:49 INFO  shipping request ok path=/items ms=24
+2026-12-26T13:43:54 INFO  shipping request ok path=/orders ms=117
+2026-12-26T13:43:56 INFO  shipping request ok path=/cart ms=101
+2026-12-26T13:44:02 INFO  shipping health ok
+2026-12-26T13:44:04 INFO  shipping cache hit key=8446
+2026-12-26T13:44:05 INFO  shipping cache hit key=8643
+2026-12-26T13:44:09 INFO  shipping cache hit key=7719
+2026-12-26T13:44:15 INFO  shipping health ok
+2026-12-26T13:44:17 INFO  shipping request ok path=/cart ms=133
+2026-12-26T13:44:20 INFO  shipping request ok path=/me ms=44
+2026-12-26T13:44:23 INFO  shipping health ok
+2026-12-26T13:44:24 INFO  shipping health ok
+2026-12-26T13:44:25 INFO  shipping request ok path=/cart ms=35
+2026-12-26T13:44:29 INFO  shipping request ok path=/cart ms=17
+2026-12-26T13:44:32 INFO  shipping request ok path=/me ms=163
+2026-12-26T13:44:32 INFO  shipping health ok
+2026-12-26T13:44:36 INFO  shipping health ok
+2026-12-26T13:44:36 INFO  shipping request ok path=/items ms=163
+2026-12-26T13:44:38 INFO  shipping request ok path=/me ms=55
+2026-12-26T13:44:49 INFO  shipping request ok path=/items ms=30
+2026-12-26T13:44:59 INFO  shipping request ok path=/orders ms=116
+2026-12-26T13:45:02 INFO  shipping request ok path=/items ms=49
+2026-12-26T13:45:04 INFO  shipping request ok path=/me ms=147
+2026-12-26T13:45:04 INFO  shipping health ok
+2026-12-26T13:45:06 INFO  shipping cache hit key=9246
+2026-12-26T13:45:06 INFO  shipping job done id=3581
+2026-12-26T13:45:06 INFO  shipping request ok path=/orders ms=39
+2026-12-26T13:45:10 INFO  shipping job done id=9227
+2026-12-26T13:45:26 INFO  shipping request ok path=/cart ms=33
+2026-12-26T13:45:27 INFO  shipping cache hit key=1891
+2026-12-26T13:45:29 INFO  shipping request ok path=/me ms=13
+2026-12-26T13:45:33 INFO  shipping health ok
+2026-12-26T13:45:34 INFO  shipping cache hit key=4753
+2026-12-26T13:45:35 INFO  shipping job done id=3543
+2026-12-26T13:45:36 INFO  shipping request ok path=/cart ms=100
+2026-12-26T13:45:36 INFO  shipping health ok
+2026-12-26T13:45:39 INFO  shipping request ok path=/orders ms=163
+2026-12-26T13:45:44 INFO  shipping request ok path=/orders ms=143
+2026-12-26T13:45:46 INFO  shipping health ok
+2026-12-26T13:45:47 INFO  shipping health ok
+2026-12-26T13:45:48 INFO  shipping request ok path=/me ms=14
+2026-12-26T13:45:52 INFO  shipping request ok path=/orders ms=12
+2026-12-26T13:45:52 INFO  shipping health ok
+2026-12-26T13:45:53 INFO  shipping cache hit key=1223
+2026-12-26T13:45:54 INFO  shipping request ok path=/items ms=96
+2026-12-26T13:45:56 INFO  shipping cache hit key=3211
+2026-12-26T13:46:01 INFO  shipping request ok path=/me ms=46
+2026-12-26T13:46:06 INFO  shipping request ok path=/orders ms=21
+2026-12-26T13:46:07 INFO  shipping health ok
+2026-12-26T13:46:08 INFO  shipping request ok path=/cart ms=101
+2026-12-26T13:46:08 INFO  shipping request ok path=/items ms=38
+2026-12-26T13:46:18 INFO  shipping request ok path=/me ms=60
+2026-12-26T13:46:23 INFO  shipping health ok
+2026-12-26T13:46:26 INFO  shipping job done id=2175
+2026-12-26T13:46:30 INFO  shipping job done id=2694
+2026-12-26T13:46:41 INFO  shipping request ok path=/cart ms=72
+2026-12-26T13:46:43 INFO  shipping job done id=1730
+2026-12-26T13:46:48 INFO  shipping health ok
+2026-12-26T13:46:49 INFO  shipping request ok path=/items ms=130
+2026-12-26T13:46:51 INFO  shipping health ok
+2026-12-26T13:46:52 INFO  shipping request ok path=/orders ms=52
+2026-12-26T13:46:53 INFO  shipping request ok path=/items ms=68
+2026-12-26T13:46:59 INFO  shipping health ok
+2026-12-26T13:47:01 INFO  shipping health ok
+2026-12-26T13:47:03 INFO  shipping job done id=7096
+2026-12-26T13:47:04 INFO  shipping request ok path=/items ms=59
+2026-12-26T13:47:06 INFO  shipping job done id=9401
+2026-12-26T13:47:06 INFO  shipping job done id=6181
+2026-12-26T13:47:08 INFO  shipping cache hit key=1176
+2026-12-26T13:47:09 INFO  shipping request ok path=/items ms=180
+2026-12-26T13:47:13 INFO  shipping health ok
+2026-12-26T13:47:14 INFO  shipping job done id=8347
+2026-12-26T13:47:16 INFO  shipping job done id=9338
+2026-12-26T13:47:21 INFO  shipping request ok path=/items ms=34
+2026-12-26T13:47:23 INFO  shipping health ok
+2026-12-26T13:47:26 INFO  shipping health ok
+2026-12-26T13:47:30 INFO  shipping cache hit key=5050
+2026-12-26T13:47:33 INFO  shipping health ok
+2026-12-26T13:47:39 INFO  shipping request ok path=/me ms=72
+2026-12-26T13:47:43 INFO  shipping job done id=3568
+2026-12-26T13:47:46 INFO  shipping request ok path=/cart ms=33
+2026-12-26T13:47:50 INFO  shipping cache hit key=6002
+2026-12-26T13:47:55 INFO  shipping request ok path=/orders ms=172
+2026-12-26T13:47:57 INFO  shipping health ok
+2026-12-26T13:47:58 INFO  shipping request ok path=/orders ms=80
+2026-12-26T13:47:58 INFO  shipping cache hit key=5240
+2026-12-26T13:47:59 INFO  shipping cache hit key=8690
+2026-12-26T13:48:02 INFO  shipping cache hit key=7721
+2026-12-26T13:48:04 INFO  shipping job done id=6997
+2026-12-26T13:48:06 INFO  shipping request ok path=/cart ms=17
+2026-12-26T13:48:11 INFO  shipping job done id=2920
+2026-12-26T13:48:18 INFO  shipping request ok path=/me ms=65
+2026-12-26T13:48:22 INFO  shipping health ok
+2026-12-26T13:48:27 INFO  shipping health ok
+2026-12-26T13:48:28 INFO  shipping job done id=8236
+2026-12-26T13:48:28 INFO  shipping cache hit key=1203
+2026-12-26T13:48:30 INFO  shipping cache hit key=5551
+2026-12-26T13:48:32 INFO  shipping request ok path=/me ms=122
+2026-12-26T13:48:36 INFO  shipping cache hit key=2938
+2026-12-26T13:48:38 INFO  shipping health ok
+2026-12-26T13:48:40 INFO  shipping health ok
+2026-12-26T13:48:42 INFO  shipping job done id=4969
+2026-12-26T13:48:45 INFO  shipping request ok path=/me ms=177
+2026-12-26T13:48:46 INFO  shipping request ok path=/me ms=112
+2026-12-26T13:48:49 INFO  shipping request ok path=/cart ms=106
+2026-12-26T13:48:50 INFO  shipping request ok path=/orders ms=164
+2026-12-26T13:48:51 INFO  shipping request ok path=/me ms=83
+2026-12-26T13:48:56 INFO  shipping job done id=9086
+2026-12-26T13:48:57 INFO  shipping job done id=4787
+2026-12-26T13:49:00 INFO  shipping request ok path=/cart ms=94
+2026-12-26T13:49:01 INFO  shipping health ok
+2026-12-26T13:49:01 INFO  shipping health ok
+2026-12-26T13:49:02 INFO  shipping request ok path=/me ms=174
+2026-12-26T13:49:04 INFO  shipping health ok
+2026-12-26T13:49:07 INFO  shipping cache hit key=8562
+2026-12-26T13:49:10 INFO  shipping cache hit key=3343
+2026-12-26T13:49:14 INFO  shipping request ok path=/items ms=158
+2026-12-26T13:49:14 INFO  shipping job done id=8388
+2026-12-26T13:49:15 INFO  shipping cache hit key=7570
+2026-12-26T13:49:15 INFO  shipping health ok
+2026-12-26T13:49:20 INFO  shipping health ok
+2026-12-26T13:49:20 INFO  shipping health ok
+2026-12-26T13:49:29 INFO  shipping health ok
+2026-12-26T13:49:29 INFO  shipping job done id=7450
+2026-12-26T13:49:29 INFO  shipping request ok path=/items ms=135
+2026-12-26T13:49:32 INFO  shipping job done id=3849
+2026-12-26T13:49:36 INFO  shipping job done id=6122
+2026-12-26T13:49:38 INFO  shipping health ok
+2026-12-26T13:49:39 INFO  shipping request ok path=/me ms=24
+2026-12-26T13:49:44 INFO  shipping health ok
+2026-12-26T13:49:53 INFO  shipping request ok path=/items ms=162
+2026-12-26T13:49:57 INFO  shipping request ok path=/orders ms=57
+2026-12-26T13:49:58 INFO  shipping request ok path=/items ms=32
+2026-12-26T13:49:58 INFO  shipping cache hit key=6959
+2026-12-26T13:50:01 INFO  shipping cache hit key=7213
+2026-12-26T13:50:03 INFO  shipping job done id=6552
+2026-12-26T13:50:04 INFO  shipping health ok
+2026-12-26T13:50:07 INFO  shipping cache hit key=2958
+2026-12-26T13:50:09 INFO  shipping request ok path=/orders ms=57
+2026-12-26T13:50:11 INFO  shipping cache hit key=6559
+2026-12-26T13:50:12 INFO  shipping request ok path=/items ms=115
+2026-12-26T13:50:16 INFO  shipping request ok path=/orders ms=158
+2026-12-26T13:50:17 INFO  shipping cache hit key=7097
+2026-12-26T13:50:18 INFO  shipping request ok path=/cart ms=56
+2026-12-26T13:50:21 INFO  shipping request ok path=/items ms=86
+2026-12-26T13:50:22 INFO  shipping health ok
+2026-12-26T13:50:30 INFO  shipping health ok
+2026-12-26T13:50:32 INFO  shipping request ok path=/me ms=80
+2026-12-26T13:50:35 INFO  shipping cache hit key=7561
+2026-12-26T13:50:37 INFO  shipping request ok path=/cart ms=180
+2026-12-26T13:50:38 INFO  shipping request ok path=/orders ms=97
+2026-12-26T13:50:39 INFO  shipping request ok path=/me ms=89
+2026-12-26T13:50:42 INFO  shipping request ok path=/orders ms=6
+2026-12-26T13:50:55 INFO  shipping health ok
+2026-12-26T13:50:55 INFO  shipping health ok
+2026-12-26T13:50:56 INFO  shipping health ok
+2026-12-26T13:50:56 INFO  shipping cache hit key=5032
+2026-12-26T13:50:57 INFO  shipping request ok path=/cart ms=41
+2026-12-26T13:50:58 INFO  shipping request ok path=/items ms=45
+2026-12-26T13:51:01 INFO  shipping job done id=1502
+2026-12-26T13:51:01 INFO  shipping health ok
+2026-12-26T13:51:03 INFO  shipping request ok path=/orders ms=32
+2026-12-26T13:51:05 INFO  shipping job done id=7640
+2026-12-26T13:51:05 INFO  shipping cache hit key=2673
+2026-12-26T13:51:10 INFO  shipping cache hit key=9685
+2026-12-26T13:51:13 INFO  shipping job done id=2282
+2026-12-26T13:51:16 INFO  shipping request ok path=/cart ms=35
+2026-12-26T13:51:17 INFO  shipping request ok path=/items ms=177
+2026-12-26T13:51:17 INFO  shipping request ok path=/items ms=31
+2026-12-26T13:51:21 INFO  shipping request ok path=/orders ms=127
+2026-12-26T13:51:22 INFO  shipping request ok path=/orders ms=99
+2026-12-26T13:51:25 INFO  shipping job done id=4840
+2026-12-26T13:51:26 INFO  shipping request ok path=/cart ms=118
+2026-12-26T13:51:31 INFO  shipping health ok
+2026-12-26T13:51:31 INFO  shipping health ok
+2026-12-26T13:51:34 INFO  shipping health ok
+2026-12-26T13:51:37 INFO  shipping job done id=3297
+2026-12-26T13:51:39 INFO  shipping cache hit key=5141
+2026-12-26T13:51:46 INFO  shipping request ok path=/cart ms=5
+2026-12-26T13:51:51 INFO  shipping cache hit key=3672
+2026-12-26T13:51:52 INFO  shipping job done id=6722
+2026-12-26T13:51:54 INFO  shipping request ok path=/items ms=126
+2026-12-26T13:51:55 INFO  shipping request ok path=/orders ms=4
+2026-12-26T13:51:59 INFO  shipping health ok
+2026-12-26T13:52:03 INFO  shipping request ok path=/cart ms=71
+2026-12-26T13:52:06 INFO  shipping request ok path=/orders ms=54
+2026-12-26T13:52:07 INFO  shipping request ok path=/orders ms=33
+2026-12-26T13:52:09 INFO  shipping job done id=3021
+2026-12-26T13:52:10 INFO  shipping request ok path=/items ms=20
+2026-12-26T13:52:15 INFO  shipping health ok
+2026-12-26T13:52:15 INFO  shipping health ok
+2026-12-26T13:52:19 INFO  shipping request ok path=/items ms=17
+2026-12-26T13:52:19 INFO  shipping health ok
+2026-12-26T13:52:20 INFO  shipping health ok
+2026-12-26T13:52:21 INFO  shipping cache hit key=1722
+2026-12-26T13:52:28 INFO  shipping cache hit key=6047
+2026-12-26T13:52:31 INFO  shipping cache hit key=1054
+2026-12-26T13:52:31 INFO  shipping job done id=8800
+2026-12-26T13:52:31 INFO  shipping cache hit key=5906
+2026-12-26T13:52:35 INFO  shipping job done id=9961
+2026-12-26T13:52:36 INFO  shipping job done id=8113
+2026-12-26T13:52:37 INFO  shipping health ok
+2026-12-26T13:52:37 INFO  shipping job done id=4642
+2026-12-26T13:52:42 INFO  shipping job done id=7654
+2026-12-26T13:52:43 INFO  shipping request ok path=/me ms=103
+2026-12-26T13:52:48 INFO  shipping health ok
+2026-12-26T13:52:49 INFO  shipping cache hit key=1938
+2026-12-26T13:52:55 INFO  shipping job done id=5111
+2026-12-26T13:52:55 INFO  shipping health ok
+2026-12-26T13:52:59 INFO  shipping request ok path=/me ms=146
+2026-12-26T13:53:01 INFO  shipping cache hit key=1055
+2026-12-26T13:53:02 INFO  shipping job done id=5434
+2026-12-26T13:53:06 INFO  shipping cache hit key=8113
+2026-12-26T13:53:09 INFO  shipping request ok path=/items ms=51
+2026-12-26T13:53:10 INFO  shipping cache hit key=1691
+2026-12-26T13:53:10 INFO  shipping request ok path=/items ms=109
+2026-12-26T13:53:14 INFO  shipping cache hit key=1849
+2026-12-26T13:53:15 INFO  shipping health ok
+2026-12-26T13:53:16 INFO  shipping job done id=3124
+2026-12-26T13:53:16 INFO  shipping cache hit key=7243
+2026-12-26T13:53:25 INFO  shipping request ok path=/me ms=119
+2026-12-26T13:53:25 INFO  shipping cache hit key=8528
+2026-12-26T13:53:26 INFO  shipping request ok path=/cart ms=176
+2026-12-26T13:53:29 INFO  shipping cache hit key=3875
+2026-12-26T13:53:29 INFO  shipping cache hit key=1463
+2026-12-26T13:53:30 INFO  shipping request ok path=/items ms=144
+2026-12-26T13:53:34 INFO  shipping request ok path=/items ms=20
+2026-12-26T13:53:36 INFO  shipping job done id=6829
+2026-12-26T13:53:50 INFO  shipping cache hit key=4485
+2026-12-26T13:53:52 INFO  shipping health ok
+2026-12-26T13:53:53 INFO  shipping cache hit key=1245
+2026-12-26T13:53:55 INFO  shipping job done id=2592
+2026-12-26T13:53:59 INFO  shipping request ok path=/cart ms=23
+2026-12-26T13:54:01 INFO  shipping cache hit key=6874
+2026-12-26T13:54:01 INFO  shipping request ok path=/me ms=159
+2026-12-26T13:54:03 INFO  shipping request ok path=/cart ms=94
+2026-12-26T13:54:04 INFO  shipping cache hit key=7544
+2026-12-26T13:54:04 INFO  shipping health ok
+2026-12-26T13:54:05 INFO  shipping cache hit key=1232
+2026-12-26T13:54:07 INFO  shipping request ok path=/orders ms=62
+2026-12-26T13:54:07 INFO  shipping request ok path=/items ms=5
+2026-12-26T13:54:08 INFO  shipping cache hit key=7151
+2026-12-26T13:54:10 INFO  shipping health ok
+2026-12-26T13:54:10 INFO  shipping cache hit key=4171
+2026-12-26T13:54:14 INFO  shipping cache hit key=2807
+2026-12-26T13:54:16 INFO  shipping cache hit key=6764
+2026-12-26T13:54:19 INFO  shipping request ok path=/me ms=103
+2026-12-26T13:54:20 INFO  shipping request ok path=/me ms=116
+2026-12-26T13:54:21 INFO  shipping request ok path=/cart ms=23
+2026-12-26T13:54:24 INFO  shipping cache hit key=5372
+2026-12-26T13:54:25 INFO  shipping request ok path=/items ms=133
+2026-12-26T13:54:28 INFO  shipping cache hit key=3040
+2026-12-26T13:54:31 INFO  shipping request ok path=/items ms=122
+2026-12-26T13:54:33 INFO  shipping request ok path=/me ms=139
+2026-12-26T13:54:34 INFO  shipping cache hit key=6212
+2026-12-26T13:54:34 INFO  shipping health ok
+2026-12-26T13:54:34 INFO  shipping job done id=3427
+2026-12-26T13:54:37 INFO  shipping health ok
+2026-12-26T13:54:39 INFO  shipping job done id=1544
+2026-12-26T13:54:41 INFO  shipping request ok path=/cart ms=109
+2026-12-26T13:54:45 INFO  shipping request ok path=/cart ms=75
+2026-12-26T13:54:47 INFO  shipping cache hit key=6751
+2026-12-26T13:54:48 INFO  shipping request ok path=/orders ms=80
+2026-12-26T13:54:49 INFO  shipping cache hit key=1053
+2026-12-26T13:54:51 INFO  shipping request ok path=/items ms=98
+2026-12-26T13:54:54 INFO  shipping job done id=6239
+2026-12-26T13:54:54 INFO  shipping cache hit key=4242
+2026-12-26T13:54:55 INFO  shipping request ok path=/me ms=85
+2026-12-26T13:54:55 INFO  shipping job done id=2082
+2026-12-26T13:54:57 INFO  shipping cache hit key=1798
+2026-12-26T13:54:59 INFO  shipping job done id=2668
+2026-12-26T13:55:00 INFO  shipping request ok path=/items ms=120
+2026-12-26T13:55:04 INFO  shipping request ok path=/cart ms=19
+2026-12-26T13:55:04 INFO  shipping request ok path=/items ms=116
+2026-12-26T13:55:10 INFO  shipping request ok path=/cart ms=27
+2026-12-26T13:55:12 INFO  shipping cache hit key=1840
+2026-12-26T13:55:13 INFO  shipping request ok path=/orders ms=148
+2026-12-26T13:55:20 INFO  shipping health ok
+2026-12-26T13:55:20 INFO  shipping health ok
+2026-12-26T13:55:21 INFO  shipping cache hit key=6955
+2026-12-26T13:55:26 INFO  shipping cache hit key=9124
+2026-12-26T13:55:26 INFO  shipping request ok path=/cart ms=66
+2026-12-26T13:55:27 INFO  shipping job done id=4665
+2026-12-26T13:55:31 INFO  shipping request ok path=/items ms=149
+2026-12-26T13:55:34 INFO  shipping request ok path=/items ms=80
+2026-12-26T13:55:35 INFO  shipping request ok path=/orders ms=159
+2026-12-26T13:55:35 INFO  shipping request ok path=/orders ms=36
+2026-12-26T13:55:37 INFO  shipping request ok path=/cart ms=73
+2026-12-26T13:55:46 INFO  shipping request ok path=/orders ms=70
+2026-12-26T13:55:51 INFO  shipping cache hit key=1030
+2026-12-26T13:55:51 INFO  shipping request ok path=/orders ms=145
+2026-12-26T13:55:52 INFO  shipping job done id=5655
+2026-12-26T13:55:56 INFO  shipping cache hit key=7674
+2026-12-26T13:56:05 INFO  shipping health ok
+2026-12-26T13:56:06 INFO  shipping cache hit key=1777
+2026-12-26T13:56:09 INFO  shipping request ok path=/orders ms=147
+2026-12-26T13:56:10 INFO  shipping health ok
+2026-12-26T13:56:12 INFO  shipping request ok path=/me ms=37
+2026-12-26T13:56:12 INFO  shipping request ok path=/cart ms=67
+2026-12-26T13:56:12 INFO  shipping health ok
+2026-12-26T13:56:19 INFO  shipping request ok path=/cart ms=146
+2026-12-26T13:56:20 INFO  shipping request ok path=/me ms=55
+2026-12-26T13:56:23 INFO  shipping request ok path=/orders ms=125
+2026-12-26T13:56:24 INFO  shipping request ok path=/cart ms=84
+2026-12-26T13:56:30 INFO  shipping request ok path=/me ms=133
+2026-12-26T13:56:32 INFO  shipping cache hit key=3211
+2026-12-26T13:56:34 INFO  shipping job done id=4006
+2026-12-26T13:56:35 INFO  shipping cache hit key=1474
+2026-12-26T13:56:35 INFO  shipping request ok path=/cart ms=174
+2026-12-26T13:56:40 INFO  shipping request ok path=/items ms=89
+2026-12-26T13:56:42 INFO  shipping request ok path=/cart ms=121
+2026-12-26T13:56:44 INFO  shipping cache hit key=7631
+2026-12-26T13:56:46 INFO  shipping request ok path=/cart ms=104
+2026-12-26T13:56:52 INFO  shipping health ok
+2026-12-26T13:56:52 INFO  shipping request ok path=/me ms=178
+2026-12-26T13:56:53 INFO  shipping request ok path=/me ms=83
+2026-12-26T13:56:56 INFO  shipping request ok path=/items ms=48
+2026-12-26T13:56:56 INFO  shipping request ok path=/items ms=58
+2026-12-26T13:56:57 INFO  shipping request ok path=/orders ms=119
+2026-12-26T13:56:59 INFO  shipping request ok path=/items ms=94
+2026-12-26T13:57:01 INFO  shipping health ok
+2026-12-26T13:57:06 INFO  shipping health ok
+2026-12-26T13:57:07 INFO  shipping health ok
+2026-12-26T13:57:08 INFO  shipping health ok
+2026-12-26T13:57:09 INFO  shipping health ok
+2026-12-26T13:57:15 INFO  shipping health ok
+2026-12-26T13:57:15 INFO  shipping request ok path=/orders ms=122
+2026-12-26T13:57:23 INFO  shipping request ok path=/cart ms=137
+2026-12-26T13:57:23 INFO  shipping request ok path=/items ms=71
+2026-12-26T13:57:23 INFO  shipping health ok
+2026-12-26T13:57:29 INFO  shipping health ok
+2026-12-26T13:57:29 INFO  shipping health ok
+2026-12-26T13:57:35 INFO  shipping health ok
+2026-12-26T13:57:36 INFO  shipping request ok path=/cart ms=79
+2026-12-26T13:57:36 INFO  shipping request ok path=/cart ms=34
+2026-12-26T13:57:36 INFO  shipping health ok
+2026-12-26T13:57:46 INFO  shipping request ok path=/orders ms=4
+2026-12-26T13:57:48 INFO  shipping health ok
+2026-12-26T13:57:48 INFO  shipping cache hit key=2013
+2026-12-26T13:57:53 INFO  shipping request ok path=/orders ms=41
+2026-12-26T13:57:54 INFO  shipping job done id=2897
+2026-12-26T13:58:01 INFO  shipping request ok path=/items ms=51
+2026-12-26T13:58:02 INFO  shipping job done id=8085
+2026-12-26T13:58:12 INFO  shipping request ok path=/items ms=92
+2026-12-26T13:58:14 INFO  shipping cache hit key=4663
+2026-12-26T13:58:15 INFO  shipping request ok path=/me ms=8
+2026-12-26T13:58:15 INFO  shipping request ok path=/me ms=150
+2026-12-26T13:58:16 INFO  shipping request ok path=/me ms=18
+2026-12-26T13:58:18 INFO  shipping job done id=7319
+2026-12-26T13:58:19 INFO  shipping cache hit key=9899
+2026-12-26T13:58:20 INFO  shipping request ok path=/orders ms=143
+2026-12-26T13:58:21 INFO  shipping request ok path=/me ms=151
+2026-12-26T13:58:21 INFO  shipping job done id=9372
+2026-12-26T13:58:22 INFO  shipping job done id=6237
+2026-12-26T13:58:26 INFO  shipping request ok path=/cart ms=124
+2026-12-26T13:58:28 INFO  shipping health ok
+2026-12-26T13:58:29 INFO  shipping job done id=8141
+2026-12-26T13:58:30 INFO  shipping request ok path=/items ms=21
+2026-12-26T13:58:35 INFO  shipping health ok
+2026-12-26T13:58:36 INFO  shipping job done id=9172
+2026-12-26T13:58:36 INFO  shipping job done id=7557
+2026-12-26T13:58:37 INFO  shipping request ok path=/items ms=15
+2026-12-26T13:58:39 INFO  shipping request ok path=/me ms=93
+2026-12-26T13:58:42 INFO  shipping health ok
+2026-12-26T13:58:43 INFO  shipping cache hit key=6076
+2026-12-26T13:58:44 INFO  shipping request ok path=/me ms=86
+2026-12-26T13:58:45 INFO  shipping job done id=5435
+2026-12-26T13:58:49 INFO  shipping request ok path=/cart ms=25
+2026-12-26T13:58:52 INFO  shipping health ok
+2026-12-26T13:58:54 INFO  shipping request ok path=/me ms=47
+2026-12-26T13:58:54 INFO  shipping job done id=2142
+2026-12-26T13:58:55 INFO  shipping request ok path=/items ms=113
+2026-12-26T13:58:56 INFO  shipping cache hit key=9633
+2026-12-26T13:59:00 INFO  shipping health ok
+2026-12-26T13:59:03 INFO  shipping health ok
+2026-12-26T13:59:03 INFO  shipping cache hit key=7029
+2026-12-26T13:59:04 INFO  shipping request ok path=/items ms=156
+2026-12-26T13:59:07 INFO  shipping request ok path=/items ms=127
+2026-12-26T13:59:12 INFO  shipping request ok path=/me ms=7
+2026-12-26T13:59:14 INFO  shipping cache hit key=7833
+2026-12-26T13:59:21 INFO  shipping health ok
+2026-12-26T13:59:22 INFO  shipping request ok path=/cart ms=85
+2026-12-26T13:59:36 INFO  shipping request ok path=/cart ms=128
+2026-12-26T13:59:40 INFO  shipping health ok
+2026-12-26T13:59:45 INFO  shipping cache hit key=5802
+2026-12-26T13:59:46 INFO  shipping request ok path=/items ms=48
+2026-12-26T13:59:49 INFO  shipping cache hit key=7154
+2026-12-26T13:59:52 INFO  shipping request ok path=/cart ms=156
+2026-12-26T13:59:55 INFO  shipping health ok
+2026-12-26T14:00:00 INFO  shipping health ok
+2026-12-26T14:00:04 INFO  shipping job done id=4791
+2026-12-26T14:00:04 INFO  shipping health ok
+2026-12-26T14:00:06 INFO  shipping cache hit key=8098
+2026-12-26T14:00:07 INFO  shipping request ok path=/me ms=76
+2026-12-26T14:00:07 INFO  shipping job done id=3410
+2026-12-26T14:00:09 INFO  shipping cache hit key=9090
+2026-12-26T14:00:12 INFO  shipping health ok
+2026-12-26T14:00:14 INFO  shipping cache hit key=6271
+2026-12-26T14:00:20 INFO  shipping request ok path=/orders ms=97
+2026-12-26T14:00:22 INFO  shipping request ok path=/orders ms=94
+2026-12-26T14:00:26 INFO  shipping request ok path=/me ms=37
+2026-12-26T14:00:27 INFO  shipping request ok path=/orders ms=83
+2026-12-26T14:00:31 INFO  shipping request ok path=/orders ms=49
+2026-12-26T14:00:33 INFO  shipping job done id=5800
+2026-12-26T14:00:37 INFO  shipping job done id=3997
+2026-12-26T14:00:37 INFO  shipping job done id=9289
+2026-12-26T14:00:38 INFO  shipping request ok path=/me ms=96
+2026-12-26T14:00:42 INFO  shipping job done id=1960
+2026-12-26T14:00:47 INFO  shipping cache hit key=4190
+2026-12-26T14:00:49 INFO  shipping request ok path=/me ms=107
+2026-12-26T14:00:52 INFO  shipping job done id=7331
+2026-12-26T14:01:01 INFO  shipping request ok path=/cart ms=178
+2026-12-26T14:01:04 INFO  shipping health ok
+2026-12-26T14:01:07 INFO  shipping health ok
+2026-12-26T14:01:10 INFO  shipping cache hit key=3215
+2026-12-26T14:01:13 INFO  shipping cache hit key=4257
+2026-12-26T14:01:15 INFO  shipping job done id=1305
+2026-12-26T14:01:15 INFO  shipping request ok path=/orders ms=130
+2026-12-26T14:01:18 INFO  shipping request ok path=/me ms=172
+2026-12-26T14:01:18 INFO  shipping job done id=4117
+2026-12-26T14:01:23 INFO  shipping job done id=5674
+2026-12-26T14:01:25 INFO  shipping job done id=5472
+2026-12-26T14:01:26 INFO  shipping cache hit key=5589
+2026-12-26T14:01:27 INFO  shipping request ok path=/orders ms=90
+2026-12-26T14:01:32 INFO  shipping job done id=1737
+2026-12-26T14:01:32 INFO  shipping health ok
+2026-12-26T14:01:35 INFO  shipping request ok path=/me ms=97
+2026-12-26T14:01:36 INFO  shipping cache hit key=8427
+2026-12-26T14:01:37 INFO  shipping request ok path=/me ms=158
+2026-12-26T14:01:38 INFO  shipping health ok
+2026-12-26T14:01:39 INFO  shipping request ok path=/orders ms=165
+2026-12-26T14:01:39 INFO  shipping cache hit key=6824
+2026-12-26T14:01:41 INFO  shipping health ok
+2026-12-26T14:01:43 INFO  shipping request ok path=/cart ms=111
+2026-12-26T14:01:44 INFO  shipping request ok path=/orders ms=65
+2026-12-26T14:01:45 INFO  shipping health ok
+2026-12-26T14:01:49 INFO  shipping request ok path=/orders ms=84
+2026-12-26T14:01:49 INFO  shipping request ok path=/items ms=67
+2026-12-26T14:01:50 INFO  shipping health ok
+2026-12-26T14:01:50 INFO  shipping request ok path=/cart ms=82
+2026-12-26T14:01:51 INFO  shipping request ok path=/orders ms=111
+2026-12-26T14:01:55 INFO  shipping health ok
+2026-12-26T14:01:55 INFO  shipping request ok path=/cart ms=86
+2026-12-26T14:01:57 INFO  shipping request ok path=/me ms=40
+2026-12-26T14:01:57 INFO  shipping job done id=6960
+2026-12-26T14:01:58 INFO  shipping request ok path=/cart ms=161
+2026-12-26T14:02:02 INFO  shipping request ok path=/me ms=19
+2026-12-26T14:02:04 INFO  shipping cache hit key=4431
+2026-12-26T14:02:05 INFO  shipping job done id=2709
+2026-12-26T14:02:09 INFO  shipping cache hit key=9137
+2026-12-26T14:02:10 INFO  shipping request ok path=/me ms=40
+2026-12-26T14:02:10 INFO  shipping health ok
+2026-12-26T14:02:11 INFO  shipping health ok
+2026-12-26T14:02:14 INFO  shipping request ok path=/orders ms=127
+2026-12-26T14:02:15 INFO  shipping job done id=2526
+2026-12-26T14:02:15 INFO  shipping job done id=3210
+2026-12-26T14:02:18 INFO  shipping request ok path=/items ms=81
+2026-12-26T14:02:18 INFO  shipping request ok path=/me ms=47
+2026-12-26T14:02:19 INFO  shipping request ok path=/items ms=98
+2026-12-26T14:02:28 INFO  shipping request ok path=/items ms=3
+2026-12-26T14:02:28 INFO  shipping request ok path=/me ms=80
+2026-12-26T14:02:28 INFO  shipping request ok path=/items ms=54
+2026-12-26T14:02:29 INFO  shipping request ok path=/orders ms=106
+2026-12-26T14:02:30 INFO  shipping health ok
+2026-12-26T14:02:36 INFO  shipping job done id=6988
+2026-12-26T14:02:38 INFO  shipping job done id=7910
+2026-12-26T14:02:39 INFO  shipping cache hit key=1830
+2026-12-26T14:02:39 INFO  shipping cache hit key=9518
+2026-12-26T14:02:43 INFO  shipping health ok
+2026-12-26T14:02:44 INFO  shipping health ok
+2026-12-26T14:02:45 INFO  shipping cache hit key=7084
+2026-12-26T14:02:49 INFO  shipping cache hit key=7414
+2026-12-26T14:02:51 INFO  shipping job done id=2074
+2026-12-26T14:02:53 INFO  shipping health ok
+2026-12-26T14:02:54 INFO  shipping job done id=6761
+2026-12-26T14:03:00 INFO  shipping cache hit key=4688
+2026-12-26T14:03:05 INFO  shipping request ok path=/me ms=113
+2026-12-26T14:03:09 INFO  shipping request ok path=/items ms=124
+2026-12-26T14:03:10 INFO  shipping request ok path=/orders ms=56
+2026-12-26T14:03:13 INFO  shipping cache hit key=3163
+2026-12-26T14:03:18 INFO  shipping job done id=7834
+2026-12-26T14:03:31 INFO  shipping job done id=1862
+2026-12-26T14:03:33 INFO  shipping job done id=9769
+2026-12-26T14:03:35 INFO  shipping cache hit key=3018
+2026-12-26T14:03:36 INFO  shipping request ok path=/items ms=96
+2026-12-26T14:03:37 INFO  shipping job done id=3247
+2026-12-26T14:03:39 INFO  shipping request ok path=/cart ms=135
+2026-12-26T14:03:40 INFO  shipping cache hit key=4801
+2026-12-26T14:03:48 INFO  shipping health ok
+2026-12-26T14:03:48 INFO  shipping job done id=3392
+2026-12-26T14:03:49 INFO  shipping health ok
+2026-12-26T14:03:51 INFO  shipping request ok path=/items ms=126
+2026-12-26T14:03:52 INFO  shipping request ok path=/orders ms=63
+2026-12-26T14:03:53 INFO  shipping request ok path=/items ms=149
+2026-12-26T14:03:54 INFO  shipping job done id=2243
+2026-12-26T14:03:54 INFO  shipping request ok path=/me ms=105
+2026-12-26T14:03:54 INFO  shipping cache hit key=3460
+2026-12-26T14:03:55 INFO  shipping request ok path=/orders ms=23
+2026-12-26T14:03:55 INFO  shipping request ok path=/orders ms=31
+2026-12-26T14:04:04 INFO  shipping request ok path=/cart ms=65
+2026-12-26T14:04:09 INFO  shipping request ok path=/cart ms=109
+2026-12-26T14:04:11 INFO  shipping cache hit key=8640
+2026-12-26T14:04:11 INFO  shipping job done id=4624
+2026-12-26T14:04:11 INFO  shipping health ok
+2026-12-26T14:04:12 INFO  shipping job done id=9495
+2026-12-26T14:04:17 INFO  shipping health ok
+2026-12-26T14:04:20 INFO  shipping request ok path=/items ms=62
+2026-12-26T14:04:22 INFO  shipping cache hit key=6965
+2026-12-26T14:04:27 INFO  shipping cache hit key=5587
+2026-12-26T14:04:32 INFO  shipping request ok path=/orders ms=148
+2026-12-26T14:04:33 INFO  shipping request ok path=/orders ms=17
+2026-12-26T14:04:33 INFO  shipping job done id=1224
+2026-12-26T14:04:33 INFO  shipping request ok path=/cart ms=72
+2026-12-26T14:04:33 INFO  shipping job done id=5340
+2026-12-26T14:04:34 INFO  shipping health ok
+2026-12-26T14:04:42 INFO  shipping request ok path=/me ms=140
+2026-12-26T14:04:46 INFO  shipping request ok path=/orders ms=50
+2026-12-26T14:04:48 INFO  shipping request ok path=/cart ms=143
+2026-12-26T14:04:58 INFO  shipping request ok path=/items ms=141
+2026-12-26T14:05:08 INFO  shipping cache hit key=3425
+2026-12-26T14:05:09 INFO  shipping request ok path=/cart ms=78
+2026-12-26T14:05:12 INFO  shipping request ok path=/items ms=54
+2026-12-26T14:05:19 INFO  shipping request ok path=/items ms=114
+2026-12-26T14:05:25 INFO  shipping health ok
+2026-12-26T14:05:27 INFO  shipping request ok path=/items ms=23
+2026-12-26T14:05:35 INFO  shipping cache hit key=7890
+2026-12-26T14:05:37 INFO  shipping job done id=2539
+2026-12-26T14:05:44 INFO  shipping request ok path=/me ms=157
+2026-12-26T14:05:45 INFO  shipping cache hit key=8456
+2026-12-26T14:05:49 INFO  shipping request ok path=/items ms=106
+2026-12-26T14:05:49 INFO  shipping job done id=1827
+2026-12-26T14:05:50 INFO  shipping cache hit key=4167
+2026-12-26T14:05:53 INFO  shipping cache hit key=6452
+2026-12-26T14:05:56 INFO  shipping job done id=8177
+2026-12-26T14:06:00 INFO  shipping request ok path=/cart ms=139
+2026-12-26T14:06:02 INFO  shipping health ok
+2026-12-26T14:06:04 INFO  shipping health ok
+2026-12-26T14:06:05 INFO  shipping request ok path=/orders ms=128
+2026-12-26T14:06:09 INFO  shipping health ok
+2026-12-26T14:06:17 INFO  shipping health ok
+2026-12-26T14:06:28 INFO  shipping cache hit key=5039
+2026-12-26T14:06:29 INFO  shipping request ok path=/me ms=139
+2026-12-26T14:06:31 INFO  shipping job done id=4604
+2026-12-26T14:06:34 INFO  shipping health ok
+2026-12-26T14:06:37 INFO  shipping job done id=3986
+2026-12-26T14:06:38 INFO  shipping health ok
+2026-12-26T14:06:38 INFO  shipping cache hit key=8966
+2026-12-26T14:06:41 INFO  shipping health ok
+2026-12-26T14:06:45 INFO  shipping job done id=3032
+2026-12-26T14:06:47 INFO  shipping job done id=4191
+2026-12-26T14:06:50 INFO  shipping job done id=8310
+2026-12-26T14:06:54 INFO  shipping cache hit key=2457
+2026-12-26T14:06:54 INFO  shipping health ok
+2026-12-26T14:06:55 INFO  shipping job done id=7014
+2026-12-26T14:06:58 INFO  shipping request ok path=/cart ms=47
+2026-12-26T14:06:58 INFO  shipping health ok
+2026-12-26T14:06:58 INFO  shipping job done id=6178
+2026-12-26T14:06:59 INFO  shipping cache hit key=1562
+2026-12-26T14:07:05 INFO  shipping health ok
+2026-12-26T14:07:11 INFO  shipping request ok path=/cart ms=8
+2026-12-26T14:07:14 INFO  shipping cache hit key=3042
+2026-12-26T14:07:15 INFO  shipping cache hit key=3575
+2026-12-26T14:07:20 INFO  shipping job done id=8916
+2026-12-26T14:07:22 INFO  shipping request ok path=/orders ms=117
+2026-12-26T14:07:22 INFO  shipping request ok path=/orders ms=122
+2026-12-26T14:07:25 INFO  shipping job done id=5229
+2026-12-26T14:07:26 INFO  shipping health ok
+2026-12-26T14:07:28 INFO  shipping request ok path=/me ms=24
+2026-12-26T14:07:29 INFO  shipping health ok
+2026-12-26T14:07:30 INFO  shipping cache hit key=6498
+2026-12-26T14:07:30 INFO  shipping request ok path=/me ms=21
+2026-12-26T14:07:36 INFO  shipping health ok
+2026-12-26T14:07:37 INFO  shipping request ok path=/orders ms=111
+2026-12-26T14:07:38 INFO  shipping health ok
+2026-12-26T14:07:44 INFO  shipping health ok
+2026-12-26T14:07:46 INFO  shipping request ok path=/me ms=81
+2026-12-26T14:07:51 INFO  shipping cache hit key=2066
+2026-12-26T14:08:01 INFO  shipping cache hit key=4772
+2026-12-26T14:08:03 INFO  shipping job done id=2438
+2026-12-26T14:08:04 INFO  shipping job done id=3558
+2026-12-26T14:08:07 INFO  shipping request ok path=/orders ms=46
+2026-12-26T14:08:09 INFO  shipping health ok
+2026-12-26T14:08:12 INFO  shipping health ok
+2026-12-26T14:08:15 INFO  shipping cache hit key=9189
+2026-12-26T14:08:16 INFO  shipping job done id=2306
+2026-12-26T14:08:16 INFO  shipping cache hit key=8744
+2026-12-26T14:08:20 INFO  shipping cache hit key=2071
+2026-12-26T14:08:22 INFO  shipping job done id=5925
+2026-12-26T14:08:23 INFO  shipping cache hit key=5723
+2026-12-26T14:08:25 INFO  shipping request ok path=/orders ms=58
+2026-12-26T14:08:26 INFO  shipping job done id=1013
+2026-12-26T14:08:27 INFO  shipping job done id=7762
+2026-12-26T14:08:27 INFO  shipping cache hit key=1714
+2026-12-26T14:08:27 INFO  shipping request ok path=/cart ms=71
+2026-12-26T14:08:27 INFO  shipping job done id=3058
+2026-12-26T14:08:28 INFO  shipping job done id=3158
+2026-12-26T14:08:31 INFO  shipping cache hit key=4525
+2026-12-26T14:08:33 INFO  shipping job done id=9020
+2026-12-26T14:08:34 INFO  shipping job done id=6213
+2026-12-26T14:08:38 INFO  shipping job done id=4665
+2026-12-26T14:08:39 INFO  shipping request ok path=/items ms=171
+2026-12-26T14:08:42 INFO  shipping request ok path=/items ms=66
+2026-12-26T14:08:43 INFO  shipping health ok
+2026-12-26T14:08:43 INFO  shipping request ok path=/me ms=26
+2026-12-26T14:08:46 INFO  shipping job done id=9814
+2026-12-26T14:08:47 INFO  shipping health ok
+2026-12-26T14:08:48 INFO  shipping health ok
+2026-12-26T14:08:52 INFO  shipping job done id=3105
+2026-12-26T14:08:53 INFO  shipping health ok
+2026-12-26T14:08:53 INFO  shipping cache hit key=8074
+2026-12-26T14:09:02 INFO  shipping cache hit key=4269
+2026-12-26T14:09:07 INFO  shipping cache hit key=8876
+2026-12-26T14:09:12 INFO  shipping request ok path=/cart ms=61
+2026-12-26T14:09:14 INFO  shipping request ok path=/me ms=102
+2026-12-26T14:09:16 INFO  shipping cache hit key=9852
+2026-12-26T14:09:18 INFO  shipping cache hit key=6194
+2026-12-26T14:09:20 INFO  shipping request ok path=/orders ms=61
+2026-12-26T14:09:22 INFO  shipping request ok path=/me ms=139
+2026-12-26T14:09:23 INFO  shipping job done id=3252
+2026-12-26T14:09:24 INFO  shipping health ok
+2026-12-26T14:09:24 INFO  shipping health ok
+2026-12-26T14:09:25 INFO  shipping job done id=8491
+2026-12-26T14:09:28 INFO  shipping health ok
+2026-12-26T14:09:31 INFO  shipping job done id=5111
+2026-12-26T14:09:33 INFO  shipping cache hit key=6593
+2026-12-26T14:09:34 INFO  shipping request ok path=/cart ms=61
+2026-12-26T14:09:35 INFO  shipping request ok path=/me ms=87
+2026-12-26T14:09:36 INFO  shipping request ok path=/items ms=133
+2026-12-26T14:09:37 INFO  shipping health ok
+2026-12-26T14:09:39 INFO  shipping request ok path=/items ms=132
+2026-12-26T14:09:45 INFO  shipping job done id=3430
+2026-12-26T14:09:46 INFO  shipping request ok path=/orders ms=4
+2026-12-26T14:09:54 INFO  shipping request ok path=/items ms=153
+2026-12-26T14:09:59 INFO  shipping cache hit key=4969
+2026-12-26T14:10:02 INFO  shipping request ok path=/items ms=96
+2026-12-26T14:10:04 INFO  shipping cache hit key=6004
+2026-12-26T14:10:05 INFO  shipping job done id=7288
+2026-12-26T14:10:06 INFO  shipping job done id=2548
+2026-12-26T14:10:09 INFO  shipping health ok
+2026-12-26T14:10:12 INFO  shipping health ok
+2026-12-26T14:10:14 INFO  shipping cache hit key=5106
+2026-12-26T14:10:16 INFO  shipping health ok
+2026-12-26T14:10:18 INFO  shipping request ok path=/orders ms=64
+2026-12-26T14:10:18 INFO  shipping request ok path=/items ms=166
+2026-12-26T14:10:19 INFO  shipping health ok
+2026-12-26T14:10:19 INFO  shipping health ok
+2026-12-26T14:10:22 INFO  shipping request ok path=/orders ms=135
+2026-12-26T14:10:23 INFO  shipping cache hit key=7580
+2026-12-26T14:10:31 INFO  shipping cache hit key=3111
+2026-12-26T14:10:33 INFO  shipping health ok
+2026-12-26T14:10:35 INFO  shipping cache hit key=2866
+2026-12-26T14:10:37 INFO  shipping request ok path=/items ms=16
+2026-12-26T14:10:38 INFO  shipping cache hit key=9759
+2026-12-26T14:10:40 INFO  shipping request ok path=/orders ms=14
+2026-12-26T14:10:45 INFO  shipping cache hit key=6396
+2026-12-26T14:10:45 INFO  shipping request ok path=/cart ms=95
+2026-12-26T14:10:45 INFO  shipping request ok path=/items ms=49
+2026-12-26T14:10:47 INFO  shipping health ok
+2026-12-26T14:10:47 INFO  shipping health ok
+2026-12-26T14:10:48 INFO  shipping cache hit key=7157
+2026-12-26T14:10:49 INFO  shipping request ok path=/cart ms=146
+2026-12-26T14:10:52 INFO  shipping cache hit key=6657
+2026-12-26T14:10:52 INFO  shipping cache hit key=2243
+2026-12-26T14:10:53 INFO  shipping request ok path=/cart ms=149
+2026-12-26T14:10:59 INFO  shipping request ok path=/orders ms=95
+2026-12-26T14:11:00 INFO  shipping job done id=6776
+2026-12-26T14:11:04 INFO  shipping health ok
+2026-12-26T14:11:18 INFO  shipping request ok path=/items ms=66
+2026-12-26T14:11:26 INFO  shipping cache hit key=9984
+2026-12-26T14:11:28 INFO  shipping health ok
+2026-12-26T14:11:30 INFO  shipping request ok path=/cart ms=9
+2026-12-26T14:11:36 INFO  shipping health ok
+2026-12-26T14:11:36 INFO  shipping request ok path=/orders ms=148
+2026-12-26T14:11:37 INFO  shipping request ok path=/items ms=88
+2026-12-26T14:11:38 INFO  shipping job done id=4886
+2026-12-26T14:11:39 INFO  shipping request ok path=/cart ms=128
+2026-12-26T14:11:43 INFO  shipping request ok path=/cart ms=33
+2026-12-26T14:11:50 INFO  shipping health ok
+2026-12-26T14:11:52 INFO  shipping health ok
+2026-12-26T14:11:57 INFO  shipping job done id=7257
+2026-12-26T14:11:58 INFO  shipping request ok path=/cart ms=29
+2026-12-26T14:12:10 INFO  shipping request ok path=/orders ms=134
+2026-12-26T14:12:13 INFO  shipping cache hit key=8007
+2026-12-26T14:12:22 INFO  shipping job done id=4248
+2026-12-26T14:12:26 INFO  shipping request ok path=/me ms=165
+2026-12-26T14:12:26 INFO  shipping job done id=3183
+2026-12-26T14:12:28 INFO  shipping health ok
+2026-12-26T14:12:28 INFO  shipping health ok
+2026-12-26T14:12:29 INFO  shipping request ok path=/items ms=179
+2026-12-26T14:12:31 INFO  shipping request ok path=/items ms=61
+2026-12-26T14:12:35 INFO  shipping job done id=2905
+2026-12-26T14:12:36 INFO  shipping health ok
+2026-12-26T14:12:39 INFO  shipping cache hit key=2657
+2026-12-26T14:12:40 INFO  shipping request ok path=/items ms=154
+2026-12-26T14:12:42 INFO  shipping request ok path=/orders ms=32
+2026-12-26T14:12:45 INFO  shipping cache hit key=3496
+2026-12-26T14:12:45 INFO  shipping request ok path=/cart ms=90
+2026-12-26T14:12:47 INFO  shipping request ok path=/orders ms=28
+2026-12-26T14:12:50 INFO  shipping request ok path=/orders ms=154
+2026-12-26T14:12:52 INFO  shipping cache hit key=9356
+2026-12-26T14:12:53 INFO  shipping health ok
+2026-12-26T14:12:54 INFO  shipping cache hit key=8123
+2026-12-26T14:12:56 INFO  shipping job done id=7226
+2026-12-26T14:12:58 INFO  shipping cache hit key=8121
+2026-12-26T14:13:01 INFO  shipping request ok path=/items ms=105
+2026-12-26T14:13:02 INFO  shipping health ok
+2026-12-26T14:13:07 INFO  shipping request ok path=/me ms=32
+2026-12-26T14:13:09 INFO  shipping cache hit key=4942
+2026-12-26T14:13:10 INFO  shipping request ok path=/orders ms=37
+2026-12-26T14:13:10 INFO  shipping cache hit key=4304
+2026-12-26T14:13:14 INFO  shipping cache hit key=4056
+2026-12-26T14:13:17 INFO  shipping request ok path=/cart ms=131
+2026-12-26T14:13:21 INFO  shipping request ok path=/items ms=13
+2026-12-26T14:13:21 INFO  shipping cache hit key=2690
+2026-12-26T14:13:22 INFO  shipping request ok path=/items ms=24
+2026-12-26T14:13:26 INFO  shipping request ok path=/orders ms=15
+2026-12-26T14:13:28 INFO  shipping job done id=8940
+2026-12-26T14:13:31 INFO  shipping request ok path=/orders ms=149
+2026-12-26T14:13:31 INFO  shipping request ok path=/cart ms=152
+2026-12-26T14:13:32 INFO  shipping job done id=6959
+2026-12-26T14:13:37 INFO  shipping health ok
+2026-12-26T14:13:37 INFO  shipping health ok
+2026-12-26T14:13:42 INFO  shipping request ok path=/orders ms=133
+2026-12-26T14:13:43 INFO  shipping health ok
+2026-12-26T14:13:53 INFO  shipping cache hit key=9963
+2026-12-26T14:13:56 INFO  shipping request ok path=/orders ms=100
+2026-12-26T14:13:59 INFO  shipping job done id=3981
+2026-12-26T14:14:04 INFO  shipping request ok path=/cart ms=14
+2026-12-26T14:14:09 INFO  shipping request ok path=/orders ms=123
+2026-12-26T14:14:10 INFO  shipping request ok path=/orders ms=47
+2026-12-26T14:14:13 INFO  shipping request ok path=/cart ms=149
+2026-12-26T14:14:13 INFO  shipping request ok path=/me ms=120
+2026-12-26T14:14:15 INFO  shipping job done id=5152
+2026-12-26T14:14:19 INFO  shipping request ok path=/orders ms=22
+2026-12-26T14:14:23 INFO  shipping cache hit key=8268
+2026-12-26T14:14:23 INFO  shipping request ok path=/me ms=64
+2026-12-26T14:14:26 INFO  shipping request ok path=/cart ms=91
+2026-12-26T14:14:26 INFO  shipping cache hit key=9570
+2026-12-26T14:14:28 INFO  shipping job done id=9904
+2026-12-26T14:14:28 INFO  shipping cache hit key=6339
+2026-12-26T14:14:30 INFO  shipping health ok
+2026-12-26T14:14:32 INFO  shipping request ok path=/orders ms=127
+2026-12-26T14:14:33 INFO  shipping health ok
+2026-12-26T14:14:34 INFO  shipping request ok path=/me ms=126
+2026-12-26T14:14:36 INFO  shipping cache hit key=4995
+2026-12-26T14:14:40 INFO  shipping job done id=3079
+2026-12-26T14:14:41 INFO  shipping cache hit key=5765
+2026-12-26T14:14:45 INFO  shipping health ok
+2026-12-26T14:14:49 INFO  shipping health ok
+2026-12-26T14:14:49 INFO  shipping job done id=4379
+2026-12-26T14:14:52 INFO  shipping cache hit key=9871
+2026-12-26T14:14:54 INFO  shipping job done id=4553
+2026-12-26T14:14:56 INFO  shipping cache hit key=1068
+2026-12-26T14:14:57 INFO  shipping request ok path=/cart ms=71
+2026-12-26T14:14:57 INFO  shipping request ok path=/items ms=100
+2026-12-26T14:15:02 INFO  shipping cache hit key=5738
+2026-12-26T14:15:05 INFO  shipping cache hit key=9529
+2026-12-26T14:15:06 INFO  shipping cache hit key=1397
+2026-12-26T14:15:09 INFO  shipping request ok path=/cart ms=143
+2026-12-26T14:15:12 INFO  shipping request ok path=/items ms=163
+2026-12-26T14:15:13 INFO  shipping request ok path=/cart ms=142
+2026-12-26T14:15:14 INFO  shipping health ok
+2026-12-26T14:15:17 INFO  shipping cache hit key=5413
+2026-12-26T14:15:21 INFO  shipping request ok path=/items ms=81
+2026-12-26T14:15:28 INFO  shipping request ok path=/items ms=142
+2026-12-26T14:15:30 INFO  shipping request ok path=/cart ms=18
+2026-12-26T14:15:31 INFO  shipping health ok
+2026-12-26T14:15:32 INFO  shipping health ok
+2026-12-26T14:15:34 INFO  shipping request ok path=/cart ms=27
+2026-12-26T14:15:35 INFO  shipping health ok
+2026-12-26T14:15:36 INFO  shipping cache hit key=9994
+2026-12-26T14:15:38 INFO  shipping request ok path=/orders ms=140
+2026-12-26T14:15:40 INFO  shipping request ok path=/items ms=15
+2026-12-26T14:15:40 INFO  shipping request ok path=/cart ms=34
+2026-12-26T14:15:43 INFO  shipping cache hit key=5329
+2026-12-26T14:15:46 INFO  shipping request ok path=/orders ms=137
+2026-12-26T14:15:48 INFO  shipping cache hit key=9451
+2026-12-26T14:15:53 INFO  shipping request ok path=/cart ms=135
+2026-12-26T14:16:01 INFO  shipping health ok
+2026-12-26T14:16:04 INFO  shipping cache hit key=6886
+2026-12-26T14:16:05 INFO  shipping health ok
+2026-12-26T14:16:06 INFO  shipping cache hit key=7820
+2026-12-26T14:16:07 INFO  shipping request ok path=/me ms=171
+2026-12-26T14:16:09 INFO  shipping request ok path=/items ms=166
+2026-12-26T14:16:12 INFO  shipping job done id=6006
+2026-12-26T14:16:30 INFO  shipping health ok
+2026-12-26T14:16:35 INFO  shipping job done id=5349
+2026-12-26T14:16:38 INFO  shipping job done id=2610
+2026-12-26T14:16:39 INFO  shipping health ok
+2026-12-26T14:16:40 INFO  shipping request ok path=/me ms=59
+2026-12-26T14:16:41 INFO  shipping cache hit key=3711
+2026-12-26T14:16:41 INFO  shipping job done id=1512
+2026-12-26T14:16:41 INFO  shipping job done id=7967
+2026-12-26T14:16:43 INFO  shipping request ok path=/me ms=89
+2026-12-26T14:16:43 INFO  shipping request ok path=/cart ms=154
+2026-12-26T14:16:43 INFO  shipping cache hit key=1408
+2026-12-26T14:16:46 INFO  shipping health ok
+2026-12-26T14:16:47 INFO  shipping cache hit key=4009
+2026-12-26T14:16:48 INFO  shipping health ok
+2026-12-26T14:16:50 INFO  shipping request ok path=/cart ms=151
+2026-12-26T14:17:08 INFO  shipping cache hit key=4859
+2026-12-26T14:17:11 INFO  shipping request ok path=/orders ms=117
+2026-12-26T14:17:11 INFO  shipping health ok
+2026-12-26T14:17:12 INFO  shipping cache hit key=3942
+2026-12-26T14:17:17 INFO  shipping request ok path=/me ms=10
+2026-12-26T14:17:18 INFO  shipping health ok
+2026-12-26T14:17:22 INFO  shipping job done id=2896
+2026-12-26T14:17:25 INFO  shipping request ok path=/cart ms=141
+2026-12-26T14:17:28 INFO  shipping cache hit key=4009
+2026-12-26T14:17:28 INFO  shipping request ok path=/me ms=77
+2026-12-26T14:17:29 INFO  shipping request ok path=/cart ms=27
+2026-12-26T14:17:37 INFO  shipping health ok
+2026-12-26T14:17:41 INFO  shipping cache hit key=8318
+2026-12-26T14:17:45 INFO  shipping request ok path=/orders ms=56
+2026-12-26T14:17:46 INFO  shipping cache hit key=2519
+2026-12-26T14:17:47 INFO  shipping request ok path=/items ms=50
+2026-12-26T14:17:50 INFO  shipping job done id=4053
+2026-12-26T14:18:00 INFO  shipping job done id=7499
+2026-12-26T14:18:01 INFO  shipping health ok
+2026-12-26T14:18:01 INFO  shipping job done id=7122
+2026-12-26T14:18:03 INFO  shipping request ok path=/items ms=111
+2026-12-26T14:18:08 INFO  shipping health ok
+2026-12-26T14:18:11 INFO  shipping job done id=7915
+2026-12-26T14:18:16 INFO  shipping cache hit key=6927
+2026-12-26T14:18:19 INFO  shipping job done id=5496
+2026-12-26T14:18:20 INFO  shipping cache hit key=6942
+2026-12-26T14:18:21 INFO  shipping request ok path=/cart ms=50
+2026-12-26T14:18:23 INFO  shipping request ok path=/items ms=135
+2026-12-26T14:18:24 INFO  shipping job done id=9451
+2026-12-26T14:18:25 INFO  shipping request ok path=/cart ms=175
+2026-12-26T14:18:26 INFO  shipping request ok path=/cart ms=58
+2026-12-26T14:18:33 INFO  shipping cache hit key=3664
+2026-12-26T14:18:35 INFO  shipping request ok path=/cart ms=161
+2026-12-26T14:18:36 INFO  shipping request ok path=/items ms=177
+2026-12-26T14:18:37 INFO  shipping request ok path=/orders ms=45
+2026-12-26T14:18:39 INFO  shipping health ok
+2026-12-26T14:18:40 INFO  shipping cache hit key=3674
+2026-12-26T14:18:40 INFO  shipping health ok
+2026-12-26T14:18:41 INFO  shipping health ok
+2026-12-26T14:18:46 INFO  shipping request ok path=/me ms=116
+2026-12-26T14:18:46 INFO  shipping request ok path=/orders ms=87
+2026-12-26T14:18:48 INFO  shipping job done id=7208
+2026-12-26T14:18:55 INFO  shipping health ok
+2026-12-26T14:19:03 INFO  shipping job done id=6652
+2026-12-26T14:19:06 INFO  shipping cache hit key=9995
+2026-12-26T14:19:10 INFO  shipping job done id=8150
+2026-12-26T14:19:12 INFO  shipping cache hit key=4986
+2026-12-26T14:19:13 INFO  shipping request ok path=/cart ms=108
+2026-12-26T14:19:14 INFO  shipping request ok path=/orders ms=74
+2026-12-26T14:19:14 INFO  shipping cache hit key=2859
+2026-12-26T14:19:22 INFO  shipping cache hit key=3516
+2026-12-26T14:19:24 INFO  shipping health ok
+2026-12-26T14:19:37 INFO  shipping request ok path=/cart ms=80
+2026-12-26T14:19:38 INFO  shipping request ok path=/orders ms=57
+2026-12-26T14:19:45 INFO  shipping cache hit key=6936
+2026-12-26T14:19:53 INFO  shipping job done id=8164
+2026-12-26T14:19:56 INFO  shipping request ok path=/me ms=173
+2026-12-26T14:19:59 INFO  shipping cache hit key=6470
+2026-12-26T14:20:01 INFO  shipping request ok path=/orders ms=92
+2026-12-26T14:20:02 INFO  shipping cache hit key=1694
+2026-12-26T14:20:04 INFO  shipping request ok path=/items ms=106
+2026-12-26T14:20:06 INFO  shipping request ok path=/me ms=175
+2026-12-26T14:20:11 INFO  shipping job done id=8742
+2026-12-26T14:20:12 INFO  shipping request ok path=/orders ms=139
+2026-12-26T14:20:12 INFO  shipping job done id=1864
+2026-12-26T14:20:13 INFO  shipping job done id=1487
+2026-12-26T14:20:17 INFO  shipping cache hit key=8792
+2026-12-26T14:20:23 INFO  shipping request ok path=/items ms=90
+2026-12-26T14:20:25 INFO  shipping request ok path=/me ms=177
+2026-12-26T14:20:25 INFO  shipping request ok path=/orders ms=175
+2026-12-26T14:20:28 INFO  shipping health ok
+2026-12-26T14:20:30 INFO  shipping health ok
+2026-12-26T14:20:30 INFO  shipping health ok
+2026-12-26T14:20:33 INFO  shipping request ok path=/items ms=24
+2026-12-26T14:20:33 INFO  shipping job done id=1011
+2026-12-26T14:20:36 INFO  shipping cache hit key=8029
+2026-12-26T14:20:41 INFO  shipping health ok
+2026-12-26T14:20:43 INFO  shipping request ok path=/items ms=121
+2026-12-26T14:20:43 INFO  shipping job done id=7547
+2026-12-26T14:20:46 INFO  shipping request ok path=/cart ms=163
+2026-12-26T14:20:47 INFO  shipping cache hit key=7745
+2026-12-26T14:20:49 INFO  shipping health ok
+2026-12-26T14:20:55 INFO  shipping job done id=2941
+2026-12-26T14:21:00 INFO  shipping cache hit key=8833
+2026-12-26T14:21:00 INFO  shipping request ok path=/items ms=19
+2026-12-26T14:21:05 INFO  shipping job done id=3514
+2026-12-26T14:21:07 INFO  shipping job done id=4031
+2026-12-26T14:21:08 INFO  shipping request ok path=/items ms=56
+2026-12-26T14:21:09 INFO  shipping job done id=5246
+2026-12-26T14:21:11 INFO  shipping request ok path=/orders ms=46
+2026-12-26T14:21:12 INFO  shipping health ok
+2026-12-26T14:21:17 INFO  shipping health ok
+2026-12-26T14:21:18 INFO  shipping health ok
+2026-12-26T14:21:19 INFO  shipping job done id=4654
+2026-12-26T14:21:21 INFO  shipping request ok path=/cart ms=52
+2026-12-26T14:21:21 INFO  shipping cache hit key=2130
+2026-12-26T14:21:23 INFO  shipping request ok path=/me ms=73
+2026-12-26T14:21:25 INFO  shipping request ok path=/orders ms=107
+2026-12-26T14:21:26 INFO  shipping cache hit key=2382
+2026-12-26T14:21:37 INFO  shipping job done id=7741
+2026-12-26T14:21:40 INFO  shipping request ok path=/me ms=148
+2026-12-26T14:21:44 INFO  shipping cache hit key=5664
+2026-12-26T14:21:48 INFO  shipping cache hit key=5294
+2026-12-26T14:21:50 INFO  shipping health ok
+2026-12-26T14:21:51 INFO  shipping health ok
+2026-12-26T14:21:53 INFO  shipping job done id=2107
+2026-12-26T14:21:56 INFO  shipping cache hit key=2856
+2026-12-26T14:22:00 INFO  shipping cache hit key=4978
+2026-12-26T14:22:00 INFO  shipping request ok path=/orders ms=153
+2026-12-26T14:22:01 INFO  shipping health ok
+2026-12-26T14:22:02 INFO  shipping request ok path=/items ms=7
+2026-12-26T14:22:03 INFO  shipping cache hit key=7628
+2026-12-26T14:22:04 INFO  shipping job done id=7678
+2026-12-26T14:22:08 INFO  shipping health ok
+2026-12-26T14:22:08 INFO  shipping job done id=7225
+2026-12-26T14:22:12 INFO  shipping job done id=4081
+2026-12-26T14:22:14 INFO  shipping cache hit key=7059
+2026-12-26T14:22:15 INFO  shipping request ok path=/orders ms=86
+2026-12-26T14:22:18 INFO  shipping cache hit key=8085
+2026-12-26T14:22:18 INFO  shipping health ok
+2026-12-26T14:22:20 INFO  shipping request ok path=/items ms=62
+2026-12-26T14:22:23 INFO  shipping request ok path=/items ms=53
+2026-12-26T14:22:26 INFO  shipping request ok path=/me ms=125
+2026-12-26T14:22:26 INFO  shipping cache hit key=6185
+2026-12-26T14:22:28 INFO  shipping request ok path=/me ms=58
+2026-12-26T14:22:30 INFO  shipping health ok
+2026-12-26T14:22:30 INFO  shipping cache hit key=8132
+2026-12-26T14:22:31 INFO  shipping request ok path=/orders ms=167
+2026-12-26T14:22:37 INFO  shipping health ok
+2026-12-26T14:22:39 INFO  shipping request ok path=/cart ms=29
+2026-12-26T14:22:41 INFO  shipping health ok
+2026-12-26T14:22:43 INFO  shipping health ok
+2026-12-26T14:22:44 INFO  shipping request ok path=/orders ms=21
+2026-12-26T14:22:49 INFO  shipping cache hit key=8169
+2026-12-26T14:22:49 INFO  shipping request ok path=/items ms=141
+2026-12-26T14:22:51 INFO  shipping health ok
+2026-12-26T14:22:51 INFO  shipping job done id=9441
+2026-12-26T14:23:01 INFO  shipping job done id=4586
+2026-12-26T14:23:07 INFO  shipping cache hit key=8854
+2026-12-26T14:23:08 INFO  shipping request ok path=/items ms=167
+2026-12-26T14:23:11 INFO  shipping request ok path=/cart ms=101
+2026-12-26T14:23:11 INFO  shipping request ok path=/cart ms=81
+2026-12-26T14:23:14 INFO  shipping request ok path=/items ms=115
+2026-12-26T14:23:21 INFO  shipping request ok path=/items ms=12
+2026-12-26T14:23:23 INFO  shipping request ok path=/orders ms=125
+2026-12-26T14:23:37 INFO  shipping job done id=3847
+2026-12-26T14:23:37 INFO  shipping cache hit key=1332
+2026-12-26T14:23:37 INFO  shipping request ok path=/me ms=118
+2026-12-26T14:23:37 INFO  shipping cache hit key=5564
+2026-12-26T14:23:37 INFO  shipping request ok path=/cart ms=113
+2026-12-26T14:23:48 INFO  shipping health ok
+2026-12-26T14:23:48 INFO  shipping request ok path=/items ms=119
+2026-12-26T14:23:50 INFO  shipping cache hit key=6373
+2026-12-26T14:23:52 INFO  shipping cache hit key=7595
+2026-12-26T14:23:57 INFO  shipping cache hit key=5573
+2026-12-26T14:23:57 INFO  shipping request ok path=/orders ms=50
+2026-12-26T14:24:00 INFO  shipping request ok path=/orders ms=31
+2026-12-26T14:24:00 INFO  shipping health ok
+2026-12-26T14:24:03 INFO  shipping health ok
+2026-12-26T14:24:04 INFO  shipping health ok
+2026-12-26T14:24:05 INFO  shipping request ok path=/orders ms=31
+2026-12-26T14:24:05 INFO  shipping health ok
+2026-12-26T14:24:06 INFO  shipping request ok path=/orders ms=180
+2026-12-26T14:24:09 INFO  shipping cache hit key=1145
+2026-12-26T14:24:13 INFO  shipping cache hit key=1693
+2026-12-26T14:24:13 INFO  shipping cache hit key=4977
+2026-12-26T14:24:20 INFO  shipping request ok path=/orders ms=32
+2026-12-26T14:24:21 INFO  shipping health ok
+2026-12-26T14:24:28 INFO  shipping request ok path=/cart ms=26
+2026-12-26T14:24:28 INFO  shipping job done id=2589
+2026-12-26T14:24:29 INFO  shipping health ok
+2026-12-26T14:24:30 INFO  shipping request ok path=/orders ms=167
+2026-12-26T14:24:30 INFO  shipping request ok path=/items ms=106
+2026-12-26T14:24:35 INFO  shipping job done id=6442
+2026-12-26T14:24:41 INFO  shipping request ok path=/orders ms=178
+2026-12-26T14:24:42 INFO  shipping request ok path=/cart ms=100
+2026-12-26T14:24:43 INFO  shipping health ok
+2026-12-26T14:24:43 INFO  shipping cache hit key=5689
+2026-12-26T14:24:47 INFO  shipping request ok path=/cart ms=79
+2026-12-26T14:24:47 INFO  shipping cache hit key=4968
+2026-12-26T14:24:50 INFO  shipping job done id=1625
+2026-12-26T14:24:52 INFO  shipping job done id=9953
+2026-12-26T14:24:53 INFO  shipping request ok path=/me ms=160
+2026-12-26T14:24:55 INFO  shipping request ok path=/items ms=147
+2026-12-26T14:24:56 INFO  shipping request ok path=/me ms=80
+2026-12-26T14:25:01 INFO  shipping job done id=2342
+2026-12-26T14:25:08 INFO  shipping cache hit key=3600
+2026-12-26T14:25:12 INFO  shipping cache hit key=5941
+2026-12-26T14:25:13 INFO  shipping health ok
+2026-12-26T14:25:14 INFO  shipping job done id=6412
+2026-12-26T14:25:15 INFO  shipping cache hit key=4331
+2026-12-26T14:25:16 INFO  shipping job done id=5841
+2026-12-26T14:25:17 INFO  shipping cache hit key=1356
+2026-12-26T14:25:18 INFO  shipping health ok
+2026-12-26T14:25:19 INFO  shipping request ok path=/orders ms=111
+2026-12-26T14:25:19 INFO  shipping request ok path=/orders ms=34
+2026-12-26T14:25:20 INFO  shipping job done id=9594
+2026-12-26T14:25:22 INFO  shipping cache hit key=1045
+2026-12-26T14:25:29 INFO  shipping cache hit key=2370
+2026-12-26T14:25:31 INFO  shipping cache hit key=8789
+2026-12-26T14:25:34 INFO  shipping job done id=7004
+2026-12-26T14:25:35 INFO  shipping request ok path=/orders ms=53
+2026-12-26T14:25:38 INFO  shipping request ok path=/orders ms=162
+2026-12-26T14:25:38 INFO  shipping cache hit key=3454
+2026-12-26T14:25:43 INFO  shipping health ok
+2026-12-26T14:25:46 INFO  shipping request ok path=/orders ms=20
+2026-12-26T14:25:50 INFO  shipping health ok
+2026-12-26T14:25:50 INFO  shipping cache hit key=7446
+2026-12-26T14:25:54 INFO  shipping job done id=4087
+2026-12-26T14:25:54 INFO  shipping request ok path=/items ms=89
+2026-12-26T14:25:56 INFO  shipping health ok
+2026-12-26T14:25:57 INFO  shipping cache hit key=3775
+2026-12-26T14:25:58 INFO  shipping job done id=9427
+2026-12-26T14:25:59 INFO  shipping request ok path=/orders ms=32
+2026-12-26T14:26:00 INFO  shipping request ok path=/cart ms=41
+2026-12-26T14:26:06 INFO  shipping job done id=8351
+2026-12-26T14:26:06 INFO  shipping request ok path=/cart ms=94
+2026-12-26T14:26:07 INFO  shipping request ok path=/orders ms=146
+2026-12-26T14:26:07 INFO  shipping job done id=8609
+2026-12-26T14:26:08 INFO  shipping cache hit key=7466
+2026-12-26T14:26:10 INFO  shipping request ok path=/me ms=84
+2026-12-26T14:26:10 INFO  shipping cache hit key=3833
+2026-12-26T14:26:11 INFO  shipping request ok path=/cart ms=66
+2026-12-26T14:26:12 INFO  shipping health ok
+2026-12-26T14:26:23 INFO  shipping job done id=3726
+2026-12-26T14:26:28 INFO  shipping request ok path=/items ms=168
+2026-12-26T14:26:30 INFO  shipping request ok path=/orders ms=171
+2026-12-26T14:26:30 INFO  shipping request ok path=/me ms=50
+2026-12-26T14:26:33 INFO  shipping health ok
+2026-12-26T14:26:41 INFO  shipping health ok
+2026-12-26T14:26:43 INFO  shipping request ok path=/items ms=102
+2026-12-26T14:26:45 INFO  shipping request ok path=/cart ms=121
+2026-12-26T14:26:46 INFO  shipping request ok path=/items ms=114
+2026-12-26T14:26:48 INFO  shipping cache hit key=5471
+2026-12-26T14:26:50 INFO  shipping cache hit key=9924
+2026-12-26T14:26:53 INFO  shipping cache hit key=9171
+2026-12-26T14:27:01 INFO  shipping job done id=3585
+2026-12-26T14:27:02 INFO  shipping health ok
+2026-12-26T14:27:03 INFO  shipping job done id=1502
+2026-12-26T14:27:04 INFO  shipping cache hit key=4100
+2026-12-26T14:27:04 INFO  shipping job done id=1663
+2026-12-26T14:27:09 INFO  shipping job done id=3229
+2026-12-26T14:27:10 INFO  shipping cache hit key=3973
+2026-12-26T14:27:11 INFO  shipping cache hit key=1193
+2026-12-26T14:27:14 INFO  shipping cache hit key=4213
+2026-12-26T14:27:17 INFO  shipping job done id=6871
+2026-12-26T14:27:22 INFO  shipping job done id=6047
+2026-12-26T14:27:23 INFO  shipping cache hit key=3423
+2026-12-26T14:27:23 INFO  shipping job done id=3856
+2026-12-26T14:27:25 INFO  shipping health ok
+2026-12-26T14:27:25 INFO  shipping request ok path=/orders ms=125
+2026-12-26T14:27:28 INFO  shipping cache hit key=7278
+2026-12-26T14:27:31 INFO  shipping job done id=1636
+2026-12-26T14:27:31 INFO  shipping request ok path=/orders ms=48
+2026-12-26T14:27:31 INFO  shipping cache hit key=4912
+2026-12-26T14:27:34 INFO  shipping health ok
+2026-12-26T14:27:37 INFO  shipping health ok
+2026-12-26T14:27:37 INFO  shipping request ok path=/me ms=163
+2026-12-26T14:27:39 INFO  shipping request ok path=/cart ms=85
+2026-12-26T14:27:41 INFO  shipping health ok
+2026-12-26T14:27:48 INFO  shipping health ok
+2026-12-26T14:27:51 INFO  shipping request ok path=/me ms=7
+2026-12-26T14:27:54 INFO  shipping health ok
+2026-12-26T14:27:59 INFO  shipping job done id=3104
+2026-12-26T14:27:59 INFO  shipping cache hit key=4408
+2026-12-26T14:28:00 INFO  shipping cache hit key=9218
+2026-12-26T14:28:00 INFO  shipping health ok
+2026-12-26T14:28:01 INFO  shipping cache hit key=6018
+2026-12-26T14:28:08 INFO  shipping health ok
+2026-12-26T14:28:10 INFO  shipping request ok path=/me ms=162
+2026-12-26T14:28:12 INFO  shipping request ok path=/cart ms=113
+2026-12-26T14:28:13 INFO  shipping cache hit key=6702
+2026-12-26T14:28:13 INFO  shipping request ok path=/items ms=160
+2026-12-26T14:28:15 INFO  shipping health ok
+2026-12-26T14:28:16 INFO  shipping request ok path=/items ms=50
+2026-12-26T14:28:16 INFO  shipping health ok
+2026-12-26T14:28:24 INFO  shipping health ok
+2026-12-26T14:28:26 INFO  shipping cache hit key=5344
+2026-12-26T14:28:26 INFO  shipping health ok
+2026-12-26T14:28:27 INFO  shipping job done id=4731
+2026-12-26T14:28:32 INFO  shipping job done id=2672
+2026-12-26T14:28:34 INFO  shipping request ok path=/orders ms=44
+2026-12-26T14:28:40 INFO  shipping job done id=7690
+2026-12-26T14:28:41 INFO  shipping request ok path=/items ms=59
+2026-12-26T14:28:44 INFO  shipping request ok path=/items ms=72
+2026-12-26T14:28:50 INFO  shipping cache hit key=7988
+2026-12-26T14:28:51 INFO  shipping job done id=5718
+2026-12-26T14:28:52 INFO  shipping cache hit key=1353
+2026-12-26T14:28:53 INFO  shipping request ok path=/cart ms=174
+2026-12-26T14:28:54 INFO  shipping cache hit key=4978
+2026-12-26T14:28:56 INFO  shipping cache hit key=6153
+2026-12-26T14:28:56 INFO  shipping request ok path=/me ms=75
+2026-12-26T14:29:00 INFO  shipping health ok
+2026-12-26T14:29:10 INFO  shipping job done id=4090
+2026-12-26T14:29:10 INFO  shipping request ok path=/orders ms=27
+2026-12-26T14:29:10 INFO  shipping job done id=7890
+2026-12-26T14:29:14 INFO  shipping health ok
+2026-12-26T14:29:14 INFO  shipping cache hit key=5263
+2026-12-26T14:29:15 INFO  shipping request ok path=/cart ms=122
+2026-12-26T14:29:16 INFO  shipping health ok
+2026-12-26T14:29:18 INFO  shipping health ok
+2026-12-26T14:29:20 INFO  shipping health ok
+2026-12-26T14:29:23 INFO  shipping cache hit key=6856
+2026-12-26T14:29:24 INFO  shipping request ok path=/orders ms=19
+2026-12-26T14:29:24 INFO  shipping job done id=7290
+2026-12-26T14:29:26 INFO  shipping request ok path=/items ms=27
+2026-12-26T14:29:27 INFO  shipping job done id=4079
+2026-12-26T14:29:27 INFO  shipping cache hit key=3779
+2026-12-26T14:29:28 INFO  shipping job done id=4060
+2026-12-26T14:29:31 INFO  shipping cache hit key=9926
+2026-12-26T14:29:33 INFO  shipping cache hit key=3764
+2026-12-26T14:29:34 INFO  shipping cache hit key=9030
+2026-12-26T14:29:39 INFO  shipping request ok path=/me ms=67
+2026-12-26T14:29:40 INFO  shipping cache hit key=1117
+2026-12-26T14:29:40 INFO  shipping request ok path=/orders ms=46
+2026-12-26T14:29:41 INFO  shipping request ok path=/cart ms=57
+2026-12-26T14:29:45 INFO  shipping request ok path=/items ms=45
+2026-12-26T14:29:47 INFO  shipping cache hit key=8686
+2026-12-26T14:29:50 INFO  shipping request ok path=/orders ms=15
+2026-12-26T14:29:53 INFO  shipping request ok path=/me ms=61
+2026-12-26T14:29:56 INFO  shipping job done id=1651
+2026-12-26T14:30:02 INFO  shipping request ok path=/me ms=71
+2026-12-26T14:30:04 INFO  shipping cache hit key=8620
+2026-12-26T14:30:10 INFO  shipping request ok path=/cart ms=134
+2026-12-26T14:30:10 INFO  shipping job done id=8349
+2026-12-26T14:30:11 INFO  shipping cache hit key=1598
+2026-12-26T14:30:15 INFO  shipping job done id=5048
+2026-12-26T14:30:15 INFO  shipping job done id=7421
+2026-12-26T14:30:21 INFO  shipping request ok path=/items ms=33
+2026-12-26T14:30:24 INFO  shipping request ok path=/items ms=113
+2026-12-26T14:30:25 INFO  shipping request ok path=/orders ms=113
+2026-12-26T14:30:25 INFO  shipping cache hit key=5896
+2026-12-26T14:30:29 INFO  shipping cache hit key=1521
+2026-12-26T14:30:33 INFO  shipping request ok path=/cart ms=11
+2026-12-26T14:30:35 INFO  shipping health ok
+2026-12-26T14:30:37 INFO  shipping health ok
+2026-12-26T14:30:37 INFO  shipping health ok
+2026-12-26T14:30:42 INFO  shipping cache hit key=2145
+2026-12-26T14:30:42 INFO  shipping request ok path=/me ms=104
+2026-12-26T14:30:44 INFO  shipping health ok
+2026-12-26T14:30:46 INFO  shipping request ok path=/cart ms=10
+2026-12-26T14:30:50 INFO  shipping request ok path=/me ms=57
+2026-12-26T14:30:50 INFO  shipping job done id=9542
+2026-12-26T14:30:53 INFO  shipping cache hit key=3641
+2026-12-26T14:30:55 INFO  shipping job done id=4739
+2026-12-26T14:31:01 INFO  shipping job done id=7305
+2026-12-26T14:31:11 INFO  shipping cache hit key=5486
+2026-12-26T14:31:15 INFO  shipping request ok path=/me ms=47
+2026-12-26T14:31:16 INFO  shipping job done id=4698
+2026-12-26T14:31:19 INFO  shipping request ok path=/me ms=151
+2026-12-26T14:31:26 INFO  shipping request ok path=/me ms=21
+2026-12-26T14:31:29 INFO  shipping job done id=8230
+2026-12-26T14:31:30 INFO  shipping cache hit key=6051
+2026-12-26T14:31:30 INFO  shipping job done id=8058
+2026-12-26T14:31:36 INFO  shipping job done id=2281
+2026-12-26T14:31:37 INFO  shipping request ok path=/orders ms=43
+2026-12-26T14:31:39 INFO  shipping health ok
+2026-12-26T14:31:40 INFO  shipping health ok
+2026-12-26T14:31:40 INFO  shipping job done id=4701
+2026-12-26T14:31:41 INFO  shipping health ok
+2026-12-26T14:31:41 INFO  shipping cache hit key=2392
+2026-12-26T14:31:47 INFO  shipping request ok path=/orders ms=34
+2026-12-26T14:31:49 INFO  shipping request ok path=/cart ms=156
+2026-12-26T14:31:50 INFO  shipping request ok path=/cart ms=114
+2026-12-26T14:31:50 INFO  shipping job done id=9968
+2026-12-26T14:31:53 INFO  shipping request ok path=/orders ms=82
+2026-12-26T14:32:01 INFO  shipping request ok path=/orders ms=80
+2026-12-26T14:32:02 INFO  shipping request ok path=/me ms=175
+2026-12-26T14:32:03 INFO  shipping health ok
+2026-12-26T14:32:08 INFO  shipping health ok
+2026-12-26T14:32:12 INFO  shipping health ok
+2026-12-26T14:32:13 INFO  shipping job done id=6994
+2026-12-26T14:32:14 INFO  shipping health ok
+2026-12-26T14:32:18 INFO  shipping job done id=9373
+2026-12-26T14:32:21 INFO  shipping request ok path=/me ms=128
+2026-12-26T14:32:22 INFO  shipping request ok path=/orders ms=149
+2026-12-26T14:32:23 INFO  shipping cache hit key=1384
+2026-12-26T14:32:23 INFO  shipping request ok path=/me ms=44
+2026-12-26T14:32:24 INFO  shipping request ok path=/items ms=73
+2026-12-26T14:32:27 INFO  shipping request ok path=/me ms=7
+2026-12-26T14:32:29 INFO  shipping job done id=2744
+2026-12-26T14:32:30 INFO  shipping health ok
+2026-12-26T14:32:39 INFO  shipping health ok
+2026-12-26T14:32:39 INFO  shipping request ok path=/items ms=52
+2026-12-26T14:32:43 INFO  shipping cache hit key=5905
+2026-12-26T14:32:44 INFO  shipping cache hit key=9418
+2026-12-26T14:32:51 INFO  shipping request ok path=/items ms=36
+2026-12-26T14:32:53 INFO  shipping health ok
+2026-12-26T14:32:56 INFO  shipping request ok path=/items ms=116
+2026-12-26T14:33:04 INFO  shipping health ok
+2026-12-26T14:33:04 INFO  shipping request ok path=/cart ms=168
+2026-12-26T14:33:06 INFO  shipping job done id=3129
+2026-12-26T14:33:06 INFO  shipping job done id=2279
+2026-12-26T14:33:07 INFO  shipping job done id=9679
+2026-12-26T14:33:08 INFO  shipping health ok
+2026-12-26T14:33:08 INFO  shipping request ok path=/items ms=172
+2026-12-26T14:33:11 INFO  shipping request ok path=/orders ms=132
+2026-12-26T14:33:13 INFO  shipping cache hit key=4474
+2026-12-26T14:33:14 INFO  shipping job done id=6586
+2026-12-26T14:33:22 INFO  shipping request ok path=/items ms=89
+2026-12-26T14:33:23 INFO  shipping request ok path=/orders ms=25
+2026-12-26T14:33:24 INFO  shipping request ok path=/cart ms=41
+2026-12-26T14:33:25 INFO  shipping request ok path=/items ms=42
+2026-12-26T14:33:25 INFO  shipping request ok path=/orders ms=155
+2026-12-26T14:33:25 INFO  shipping cache hit key=8595
+2026-12-26T14:33:27 INFO  shipping health ok
+2026-12-26T14:33:27 INFO  shipping cache hit key=1458
+2026-12-26T14:33:28 INFO  shipping job done id=7632
+2026-12-26T14:33:28 INFO  shipping request ok path=/items ms=105
+2026-12-26T14:33:31 INFO  shipping job done id=8662
+2026-12-26T14:33:32 INFO  shipping cache hit key=4721
+2026-12-26T14:33:34 INFO  shipping cache hit key=1092
+2026-12-26T14:33:38 INFO  shipping job done id=7559
+2026-12-26T14:33:39 INFO  shipping health ok
+2026-12-26T14:33:41 INFO  shipping cache hit key=7986
+2026-12-26T14:33:43 INFO  shipping job done id=8331
+2026-12-26T14:33:49 INFO  shipping health ok
+2026-12-26T14:33:51 INFO  shipping job done id=1957
+2026-12-26T14:33:51 INFO  shipping request ok path=/orders ms=89
+2026-12-26T14:33:54 INFO  shipping request ok path=/orders ms=67
+2026-12-26T14:33:54 INFO  shipping cache hit key=2292
+2026-12-26T14:33:57 INFO  shipping cache hit key=9687
+2026-12-26T14:33:58 INFO  shipping health ok
+2026-12-26T14:34:00 INFO  shipping cache hit key=7440
+2026-12-26T14:34:00 INFO  shipping cache hit key=4484
+2026-12-26T14:34:00 INFO  shipping cache hit key=1092
+2026-12-26T14:34:01 INFO  shipping health ok
+2026-12-26T14:34:04 INFO  shipping health ok
+2026-12-26T14:34:09 INFO  shipping job done id=7909
+2026-12-26T14:34:11 INFO  shipping health ok
+2026-12-26T14:34:13 INFO  shipping request ok path=/orders ms=46
+2026-12-26T14:34:14 INFO  shipping request ok path=/cart ms=90
+2026-12-26T14:34:15 INFO  shipping health ok
+2026-12-26T14:34:17 INFO  shipping health ok
+2026-12-26T14:34:19 INFO  shipping job done id=1268
+2026-12-26T14:34:20 INFO  shipping request ok path=/items ms=88
+2026-12-26T14:34:20 INFO  shipping cache hit key=9232
+2026-12-26T14:34:22 INFO  shipping request ok path=/me ms=65
+2026-12-26T14:34:24 INFO  shipping cache hit key=6866
+2026-12-26T14:34:25 INFO  shipping job done id=4942
+2026-12-26T14:34:26 INFO  shipping health ok
+2026-12-26T14:34:26 INFO  shipping request ok path=/items ms=144
+2026-12-26T14:34:30 INFO  shipping request ok path=/me ms=176
+2026-12-26T14:34:30 INFO  shipping request ok path=/cart ms=139
+2026-12-26T14:34:32 INFO  shipping request ok path=/me ms=65
+2026-12-26T14:34:32 INFO  shipping cache hit key=5110
+2026-12-26T14:34:35 INFO  shipping cache hit key=8033
+2026-12-26T14:34:36 INFO  shipping cache hit key=9244
+2026-12-26T14:34:36 INFO  shipping request ok path=/me ms=132
+2026-12-26T14:34:43 INFO  shipping job done id=2575
+2026-12-26T14:34:43 INFO  shipping request ok path=/cart ms=119
+2026-12-26T14:34:43 INFO  shipping health ok
+2026-12-26T14:34:47 INFO  shipping cache hit key=4466
+2026-12-26T14:34:49 INFO  shipping request ok path=/cart ms=140
+2026-12-26T14:34:49 INFO  shipping cache hit key=5365
+2026-12-26T14:34:51 INFO  shipping health ok
+2026-12-26T14:34:56 INFO  shipping request ok path=/me ms=96
+2026-12-26T14:34:58 INFO  shipping request ok path=/me ms=94
+2026-12-26T14:34:59 INFO  shipping health ok
+2026-12-26T14:34:59 INFO  shipping job done id=7515
+2026-12-26T14:34:59 INFO  shipping request ok path=/cart ms=102
+2026-12-26T14:35:00 INFO  shipping cache hit key=4123
+2026-12-26T14:35:07 INFO  shipping job done id=7324
+2026-12-26T14:35:08 INFO  shipping request ok path=/me ms=7
+2026-12-26T14:35:09 INFO  shipping cache hit key=2811
+2026-12-26T14:35:15 INFO  shipping request ok path=/items ms=11
+2026-12-26T14:35:16 INFO  shipping request ok path=/orders ms=62
+2026-12-26T14:35:22 INFO  shipping request ok path=/orders ms=127
+2026-12-26T14:35:22 INFO  shipping job done id=3480
+2026-12-26T14:35:29 INFO  shipping request ok path=/items ms=4
+2026-12-26T14:35:30 INFO  shipping request ok path=/cart ms=17
+2026-12-26T14:35:32 INFO  shipping cache hit key=1285
+2026-12-26T14:35:34 INFO  shipping request ok path=/orders ms=40
+2026-12-26T14:35:35 INFO  shipping health ok
+2026-12-26T14:35:37 INFO  shipping cache hit key=2934
+2026-12-26T14:35:44 INFO  shipping request ok path=/me ms=56
+2026-12-26T14:35:49 INFO  shipping request ok path=/cart ms=74
+2026-12-26T14:35:50 INFO  shipping job done id=7952
+2026-12-26T14:35:51 INFO  shipping cache hit key=9398
+2026-12-26T14:35:53 INFO  shipping cache hit key=2565
+2026-12-26T14:35:54 INFO  shipping cache hit key=3932
+2026-12-26T14:36:06 INFO  shipping health ok
+2026-12-26T14:36:08 INFO  shipping cache hit key=8730
+2026-12-26T14:36:08 INFO  shipping cache hit key=3342
+2026-12-26T14:36:10 INFO  shipping cache hit key=8322
+2026-12-26T14:36:11 INFO  shipping request ok path=/orders ms=166
+2026-12-26T14:36:15 INFO  shipping health ok
+2026-12-26T14:36:17 INFO  shipping request ok path=/orders ms=113
+2026-12-26T14:36:24 INFO  shipping request ok path=/orders ms=19
+2026-12-26T14:36:33 INFO  shipping request ok path=/cart ms=44
+2026-12-26T14:36:35 INFO  shipping job done id=4936
+2026-12-26T14:36:36 INFO  shipping request ok path=/items ms=85
+2026-12-26T14:36:38 INFO  shipping request ok path=/cart ms=126
+2026-12-26T14:36:44 INFO  shipping cache hit key=6453
+2026-12-26T14:36:48 INFO  shipping health ok
+2026-12-26T14:36:48 INFO  shipping request ok path=/items ms=109
+2026-12-26T14:36:50 INFO  shipping request ok path=/items ms=124
+2026-12-26T14:36:50 INFO  shipping request ok path=/me ms=66
+2026-12-26T14:36:51 INFO  shipping job done id=4240
+2026-12-26T14:36:52 INFO  shipping health ok
+2026-12-26T14:36:54 INFO  shipping request ok path=/orders ms=132
+2026-12-26T14:36:54 INFO  shipping job done id=2739
+2026-12-26T14:36:59 INFO  shipping job done id=2267
+2026-12-26T14:37:04 INFO  shipping request ok path=/me ms=178
+2026-12-26T14:37:06 INFO  shipping health ok
+2026-12-26T14:37:11 INFO  shipping request ok path=/orders ms=154
+2026-12-26T14:37:12 INFO  shipping request ok path=/orders ms=36
+2026-12-26T14:37:20 INFO  shipping cache hit key=3883
+2026-12-26T14:37:25 INFO  shipping cache hit key=1834
+2026-12-26T14:37:26 INFO  shipping cache hit key=9655
+2026-12-26T14:37:26 INFO  shipping health ok
+2026-12-26T14:37:28 INFO  shipping job done id=1548
+2026-12-26T14:37:33 INFO  shipping job done id=7824
+2026-12-26T14:37:34 INFO  shipping job done id=7240
+2026-12-26T14:37:38 INFO  shipping health ok
+2026-12-26T14:37:39 INFO  shipping cache hit key=1150
+2026-12-26T14:37:43 INFO  shipping job done id=2583
+2026-12-26T14:37:45 INFO  shipping job done id=8394
+2026-12-26T14:37:51 INFO  shipping request ok path=/orders ms=78
+2026-12-26T14:37:52 INFO  shipping request ok path=/orders ms=143
+2026-12-26T14:37:56 INFO  shipping job done id=7604
+2026-12-26T14:37:59 INFO  shipping cache hit key=4975
+2026-12-26T14:38:02 INFO  shipping health ok
+2026-12-26T14:38:03 INFO  shipping job done id=5957
+2026-12-26T14:38:03 INFO  shipping request ok path=/me ms=122
+2026-12-26T14:38:05 INFO  shipping job done id=4791
+2026-12-26T14:38:07 INFO  shipping request ok path=/cart ms=133
+2026-12-26T14:38:10 INFO  shipping job done id=3071
+2026-12-26T14:38:13 INFO  shipping request ok path=/me ms=33
+2026-12-26T14:38:19 INFO  shipping health ok
+2026-12-26T14:38:24 INFO  shipping request ok path=/cart ms=71
+2026-12-26T14:38:26 INFO  shipping job done id=7582
+2026-12-26T14:38:29 INFO  shipping job done id=5315
+2026-12-26T14:38:31 INFO  shipping request ok path=/items ms=179
+2026-12-26T14:38:33 INFO  shipping cache hit key=4631
+2026-12-26T14:38:34 INFO  shipping cache hit key=3626
+2026-12-26T14:38:36 INFO  shipping cache hit key=9921
+2026-12-26T14:38:37 INFO  shipping request ok path=/orders ms=9
+2026-12-26T14:38:38 INFO  shipping request ok path=/me ms=106
+2026-12-26T14:38:43 INFO  shipping health ok
+2026-12-26T14:38:44 INFO  shipping cache hit key=5697
+2026-12-26T14:38:45 INFO  shipping job done id=4738
+2026-12-26T14:38:48 INFO  shipping health ok
+2026-12-26T14:38:50 INFO  shipping health ok
+2026-12-26T14:38:56 INFO  shipping request ok path=/orders ms=27
+2026-12-26T14:38:58 INFO  shipping job done id=2004
+2026-12-26T14:38:58 INFO  shipping health ok
+2026-12-26T14:39:00 INFO  shipping health ok
+2026-12-26T14:39:04 INFO  shipping job done id=7883
+2026-12-26T14:39:04 INFO  shipping request ok path=/me ms=124
+2026-12-26T14:39:05 INFO  shipping health ok
+2026-12-26T14:39:06 INFO  shipping request ok path=/me ms=6
+2026-12-26T14:39:08 INFO  shipping cache hit key=9620
+2026-12-26T14:39:09 INFO  shipping cache hit key=8106
+2026-12-26T14:39:12 INFO  shipping health ok
+2026-12-26T14:39:15 INFO  shipping cache hit key=4923
+2026-12-26T14:39:17 INFO  shipping request ok path=/cart ms=107
+2026-12-26T14:39:18 INFO  shipping cache hit key=9906
+2026-12-26T14:39:27 INFO  shipping job done id=6593
+2026-12-26T14:39:28 INFO  shipping job done id=9174
+2026-12-26T14:39:32 INFO  shipping job done id=5170
+2026-12-26T14:39:33 INFO  shipping cache hit key=9443
+2026-12-26T14:39:36 INFO  shipping request ok path=/items ms=29
+2026-12-26T14:39:36 INFO  shipping health ok
+2026-12-26T14:39:41 INFO  shipping request ok path=/cart ms=46
+2026-12-26T14:39:41 INFO  shipping cache hit key=8734
+2026-12-26T14:39:43 INFO  shipping request ok path=/items ms=177
+2026-12-26T14:39:43 INFO  shipping request ok path=/orders ms=34
+2026-12-26T14:39:48 INFO  shipping request ok path=/orders ms=9
+2026-12-26T14:39:50 INFO  shipping job done id=9609
+2026-12-26T14:39:52 INFO  shipping request ok path=/me ms=70
+2026-12-26T14:39:52 INFO  shipping request ok path=/cart ms=155
+2026-12-26T14:39:59 INFO  shipping cache hit key=3302
+2026-12-26T14:40:00 INFO  shipping health ok
+2026-12-26T14:40:09 INFO  shipping request ok path=/items ms=93
+2026-12-26T14:40:09 INFO  shipping request ok path=/cart ms=89
+2026-12-26T14:40:11 INFO  shipping request ok path=/items ms=180
+2026-12-26T14:40:12 INFO  shipping request ok path=/cart ms=94
+2026-12-26T14:40:14 INFO  shipping cache hit key=2874
+2026-12-26T14:40:14 INFO  shipping cache hit key=3285
+2026-12-26T14:40:15 INFO  shipping cache hit key=9928
+2026-12-26T14:40:16 INFO  shipping job done id=7791
+2026-12-26T14:40:19 INFO  shipping job done id=5818
+2026-12-26T14:40:24 INFO  shipping cache hit key=6961
+2026-12-26T14:40:24 INFO  shipping request ok path=/orders ms=7
+2026-12-26T14:40:30 INFO  shipping cache hit key=5906
+2026-12-26T14:40:34 INFO  shipping request ok path=/items ms=163
+2026-12-26T14:40:35 INFO  shipping request ok path=/cart ms=36
+2026-12-26T14:40:35 INFO  shipping health ok
+2026-12-26T14:40:35 INFO  shipping cache hit key=7920
+2026-12-26T14:40:39 INFO  shipping request ok path=/orders ms=52
+2026-12-26T14:40:40 INFO  shipping request ok path=/orders ms=95
+2026-12-26T14:40:43 INFO  shipping request ok path=/items ms=102
+2026-12-26T14:40:43 INFO  shipping health ok
+2026-12-26T14:40:46 INFO  shipping health ok
+2026-12-26T14:40:46 INFO  shipping health ok
+2026-12-26T14:40:53 INFO  shipping health ok
+2026-12-26T14:40:56 INFO  shipping request ok path=/orders ms=3
+2026-12-26T14:40:56 INFO  shipping request ok path=/orders ms=92
+2026-12-26T14:40:57 INFO  shipping cache hit key=9490
+2026-12-26T14:40:57 INFO  shipping cache hit key=1168
+2026-12-26T14:40:59 INFO  shipping health ok
+2026-12-26T14:41:00 INFO  shipping request ok path=/items ms=43
+2026-12-26T14:41:01 INFO  shipping request ok path=/me ms=37
+2026-12-26T14:41:07 INFO  shipping request ok path=/me ms=118
+2026-12-26T14:41:14 INFO  shipping request ok path=/cart ms=83
+2026-12-26T14:41:18 INFO  shipping cache hit key=2514
+2026-12-26T14:41:19 INFO  shipping health ok
+2026-12-26T14:41:22 INFO  shipping request ok path=/cart ms=109
+2026-12-26T14:41:23 INFO  shipping health ok
+2026-12-26T14:41:26 INFO  shipping request ok path=/orders ms=73
+2026-12-26T14:41:27 INFO  shipping health ok
+2026-12-26T14:41:29 INFO  shipping job done id=9810
+2026-12-26T14:41:30 INFO  shipping cache hit key=6146
+2026-12-26T14:41:37 INFO  shipping health ok
+2026-12-26T14:41:39 INFO  shipping job done id=3168
+2026-12-26T14:41:41 INFO  shipping job done id=7269
+2026-12-26T14:41:49 INFO  shipping request ok path=/items ms=15
+2026-12-26T14:41:50 INFO  shipping request ok path=/orders ms=97
+2026-12-26T14:41:51 INFO  shipping request ok path=/items ms=76
+2026-12-26T14:41:52 INFO  shipping cache hit key=2299
+2026-12-26T14:41:57 INFO  shipping health ok
+2026-12-26T14:42:00 INFO  shipping cache hit key=7051
+2026-12-26T14:42:05 INFO  shipping health ok
+2026-12-26T14:42:05 INFO  shipping request ok path=/cart ms=40
+2026-12-26T14:42:09 INFO  shipping health ok
+2026-12-26T14:42:12 INFO  shipping request ok path=/me ms=118
+2026-12-26T14:42:12 INFO  shipping job done id=1296
+2026-12-26T14:42:15 INFO  shipping job done id=1947
+2026-12-26T14:42:16 INFO  shipping request ok path=/items ms=52
+2026-12-26T14:42:17 INFO  shipping job done id=3532
+2026-12-26T14:42:20 INFO  shipping request ok path=/cart ms=110
+2026-12-26T14:42:22 INFO  shipping cache hit key=8848
+2026-12-26T14:42:25 INFO  shipping cache hit key=8775
+2026-12-26T14:42:25 INFO  shipping cache hit key=2157
+2026-12-26T14:42:26 INFO  shipping request ok path=/items ms=63
+2026-12-26T14:42:26 INFO  shipping health ok
+2026-12-26T14:42:28 INFO  shipping health ok
+2026-12-26T14:42:29 INFO  shipping job done id=3041
+2026-12-26T14:42:30 INFO  shipping request ok path=/orders ms=123
+2026-12-26T14:42:31 INFO  shipping request ok path=/cart ms=146
+2026-12-26T14:42:37 INFO  shipping cache hit key=8664
+2026-12-26T14:42:39 INFO  shipping cache hit key=1511
+2026-12-26T14:42:42 INFO  shipping job done id=1202
+2026-12-26T14:42:42 INFO  shipping cache hit key=8239
+2026-12-26T14:42:47 INFO  shipping job done id=9361
+2026-12-26T14:42:49 INFO  shipping request ok path=/orders ms=127
+2026-12-26T14:42:51 INFO  shipping job done id=5674
+2026-12-26T14:42:52 INFO  shipping cache hit key=8502
+2026-12-26T14:42:57 INFO  shipping job done id=5227
+2026-12-26T14:43:01 INFO  shipping cache hit key=7350
+2026-12-26T14:43:02 INFO  shipping request ok path=/orders ms=173
+2026-12-26T14:43:07 INFO  shipping job done id=9719
+2026-12-26T14:43:08 INFO  shipping job done id=7727
+2026-12-26T14:43:10 INFO  shipping cache hit key=8809
+2026-12-26T14:43:12 INFO  shipping request ok path=/orders ms=6
+2026-12-26T14:43:12 INFO  shipping health ok
+2026-12-26T14:43:12 INFO  shipping request ok path=/items ms=105
+2026-12-26T14:43:12 INFO  shipping job done id=8317
+2026-12-26T14:43:13 INFO  shipping job done id=3755
+2026-12-26T14:43:14 INFO  shipping health ok
+2026-12-26T14:43:14 INFO  shipping request ok path=/me ms=104
+2026-12-26T14:43:14 INFO  shipping health ok
+2026-12-26T14:43:16 INFO  shipping health ok
+2026-12-26T14:43:22 INFO  shipping request ok path=/items ms=175
+2026-12-26T14:43:23 INFO  shipping job done id=7017
+2026-12-26T14:43:25 INFO  shipping request ok path=/items ms=91
+2026-12-26T14:43:25 INFO  shipping health ok
+2026-12-26T14:43:27 INFO  shipping cache hit key=1559
+2026-12-26T14:43:28 INFO  shipping request ok path=/me ms=97
+2026-12-26T14:43:29 INFO  shipping job done id=9503
+2026-12-26T14:43:35 INFO  shipping request ok path=/me ms=21
+2026-12-26T14:43:35 INFO  shipping job done id=6611
+2026-12-26T14:43:36 INFO  shipping request ok path=/cart ms=162
+2026-12-26T14:43:38 INFO  shipping request ok path=/cart ms=55
+2026-12-26T14:43:39 INFO  shipping request ok path=/items ms=42
+2026-12-26T14:43:41 INFO  shipping request ok path=/orders ms=130
+2026-12-26T14:43:42 INFO  shipping job done id=5515
+2026-12-26T14:43:45 INFO  shipping request ok path=/items ms=23
+2026-12-26T14:43:52 INFO  shipping health ok
+2026-12-26T14:43:53 INFO  shipping request ok path=/orders ms=16
+2026-12-26T14:43:54 INFO  shipping request ok path=/items ms=77
+2026-12-26T14:43:57 INFO  shipping cache hit key=4657
+2026-12-26T14:43:59 INFO  shipping request ok path=/cart ms=57
+2026-12-26T14:44:00 INFO  shipping request ok path=/orders ms=27
+2026-12-26T14:44:00 INFO  shipping health ok
+2026-12-26T14:44:03 INFO  shipping cache hit key=2540
+2026-12-26T14:44:05 INFO  shipping health ok
+2026-12-26T14:44:10 INFO  shipping health ok
+2026-12-26T14:44:14 INFO  shipping health ok
+2026-12-26T14:44:15 INFO  shipping request ok path=/orders ms=131
+2026-12-26T14:44:17 INFO  shipping job done id=8578
+2026-12-26T14:44:19 INFO  shipping cache hit key=5094
+2026-12-26T14:44:20 INFO  shipping job done id=5366
+2026-12-26T14:44:20 INFO  shipping job done id=8213
+2026-12-26T14:44:22 INFO  shipping request ok path=/orders ms=144
+2026-12-26T14:44:25 INFO  shipping request ok path=/cart ms=106
+2026-12-26T14:44:26 INFO  shipping request ok path=/cart ms=173
+2026-12-26T14:44:33 INFO  shipping job done id=7152
+2026-12-26T14:44:34 INFO  shipping cache hit key=5849
+2026-12-26T14:44:34 INFO  shipping request ok path=/me ms=61
+2026-12-26T14:44:37 INFO  shipping request ok path=/items ms=63
+2026-12-26T14:44:39 INFO  shipping cache hit key=4624
+2026-12-26T14:44:40 INFO  shipping cache hit key=4235
+2026-12-26T14:44:41 INFO  shipping cache hit key=5161
+2026-12-26T14:44:42 INFO  shipping request ok path=/items ms=58
+2026-12-26T14:44:43 INFO  shipping request ok path=/items ms=55
+2026-12-26T14:44:53 INFO  shipping job done id=2453
+2026-12-26T14:44:58 INFO  shipping cache hit key=6857
+2026-12-26T14:45:01 INFO  shipping job done id=6800
+2026-12-26T14:45:02 INFO  shipping request ok path=/cart ms=58
+2026-12-26T14:45:02 INFO  shipping job done id=8089
+2026-12-26T14:45:04 INFO  shipping health ok
+2026-12-26T14:45:05 INFO  shipping request ok path=/cart ms=85
+2026-12-26T14:45:08 INFO  shipping request ok path=/me ms=19
+2026-12-26T14:45:11 INFO  shipping request ok path=/cart ms=19
+2026-12-26T14:45:12 INFO  shipping health ok
+2026-12-26T14:45:15 INFO  shipping job done id=5195
+2026-12-26T14:45:16 INFO  shipping cache hit key=1041
+2026-12-26T14:45:18 INFO  shipping request ok path=/me ms=36
+2026-12-26T14:45:20 INFO  shipping request ok path=/cart ms=68
+2026-12-26T14:45:21 INFO  shipping cache hit key=2841
+2026-12-26T14:45:22 INFO  shipping request ok path=/orders ms=116
+2026-12-26T14:45:22 INFO  shipping cache hit key=9649
+2026-12-26T14:45:22 INFO  shipping cache hit key=7968
+2026-12-26T14:45:24 INFO  shipping request ok path=/cart ms=128
+2026-12-26T14:45:27 INFO  shipping cache hit key=6447
+2026-12-26T14:45:27 INFO  shipping job done id=1943
+2026-12-26T14:45:34 INFO  shipping cache hit key=5022
+2026-12-26T14:45:37 INFO  shipping health ok
+2026-12-26T14:45:43 INFO  shipping health ok
+2026-12-26T14:45:43 INFO  shipping cache hit key=3081
+2026-12-26T14:45:44 INFO  shipping request ok path=/orders ms=146
+2026-12-26T14:45:45 INFO  shipping cache hit key=8881
+2026-12-26T14:45:48 INFO  shipping health ok
+2026-12-26T14:45:49 INFO  shipping request ok path=/orders ms=73
+2026-12-26T14:45:52 INFO  shipping health ok
+2026-12-26T14:45:54 INFO  shipping request ok path=/me ms=173
+2026-12-26T14:45:57 INFO  shipping request ok path=/me ms=5
+2026-12-26T14:45:57 INFO  shipping request ok path=/me ms=138
+2026-12-26T14:45:57 INFO  shipping request ok path=/cart ms=124
+2026-12-26T14:45:59 INFO  shipping health ok
+2026-12-26T14:46:01 INFO  shipping health ok
+2026-12-26T14:46:04 INFO  shipping job done id=2096
+2026-12-26T14:46:07 INFO  shipping job done id=6397
+2026-12-26T14:46:12 INFO  shipping request ok path=/orders ms=78
+2026-12-26T14:46:13 INFO  shipping request ok path=/orders ms=23
+2026-12-26T14:46:14 INFO  shipping health ok
+2026-12-26T14:46:15 INFO  shipping request ok path=/items ms=153
+2026-12-26T14:46:22 INFO  shipping cache hit key=1345
+2026-12-26T14:46:22 INFO  shipping health ok
+2026-12-26T14:46:30 INFO  shipping request ok path=/me ms=178
+2026-12-26T14:46:31 INFO  shipping health ok
+2026-12-26T14:46:32 INFO  shipping request ok path=/cart ms=137
+2026-12-26T14:46:38 INFO  shipping cache hit key=6599
+2026-12-26T14:46:38 INFO  shipping job done id=6330
+2026-12-26T14:46:41 INFO  shipping request ok path=/items ms=172
+2026-12-26T14:46:47 INFO  shipping request ok path=/me ms=162
+2026-12-26T14:46:47 INFO  shipping request ok path=/items ms=98
+2026-12-26T14:46:47 INFO  shipping cache hit key=3687
+2026-12-26T14:46:47 INFO  shipping request ok path=/cart ms=67
+2026-12-26T14:46:49 INFO  shipping cache hit key=9029
+2026-12-26T14:46:51 INFO  shipping health ok
+2026-12-26T14:46:55 INFO  shipping cache hit key=6814
+2026-12-26T14:46:56 INFO  shipping request ok path=/me ms=55
+2026-12-26T14:46:59 INFO  shipping request ok path=/items ms=42
+2026-12-26T14:46:59 INFO  shipping cache hit key=9328
+2026-12-26T14:47:04 INFO  shipping cache hit key=9636
+2026-12-26T14:47:07 INFO  shipping request ok path=/me ms=164
+2026-12-26T14:47:07 INFO  shipping request ok path=/items ms=138
+2026-12-26T14:47:09 INFO  shipping cache hit key=5773
+2026-12-26T14:47:09 INFO  shipping job done id=7262
+2026-12-26T14:47:09 INFO  shipping health ok
+2026-12-26T14:47:12 INFO  shipping request ok path=/me ms=60
+2026-12-26T14:47:12 INFO  shipping request ok path=/items ms=164
+2026-12-26T14:47:15 INFO  shipping request ok path=/cart ms=54
+2026-12-26T14:47:16 INFO  shipping job done id=3017
+2026-12-26T14:47:17 INFO  shipping health ok
+2026-12-26T14:47:18 INFO  shipping health ok
+2026-12-26T14:47:18 INFO  shipping health ok
+2026-12-26T14:47:20 INFO  shipping job done id=6420
+2026-12-26T14:47:23 INFO  shipping request ok path=/me ms=86
+2026-12-26T14:47:23 INFO  shipping request ok path=/me ms=22
+2026-12-26T14:47:25 INFO  shipping request ok path=/items ms=78
+2026-12-26T14:47:27 INFO  shipping request ok path=/orders ms=160
+2026-12-26T14:47:32 INFO  shipping request ok path=/items ms=78
+2026-12-26T14:47:32 INFO  shipping health ok
+2026-12-26T14:47:32 INFO  shipping request ok path=/orders ms=63
+2026-12-26T14:47:38 INFO  shipping job done id=7184
+2026-12-26T14:47:40 INFO  shipping request ok path=/items ms=142
+2026-12-26T14:47:44 INFO  shipping request ok path=/orders ms=54
+2026-12-26T14:47:47 INFO  shipping request ok path=/cart ms=115
+2026-12-26T14:47:49 INFO  shipping job done id=9881
+2026-12-26T14:47:50 INFO  shipping request ok path=/me ms=105
+2026-12-26T14:47:54 INFO  shipping health ok
+2026-12-26T14:47:56 INFO  shipping job done id=7870
+2026-12-26T14:47:57 INFO  shipping health ok
+2026-12-26T14:47:59 INFO  shipping request ok path=/orders ms=21
+2026-12-26T14:48:02 INFO  shipping health ok
+2026-12-26T14:48:03 INFO  shipping request ok path=/orders ms=14
+2026-12-26T14:48:07 INFO  shipping request ok path=/orders ms=115
+2026-12-26T14:48:08 INFO  shipping request ok path=/items ms=123
+2026-12-26T14:48:08 INFO  shipping health ok
+2026-12-26T14:48:16 INFO  shipping request ok path=/items ms=23
+2026-12-26T14:48:22 INFO  shipping health ok
+2026-12-26T14:48:22 INFO  shipping cache hit key=4420
+2026-12-26T14:48:22 INFO  shipping job done id=3930
+2026-12-26T14:48:28 INFO  shipping job done id=9130
+2026-12-26T14:48:29 INFO  shipping request ok path=/orders ms=127
+2026-12-26T14:48:30 INFO  shipping cache hit key=7495
+2026-12-26T14:48:30 INFO  shipping cache hit key=7545
+2026-12-26T14:48:32 INFO  shipping request ok path=/items ms=7
+2026-12-26T14:48:40 INFO  shipping cache hit key=9695
+2026-12-26T14:48:45 INFO  shipping cache hit key=2192
+2026-12-26T14:48:46 INFO  shipping job done id=6698
+2026-12-26T14:48:53 INFO  shipping job done id=8179
+2026-12-26T14:48:55 INFO  shipping job done id=6515
+2026-12-26T14:48:57 INFO  shipping request ok path=/orders ms=22
+2026-12-26T14:48:59 INFO  shipping cache hit key=1669
+2026-12-26T14:49:04 INFO  shipping health ok
+2026-12-26T14:49:11 INFO  shipping health ok
+2026-12-26T14:49:11 INFO  shipping request ok path=/items ms=172
+2026-12-26T14:49:20 INFO  shipping request ok path=/orders ms=40
+2026-12-26T14:49:22 INFO  shipping job done id=7494
+2026-12-26T14:49:22 INFO  shipping cache hit key=7408
+2026-12-26T14:49:25 INFO  shipping job done id=5044
+2026-12-26T14:49:26 INFO  shipping request ok path=/items ms=23
+2026-12-26T14:49:28 INFO  shipping request ok path=/cart ms=60
+2026-12-26T14:49:29 INFO  shipping health ok
+2026-12-26T14:49:29 INFO  shipping job done id=7613
+2026-12-26T14:49:29 INFO  shipping health ok
+2026-12-26T14:49:31 INFO  shipping job done id=8746
+2026-12-26T14:49:31 INFO  shipping request ok path=/orders ms=8
+2026-12-26T14:49:35 INFO  shipping request ok path=/me ms=47
+2026-12-26T14:49:38 INFO  shipping job done id=8243
+2026-12-26T14:49:38 INFO  shipping request ok path=/orders ms=16
+2026-12-26T14:49:40 INFO  shipping cache hit key=3861
+2026-12-26T14:49:40 INFO  shipping request ok path=/me ms=72
+2026-12-26T14:49:41 INFO  shipping cache hit key=4583
+2026-12-26T14:49:42 INFO  shipping job done id=1115
+2026-12-26T14:49:45 INFO  shipping cache hit key=5390
+2026-12-26T14:49:45 INFO  shipping request ok path=/items ms=140
+2026-12-26T14:49:48 INFO  shipping cache hit key=8542
+2026-12-26T14:49:55 INFO  shipping cache hit key=1576
+2026-12-26T14:49:55 INFO  shipping cache hit key=7284
+2026-12-26T14:49:55 INFO  shipping request ok path=/orders ms=180
+2026-12-26T14:49:55 INFO  shipping cache hit key=8736
+2026-12-26T14:49:56 INFO  shipping health ok
+2026-12-26T14:50:01 INFO  shipping job done id=1085
+2026-12-26T14:50:04 INFO  shipping request ok path=/me ms=127
+2026-12-26T14:50:04 INFO  shipping health ok
+2026-12-26T14:50:07 INFO  shipping job done id=2455
+2026-12-26T14:50:09 INFO  shipping health ok
+2026-12-26T14:50:09 INFO  shipping request ok path=/items ms=136
+2026-12-26T14:50:10 INFO  shipping health ok
+2026-12-26T14:50:13 INFO  shipping cache hit key=9421
+2026-12-26T14:50:14 INFO  shipping job done id=7695
+2026-12-26T14:50:16 INFO  shipping request ok path=/items ms=109
+2026-12-26T14:50:17 INFO  shipping request ok path=/items ms=15
+2026-12-26T14:50:17 INFO  shipping job done id=1181
+2026-12-26T14:50:20 INFO  shipping request ok path=/items ms=76
+2026-12-26T14:50:21 INFO  shipping cache hit key=2929
+2026-12-26T14:50:23 INFO  shipping request ok path=/me ms=74
+2026-12-26T14:50:24 INFO  shipping cache hit key=2306
+2026-12-26T14:50:24 INFO  shipping cache hit key=1981
+2026-12-26T14:50:24 INFO  shipping job done id=5083
+2026-12-26T14:50:25 INFO  shipping job done id=2883
+2026-12-26T14:50:25 INFO  shipping request ok path=/cart ms=91
+2026-12-26T14:50:26 INFO  shipping request ok path=/orders ms=8
+2026-12-26T14:50:26 INFO  shipping cache hit key=1231
+2026-12-26T14:50:28 INFO  shipping health ok
+2026-12-26T14:50:30 INFO  shipping request ok path=/cart ms=82
+2026-12-26T14:50:32 INFO  shipping request ok path=/items ms=7
+2026-12-26T14:50:36 INFO  shipping health ok
+2026-12-26T14:50:39 INFO  shipping request ok path=/cart ms=121
+2026-12-26T14:50:48 INFO  shipping request ok path=/me ms=52
+2026-12-26T14:50:49 INFO  shipping health ok
+2026-12-26T14:50:58 INFO  shipping request ok path=/me ms=37
+2026-12-26T14:51:00 INFO  shipping health ok
+2026-12-26T14:51:05 INFO  shipping request ok path=/me ms=165
+2026-12-26T14:51:05 INFO  shipping request ok path=/me ms=141
+2026-12-26T14:51:08 INFO  shipping request ok path=/items ms=44
+2026-12-26T14:51:10 INFO  shipping cache hit key=2868
+2026-12-26T14:51:12 INFO  shipping request ok path=/me ms=104
+2026-12-26T14:51:14 INFO  shipping job done id=8800
+2026-12-26T14:51:16 INFO  shipping job done id=4684
+2026-12-26T14:51:19 INFO  shipping job done id=6907
+2026-12-26T14:51:23 INFO  shipping health ok
+2026-12-26T14:51:23 INFO  shipping cache hit key=7066
+2026-12-26T14:51:23 INFO  shipping request ok path=/orders ms=31
+2026-12-26T14:51:23 INFO  shipping job done id=6562
+2026-12-26T14:51:25 INFO  shipping request ok path=/items ms=50
+2026-12-26T14:51:27 INFO  shipping health ok
+2026-12-26T14:51:33 INFO  shipping health ok
+2026-12-26T14:51:36 INFO  shipping cache hit key=4334
+2026-12-26T14:51:44 INFO  shipping job done id=2276
+2026-12-26T14:51:45 INFO  shipping request ok path=/items ms=24
+2026-12-26T14:51:46 INFO  shipping request ok path=/orders ms=180
+2026-12-26T14:51:49 INFO  shipping job done id=4017
+2026-12-26T14:51:50 INFO  shipping request ok path=/orders ms=148
+2026-12-26T14:51:51 INFO  shipping cache hit key=8011
+2026-12-26T14:51:52 INFO  shipping request ok path=/items ms=106
+2026-12-26T14:51:52 INFO  shipping request ok path=/cart ms=156
+2026-12-26T14:51:53 INFO  shipping request ok path=/me ms=145
+2026-12-26T14:51:53 INFO  shipping request ok path=/me ms=51
+2026-12-26T14:51:54 INFO  shipping health ok
+2026-12-26T14:51:55 INFO  shipping request ok path=/me ms=65
+2026-12-26T14:51:57 INFO  shipping cache hit key=8398
+2026-12-26T14:52:00 INFO  shipping job done id=9945
+2026-12-26T14:52:02 INFO  shipping request ok path=/me ms=26
+2026-12-26T14:52:06 INFO  shipping job done id=2481
+2026-12-26T14:52:06 INFO  shipping request ok path=/me ms=138
+2026-12-26T14:52:07 INFO  shipping cache hit key=3241
+2026-12-26T14:52:07 INFO  shipping job done id=2959
+2026-12-26T14:52:12 INFO  shipping cache hit key=1643
+2026-12-26T14:52:15 INFO  shipping cache hit key=2475
+2026-12-26T14:52:18 INFO  shipping health ok
+2026-12-26T14:52:19 INFO  shipping health ok
+2026-12-26T14:52:20 INFO  shipping cache hit key=6460
+2026-12-26T14:52:21 INFO  shipping cache hit key=4363
+2026-12-26T14:52:23 INFO  shipping request ok path=/me ms=175
+2026-12-26T14:52:24 INFO  shipping health ok
+2026-12-26T14:52:25 INFO  shipping request ok path=/cart ms=141
+2026-12-26T14:52:30 INFO  shipping health ok
+2026-12-26T14:52:32 INFO  shipping request ok path=/cart ms=143
+2026-12-26T14:52:42 INFO  shipping job done id=8991
+2026-12-26T14:52:44 INFO  shipping request ok path=/me ms=127
+2026-12-26T14:52:47 INFO  shipping cache hit key=8557
+2026-12-26T14:52:49 INFO  shipping health ok
+2026-12-26T14:52:50 INFO  shipping cache hit key=5416
+2026-12-26T14:52:55 INFO  shipping job done id=9214
+2026-12-26T14:52:58 INFO  shipping health ok
+2026-12-26T14:52:59 INFO  shipping request ok path=/me ms=101
+2026-12-26T14:53:00 INFO  shipping request ok path=/orders ms=149
+2026-12-26T14:53:01 INFO  shipping health ok
+2026-12-26T14:53:02 INFO  shipping cache hit key=7603
+2026-12-26T14:53:05 INFO  shipping request ok path=/cart ms=29
+2026-12-26T14:53:07 INFO  shipping cache hit key=1555
+2026-12-26T14:53:08 INFO  shipping request ok path=/cart ms=166
+2026-12-26T14:53:08 INFO  shipping health ok
+2026-12-26T14:53:10 INFO  shipping request ok path=/me ms=20
+2026-12-26T14:53:13 INFO  shipping health ok
+2026-12-26T14:53:14 INFO  shipping cache hit key=6476
+2026-12-26T14:53:19 INFO  shipping request ok path=/orders ms=40
+2026-12-26T14:53:20 INFO  shipping health ok
+2026-12-26T14:53:28 INFO  shipping job done id=8066
+2026-12-26T14:53:34 INFO  shipping health ok
+2026-12-26T14:53:35 INFO  shipping request ok path=/items ms=170
+2026-12-26T14:53:35 INFO  shipping cache hit key=3243
+2026-12-26T14:53:38 INFO  shipping request ok path=/cart ms=38
+2026-12-26T14:53:41 INFO  shipping health ok
+2026-12-26T14:53:43 INFO  shipping cache hit key=5873
+2026-12-26T14:53:45 INFO  shipping job done id=6817
+2026-12-26T14:53:50 INFO  shipping request ok path=/orders ms=62
+2026-12-26T14:53:50 INFO  shipping job done id=3580
+2026-12-26T14:53:50 INFO  shipping cache hit key=5655
+2026-12-26T14:53:51 INFO  shipping request ok path=/orders ms=61
+2026-12-26T14:53:51 INFO  shipping health ok
+2026-12-26T14:53:52 INFO  shipping health ok
+2026-12-26T14:53:53 INFO  shipping cache hit key=5257
+2026-12-26T14:53:56 INFO  shipping job done id=5420
+2026-12-26T14:53:57 INFO  shipping request ok path=/cart ms=57
+2026-12-26T14:54:00 INFO  shipping job done id=8487
+2026-12-26T14:54:00 INFO  shipping job done id=1467
+2026-12-26T14:54:02 INFO  shipping health ok
+2026-12-26T14:54:03 INFO  shipping health ok
+2026-12-26T14:54:05 INFO  shipping job done id=5100
+2026-12-26T14:54:06 INFO  shipping job done id=2932
+2026-12-26T14:54:07 INFO  shipping request ok path=/me ms=106
+2026-12-26T14:54:07 INFO  shipping cache hit key=7686
+2026-12-26T14:54:10 INFO  shipping health ok
+2026-12-26T14:54:12 INFO  shipping health ok
+2026-12-26T14:54:14 INFO  shipping job done id=1305
+2026-12-26T14:54:17 INFO  shipping request ok path=/cart ms=62
+2026-12-26T14:54:20 INFO  shipping request ok path=/cart ms=124
+2026-12-26T14:54:22 INFO  shipping job done id=6981
+2026-12-26T14:54:23 INFO  shipping cache hit key=2109
+2026-12-26T14:54:27 INFO  shipping request ok path=/orders ms=21
+2026-12-26T14:54:27 INFO  shipping job done id=6466
+2026-12-26T14:54:29 INFO  shipping cache hit key=1790
+2026-12-26T14:54:29 INFO  shipping health ok
+2026-12-26T14:54:30 INFO  shipping request ok path=/items ms=130
+2026-12-26T14:54:32 INFO  shipping request ok path=/orders ms=8
+2026-12-26T14:54:32 INFO  shipping job done id=4735
+2026-12-26T14:54:33 INFO  shipping health ok
+2026-12-26T14:54:46 INFO  shipping health ok
+2026-12-26T14:54:48 INFO  shipping health ok
+2026-12-26T14:54:52 INFO  shipping job done id=3860
+2026-12-26T14:54:55 INFO  shipping job done id=4785
+2026-12-26T14:54:57 INFO  shipping health ok
+2026-12-26T14:55:02 INFO  shipping health ok
+2026-12-26T14:55:04 INFO  shipping job done id=7221
+2026-12-26T14:55:04 INFO  shipping cache hit key=2602
+2026-12-26T14:55:06 INFO  shipping request ok path=/me ms=127
+2026-12-26T14:55:08 INFO  shipping request ok path=/orders ms=101
+2026-12-26T14:55:09 INFO  shipping request ok path=/orders ms=10
+2026-12-26T14:55:09 INFO  shipping request ok path=/cart ms=77
+2026-12-26T14:55:11 INFO  shipping request ok path=/cart ms=75
+2026-12-26T14:55:12 INFO  shipping job done id=2782
+2026-12-26T14:55:13 INFO  shipping job done id=8116
+2026-12-26T14:55:17 INFO  shipping cache hit key=7638
+2026-12-26T14:55:18 INFO  shipping request ok path=/me ms=121
+2026-12-26T14:55:21 INFO  shipping health ok
+2026-12-26T14:55:23 INFO  shipping request ok path=/items ms=5
+2026-12-26T14:55:29 INFO  shipping cache hit key=4109
+2026-12-26T14:55:38 INFO  shipping request ok path=/orders ms=36
+2026-12-26T14:55:43 INFO  shipping job done id=7193
+2026-12-26T14:55:50 INFO  shipping health ok
+2026-12-26T14:55:55 INFO  shipping health ok
+2026-12-26T14:55:55 INFO  shipping health ok
+2026-12-26T14:55:57 INFO  shipping job done id=4691
+2026-12-26T14:55:58 INFO  shipping job done id=9940
+2026-12-26T14:55:58 INFO  shipping request ok path=/cart ms=81
+2026-12-26T14:56:00 INFO  shipping job done id=7741
+2026-12-26T14:56:00 INFO  shipping request ok path=/items ms=169
+2026-12-26T14:56:01 INFO  shipping request ok path=/items ms=30
+2026-12-26T14:56:01 INFO  shipping request ok path=/items ms=106
+2026-12-26T14:56:05 INFO  shipping job done id=7738
+2026-12-26T14:56:05 INFO  shipping health ok
+2026-12-26T14:56:07 INFO  shipping request ok path=/items ms=115
+2026-12-26T14:56:09 INFO  shipping cache hit key=1713
+2026-12-26T14:56:16 INFO  shipping cache hit key=5527
+2026-12-26T14:56:16 INFO  shipping request ok path=/items ms=147
+2026-12-26T14:56:17 INFO  shipping job done id=3229
+2026-12-26T14:56:18 INFO  shipping request ok path=/items ms=121
+2026-12-26T14:56:18 INFO  shipping request ok path=/items ms=27
+2026-12-26T14:56:26 INFO  shipping request ok path=/orders ms=48
+2026-12-26T14:56:27 INFO  shipping request ok path=/me ms=23
+2026-12-26T14:56:31 INFO  shipping request ok path=/orders ms=93
+2026-12-26T14:56:33 INFO  shipping cache hit key=2394
+2026-12-26T14:56:34 INFO  shipping job done id=9567
+2026-12-26T14:56:35 INFO  shipping request ok path=/me ms=157
+2026-12-26T14:56:37 INFO  shipping request ok path=/me ms=143
+2026-12-26T14:56:42 INFO  shipping request ok path=/items ms=40
+2026-12-26T14:56:44 INFO  shipping request ok path=/me ms=164
+2026-12-26T14:56:47 INFO  shipping cache hit key=7703
+2026-12-26T14:56:48 INFO  shipping request ok path=/me ms=15
+2026-12-26T14:56:49 INFO  shipping cache hit key=7545
+2026-12-26T14:56:53 INFO  shipping request ok path=/cart ms=103
+2026-12-26T14:56:59 INFO  shipping cache hit key=8409
+2026-12-26T14:57:01 INFO  shipping request ok path=/items ms=75
+2026-12-26T14:57:02 INFO  shipping job done id=6768
+2026-12-26T14:57:07 INFO  shipping cache hit key=4531
+2026-12-26T14:57:08 INFO  shipping cache hit key=4636
+2026-12-26T14:57:10 INFO  shipping job done id=3105
+2026-12-26T14:57:12 INFO  shipping cache hit key=3271
+2026-12-26T14:57:14 INFO  shipping job done id=1418
+2026-12-26T14:57:14 INFO  shipping health ok
+2026-12-26T14:57:15 INFO  shipping job done id=3051
+2026-12-26T14:57:23 INFO  shipping request ok path=/orders ms=37
+2026-12-26T14:57:26 INFO  shipping cache hit key=3029
+2026-12-26T14:57:34 INFO  shipping cache hit key=2305
+2026-12-26T14:57:34 INFO  shipping health ok
+2026-12-26T14:57:37 INFO  shipping request ok path=/orders ms=29
+2026-12-26T14:57:40 INFO  shipping health ok
+2026-12-26T14:57:45 INFO  shipping request ok path=/orders ms=150
+2026-12-26T14:57:46 INFO  shipping health ok
+2026-12-26T14:57:46 INFO  shipping request ok path=/orders ms=176
+2026-12-26T14:57:50 INFO  shipping request ok path=/cart ms=147
+2026-12-26T14:57:50 INFO  shipping cache hit key=1212
+2026-12-26T14:57:53 INFO  shipping request ok path=/cart ms=85
+2026-12-26T14:57:55 INFO  shipping cache hit key=5696
+2026-12-26T14:57:58 INFO  shipping cache hit key=2568
+2026-12-26T14:58:03 INFO  shipping request ok path=/me ms=74
+2026-12-26T14:58:05 INFO  shipping request ok path=/items ms=26
+2026-12-26T14:58:06 INFO  shipping cache hit key=1938
+2026-12-26T14:58:11 INFO  shipping request ok path=/me ms=108
+2026-12-26T14:58:13 INFO  shipping request ok path=/items ms=126
+2026-12-26T14:58:15 INFO  shipping job done id=4401
+2026-12-26T14:58:16 INFO  shipping job done id=4724
+2026-12-26T14:58:16 INFO  shipping cache hit key=4061
+2026-12-26T14:58:17 INFO  shipping job done id=5355
+2026-12-26T14:58:17 INFO  shipping health ok
+2026-12-26T14:58:17 INFO  shipping cache hit key=9910
+2026-12-26T14:58:18 INFO  shipping request ok path=/cart ms=19
+2026-12-26T14:58:18 INFO  shipping request ok path=/cart ms=136
+2026-12-26T14:58:18 INFO  shipping health ok
+2026-12-26T14:58:25 INFO  shipping request ok path=/items ms=48
+2026-12-26T14:58:27 INFO  shipping job done id=1627
+2026-12-26T14:58:32 INFO  shipping cache hit key=8902
+2026-12-26T14:58:36 INFO  shipping health ok
+2026-12-26T14:58:36 INFO  shipping request ok path=/me ms=35
+2026-12-26T14:58:36 INFO  shipping request ok path=/me ms=44
+2026-12-26T14:58:40 INFO  shipping request ok path=/me ms=104
+2026-12-26T14:58:42 INFO  shipping cache hit key=7978
+2026-12-26T14:58:43 INFO  shipping cache hit key=5858
+2026-12-26T14:58:44 INFO  shipping request ok path=/me ms=179
+2026-12-26T14:58:44 INFO  shipping request ok path=/cart ms=59
+2026-12-26T14:58:45 INFO  shipping request ok path=/orders ms=133
+2026-12-26T14:58:45 INFO  shipping request ok path=/me ms=143
+2026-12-26T14:58:46 INFO  shipping request ok path=/items ms=158
+2026-12-26T14:58:46 INFO  shipping request ok path=/cart ms=63
+2026-12-26T14:58:47 INFO  shipping health ok
+2026-12-26T14:59:02 INFO  shipping cache hit key=1283
+2026-12-26T14:59:07 INFO  shipping health ok
+2026-12-26T14:59:07 INFO  shipping request ok path=/orders ms=14
+2026-12-26T14:59:09 INFO  shipping cache hit key=4313
+2026-12-26T14:59:10 INFO  shipping health ok
+2026-12-26T14:59:15 INFO  shipping request ok path=/cart ms=96
+2026-12-26T14:59:22 INFO  shipping health ok
+2026-12-26T14:59:23 INFO  shipping health ok
+2026-12-26T14:59:25 INFO  shipping job done id=5804
+2026-12-26T14:59:26 INFO  shipping cache hit key=1313
+2026-12-26T14:59:27 INFO  shipping request ok path=/orders ms=176
+2026-12-26T14:59:28 INFO  shipping health ok
+2026-12-26T14:59:29 INFO  shipping health ok
+2026-12-26T14:59:30 INFO  shipping job done id=5827
+2026-12-26T14:59:31 INFO  shipping cache hit key=1228
+2026-12-26T14:59:34 INFO  shipping request ok path=/items ms=156
+2026-12-26T14:59:35 INFO  shipping cache hit key=5903
+2026-12-26T14:59:38 INFO  shipping health ok
+2026-12-26T14:59:40 INFO  shipping request ok path=/items ms=145
+2026-12-26T14:59:55 INFO  shipping health ok

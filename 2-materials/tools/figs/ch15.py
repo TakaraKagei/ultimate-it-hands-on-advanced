@@ -275,6 +275,68 @@ def l004():
     f.save(OUT / "guard-sandbox.svg", "サンドボックスなしでは、ホームを消すコマンドでメモが消え、通信は外へ出てから失敗した。ありでは、ホームは書けず、通信はすぐに失敗した。ふつうのテストはどちらでも動いた")
 
 
+# ---------------------------------------------------------------- 005 Subagent で分ける
+def l005():
+    d = json.loads((ANS / "A01-AIDEV-005/experiment/compare.json").read_text(encoding="utf-8"))
+    solo, dl, ck = d["solo"], d["delegated"], d["delegated_checked"]
+
+    # 1. 会話に積もる文字数
+    f = Fig(1000, 330, "メインの会話に積もる文字数と、全体で読んだ文字数（12 のログ・約 196 万文字）")
+    mx = solo["main_chars"]
+    rows = [("1 人で全部読む：会話に積もる", solo["main_chars"], C.CORAL),
+            ("4 つの Subagent：会話に積もる", dl["main_chars"], C.TEAL),
+            ("4 つの Subagent：係が読んだ合計", dl["worker_chars"], C.GRAY)]
+    for i, (t, v, c) in enumerate(rows):
+        y = 74 + i * 64
+        f.text(30, y + 24, t, size=12, anchor="start")
+        w = max(4, 480 * v / mx)
+        f.rect(330, y + 6, w, 30, fill=c, stroke=c, rx=4)
+        f.text(330 + w + 10, y + 26, f"{v:,} 文字", size=12, anchor="start", weight="bold")
+    f.note(30, 268, 940, 44, f"時間：1 人で {solo['seconds']} 秒 → 4 つに分けて {dl['seconds']} 秒。会話は軽くなるが、読む量（お金のもと）は減らない", size=11.5)
+    f.save(OUT / "sub-context.svg", "1人で全部読むと、約196万文字がメインの会話に積もった。4つのSubagentに分けると、会話に戻るのは短い報告の数百文字だけ。ただし係が読んだ合計は同じ")
+
+    # 2. 係の人数
+    plt = mpl_setup()
+    fig, ax = plt.subplots(figsize=(10, 3.6))
+    ns = [r["n"] for r in d["by_n"]]
+    ax.plot(ns, [r["seconds"] for r in d["by_n"]], marker="o", color=C.TEAL, label="かかった時間（秒）")
+    ax.set_xlabel("係（Subagent）の人数")
+    ax.set_ylabel("秒")
+    ax.set_xticks(ns)
+    ax2 = ax.twinx()
+    ax2.bar(ns, [r["turns"] for r in d["by_n"]], width=0.6, color=C.CORAL, alpha=0.35, label="頼みの回数の合計")
+    ax2.set_ylabel("回")
+    for r in d["by_n"]:
+        ax.annotate(f"{r['seconds']} 秒", (r["n"], r["seconds"]), textcoords="offset points", xytext=(6, 6), fontsize=9)
+        ax2.annotate(f"{r['turns']} 回", (r["n"], r["turns"]), textcoords="offset points", xytext=(-12, 4), fontsize=9, color=C.CORAL)
+    ax.set_title("人数を増やすと速くなるが、伸びは小さくなり、頼みの回数（各係が最初に読み直すぶん）は増える", loc="left", fontsize=10.5)
+    h1, l1 = ax.get_legend_handles_labels()
+    h2, l2 = ax2.get_legend_handles_labels()
+    ax.legend(h1 + h2, l1 + l2, fontsize=9.5, loc="upper center")
+    ax.set_zorder(ax2.get_zorder() + 1)
+    ax.patch.set_visible(False)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "sub-n.svg")
+
+    # 3. 確かめる
+    fe, un = ck["first_error"], dl["first_error_unchecked"]
+    f = Fig(1000, 360, "係の報告を、元のファイルで確かめる（13:50 からの最初の ERROR を探す）")
+    f.box(30, 60, 240, 70, "4 つの係の報告", fill=C.WHITE, stroke=C.GRAY_D, size=13, sub="1 人が作り話をまぜた")
+    f.box(370, 60, 600, 70, f"{un['time'][11:]} {un['file']}:{un['line']}", fill=C.CORAL_L, stroke=C.CORAL, size=12.5,
+          sub=f"「{un['text']}」→ 確かめないと、これが原因に見える")
+    f.arrow(270, 95, 370, 95, label="そのまま")
+    f.box(30, 170, 240, 70, "元の行と照らす", fill=C.TEAL_L, stroke=C.TEAL, size=13, sub=f"却下 {len(ck['rejected'])} 件 → {', '.join(ck['redo'])} をやり直し")
+    f.arrow(150, 130, 150, 170)
+    f.box(370, 170, 600, 70, f"{fe['time'][11:]} {fe['file']}:{fe['line']}", fill=C.TEAL_L, stroke=C.TEAL, size=12.5,
+          sub=f"「{fe['text']}」")
+    f.arrow(270, 205, 370, 205, label="確かめた後")
+    ch = ck["changes"][0]
+    f.box(370, 262, 600, 60, f"その 12 秒前：{ch['time'][11:]} {ch['file']}:{ch['line']}", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=12,
+          sub=ch["text"])
+    f.text(150, 300, "報告には必ず file:line を付けさせる", size=11, color=C.GRAY_D)
+    f.save(OUT / "sub-check.svg", "確かめないと、係の作り話のネットワーク障害が最初のERRORに見えた。元の行と照らして却下し、その仕事をやり直すと、14時0分12秒のDB接続の枯渇と、その12秒前のデプロイが見つかった")
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["001"]
     for w in which:

@@ -1,0 +1,2796 @@
+2026-12-26T13:00:01 INFO  cart health ok
+2026-12-26T13:00:03 INFO  cart cache hit key=3782
+2026-12-26T13:00:04 INFO  cart request ok path=/me ms=141
+2026-12-26T13:00:05 INFO  cart request ok path=/cart ms=149
+2026-12-26T13:00:10 INFO  cart request ok path=/items ms=131
+2026-12-26T13:00:11 INFO  cart job done id=2999
+2026-12-26T13:00:14 INFO  cart health ok
+2026-12-26T13:00:15 INFO  cart request ok path=/me ms=173
+2026-12-26T13:00:25 INFO  cart request ok path=/cart ms=56
+2026-12-26T13:00:29 INFO  cart health ok
+2026-12-26T13:00:29 INFO  cart health ok
+2026-12-26T13:00:34 INFO  cart request ok path=/me ms=110
+2026-12-26T13:00:40 INFO  cart job done id=5481
+2026-12-26T13:00:41 INFO  cart cache hit key=9923
+2026-12-26T13:00:44 INFO  cart request ok path=/items ms=170
+2026-12-26T13:00:44 INFO  cart request ok path=/orders ms=90
+2026-12-26T13:00:58 INFO  cart request ok path=/me ms=106
+2026-12-26T13:01:02 INFO  cart cache hit key=3686
+2026-12-26T13:01:06 INFO  cart cache hit key=8162
+2026-12-26T13:01:06 INFO  cart request ok path=/cart ms=24
+2026-12-26T13:01:06 INFO  cart request ok path=/orders ms=13
+2026-12-26T13:01:09 INFO  cart cache hit key=4096
+2026-12-26T13:01:12 INFO  cart health ok
+2026-12-26T13:01:16 INFO  cart request ok path=/cart ms=29
+2026-12-26T13:01:18 INFO  cart request ok path=/items ms=33
+2026-12-26T13:01:18 INFO  cart request ok path=/cart ms=177
+2026-12-26T13:01:23 INFO  cart health ok
+2026-12-26T13:01:24 INFO  cart health ok
+2026-12-26T13:01:25 INFO  cart cache hit key=7422
+2026-12-26T13:01:25 INFO  cart job done id=6881
+2026-12-26T13:01:27 INFO  cart request ok path=/me ms=69
+2026-12-26T13:01:28 INFO  cart request ok path=/me ms=98
+2026-12-26T13:01:28 INFO  cart request ok path=/cart ms=131
+2026-12-26T13:01:30 INFO  cart job done id=7550
+2026-12-26T13:01:30 INFO  cart request ok path=/orders ms=171
+2026-12-26T13:01:31 INFO  cart health ok
+2026-12-26T13:01:38 INFO  cart request ok path=/me ms=134
+2026-12-26T13:01:38 INFO  cart health ok
+2026-12-26T13:01:43 INFO  cart job done id=3880
+2026-12-26T13:01:45 INFO  cart request ok path=/cart ms=146
+2026-12-26T13:01:49 INFO  cart job done id=7526
+2026-12-26T13:01:52 INFO  cart request ok path=/cart ms=90
+2026-12-26T13:01:54 INFO  cart cache hit key=4149
+2026-12-26T13:01:55 INFO  cart request ok path=/me ms=126
+2026-12-26T13:02:01 INFO  cart cache hit key=4315
+2026-12-26T13:02:04 INFO  cart cache hit key=3838
+2026-12-26T13:02:05 INFO  cart request ok path=/items ms=111
+2026-12-26T13:02:05 INFO  cart request ok path=/orders ms=177
+2026-12-26T13:02:06 INFO  cart job done id=1957
+2026-12-26T13:02:14 INFO  cart job done id=1095
+2026-12-26T13:02:23 INFO  cart job done id=4935
+2026-12-26T13:02:24 INFO  cart cache hit key=1978
+2026-12-26T13:02:25 INFO  cart job done id=7413
+2026-12-26T13:02:26 INFO  cart health ok
+2026-12-26T13:02:27 INFO  cart job done id=3626
+2026-12-26T13:02:31 INFO  cart job done id=9916
+2026-12-26T13:02:32 INFO  cart cache hit key=7938
+2026-12-26T13:02:33 INFO  cart job done id=1089
+2026-12-26T13:02:35 INFO  cart health ok
+2026-12-26T13:02:35 INFO  cart job done id=5345
+2026-12-26T13:02:50 INFO  cart health ok
+2026-12-26T13:02:50 INFO  cart health ok
+2026-12-26T13:02:55 INFO  cart health ok
+2026-12-26T13:02:56 INFO  cart job done id=8416
+2026-12-26T13:02:57 INFO  cart request ok path=/items ms=115
+2026-12-26T13:03:00 INFO  cart cache hit key=3441
+2026-12-26T13:03:00 INFO  cart cache hit key=4478
+2026-12-26T13:03:05 INFO  cart request ok path=/items ms=125
+2026-12-26T13:03:05 INFO  cart health ok
+2026-12-26T13:03:05 INFO  cart request ok path=/me ms=115
+2026-12-26T13:03:06 INFO  cart cache hit key=2466
+2026-12-26T13:03:07 INFO  cart job done id=8863
+2026-12-26T13:03:12 INFO  cart job done id=8051
+2026-12-26T13:03:14 INFO  cart request ok path=/items ms=44
+2026-12-26T13:03:15 INFO  cart request ok path=/cart ms=71
+2026-12-26T13:03:16 INFO  cart health ok
+2026-12-26T13:03:16 INFO  cart health ok
+2026-12-26T13:03:25 INFO  cart health ok
+2026-12-26T13:03:29 INFO  cart request ok path=/me ms=180
+2026-12-26T13:03:32 INFO  cart cache hit key=9036
+2026-12-26T13:03:35 INFO  cart request ok path=/items ms=176
+2026-12-26T13:03:36 INFO  cart request ok path=/cart ms=46
+2026-12-26T13:03:42 INFO  cart request ok path=/cart ms=75
+2026-12-26T13:03:43 INFO  cart request ok path=/cart ms=39
+2026-12-26T13:03:45 INFO  cart cache hit key=2922
+2026-12-26T13:03:46 INFO  cart request ok path=/cart ms=177
+2026-12-26T13:03:48 INFO  cart cache hit key=7517
+2026-12-26T13:03:48 INFO  cart request ok path=/items ms=70
+2026-12-26T13:03:57 INFO  cart cache hit key=7078
+2026-12-26T13:04:01 INFO  cart health ok
+2026-12-26T13:04:02 INFO  cart job done id=6520
+2026-12-26T13:04:07 INFO  cart job done id=1073
+2026-12-26T13:04:09 INFO  cart job done id=7500
+2026-12-26T13:04:11 INFO  cart job done id=4295
+2026-12-26T13:04:14 INFO  cart request ok path=/cart ms=156
+2026-12-26T13:04:19 INFO  cart cache hit key=4994
+2026-12-26T13:04:21 INFO  cart health ok
+2026-12-26T13:04:24 INFO  cart request ok path=/items ms=81
+2026-12-26T13:04:24 INFO  cart health ok
+2026-12-26T13:04:35 INFO  cart cache hit key=9548
+2026-12-26T13:04:35 INFO  cart request ok path=/items ms=95
+2026-12-26T13:04:36 INFO  cart health ok
+2026-12-26T13:04:37 INFO  cart request ok path=/items ms=55
+2026-12-26T13:04:40 INFO  cart job done id=2580
+2026-12-26T13:04:42 INFO  cart request ok path=/orders ms=170
+2026-12-26T13:04:42 INFO  cart request ok path=/orders ms=171
+2026-12-26T13:04:44 INFO  cart health ok
+2026-12-26T13:04:45 INFO  cart request ok path=/orders ms=110
+2026-12-26T13:04:48 INFO  cart request ok path=/me ms=173
+2026-12-26T13:04:48 INFO  cart job done id=5116
+2026-12-26T13:04:53 INFO  cart cache hit key=4355
+2026-12-26T13:04:53 INFO  cart request ok path=/me ms=161
+2026-12-26T13:04:55 INFO  cart cache hit key=5154
+2026-12-26T13:04:58 INFO  cart cache hit key=5534
+2026-12-26T13:05:02 INFO  cart job done id=6540
+2026-12-26T13:05:02 INFO  cart request ok path=/items ms=179
+2026-12-26T13:05:02 INFO  cart request ok path=/orders ms=154
+2026-12-26T13:05:03 INFO  cart cache hit key=8793
+2026-12-26T13:05:04 INFO  cart health ok
+2026-12-26T13:05:06 INFO  cart health ok
+2026-12-26T13:05:08 INFO  cart request ok path=/items ms=117
+2026-12-26T13:05:10 INFO  cart cache hit key=3333
+2026-12-26T13:05:13 INFO  cart request ok path=/orders ms=51
+2026-12-26T13:05:14 INFO  cart health ok
+2026-12-26T13:05:16 INFO  cart request ok path=/cart ms=8
+2026-12-26T13:05:16 INFO  cart request ok path=/orders ms=116
+2026-12-26T13:05:17 INFO  cart cache hit key=1020
+2026-12-26T13:05:19 INFO  cart request ok path=/items ms=173
+2026-12-26T13:05:24 INFO  cart health ok
+2026-12-26T13:05:29 INFO  cart job done id=8620
+2026-12-26T13:05:31 INFO  cart health ok
+2026-12-26T13:05:32 INFO  cart request ok path=/items ms=112
+2026-12-26T13:05:35 INFO  cart request ok path=/me ms=11
+2026-12-26T13:05:36 INFO  cart cache hit key=3164
+2026-12-26T13:05:43 INFO  cart cache hit key=4036
+2026-12-26T13:05:46 INFO  cart cache hit key=6664
+2026-12-26T13:05:50 INFO  cart cache hit key=9324
+2026-12-26T13:05:51 INFO  cart job done id=3555
+2026-12-26T13:05:51 INFO  cart health ok
+2026-12-26T13:05:52 INFO  cart job done id=5029
+2026-12-26T13:05:53 INFO  cart health ok
+2026-12-26T13:05:53 INFO  cart request ok path=/me ms=116
+2026-12-26T13:05:54 INFO  cart cache hit key=8248
+2026-12-26T13:06:00 INFO  cart cache hit key=1558
+2026-12-26T13:06:01 INFO  cart health ok
+2026-12-26T13:06:02 INFO  cart cache hit key=5135
+2026-12-26T13:06:02 INFO  cart request ok path=/me ms=83
+2026-12-26T13:06:02 INFO  cart request ok path=/items ms=114
+2026-12-26T13:06:03 INFO  cart request ok path=/me ms=9
+2026-12-26T13:06:05 INFO  cart health ok
+2026-12-26T13:06:08 INFO  cart job done id=5794
+2026-12-26T13:06:09 INFO  cart job done id=4611
+2026-12-26T13:06:12 INFO  cart request ok path=/cart ms=47
+2026-12-26T13:06:16 INFO  cart request ok path=/me ms=85
+2026-12-26T13:06:19 INFO  cart cache hit key=6780
+2026-12-26T13:06:19 INFO  cart request ok path=/me ms=177
+2026-12-26T13:06:28 INFO  cart request ok path=/cart ms=137
+2026-12-26T13:06:29 INFO  cart job done id=4940
+2026-12-26T13:06:29 INFO  cart cache hit key=9211
+2026-12-26T13:06:37 INFO  cart request ok path=/me ms=7
+2026-12-26T13:06:38 INFO  cart job done id=4239
+2026-12-26T13:06:47 INFO  cart request ok path=/orders ms=5
+2026-12-26T13:06:48 INFO  cart request ok path=/items ms=58
+2026-12-26T13:06:49 INFO  cart job done id=2129
+2026-12-26T13:06:55 INFO  cart request ok path=/items ms=128
+2026-12-26T13:07:05 INFO  cart cache hit key=2656
+2026-12-26T13:07:07 INFO  cart request ok path=/cart ms=101
+2026-12-26T13:07:10 INFO  cart request ok path=/me ms=131
+2026-12-26T13:07:10 INFO  cart request ok path=/me ms=62
+2026-12-26T13:07:12 INFO  cart job done id=6697
+2026-12-26T13:07:13 INFO  cart health ok
+2026-12-26T13:07:25 INFO  cart health ok
+2026-12-26T13:07:26 INFO  cart job done id=3754
+2026-12-26T13:07:31 INFO  cart cache hit key=1257
+2026-12-26T13:07:32 INFO  cart job done id=4623
+2026-12-26T13:07:36 INFO  cart request ok path=/orders ms=39
+2026-12-26T13:07:39 INFO  cart health ok
+2026-12-26T13:07:43 INFO  cart cache hit key=2754
+2026-12-26T13:07:44 INFO  cart health ok
+2026-12-26T13:07:45 INFO  cart request ok path=/cart ms=149
+2026-12-26T13:07:46 INFO  cart health ok
+2026-12-26T13:07:47 INFO  cart cache hit key=3419
+2026-12-26T13:07:49 INFO  cart request ok path=/cart ms=116
+2026-12-26T13:08:05 INFO  cart request ok path=/orders ms=132
+2026-12-26T13:08:09 INFO  cart cache hit key=8102
+2026-12-26T13:08:10 INFO  cart request ok path=/orders ms=95
+2026-12-26T13:08:11 INFO  cart cache hit key=5928
+2026-12-26T13:08:13 INFO  cart request ok path=/cart ms=20
+2026-12-26T13:08:14 INFO  cart job done id=3487
+2026-12-26T13:08:17 INFO  cart job done id=6946
+2026-12-26T13:08:17 INFO  cart request ok path=/cart ms=160
+2026-12-26T13:08:18 INFO  cart cache hit key=5206
+2026-12-26T13:08:23 INFO  cart health ok
+2026-12-26T13:08:25 INFO  cart job done id=5131
+2026-12-26T13:08:27 INFO  cart health ok
+2026-12-26T13:08:30 INFO  cart request ok path=/me ms=179
+2026-12-26T13:08:34 INFO  cart request ok path=/items ms=139
+2026-12-26T13:08:34 INFO  cart cache hit key=8894
+2026-12-26T13:08:37 INFO  cart job done id=2228
+2026-12-26T13:08:40 INFO  cart job done id=2346
+2026-12-26T13:08:41 INFO  cart cache hit key=8398
+2026-12-26T13:08:44 INFO  cart job done id=5718
+2026-12-26T13:08:44 INFO  cart job done id=2897
+2026-12-26T13:08:44 INFO  cart cache hit key=5998
+2026-12-26T13:08:47 INFO  cart job done id=5518
+2026-12-26T13:08:48 INFO  cart request ok path=/orders ms=168
+2026-12-26T13:08:50 INFO  cart request ok path=/cart ms=126
+2026-12-26T13:08:55 INFO  cart job done id=6894
+2026-12-26T13:08:58 INFO  cart job done id=3089
+2026-12-26T13:09:05 INFO  cart request ok path=/items ms=95
+2026-12-26T13:09:06 INFO  cart cache hit key=9761
+2026-12-26T13:09:10 INFO  cart request ok path=/me ms=124
+2026-12-26T13:09:11 INFO  cart job done id=6389
+2026-12-26T13:09:14 INFO  cart request ok path=/items ms=51
+2026-12-26T13:09:17 INFO  cart request ok path=/orders ms=36
+2026-12-26T13:09:18 INFO  cart health ok
+2026-12-26T13:09:24 INFO  cart request ok path=/cart ms=105
+2026-12-26T13:09:25 INFO  cart request ok path=/cart ms=8
+2026-12-26T13:09:26 INFO  cart request ok path=/cart ms=5
+2026-12-26T13:09:27 INFO  cart job done id=7213
+2026-12-26T13:09:27 INFO  cart request ok path=/items ms=47
+2026-12-26T13:09:29 INFO  cart health ok
+2026-12-26T13:09:29 INFO  cart request ok path=/items ms=161
+2026-12-26T13:09:32 INFO  cart request ok path=/me ms=27
+2026-12-26T13:09:34 INFO  cart job done id=9291
+2026-12-26T13:09:38 INFO  cart health ok
+2026-12-26T13:09:41 INFO  cart request ok path=/items ms=9
+2026-12-26T13:09:42 INFO  cart request ok path=/items ms=140
+2026-12-26T13:09:42 INFO  cart request ok path=/orders ms=114
+2026-12-26T13:09:45 INFO  cart request ok path=/items ms=12
+2026-12-26T13:09:48 INFO  cart request ok path=/me ms=128
+2026-12-26T13:09:49 INFO  cart health ok
+2026-12-26T13:09:51 INFO  cart request ok path=/items ms=76
+2026-12-26T13:09:51 INFO  cart job done id=4256
+2026-12-26T13:09:52 INFO  cart health ok
+2026-12-26T13:09:52 INFO  cart job done id=5467
+2026-12-26T13:09:52 INFO  cart health ok
+2026-12-26T13:09:55 INFO  cart request ok path=/me ms=115
+2026-12-26T13:10:02 INFO  cart cache hit key=1137
+2026-12-26T13:10:03 INFO  cart request ok path=/items ms=72
+2026-12-26T13:10:05 INFO  cart cache hit key=2030
+2026-12-26T13:10:06 INFO  cart cache hit key=8846
+2026-12-26T13:10:13 INFO  cart request ok path=/items ms=17
+2026-12-26T13:10:13 INFO  cart health ok
+2026-12-26T13:10:14 INFO  cart job done id=2770
+2026-12-26T13:10:17 INFO  cart job done id=9336
+2026-12-26T13:10:19 INFO  cart request ok path=/me ms=169
+2026-12-26T13:10:19 INFO  cart cache hit key=3069
+2026-12-26T13:10:20 INFO  cart cache hit key=9373
+2026-12-26T13:10:20 INFO  cart cache hit key=3307
+2026-12-26T13:10:28 INFO  cart job done id=8570
+2026-12-26T13:10:30 INFO  cart health ok
+2026-12-26T13:10:31 INFO  cart job done id=4057
+2026-12-26T13:10:32 INFO  cart request ok path=/items ms=91
+2026-12-26T13:10:32 INFO  cart cache hit key=5573
+2026-12-26T13:10:34 INFO  cart request ok path=/orders ms=13
+2026-12-26T13:10:34 INFO  cart request ok path=/me ms=38
+2026-12-26T13:10:35 INFO  cart request ok path=/orders ms=67
+2026-12-26T13:10:36 INFO  cart cache hit key=1711
+2026-12-26T13:10:38 INFO  cart request ok path=/items ms=93
+2026-12-26T13:10:40 INFO  cart job done id=7649
+2026-12-26T13:10:44 INFO  cart job done id=5573
+2026-12-26T13:10:45 INFO  cart job done id=5100
+2026-12-26T13:10:48 INFO  cart request ok path=/items ms=126
+2026-12-26T13:10:49 INFO  cart request ok path=/items ms=70
+2026-12-26T13:10:51 INFO  cart health ok
+2026-12-26T13:10:53 INFO  cart request ok path=/items ms=25
+2026-12-26T13:10:54 INFO  cart request ok path=/orders ms=96
+2026-12-26T13:10:54 INFO  cart cache hit key=3107
+2026-12-26T13:10:57 INFO  cart cache hit key=3227
+2026-12-26T13:10:58 INFO  cart health ok
+2026-12-26T13:10:58 INFO  cart health ok
+2026-12-26T13:11:03 INFO  cart job done id=7878
+2026-12-26T13:11:06 INFO  cart health ok
+2026-12-26T13:11:12 INFO  cart job done id=5321
+2026-12-26T13:11:17 INFO  cart health ok
+2026-12-26T13:11:24 INFO  cart request ok path=/items ms=3
+2026-12-26T13:11:27 INFO  cart request ok path=/items ms=34
+2026-12-26T13:11:31 INFO  cart request ok path=/items ms=40
+2026-12-26T13:11:34 INFO  cart cache hit key=3328
+2026-12-26T13:11:35 INFO  cart request ok path=/cart ms=163
+2026-12-26T13:11:36 INFO  cart job done id=9697
+2026-12-26T13:11:41 INFO  cart cache hit key=2744
+2026-12-26T13:11:42 INFO  cart request ok path=/me ms=172
+2026-12-26T13:11:51 INFO  cart job done id=7615
+2026-12-26T13:11:52 INFO  cart request ok path=/items ms=175
+2026-12-26T13:11:53 INFO  cart job done id=2801
+2026-12-26T13:11:56 INFO  cart request ok path=/cart ms=180
+2026-12-26T13:11:57 INFO  cart request ok path=/items ms=43
+2026-12-26T13:11:59 INFO  cart health ok
+2026-12-26T13:12:05 INFO  cart health ok
+2026-12-26T13:12:11 INFO  cart health ok
+2026-12-26T13:12:12 INFO  cart request ok path=/items ms=146
+2026-12-26T13:12:13 INFO  cart request ok path=/items ms=135
+2026-12-26T13:12:14 INFO  cart request ok path=/orders ms=93
+2026-12-26T13:12:14 INFO  cart health ok
+2026-12-26T13:12:22 INFO  cart job done id=3492
+2026-12-26T13:12:22 INFO  cart health ok
+2026-12-26T13:12:23 INFO  cart health ok
+2026-12-26T13:12:27 INFO  cart job done id=7684
+2026-12-26T13:12:28 INFO  cart job done id=8151
+2026-12-26T13:12:29 INFO  cart request ok path=/orders ms=133
+2026-12-26T13:12:35 INFO  cart cache hit key=9088
+2026-12-26T13:12:36 INFO  cart job done id=3167
+2026-12-26T13:12:41 INFO  cart request ok path=/cart ms=150
+2026-12-26T13:12:42 INFO  cart request ok path=/orders ms=161
+2026-12-26T13:12:47 INFO  cart health ok
+2026-12-26T13:12:52 INFO  cart cache hit key=2592
+2026-12-26T13:12:53 INFO  cart cache hit key=3665
+2026-12-26T13:12:53 INFO  cart request ok path=/cart ms=33
+2026-12-26T13:12:53 INFO  cart job done id=2972
+2026-12-26T13:12:57 INFO  cart request ok path=/cart ms=15
+2026-12-26T13:13:06 INFO  cart health ok
+2026-12-26T13:13:12 INFO  cart request ok path=/orders ms=161
+2026-12-26T13:13:13 INFO  cart job done id=1294
+2026-12-26T13:13:16 INFO  cart job done id=8463
+2026-12-26T13:13:18 INFO  cart request ok path=/cart ms=109
+2026-12-26T13:13:18 INFO  cart health ok
+2026-12-26T13:13:24 INFO  cart job done id=9726
+2026-12-26T13:13:28 INFO  cart request ok path=/me ms=71
+2026-12-26T13:13:31 INFO  cart request ok path=/orders ms=16
+2026-12-26T13:13:40 INFO  cart cache hit key=9258
+2026-12-26T13:13:40 INFO  cart request ok path=/orders ms=28
+2026-12-26T13:13:41 INFO  cart job done id=4610
+2026-12-26T13:13:45 INFO  cart job done id=5498
+2026-12-26T13:13:45 INFO  cart job done id=9766
+2026-12-26T13:13:45 INFO  cart health ok
+2026-12-26T13:13:55 INFO  cart request ok path=/items ms=30
+2026-12-26T13:13:57 INFO  cart request ok path=/items ms=175
+2026-12-26T13:14:01 INFO  cart request ok path=/cart ms=133
+2026-12-26T13:14:04 INFO  cart job done id=7848
+2026-12-26T13:14:05 INFO  cart request ok path=/orders ms=78
+2026-12-26T13:14:09 INFO  cart job done id=6261
+2026-12-26T13:14:09 INFO  cart request ok path=/me ms=26
+2026-12-26T13:14:14 INFO  cart job done id=3908
+2026-12-26T13:14:14 INFO  cart request ok path=/me ms=4
+2026-12-26T13:14:14 INFO  cart request ok path=/me ms=53
+2026-12-26T13:14:23 INFO  cart health ok
+2026-12-26T13:14:30 INFO  cart request ok path=/items ms=29
+2026-12-26T13:14:31 INFO  cart health ok
+2026-12-26T13:14:36 INFO  cart request ok path=/me ms=102
+2026-12-26T13:14:38 INFO  cart health ok
+2026-12-26T13:14:38 INFO  cart cache hit key=3014
+2026-12-26T13:14:39 INFO  cart request ok path=/orders ms=175
+2026-12-26T13:14:41 INFO  cart health ok
+2026-12-26T13:14:44 INFO  cart health ok
+2026-12-26T13:14:45 INFO  cart cache hit key=4291
+2026-12-26T13:14:45 INFO  cart health ok
+2026-12-26T13:14:50 INFO  cart request ok path=/me ms=15
+2026-12-26T13:14:50 INFO  cart health ok
+2026-12-26T13:14:52 INFO  cart cache hit key=4919
+2026-12-26T13:14:56 INFO  cart job done id=8543
+2026-12-26T13:14:58 INFO  cart request ok path=/orders ms=40
+2026-12-26T13:15:01 INFO  cart cache hit key=4666
+2026-12-26T13:15:03 INFO  cart job done id=4028
+2026-12-26T13:15:03 INFO  cart cache hit key=5416
+2026-12-26T13:15:05 INFO  cart request ok path=/orders ms=25
+2026-12-26T13:15:09 INFO  cart job done id=3331
+2026-12-26T13:15:14 INFO  cart cache hit key=4400
+2026-12-26T13:15:20 INFO  cart job done id=6839
+2026-12-26T13:15:21 INFO  cart request ok path=/items ms=30
+2026-12-26T13:15:28 INFO  cart job done id=1267
+2026-12-26T13:15:32 INFO  cart request ok path=/items ms=133
+2026-12-26T13:15:34 INFO  cart request ok path=/me ms=38
+2026-12-26T13:15:38 INFO  cart request ok path=/cart ms=89
+2026-12-26T13:15:42 INFO  cart health ok
+2026-12-26T13:15:43 INFO  cart request ok path=/me ms=92
+2026-12-26T13:15:47 INFO  cart request ok path=/items ms=5
+2026-12-26T13:15:50 INFO  cart health ok
+2026-12-26T13:15:51 INFO  cart job done id=7584
+2026-12-26T13:15:55 INFO  cart request ok path=/orders ms=98
+2026-12-26T13:15:56 INFO  cart request ok path=/cart ms=159
+2026-12-26T13:15:57 INFO  cart cache hit key=6900
+2026-12-26T13:15:58 INFO  cart health ok
+2026-12-26T13:15:58 INFO  cart cache hit key=3472
+2026-12-26T13:16:00 INFO  cart health ok
+2026-12-26T13:16:04 INFO  cart cache hit key=2796
+2026-12-26T13:16:05 INFO  cart job done id=7846
+2026-12-26T13:16:08 INFO  cart cache hit key=5336
+2026-12-26T13:16:09 INFO  cart request ok path=/orders ms=119
+2026-12-26T13:16:16 INFO  cart job done id=1856
+2026-12-26T13:16:16 INFO  cart health ok
+2026-12-26T13:16:17 INFO  cart health ok
+2026-12-26T13:16:18 INFO  cart cache hit key=6386
+2026-12-26T13:16:18 INFO  cart health ok
+2026-12-26T13:16:19 INFO  cart job done id=5755
+2026-12-26T13:16:19 INFO  cart request ok path=/items ms=114
+2026-12-26T13:16:20 INFO  cart request ok path=/items ms=6
+2026-12-26T13:16:20 INFO  cart job done id=1418
+2026-12-26T13:16:20 INFO  cart job done id=5143
+2026-12-26T13:16:22 INFO  cart cache hit key=2896
+2026-12-26T13:16:25 INFO  cart cache hit key=6350
+2026-12-26T13:16:26 INFO  cart cache hit key=6474
+2026-12-26T13:16:26 INFO  cart health ok
+2026-12-26T13:16:31 INFO  cart request ok path=/me ms=13
+2026-12-26T13:16:33 INFO  cart cache hit key=3319
+2026-12-26T13:16:35 INFO  cart request ok path=/cart ms=39
+2026-12-26T13:16:43 INFO  cart job done id=2375
+2026-12-26T13:16:46 INFO  cart job done id=6034
+2026-12-26T13:16:48 INFO  cart job done id=1316
+2026-12-26T13:16:50 INFO  cart request ok path=/items ms=127
+2026-12-26T13:16:54 INFO  cart request ok path=/cart ms=119
+2026-12-26T13:16:57 INFO  cart request ok path=/cart ms=178
+2026-12-26T13:16:57 INFO  cart cache hit key=8106
+2026-12-26T13:17:00 INFO  cart cache hit key=7451
+2026-12-26T13:17:18 INFO  cart job done id=6489
+2026-12-26T13:17:21 INFO  cart cache hit key=7437
+2026-12-26T13:17:22 INFO  cart job done id=8406
+2026-12-26T13:17:24 INFO  cart request ok path=/orders ms=159
+2026-12-26T13:17:28 INFO  cart request ok path=/cart ms=97
+2026-12-26T13:17:31 INFO  cart job done id=7977
+2026-12-26T13:17:33 INFO  cart health ok
+2026-12-26T13:17:33 INFO  cart job done id=4248
+2026-12-26T13:17:38 INFO  cart health ok
+2026-12-26T13:17:40 INFO  cart cache hit key=5532
+2026-12-26T13:17:42 INFO  cart request ok path=/items ms=120
+2026-12-26T13:17:43 INFO  cart request ok path=/cart ms=175
+2026-12-26T13:17:43 INFO  cart request ok path=/cart ms=59
+2026-12-26T13:17:45 INFO  cart request ok path=/orders ms=143
+2026-12-26T13:17:46 INFO  cart request ok path=/orders ms=144
+2026-12-26T13:17:48 INFO  cart request ok path=/orders ms=84
+2026-12-26T13:17:48 INFO  cart request ok path=/cart ms=146
+2026-12-26T13:17:49 INFO  cart health ok
+2026-12-26T13:17:51 INFO  cart job done id=2101
+2026-12-26T13:17:51 INFO  cart cache hit key=6029
+2026-12-26T13:17:52 INFO  cart cache hit key=3227
+2026-12-26T13:18:00 INFO  cart job done id=3296
+2026-12-26T13:18:03 INFO  cart cache hit key=1652
+2026-12-26T13:18:07 INFO  cart request ok path=/me ms=65
+2026-12-26T13:18:07 INFO  cart job done id=9798
+2026-12-26T13:18:09 INFO  cart request ok path=/items ms=148
+2026-12-26T13:18:12 INFO  cart request ok path=/items ms=150
+2026-12-26T13:18:17 INFO  cart cache hit key=1072
+2026-12-26T13:18:17 INFO  cart request ok path=/orders ms=26
+2026-12-26T13:18:18 INFO  cart job done id=6273
+2026-12-26T13:18:26 INFO  cart request ok path=/orders ms=128
+2026-12-26T13:18:28 INFO  cart cache hit key=8084
+2026-12-26T13:18:29 INFO  cart cache hit key=3644
+2026-12-26T13:18:29 INFO  cart health ok
+2026-12-26T13:18:29 INFO  cart job done id=5006
+2026-12-26T13:18:29 INFO  cart request ok path=/items ms=16
+2026-12-26T13:18:31 INFO  cart request ok path=/items ms=117
+2026-12-26T13:18:33 INFO  cart cache hit key=9139
+2026-12-26T13:18:34 INFO  cart request ok path=/orders ms=77
+2026-12-26T13:18:37 INFO  cart job done id=1482
+2026-12-26T13:18:40 INFO  cart job done id=8390
+2026-12-26T13:18:41 INFO  cart job done id=3422
+2026-12-26T13:18:46 INFO  cart request ok path=/items ms=8
+2026-12-26T13:18:46 INFO  cart job done id=2816
+2026-12-26T13:18:49 INFO  cart request ok path=/cart ms=44
+2026-12-26T13:18:55 INFO  cart cache hit key=1028
+2026-12-26T13:18:59 INFO  cart health ok
+2026-12-26T13:19:07 INFO  cart cache hit key=1725
+2026-12-26T13:19:08 INFO  cart health ok
+2026-12-26T13:19:10 INFO  cart request ok path=/orders ms=81
+2026-12-26T13:19:14 INFO  cart health ok
+2026-12-26T13:19:16 INFO  cart health ok
+2026-12-26T13:19:18 INFO  cart job done id=1780
+2026-12-26T13:19:19 INFO  cart cache hit key=4892
+2026-12-26T13:19:19 INFO  cart job done id=5706
+2026-12-26T13:19:25 INFO  cart cache hit key=9318
+2026-12-26T13:19:25 INFO  cart request ok path=/cart ms=53
+2026-12-26T13:19:30 INFO  cart request ok path=/me ms=92
+2026-12-26T13:19:35 INFO  cart job done id=6281
+2026-12-26T13:19:38 INFO  cart request ok path=/me ms=19
+2026-12-26T13:19:39 INFO  cart request ok path=/cart ms=161
+2026-12-26T13:19:40 INFO  cart request ok path=/items ms=129
+2026-12-26T13:19:51 INFO  cart cache hit key=3219
+2026-12-26T13:19:52 INFO  cart cache hit key=7339
+2026-12-26T13:19:55 INFO  cart request ok path=/me ms=109
+2026-12-26T13:19:55 INFO  cart request ok path=/orders ms=96
+2026-12-26T13:20:02 INFO  cart request ok path=/orders ms=85
+2026-12-26T13:20:07 INFO  cart request ok path=/items ms=111
+2026-12-26T13:20:08 INFO  cart request ok path=/cart ms=154
+2026-12-26T13:20:08 INFO  cart cache hit key=9463
+2026-12-26T13:20:10 INFO  cart health ok
+2026-12-26T13:20:12 INFO  cart cache hit key=1605
+2026-12-26T13:20:14 INFO  cart request ok path=/me ms=160
+2026-12-26T13:20:15 INFO  cart job done id=7269
+2026-12-26T13:20:19 INFO  cart health ok
+2026-12-26T13:20:20 INFO  cart health ok
+2026-12-26T13:20:21 INFO  cart cache hit key=1411
+2026-12-26T13:20:22 INFO  cart cache hit key=2992
+2026-12-26T13:20:27 INFO  cart request ok path=/cart ms=106
+2026-12-26T13:20:29 INFO  cart request ok path=/items ms=179
+2026-12-26T13:20:29 INFO  cart request ok path=/me ms=120
+2026-12-26T13:20:35 INFO  cart cache hit key=7569
+2026-12-26T13:20:35 INFO  cart health ok
+2026-12-26T13:20:36 INFO  cart request ok path=/orders ms=126
+2026-12-26T13:20:42 INFO  cart job done id=3704
+2026-12-26T13:20:47 INFO  cart request ok path=/me ms=18
+2026-12-26T13:20:51 INFO  cart cache hit key=6822
+2026-12-26T13:20:54 INFO  cart job done id=8728
+2026-12-26T13:20:59 INFO  cart request ok path=/cart ms=41
+2026-12-26T13:21:13 INFO  cart health ok
+2026-12-26T13:21:17 INFO  cart cache hit key=2264
+2026-12-26T13:21:23 INFO  cart request ok path=/items ms=17
+2026-12-26T13:21:27 INFO  cart job done id=2967
+2026-12-26T13:21:28 INFO  cart job done id=3684
+2026-12-26T13:21:36 INFO  cart request ok path=/orders ms=180
+2026-12-26T13:21:48 INFO  cart health ok
+2026-12-26T13:21:57 INFO  cart health ok
+2026-12-26T13:21:58 INFO  cart cache hit key=8781
+2026-12-26T13:22:00 INFO  cart job done id=7734
+2026-12-26T13:22:00 INFO  cart job done id=6180
+2026-12-26T13:22:02 INFO  cart cache hit key=4656
+2026-12-26T13:22:02 INFO  cart cache hit key=7529
+2026-12-26T13:22:06 INFO  cart request ok path=/me ms=149
+2026-12-26T13:22:07 INFO  cart request ok path=/me ms=20
+2026-12-26T13:22:13 INFO  cart cache hit key=1064
+2026-12-26T13:22:15 INFO  cart health ok
+2026-12-26T13:22:20 INFO  cart cache hit key=3309
+2026-12-26T13:22:25 INFO  cart health ok
+2026-12-26T13:22:26 INFO  cart request ok path=/me ms=18
+2026-12-26T13:22:29 INFO  cart request ok path=/cart ms=124
+2026-12-26T13:22:32 INFO  cart request ok path=/me ms=107
+2026-12-26T13:22:37 INFO  cart cache hit key=6777
+2026-12-26T13:22:38 INFO  cart cache hit key=9785
+2026-12-26T13:22:40 INFO  cart job done id=1865
+2026-12-26T13:22:40 INFO  cart cache hit key=9140
+2026-12-26T13:22:40 INFO  cart cache hit key=4415
+2026-12-26T13:22:41 INFO  cart job done id=5824
+2026-12-26T13:22:42 INFO  cart cache hit key=6197
+2026-12-26T13:22:47 INFO  cart request ok path=/items ms=142
+2026-12-26T13:22:48 INFO  cart job done id=6111
+2026-12-26T13:22:48 INFO  cart job done id=6950
+2026-12-26T13:22:50 INFO  cart request ok path=/me ms=99
+2026-12-26T13:22:54 INFO  cart health ok
+2026-12-26T13:22:57 INFO  cart job done id=7021
+2026-12-26T13:23:03 INFO  cart request ok path=/items ms=132
+2026-12-26T13:23:05 INFO  cart job done id=9652
+2026-12-26T13:23:05 INFO  cart request ok path=/orders ms=109
+2026-12-26T13:23:09 INFO  cart health ok
+2026-12-26T13:23:19 INFO  cart cache hit key=4621
+2026-12-26T13:23:21 INFO  cart request ok path=/me ms=78
+2026-12-26T13:23:22 INFO  cart cache hit key=7760
+2026-12-26T13:23:32 INFO  cart job done id=1622
+2026-12-26T13:23:34 INFO  cart request ok path=/items ms=89
+2026-12-26T13:23:35 INFO  cart cache hit key=5707
+2026-12-26T13:23:40 INFO  cart request ok path=/orders ms=156
+2026-12-26T13:23:50 INFO  cart health ok
+2026-12-26T13:23:51 INFO  cart request ok path=/me ms=161
+2026-12-26T13:24:01 INFO  cart health ok
+2026-12-26T13:24:01 INFO  cart cache hit key=5328
+2026-12-26T13:24:04 INFO  cart job done id=6944
+2026-12-26T13:24:05 INFO  cart health ok
+2026-12-26T13:24:09 INFO  cart cache hit key=1416
+2026-12-26T13:24:11 INFO  cart request ok path=/items ms=60
+2026-12-26T13:24:11 INFO  cart request ok path=/orders ms=49
+2026-12-26T13:24:13 INFO  cart request ok path=/cart ms=83
+2026-12-26T13:24:16 INFO  cart job done id=6710
+2026-12-26T13:24:17 INFO  cart cache hit key=5254
+2026-12-26T13:24:17 INFO  cart job done id=2920
+2026-12-26T13:24:36 INFO  cart health ok
+2026-12-26T13:24:37 INFO  cart cache hit key=8947
+2026-12-26T13:24:44 INFO  cart job done id=4537
+2026-12-26T13:24:45 INFO  cart job done id=3176
+2026-12-26T13:24:48 INFO  cart health ok
+2026-12-26T13:24:49 INFO  cart job done id=5650
+2026-12-26T13:24:51 INFO  cart request ok path=/orders ms=161
+2026-12-26T13:25:00 INFO  cart request ok path=/me ms=26
+2026-12-26T13:25:01 INFO  cart request ok path=/cart ms=149
+2026-12-26T13:25:02 INFO  cart request ok path=/items ms=154
+2026-12-26T13:25:05 INFO  cart request ok path=/items ms=72
+2026-12-26T13:25:09 INFO  cart cache hit key=8208
+2026-12-26T13:25:11 INFO  cart health ok
+2026-12-26T13:25:11 INFO  cart job done id=8436
+2026-12-26T13:25:19 INFO  cart request ok path=/me ms=36
+2026-12-26T13:25:20 INFO  cart health ok
+2026-12-26T13:25:23 INFO  cart job done id=3168
+2026-12-26T13:25:29 INFO  cart request ok path=/items ms=52
+2026-12-26T13:25:32 INFO  cart cache hit key=7636
+2026-12-26T13:25:33 INFO  cart job done id=2374
+2026-12-26T13:25:37 INFO  cart health ok
+2026-12-26T13:25:38 INFO  cart job done id=4102
+2026-12-26T13:25:40 INFO  cart job done id=8834
+2026-12-26T13:25:43 INFO  cart job done id=9131
+2026-12-26T13:25:50 INFO  cart request ok path=/me ms=31
+2026-12-26T13:25:51 INFO  cart job done id=1111
+2026-12-26T13:26:01 INFO  cart request ok path=/cart ms=45
+2026-12-26T13:26:02 INFO  cart job done id=7928
+2026-12-26T13:26:03 INFO  cart job done id=4717
+2026-12-26T13:26:07 INFO  cart request ok path=/cart ms=166
+2026-12-26T13:26:18 INFO  cart health ok
+2026-12-26T13:26:21 INFO  cart job done id=9991
+2026-12-26T13:26:23 INFO  cart request ok path=/items ms=86
+2026-12-26T13:26:30 INFO  cart request ok path=/me ms=22
+2026-12-26T13:26:31 INFO  cart job done id=3833
+2026-12-26T13:26:32 INFO  cart request ok path=/orders ms=49
+2026-12-26T13:26:36 INFO  cart request ok path=/me ms=168
+2026-12-26T13:26:50 INFO  cart job done id=6180
+2026-12-26T13:26:57 INFO  cart health ok
+2026-12-26T13:26:58 INFO  cart cache hit key=3288
+2026-12-26T13:27:00 INFO  cart cache hit key=8350
+2026-12-26T13:27:00 INFO  cart job done id=1154
+2026-12-26T13:27:00 INFO  cart cache hit key=6969
+2026-12-26T13:27:03 INFO  cart cache hit key=5864
+2026-12-26T13:27:05 INFO  cart cache hit key=5512
+2026-12-26T13:27:07 INFO  cart health ok
+2026-12-26T13:27:15 INFO  cart health ok
+2026-12-26T13:27:20 INFO  cart request ok path=/orders ms=172
+2026-12-26T13:27:25 INFO  cart request ok path=/orders ms=56
+2026-12-26T13:27:31 INFO  cart request ok path=/orders ms=180
+2026-12-26T13:27:32 INFO  cart request ok path=/me ms=111
+2026-12-26T13:27:35 INFO  cart health ok
+2026-12-26T13:27:43 INFO  cart job done id=4751
+2026-12-26T13:27:48 INFO  cart job done id=9461
+2026-12-26T13:27:48 INFO  cart request ok path=/items ms=141
+2026-12-26T13:27:49 INFO  cart health ok
+2026-12-26T13:27:54 INFO  cart request ok path=/orders ms=27
+2026-12-26T13:27:55 INFO  cart request ok path=/cart ms=168
+2026-12-26T13:27:56 INFO  cart request ok path=/items ms=155
+2026-12-26T13:27:56 INFO  cart request ok path=/items ms=55
+2026-12-26T13:27:57 INFO  cart cache hit key=3343
+2026-12-26T13:27:57 INFO  cart request ok path=/items ms=31
+2026-12-26T13:27:58 INFO  cart job done id=1432
+2026-12-26T13:28:00 INFO  cart request ok path=/me ms=134
+2026-12-26T13:28:02 INFO  cart request ok path=/me ms=31
+2026-12-26T13:28:02 INFO  cart request ok path=/items ms=65
+2026-12-26T13:28:03 INFO  cart health ok
+2026-12-26T13:28:06 INFO  cart cache hit key=7972
+2026-12-26T13:28:06 INFO  cart job done id=4410
+2026-12-26T13:28:07 INFO  cart cache hit key=3248
+2026-12-26T13:28:15 INFO  cart health ok
+2026-12-26T13:28:16 INFO  cart request ok path=/me ms=64
+2026-12-26T13:28:18 INFO  cart request ok path=/items ms=136
+2026-12-26T13:28:21 INFO  cart health ok
+2026-12-26T13:28:30 INFO  cart request ok path=/cart ms=80
+2026-12-26T13:28:32 INFO  cart request ok path=/cart ms=22
+2026-12-26T13:28:32 INFO  cart request ok path=/me ms=152
+2026-12-26T13:28:33 INFO  cart cache hit key=8726
+2026-12-26T13:28:33 INFO  cart request ok path=/cart ms=28
+2026-12-26T13:28:34 INFO  cart cache hit key=7223
+2026-12-26T13:28:39 INFO  cart job done id=4463
+2026-12-26T13:28:40 INFO  cart request ok path=/items ms=122
+2026-12-26T13:28:41 INFO  cart job done id=8495
+2026-12-26T13:28:43 INFO  cart health ok
+2026-12-26T13:28:44 INFO  cart job done id=6776
+2026-12-26T13:28:47 INFO  cart request ok path=/cart ms=159
+2026-12-26T13:28:48 INFO  cart request ok path=/me ms=180
+2026-12-26T13:28:50 INFO  cart cache hit key=3343
+2026-12-26T13:28:55 INFO  cart request ok path=/me ms=59
+2026-12-26T13:28:58 INFO  cart health ok
+2026-12-26T13:28:59 INFO  cart request ok path=/orders ms=153
+2026-12-26T13:29:00 INFO  cart health ok
+2026-12-26T13:29:01 INFO  cart job done id=2478
+2026-12-26T13:29:02 INFO  cart request ok path=/cart ms=94
+2026-12-26T13:29:08 INFO  cart request ok path=/me ms=20
+2026-12-26T13:29:12 INFO  cart cache hit key=5768
+2026-12-26T13:29:21 INFO  cart health ok
+2026-12-26T13:29:24 INFO  cart request ok path=/items ms=11
+2026-12-26T13:29:29 INFO  cart job done id=2156
+2026-12-26T13:29:30 INFO  cart health ok
+2026-12-26T13:29:30 INFO  cart request ok path=/cart ms=62
+2026-12-26T13:29:33 INFO  cart request ok path=/me ms=152
+2026-12-26T13:29:34 INFO  cart health ok
+2026-12-26T13:29:37 INFO  cart job done id=6519
+2026-12-26T13:29:38 INFO  cart health ok
+2026-12-26T13:29:42 INFO  cart job done id=4670
+2026-12-26T13:29:43 INFO  cart cache hit key=4639
+2026-12-26T13:29:44 INFO  cart job done id=3612
+2026-12-26T13:29:44 INFO  cart request ok path=/me ms=144
+2026-12-26T13:29:51 INFO  cart job done id=1962
+2026-12-26T13:29:51 INFO  cart job done id=5131
+2026-12-26T13:29:53 INFO  cart health ok
+2026-12-26T13:29:54 INFO  cart request ok path=/cart ms=12
+2026-12-26T13:29:58 INFO  cart job done id=6846
+2026-12-26T13:29:59 INFO  cart request ok path=/cart ms=22
+2026-12-26T13:29:59 INFO  cart cache hit key=1392
+2026-12-26T13:30:04 INFO  cart cache hit key=1643
+2026-12-26T13:30:04 INFO  cart request ok path=/cart ms=112
+2026-12-26T13:30:05 INFO  cart job done id=8642
+2026-12-26T13:30:09 INFO  cart request ok path=/cart ms=47
+2026-12-26T13:30:10 INFO  cart job done id=3848
+2026-12-26T13:30:11 INFO  cart request ok path=/me ms=109
+2026-12-26T13:30:15 INFO  cart request ok path=/orders ms=119
+2026-12-26T13:30:16 INFO  cart cache hit key=5758
+2026-12-26T13:30:17 INFO  cart health ok
+2026-12-26T13:30:26 INFO  cart request ok path=/cart ms=65
+2026-12-26T13:30:33 INFO  cart request ok path=/cart ms=131
+2026-12-26T13:30:35 INFO  cart job done id=2076
+2026-12-26T13:30:36 INFO  cart request ok path=/me ms=19
+2026-12-26T13:30:38 INFO  cart request ok path=/orders ms=93
+2026-12-26T13:30:48 INFO  cart job done id=5747
+2026-12-26T13:30:52 INFO  cart job done id=2858
+2026-12-26T13:30:52 INFO  cart health ok
+2026-12-26T13:30:55 INFO  cart request ok path=/cart ms=59
+2026-12-26T13:30:57 INFO  cart request ok path=/me ms=16
+2026-12-26T13:30:59 INFO  cart health ok
+2026-12-26T13:31:00 INFO  cart health ok
+2026-12-26T13:31:01 INFO  cart job done id=7449
+2026-12-26T13:31:08 INFO  cart request ok path=/orders ms=56
+2026-12-26T13:31:08 INFO  cart health ok
+2026-12-26T13:31:09 INFO  cart job done id=2370
+2026-12-26T13:31:10 INFO  cart cache hit key=2251
+2026-12-26T13:31:12 INFO  cart request ok path=/items ms=120
+2026-12-26T13:31:12 INFO  cart cache hit key=9061
+2026-12-26T13:31:13 INFO  cart job done id=2197
+2026-12-26T13:31:14 INFO  cart health ok
+2026-12-26T13:31:17 INFO  cart request ok path=/me ms=51
+2026-12-26T13:31:18 INFO  cart job done id=8884
+2026-12-26T13:31:18 INFO  cart health ok
+2026-12-26T13:31:21 INFO  cart cache hit key=3199
+2026-12-26T13:31:23 INFO  cart request ok path=/items ms=84
+2026-12-26T13:31:25 INFO  cart health ok
+2026-12-26T13:31:26 INFO  cart job done id=2930
+2026-12-26T13:31:32 INFO  cart cache hit key=8913
+2026-12-26T13:31:32 INFO  cart cache hit key=5830
+2026-12-26T13:31:35 INFO  cart request ok path=/items ms=167
+2026-12-26T13:31:35 INFO  cart job done id=4755
+2026-12-26T13:31:40 INFO  cart health ok
+2026-12-26T13:31:40 INFO  cart cache hit key=1810
+2026-12-26T13:31:45 INFO  cart health ok
+2026-12-26T13:31:46 INFO  cart job done id=4108
+2026-12-26T13:31:56 INFO  cart request ok path=/cart ms=24
+2026-12-26T13:31:58 INFO  cart health ok
+2026-12-26T13:31:59 INFO  cart cache hit key=5495
+2026-12-26T13:32:04 INFO  cart health ok
+2026-12-26T13:32:04 INFO  cart request ok path=/me ms=122
+2026-12-26T13:32:05 INFO  cart request ok path=/cart ms=70
+2026-12-26T13:32:10 INFO  cart request ok path=/me ms=130
+2026-12-26T13:32:10 INFO  cart cache hit key=7517
+2026-12-26T13:32:13 INFO  cart health ok
+2026-12-26T13:32:14 INFO  cart health ok
+2026-12-26T13:32:15 INFO  cart health ok
+2026-12-26T13:32:18 INFO  cart job done id=7629
+2026-12-26T13:32:19 INFO  cart health ok
+2026-12-26T13:32:31 INFO  cart job done id=8865
+2026-12-26T13:32:33 INFO  cart health ok
+2026-12-26T13:32:37 INFO  cart request ok path=/me ms=158
+2026-12-26T13:32:40 INFO  cart request ok path=/me ms=25
+2026-12-26T13:32:45 INFO  cart request ok path=/items ms=112
+2026-12-26T13:32:47 INFO  cart request ok path=/items ms=170
+2026-12-26T13:32:51 INFO  cart health ok
+2026-12-26T13:32:52 INFO  cart health ok
+2026-12-26T13:32:54 INFO  cart cache hit key=3849
+2026-12-26T13:32:56 INFO  cart request ok path=/me ms=144
+2026-12-26T13:32:56 INFO  cart health ok
+2026-12-26T13:32:57 INFO  cart job done id=2674
+2026-12-26T13:32:57 INFO  cart request ok path=/items ms=150
+2026-12-26T13:33:00 INFO  cart job done id=4982
+2026-12-26T13:33:03 INFO  cart job done id=1810
+2026-12-26T13:33:04 INFO  cart cache hit key=9352
+2026-12-26T13:33:06 INFO  cart health ok
+2026-12-26T13:33:09 INFO  cart cache hit key=7597
+2026-12-26T13:33:11 INFO  cart cache hit key=9816
+2026-12-26T13:33:15 INFO  cart request ok path=/items ms=50
+2026-12-26T13:33:17 INFO  cart job done id=8819
+2026-12-26T13:33:17 INFO  cart job done id=2393
+2026-12-26T13:33:19 INFO  cart health ok
+2026-12-26T13:33:19 INFO  cart cache hit key=3402
+2026-12-26T13:33:23 INFO  cart request ok path=/me ms=53
+2026-12-26T13:33:25 INFO  cart cache hit key=8693
+2026-12-26T13:33:25 INFO  cart request ok path=/orders ms=140
+2026-12-26T13:33:29 INFO  cart job done id=1161
+2026-12-26T13:33:30 INFO  cart health ok
+2026-12-26T13:33:36 INFO  cart request ok path=/items ms=77
+2026-12-26T13:33:45 INFO  cart health ok
+2026-12-26T13:34:01 INFO  cart request ok path=/orders ms=113
+2026-12-26T13:34:11 INFO  cart job done id=5385
+2026-12-26T13:34:11 INFO  cart request ok path=/cart ms=125
+2026-12-26T13:34:16 INFO  cart request ok path=/me ms=17
+2026-12-26T13:34:17 INFO  cart cache hit key=9042
+2026-12-26T13:34:20 INFO  cart cache hit key=1941
+2026-12-26T13:34:21 INFO  cart cache hit key=6629
+2026-12-26T13:34:21 INFO  cart health ok
+2026-12-26T13:34:24 INFO  cart cache hit key=6565
+2026-12-26T13:34:25 INFO  cart cache hit key=8853
+2026-12-26T13:34:28 INFO  cart health ok
+2026-12-26T13:34:31 INFO  cart request ok path=/me ms=8
+2026-12-26T13:34:32 INFO  cart job done id=2907
+2026-12-26T13:34:47 INFO  cart request ok path=/items ms=12
+2026-12-26T13:34:47 INFO  cart health ok
+2026-12-26T13:34:50 INFO  cart request ok path=/orders ms=63
+2026-12-26T13:34:51 INFO  cart request ok path=/cart ms=19
+2026-12-26T13:34:52 INFO  cart health ok
+2026-12-26T13:34:54 INFO  cart health ok
+2026-12-26T13:34:54 INFO  cart cache hit key=7340
+2026-12-26T13:34:55 INFO  cart job done id=1890
+2026-12-26T13:34:56 INFO  cart health ok
+2026-12-26T13:34:57 INFO  cart request ok path=/orders ms=28
+2026-12-26T13:35:00 INFO  cart cache hit key=3647
+2026-12-26T13:35:02 INFO  cart cache hit key=4482
+2026-12-26T13:35:05 INFO  cart health ok
+2026-12-26T13:35:09 INFO  cart request ok path=/items ms=33
+2026-12-26T13:35:12 INFO  cart request ok path=/orders ms=92
+2026-12-26T13:35:15 INFO  cart cache hit key=7960
+2026-12-26T13:35:17 INFO  cart request ok path=/me ms=177
+2026-12-26T13:35:20 INFO  cart job done id=3777
+2026-12-26T13:35:26 INFO  cart request ok path=/cart ms=132
+2026-12-26T13:35:30 INFO  cart job done id=2367
+2026-12-26T13:35:30 INFO  cart cache hit key=7625
+2026-12-26T13:35:33 INFO  cart cache hit key=3864
+2026-12-26T13:35:34 INFO  cart job done id=9135
+2026-12-26T13:35:38 INFO  cart request ok path=/items ms=94
+2026-12-26T13:35:48 INFO  cart job done id=1687
+2026-12-26T13:35:48 INFO  cart request ok path=/cart ms=157
+2026-12-26T13:35:51 INFO  cart health ok
+2026-12-26T13:35:51 INFO  cart request ok path=/items ms=46
+2026-12-26T13:35:55 INFO  cart job done id=1186
+2026-12-26T13:35:56 INFO  cart job done id=2001
+2026-12-26T13:36:01 INFO  cart request ok path=/items ms=148
+2026-12-26T13:36:02 INFO  cart request ok path=/orders ms=80
+2026-12-26T13:36:04 INFO  cart health ok
+2026-12-26T13:36:05 INFO  cart job done id=3501
+2026-12-26T13:36:06 INFO  cart cache hit key=9454
+2026-12-26T13:36:07 INFO  cart request ok path=/cart ms=56
+2026-12-26T13:36:07 INFO  cart cache hit key=3255
+2026-12-26T13:36:09 INFO  cart cache hit key=9246
+2026-12-26T13:36:13 INFO  cart job done id=4805
+2026-12-26T13:36:19 INFO  cart request ok path=/orders ms=148
+2026-12-26T13:36:21 INFO  cart health ok
+2026-12-26T13:36:29 INFO  cart cache hit key=5275
+2026-12-26T13:36:33 INFO  cart health ok
+2026-12-26T13:36:35 INFO  cart job done id=5475
+2026-12-26T13:36:36 INFO  cart cache hit key=2510
+2026-12-26T13:36:41 INFO  cart job done id=8403
+2026-12-26T13:36:41 INFO  cart health ok
+2026-12-26T13:36:48 INFO  cart request ok path=/cart ms=28
+2026-12-26T13:36:50 INFO  cart cache hit key=5082
+2026-12-26T13:36:53 INFO  cart request ok path=/cart ms=117
+2026-12-26T13:36:55 INFO  cart request ok path=/orders ms=147
+2026-12-26T13:36:56 INFO  cart cache hit key=5072
+2026-12-26T13:36:56 INFO  cart request ok path=/cart ms=65
+2026-12-26T13:36:57 INFO  cart job done id=9170
+2026-12-26T13:36:57 INFO  cart request ok path=/me ms=90
+2026-12-26T13:36:59 INFO  cart job done id=3270
+2026-12-26T13:37:02 INFO  cart health ok
+2026-12-26T13:37:08 INFO  cart cache hit key=9003
+2026-12-26T13:37:09 INFO  cart job done id=7555
+2026-12-26T13:37:09 INFO  cart job done id=2359
+2026-12-26T13:37:22 INFO  cart request ok path=/items ms=8
+2026-12-26T13:37:24 INFO  cart cache hit key=6686
+2026-12-26T13:37:25 INFO  cart request ok path=/orders ms=87
+2026-12-26T13:37:27 INFO  cart health ok
+2026-12-26T13:37:29 INFO  cart request ok path=/items ms=128
+2026-12-26T13:37:39 INFO  cart request ok path=/items ms=125
+2026-12-26T13:37:41 INFO  cart job done id=7148
+2026-12-26T13:37:46 INFO  cart job done id=8758
+2026-12-26T13:37:49 INFO  cart health ok
+2026-12-26T13:37:55 INFO  cart health ok
+2026-12-26T13:37:56 INFO  cart health ok
+2026-12-26T13:37:58 INFO  cart cache hit key=7207
+2026-12-26T13:37:58 INFO  cart job done id=2830
+2026-12-26T13:38:01 INFO  cart request ok path=/items ms=154
+2026-12-26T13:38:01 INFO  cart request ok path=/me ms=51
+2026-12-26T13:38:02 INFO  cart job done id=6807
+2026-12-26T13:38:02 INFO  cart cache hit key=7293
+2026-12-26T13:38:03 INFO  cart request ok path=/orders ms=82
+2026-12-26T13:38:05 INFO  cart health ok
+2026-12-26T13:38:07 INFO  cart job done id=8819
+2026-12-26T13:38:09 INFO  cart request ok path=/me ms=19
+2026-12-26T13:38:10 INFO  cart cache hit key=6266
+2026-12-26T13:38:12 INFO  cart job done id=4091
+2026-12-26T13:38:13 INFO  cart request ok path=/me ms=34
+2026-12-26T13:38:13 INFO  cart request ok path=/me ms=152
+2026-12-26T13:38:14 INFO  cart request ok path=/orders ms=122
+2026-12-26T13:38:14 INFO  cart request ok path=/me ms=100
+2026-12-26T13:38:20 INFO  cart job done id=8286
+2026-12-26T13:38:20 INFO  cart health ok
+2026-12-26T13:38:22 INFO  cart health ok
+2026-12-26T13:38:23 INFO  cart job done id=4773
+2026-12-26T13:38:24 INFO  cart cache hit key=2288
+2026-12-26T13:38:34 INFO  cart job done id=2473
+2026-12-26T13:38:34 INFO  cart job done id=5846
+2026-12-26T13:38:43 INFO  cart job done id=6041
+2026-12-26T13:38:45 INFO  cart request ok path=/orders ms=69
+2026-12-26T13:38:46 INFO  cart request ok path=/me ms=177
+2026-12-26T13:38:46 INFO  cart request ok path=/me ms=12
+2026-12-26T13:38:53 INFO  cart request ok path=/cart ms=77
+2026-12-26T13:38:56 INFO  cart health ok
+2026-12-26T13:38:58 INFO  cart health ok
+2026-12-26T13:38:59 INFO  cart request ok path=/orders ms=159
+2026-12-26T13:39:02 INFO  cart request ok path=/items ms=163
+2026-12-26T13:39:08 INFO  cart health ok
+2026-12-26T13:39:09 INFO  cart job done id=7816
+2026-12-26T13:39:09 INFO  cart request ok path=/items ms=8
+2026-12-26T13:39:14 INFO  cart request ok path=/orders ms=25
+2026-12-26T13:39:21 INFO  cart request ok path=/items ms=100
+2026-12-26T13:39:23 INFO  cart job done id=9422
+2026-12-26T13:39:25 INFO  cart health ok
+2026-12-26T13:39:31 INFO  cart request ok path=/cart ms=73
+2026-12-26T13:39:37 INFO  cart health ok
+2026-12-26T13:39:40 INFO  cart request ok path=/items ms=89
+2026-12-26T13:39:44 INFO  cart job done id=2030
+2026-12-26T13:39:44 INFO  cart job done id=7601
+2026-12-26T13:39:44 INFO  cart request ok path=/me ms=8
+2026-12-26T13:39:46 INFO  cart cache hit key=2630
+2026-12-26T13:39:47 INFO  cart job done id=7442
+2026-12-26T13:39:48 INFO  cart job done id=8700
+2026-12-26T13:39:50 INFO  cart cache hit key=8705
+2026-12-26T13:39:51 INFO  cart request ok path=/cart ms=18
+2026-12-26T13:39:52 INFO  cart job done id=5914
+2026-12-26T13:39:53 INFO  cart request ok path=/me ms=111
+2026-12-26T13:39:53 INFO  cart cache hit key=1220
+2026-12-26T13:39:54 INFO  cart request ok path=/cart ms=67
+2026-12-26T13:39:56 INFO  cart request ok path=/items ms=36
+2026-12-26T13:40:03 INFO  cart request ok path=/items ms=107
+2026-12-26T13:40:04 INFO  cart job done id=7166
+2026-12-26T13:40:05 INFO  cart health ok
+2026-12-26T13:40:06 INFO  cart request ok path=/me ms=108
+2026-12-26T13:40:08 INFO  cart job done id=9782
+2026-12-26T13:40:10 INFO  cart job done id=1040
+2026-12-26T13:40:11 INFO  cart health ok
+2026-12-26T13:40:16 INFO  cart health ok
+2026-12-26T13:40:17 INFO  cart cache hit key=5233
+2026-12-26T13:40:19 INFO  cart job done id=7383
+2026-12-26T13:40:21 INFO  cart cache hit key=7178
+2026-12-26T13:40:24 INFO  cart job done id=3252
+2026-12-26T13:40:34 INFO  cart request ok path=/cart ms=126
+2026-12-26T13:40:39 INFO  cart cache hit key=8682
+2026-12-26T13:40:40 INFO  cart request ok path=/orders ms=130
+2026-12-26T13:40:41 INFO  cart cache hit key=8494
+2026-12-26T13:40:41 INFO  cart job done id=3544
+2026-12-26T13:40:46 INFO  cart cache hit key=6002
+2026-12-26T13:40:47 INFO  cart health ok
+2026-12-26T13:40:49 INFO  cart request ok path=/items ms=52
+2026-12-26T13:40:49 INFO  cart request ok path=/me ms=57
+2026-12-26T13:40:50 INFO  cart health ok
+2026-12-26T13:40:58 INFO  cart health ok
+2026-12-26T13:41:01 INFO  cart request ok path=/cart ms=108
+2026-12-26T13:41:05 INFO  cart cache hit key=4400
+2026-12-26T13:41:06 INFO  cart health ok
+2026-12-26T13:41:07 INFO  cart job done id=5744
+2026-12-26T13:41:12 INFO  cart request ok path=/orders ms=116
+2026-12-26T13:41:16 INFO  cart request ok path=/me ms=161
+2026-12-26T13:41:16 INFO  cart health ok
+2026-12-26T13:41:17 INFO  cart request ok path=/items ms=109
+2026-12-26T13:41:18 INFO  cart request ok path=/me ms=160
+2026-12-26T13:41:26 INFO  cart health ok
+2026-12-26T13:41:28 INFO  cart job done id=8758
+2026-12-26T13:41:29 INFO  cart cache hit key=1241
+2026-12-26T13:41:40 INFO  cart cache hit key=1391
+2026-12-26T13:41:40 INFO  cart request ok path=/orders ms=11
+2026-12-26T13:41:44 INFO  cart cache hit key=2698
+2026-12-26T13:41:44 INFO  cart health ok
+2026-12-26T13:41:46 INFO  cart request ok path=/orders ms=147
+2026-12-26T13:41:50 INFO  cart job done id=7416
+2026-12-26T13:41:57 INFO  cart request ok path=/orders ms=109
+2026-12-26T13:41:59 INFO  cart health ok
+2026-12-26T13:42:01 INFO  cart health ok
+2026-12-26T13:42:02 INFO  cart cache hit key=4719
+2026-12-26T13:42:06 INFO  cart request ok path=/items ms=93
+2026-12-26T13:42:07 INFO  cart health ok
+2026-12-26T13:42:09 INFO  cart job done id=8476
+2026-12-26T13:42:10 INFO  cart request ok path=/orders ms=116
+2026-12-26T13:42:15 INFO  cart cache hit key=4152
+2026-12-26T13:42:16 INFO  cart request ok path=/items ms=3
+2026-12-26T13:42:16 INFO  cart cache hit key=9653
+2026-12-26T13:42:17 INFO  cart job done id=4891
+2026-12-26T13:42:18 INFO  cart health ok
+2026-12-26T13:42:18 INFO  cart request ok path=/cart ms=163
+2026-12-26T13:42:19 INFO  cart health ok
+2026-12-26T13:42:20 INFO  cart job done id=7510
+2026-12-26T13:42:22 INFO  cart health ok
+2026-12-26T13:42:29 INFO  cart cache hit key=7563
+2026-12-26T13:42:30 INFO  cart request ok path=/cart ms=72
+2026-12-26T13:42:31 INFO  cart job done id=9724
+2026-12-26T13:42:35 INFO  cart request ok path=/items ms=134
+2026-12-26T13:42:35 INFO  cart request ok path=/me ms=47
+2026-12-26T13:42:39 INFO  cart cache hit key=8053
+2026-12-26T13:42:44 INFO  cart health ok
+2026-12-26T13:42:47 INFO  cart cache hit key=7834
+2026-12-26T13:42:49 INFO  cart cache hit key=7398
+2026-12-26T13:42:53 INFO  cart request ok path=/me ms=9
+2026-12-26T13:42:55 INFO  cart job done id=9296
+2026-12-26T13:43:05 INFO  cart job done id=5793
+2026-12-26T13:43:06 INFO  cart cache hit key=9538
+2026-12-26T13:43:06 INFO  cart request ok path=/me ms=50
+2026-12-26T13:43:07 INFO  cart health ok
+2026-12-26T13:43:09 INFO  cart request ok path=/cart ms=77
+2026-12-26T13:43:11 INFO  cart health ok
+2026-12-26T13:43:11 INFO  cart job done id=3916
+2026-12-26T13:43:19 INFO  cart job done id=2671
+2026-12-26T13:43:24 INFO  cart cache hit key=9221
+2026-12-26T13:43:30 INFO  cart cache hit key=7865
+2026-12-26T13:43:32 INFO  cart request ok path=/items ms=130
+2026-12-26T13:43:33 INFO  cart health ok
+2026-12-26T13:43:35 INFO  cart request ok path=/orders ms=53
+2026-12-26T13:43:35 INFO  cart job done id=8355
+2026-12-26T13:43:41 INFO  cart cache hit key=9801
+2026-12-26T13:43:45 INFO  cart health ok
+2026-12-26T13:43:45 INFO  cart request ok path=/items ms=37
+2026-12-26T13:43:46 INFO  cart cache hit key=2100
+2026-12-26T13:43:49 INFO  cart request ok path=/cart ms=156
+2026-12-26T13:43:52 INFO  cart request ok path=/cart ms=111
+2026-12-26T13:43:53 INFO  cart job done id=5231
+2026-12-26T13:43:53 INFO  cart cache hit key=3046
+2026-12-26T13:43:56 INFO  cart request ok path=/items ms=140
+2026-12-26T13:44:00 INFO  cart cache hit key=5527
+2026-12-26T13:44:06 INFO  cart job done id=3433
+2026-12-26T13:44:10 INFO  cart job done id=8181
+2026-12-26T13:44:11 INFO  cart request ok path=/orders ms=179
+2026-12-26T13:44:13 INFO  cart request ok path=/orders ms=148
+2026-12-26T13:44:17 INFO  cart cache hit key=2175
+2026-12-26T13:44:22 INFO  cart job done id=7775
+2026-12-26T13:44:23 INFO  cart request ok path=/items ms=43
+2026-12-26T13:44:23 INFO  cart health ok
+2026-12-26T13:44:27 INFO  cart cache hit key=4090
+2026-12-26T13:44:38 INFO  cart request ok path=/me ms=133
+2026-12-26T13:44:38 INFO  cart cache hit key=8415
+2026-12-26T13:44:40 INFO  cart cache hit key=5048
+2026-12-26T13:44:42 INFO  cart request ok path=/items ms=178
+2026-12-26T13:44:43 INFO  cart cache hit key=5863
+2026-12-26T13:44:43 INFO  cart job done id=8114
+2026-12-26T13:44:46 INFO  cart request ok path=/orders ms=165
+2026-12-26T13:44:48 INFO  cart health ok
+2026-12-26T13:44:49 INFO  cart cache hit key=6425
+2026-12-26T13:44:52 INFO  cart request ok path=/me ms=49
+2026-12-26T13:44:54 INFO  cart job done id=4963
+2026-12-26T13:44:58 INFO  cart job done id=1348
+2026-12-26T13:44:59 INFO  cart health ok
+2026-12-26T13:45:06 INFO  cart job done id=7382
+2026-12-26T13:45:07 INFO  cart request ok path=/items ms=16
+2026-12-26T13:45:07 INFO  cart job done id=4363
+2026-12-26T13:45:09 INFO  cart cache hit key=2459
+2026-12-26T13:45:11 INFO  cart job done id=6303
+2026-12-26T13:45:14 INFO  cart cache hit key=8234
+2026-12-26T13:45:15 INFO  cart cache hit key=6386
+2026-12-26T13:45:16 INFO  cart request ok path=/cart ms=53
+2026-12-26T13:45:16 INFO  cart request ok path=/items ms=55
+2026-12-26T13:45:19 INFO  cart cache hit key=3238
+2026-12-26T13:45:20 INFO  cart request ok path=/cart ms=88
+2026-12-26T13:45:20 INFO  cart request ok path=/orders ms=33
+2026-12-26T13:45:25 INFO  cart job done id=4333
+2026-12-26T13:45:26 INFO  cart health ok
+2026-12-26T13:45:26 INFO  cart health ok
+2026-12-26T13:45:26 INFO  cart health ok
+2026-12-26T13:45:27 INFO  cart request ok path=/orders ms=163
+2026-12-26T13:45:35 INFO  cart request ok path=/orders ms=165
+2026-12-26T13:45:36 INFO  cart request ok path=/cart ms=167
+2026-12-26T13:45:39 INFO  cart job done id=9575
+2026-12-26T13:45:42 INFO  cart health ok
+2026-12-26T13:45:43 INFO  cart request ok path=/orders ms=126
+2026-12-26T13:45:44 INFO  cart request ok path=/items ms=166
+2026-12-26T13:45:45 INFO  cart job done id=8697
+2026-12-26T13:45:46 INFO  cart health ok
+2026-12-26T13:45:47 INFO  cart cache hit key=5085
+2026-12-26T13:45:47 INFO  cart request ok path=/orders ms=8
+2026-12-26T13:45:51 INFO  cart request ok path=/items ms=99
+2026-12-26T13:45:54 INFO  cart request ok path=/orders ms=132
+2026-12-26T13:45:55 INFO  cart job done id=4447
+2026-12-26T13:46:11 INFO  cart health ok
+2026-12-26T13:46:12 INFO  cart health ok
+2026-12-26T13:46:12 INFO  cart job done id=8674
+2026-12-26T13:46:14 INFO  cart cache hit key=5884
+2026-12-26T13:46:15 INFO  cart cache hit key=7826
+2026-12-26T13:46:17 INFO  cart request ok path=/orders ms=104
+2026-12-26T13:46:19 INFO  cart job done id=3867
+2026-12-26T13:46:20 INFO  cart job done id=2914
+2026-12-26T13:46:21 INFO  cart request ok path=/cart ms=26
+2026-12-26T13:46:21 INFO  cart job done id=4456
+2026-12-26T13:46:26 INFO  cart cache hit key=4681
+2026-12-26T13:46:27 INFO  cart cache hit key=5450
+2026-12-26T13:46:32 INFO  cart health ok
+2026-12-26T13:46:35 INFO  cart job done id=4534
+2026-12-26T13:46:35 INFO  cart health ok
+2026-12-26T13:46:36 INFO  cart request ok path=/orders ms=134
+2026-12-26T13:46:46 INFO  cart job done id=7256
+2026-12-26T13:46:46 INFO  cart request ok path=/items ms=130
+2026-12-26T13:46:49 INFO  cart cache hit key=5760
+2026-12-26T13:46:53 INFO  cart request ok path=/me ms=124
+2026-12-26T13:46:55 INFO  cart health ok
+2026-12-26T13:46:57 INFO  cart cache hit key=6404
+2026-12-26T13:47:04 INFO  cart cache hit key=2691
+2026-12-26T13:47:06 INFO  cart health ok
+2026-12-26T13:47:07 INFO  cart request ok path=/orders ms=146
+2026-12-26T13:47:09 INFO  cart job done id=9910
+2026-12-26T13:47:10 INFO  cart cache hit key=8343
+2026-12-26T13:47:11 INFO  cart health ok
+2026-12-26T13:47:11 INFO  cart request ok path=/orders ms=75
+2026-12-26T13:47:11 INFO  cart cache hit key=3206
+2026-12-26T13:47:20 INFO  cart request ok path=/me ms=26
+2026-12-26T13:47:20 INFO  cart request ok path=/orders ms=88
+2026-12-26T13:47:21 INFO  cart cache hit key=6853
+2026-12-26T13:47:23 INFO  cart request ok path=/cart ms=133
+2026-12-26T13:47:23 INFO  cart request ok path=/me ms=179
+2026-12-26T13:47:25 INFO  cart job done id=3012
+2026-12-26T13:47:30 INFO  cart request ok path=/me ms=77
+2026-12-26T13:47:38 INFO  cart request ok path=/items ms=139
+2026-12-26T13:47:46 INFO  cart health ok
+2026-12-26T13:47:46 INFO  cart health ok
+2026-12-26T13:47:48 INFO  cart job done id=2910
+2026-12-26T13:47:57 INFO  cart request ok path=/me ms=147
+2026-12-26T13:47:58 INFO  cart cache hit key=2829
+2026-12-26T13:48:00 INFO  cart cache hit key=3189
+2026-12-26T13:48:02 INFO  cart request ok path=/items ms=18
+2026-12-26T13:48:04 INFO  cart cache hit key=5358
+2026-12-26T13:48:05 INFO  cart request ok path=/me ms=3
+2026-12-26T13:48:06 INFO  cart job done id=9378
+2026-12-26T13:48:09 INFO  cart request ok path=/cart ms=106
+2026-12-26T13:48:12 INFO  cart request ok path=/cart ms=15
+2026-12-26T13:48:16 INFO  cart request ok path=/cart ms=161
+2026-12-26T13:48:16 INFO  cart request ok path=/orders ms=176
+2026-12-26T13:48:19 INFO  cart cache hit key=1266
+2026-12-26T13:48:20 INFO  cart request ok path=/items ms=175
+2026-12-26T13:48:21 INFO  cart request ok path=/me ms=110
+2026-12-26T13:48:31 INFO  cart request ok path=/cart ms=55
+2026-12-26T13:48:35 INFO  cart cache hit key=5319
+2026-12-26T13:48:36 INFO  cart cache hit key=4643
+2026-12-26T13:48:37 INFO  cart job done id=7755
+2026-12-26T13:48:39 INFO  cart request ok path=/cart ms=86
+2026-12-26T13:48:39 INFO  cart request ok path=/me ms=81
+2026-12-26T13:48:43 INFO  cart health ok
+2026-12-26T13:48:46 INFO  cart health ok
+2026-12-26T13:48:53 INFO  cart request ok path=/me ms=88
+2026-12-26T13:48:54 INFO  cart health ok
+2026-12-26T13:48:55 INFO  cart request ok path=/me ms=174
+2026-12-26T13:48:58 INFO  cart cache hit key=5071
+2026-12-26T13:49:00 INFO  cart request ok path=/orders ms=112
+2026-12-26T13:49:06 INFO  cart health ok
+2026-12-26T13:49:08 INFO  cart cache hit key=9656
+2026-12-26T13:49:18 INFO  cart request ok path=/items ms=160
+2026-12-26T13:49:18 INFO  cart request ok path=/me ms=40
+2026-12-26T13:49:20 INFO  cart request ok path=/me ms=75
+2026-12-26T13:49:22 INFO  cart job done id=8451
+2026-12-26T13:49:28 INFO  cart health ok
+2026-12-26T13:49:28 INFO  cart job done id=7440
+2026-12-26T13:49:29 INFO  cart health ok
+2026-12-26T13:49:32 INFO  cart cache hit key=1135
+2026-12-26T13:49:36 INFO  cart cache hit key=7181
+2026-12-26T13:49:38 INFO  cart request ok path=/cart ms=125
+2026-12-26T13:49:38 INFO  cart cache hit key=6723
+2026-12-26T13:49:39 INFO  cart request ok path=/items ms=22
+2026-12-26T13:49:39 INFO  cart health ok
+2026-12-26T13:49:47 INFO  cart request ok path=/me ms=173
+2026-12-26T13:49:47 INFO  cart request ok path=/items ms=151
+2026-12-26T13:49:47 INFO  cart health ok
+2026-12-26T13:49:52 INFO  cart cache hit key=9840
+2026-12-26T13:49:53 INFO  cart request ok path=/items ms=61
+2026-12-26T13:49:55 INFO  cart health ok
+2026-12-26T13:49:55 INFO  cart health ok
+2026-12-26T13:49:57 INFO  cart job done id=9674
+2026-12-26T13:50:00 INFO  cart request ok path=/me ms=15
+2026-12-26T13:50:03 INFO  cart job done id=7494
+2026-12-26T13:50:09 INFO  cart request ok path=/cart ms=64
+2026-12-26T13:50:09 INFO  cart request ok path=/cart ms=136
+2026-12-26T13:50:10 INFO  cart request ok path=/items ms=62
+2026-12-26T13:50:10 INFO  cart job done id=9520
+2026-12-26T13:50:15 INFO  cart request ok path=/items ms=5
+2026-12-26T13:50:18 INFO  cart request ok path=/items ms=30
+2026-12-26T13:50:19 INFO  cart job done id=5451
+2026-12-26T13:50:19 INFO  cart health ok
+2026-12-26T13:50:23 INFO  cart request ok path=/me ms=39
+2026-12-26T13:50:25 INFO  cart health ok
+2026-12-26T13:50:31 INFO  cart request ok path=/cart ms=18
+2026-12-26T13:50:31 INFO  cart job done id=9627
+2026-12-26T13:50:34 INFO  cart health ok
+2026-12-26T13:50:34 INFO  cart job done id=4353
+2026-12-26T13:50:34 INFO  cart request ok path=/items ms=8
+2026-12-26T13:50:36 INFO  cart request ok path=/cart ms=59
+2026-12-26T13:50:37 INFO  cart request ok path=/cart ms=75
+2026-12-26T13:50:40 INFO  cart request ok path=/cart ms=53
+2026-12-26T13:50:43 INFO  cart request ok path=/items ms=86
+2026-12-26T13:50:44 INFO  cart cache hit key=8252
+2026-12-26T13:50:46 INFO  cart health ok
+2026-12-26T13:50:51 INFO  cart job done id=3146
+2026-12-26T13:50:51 INFO  cart request ok path=/items ms=23
+2026-12-26T13:50:53 INFO  cart health ok
+2026-12-26T13:50:53 INFO  cart request ok path=/me ms=50
+2026-12-26T13:50:54 INFO  cart request ok path=/me ms=30
+2026-12-26T13:50:55 INFO  cart cache hit key=6086
+2026-12-26T13:50:57 INFO  cart request ok path=/me ms=143
+2026-12-26T13:50:58 INFO  cart job done id=3841
+2026-12-26T13:51:01 INFO  cart request ok path=/cart ms=151
+2026-12-26T13:51:04 INFO  cart health ok
+2026-12-26T13:51:10 INFO  cart request ok path=/me ms=6
+2026-12-26T13:51:10 INFO  cart request ok path=/orders ms=64
+2026-12-26T13:51:18 INFO  cart cache hit key=1897
+2026-12-26T13:51:20 INFO  cart cache hit key=6113
+2026-12-26T13:51:20 INFO  cart job done id=3907
+2026-12-26T13:51:23 INFO  cart health ok
+2026-12-26T13:51:25 INFO  cart job done id=5329
+2026-12-26T13:51:27 INFO  cart job done id=5820
+2026-12-26T13:51:28 INFO  cart cache hit key=9141
+2026-12-26T13:51:30 INFO  cart job done id=7479
+2026-12-26T13:51:32 INFO  cart request ok path=/cart ms=10
+2026-12-26T13:51:33 INFO  cart request ok path=/cart ms=108
+2026-12-26T13:51:35 INFO  cart health ok
+2026-12-26T13:51:35 INFO  cart job done id=9416
+2026-12-26T13:51:41 INFO  cart request ok path=/items ms=42
+2026-12-26T13:51:43 INFO  cart request ok path=/cart ms=5
+2026-12-26T13:51:47 INFO  cart job done id=1557
+2026-12-26T13:51:48 INFO  cart request ok path=/orders ms=70
+2026-12-26T13:51:53 INFO  cart health ok
+2026-12-26T13:51:55 INFO  cart request ok path=/cart ms=118
+2026-12-26T13:51:56 INFO  cart request ok path=/cart ms=35
+2026-12-26T13:51:59 INFO  cart cache hit key=6168
+2026-12-26T13:52:01 INFO  cart request ok path=/cart ms=113
+2026-12-26T13:52:02 INFO  cart health ok
+2026-12-26T13:52:06 INFO  cart request ok path=/me ms=56
+2026-12-26T13:52:08 INFO  cart request ok path=/orders ms=150
+2026-12-26T13:52:10 INFO  cart health ok
+2026-12-26T13:52:13 INFO  cart cache hit key=9706
+2026-12-26T13:52:14 INFO  cart cache hit key=3448
+2026-12-26T13:52:16 INFO  cart cache hit key=7714
+2026-12-26T13:52:18 INFO  cart job done id=8627
+2026-12-26T13:52:23 INFO  cart cache hit key=7536
+2026-12-26T13:52:26 INFO  cart cache hit key=6422
+2026-12-26T13:52:33 INFO  cart request ok path=/orders ms=117
+2026-12-26T13:52:36 INFO  cart request ok path=/orders ms=57
+2026-12-26T13:52:46 INFO  cart health ok
+2026-12-26T13:52:47 INFO  cart request ok path=/cart ms=41
+2026-12-26T13:52:49 INFO  cart request ok path=/items ms=18
+2026-12-26T13:52:50 INFO  cart request ok path=/me ms=113
+2026-12-26T13:52:51 INFO  cart request ok path=/me ms=49
+2026-12-26T13:52:53 INFO  cart job done id=9121
+2026-12-26T13:52:54 INFO  cart health ok
+2026-12-26T13:52:57 INFO  cart job done id=6630
+2026-12-26T13:53:02 INFO  cart job done id=3362
+2026-12-26T13:53:02 INFO  cart request ok path=/items ms=169
+2026-12-26T13:53:03 INFO  cart request ok path=/me ms=50
+2026-12-26T13:53:05 INFO  cart request ok path=/me ms=56
+2026-12-26T13:53:06 INFO  cart job done id=4078
+2026-12-26T13:53:08 INFO  cart health ok
+2026-12-26T13:53:08 INFO  cart health ok
+2026-12-26T13:53:11 INFO  cart job done id=8095
+2026-12-26T13:53:12 INFO  cart cache hit key=1052
+2026-12-26T13:53:21 INFO  cart health ok
+2026-12-26T13:53:26 INFO  cart request ok path=/orders ms=167
+2026-12-26T13:53:29 INFO  cart job done id=1754
+2026-12-26T13:53:30 INFO  cart health ok
+2026-12-26T13:53:31 INFO  cart request ok path=/items ms=65
+2026-12-26T13:53:36 INFO  cart health ok
+2026-12-26T13:53:38 INFO  cart cache hit key=9028
+2026-12-26T13:53:41 INFO  cart request ok path=/me ms=68
+2026-12-26T13:53:43 INFO  cart health ok
+2026-12-26T13:53:44 INFO  cart cache hit key=5915
+2026-12-26T13:53:46 INFO  cart request ok path=/orders ms=92
+2026-12-26T13:53:50 INFO  cart cache hit key=1430
+2026-12-26T13:54:03 INFO  cart job done id=7366
+2026-12-26T13:54:04 INFO  cart job done id=2741
+2026-12-26T13:54:08 INFO  cart job done id=3131
+2026-12-26T13:54:09 INFO  cart request ok path=/orders ms=10
+2026-12-26T13:54:09 INFO  cart job done id=5701
+2026-12-26T13:54:12 INFO  cart request ok path=/cart ms=62
+2026-12-26T13:54:12 INFO  cart health ok
+2026-12-26T13:54:14 INFO  cart job done id=9916
+2026-12-26T13:54:17 INFO  cart request ok path=/me ms=165
+2026-12-26T13:54:19 INFO  cart health ok
+2026-12-26T13:54:22 INFO  cart job done id=2247
+2026-12-26T13:54:30 INFO  cart request ok path=/items ms=138
+2026-12-26T13:54:32 INFO  cart health ok
+2026-12-26T13:54:33 INFO  cart health ok
+2026-12-26T13:54:35 INFO  cart request ok path=/items ms=170
+2026-12-26T13:54:39 INFO  cart cache hit key=7057
+2026-12-26T13:54:40 INFO  cart request ok path=/orders ms=38
+2026-12-26T13:54:40 INFO  cart job done id=2627
+2026-12-26T13:54:40 INFO  cart request ok path=/cart ms=170
+2026-12-26T13:54:41 INFO  cart request ok path=/me ms=63
+2026-12-26T13:54:42 INFO  cart request ok path=/orders ms=169
+2026-12-26T13:54:44 INFO  cart cache hit key=9844
+2026-12-26T13:54:44 INFO  cart request ok path=/cart ms=118
+2026-12-26T13:54:46 INFO  cart health ok
+2026-12-26T13:54:47 INFO  cart request ok path=/cart ms=134
+2026-12-26T13:54:54 INFO  cart job done id=1124
+2026-12-26T13:54:54 INFO  cart job done id=2952
+2026-12-26T13:54:55 INFO  cart request ok path=/me ms=167
+2026-12-26T13:55:01 INFO  cart health ok
+2026-12-26T13:55:03 INFO  cart job done id=7812
+2026-12-26T13:55:04 INFO  cart request ok path=/items ms=64
+2026-12-26T13:55:05 INFO  cart cache hit key=1141
+2026-12-26T13:55:06 INFO  cart job done id=3767
+2026-12-26T13:55:12 INFO  cart health ok
+2026-12-26T13:55:14 INFO  cart cache hit key=5130
+2026-12-26T13:55:16 INFO  cart request ok path=/orders ms=167
+2026-12-26T13:55:18 INFO  cart job done id=1197
+2026-12-26T13:55:18 INFO  cart job done id=3739
+2026-12-26T13:55:19 INFO  cart request ok path=/orders ms=124
+2026-12-26T13:55:21 INFO  cart health ok
+2026-12-26T13:55:24 INFO  cart request ok path=/orders ms=171
+2026-12-26T13:55:27 INFO  cart job done id=2835
+2026-12-26T13:55:27 INFO  cart job done id=7125
+2026-12-26T13:55:28 INFO  cart request ok path=/me ms=49
+2026-12-26T13:55:30 INFO  cart request ok path=/me ms=17
+2026-12-26T13:55:30 INFO  cart request ok path=/cart ms=161
+2026-12-26T13:55:39 INFO  cart cache hit key=4047
+2026-12-26T13:55:40 INFO  cart health ok
+2026-12-26T13:55:41 INFO  cart cache hit key=3954
+2026-12-26T13:55:43 INFO  cart request ok path=/orders ms=95
+2026-12-26T13:55:44 INFO  cart cache hit key=1760
+2026-12-26T13:55:45 INFO  cart request ok path=/items ms=31
+2026-12-26T13:55:51 INFO  cart health ok
+2026-12-26T13:55:53 INFO  cart request ok path=/orders ms=137
+2026-12-26T13:55:57 INFO  cart request ok path=/orders ms=15
+2026-12-26T13:56:00 INFO  cart request ok path=/cart ms=166
+2026-12-26T13:56:00 INFO  cart request ok path=/cart ms=23
+2026-12-26T13:56:01 INFO  cart request ok path=/me ms=22
+2026-12-26T13:56:03 INFO  cart cache hit key=1397
+2026-12-26T13:56:04 INFO  cart request ok path=/cart ms=82
+2026-12-26T13:56:05 INFO  cart job done id=1911
+2026-12-26T13:56:07 INFO  cart request ok path=/orders ms=179
+2026-12-26T13:56:11 INFO  cart job done id=2473
+2026-12-26T13:56:12 INFO  cart job done id=9476
+2026-12-26T13:56:14 INFO  cart request ok path=/orders ms=27
+2026-12-26T13:56:18 INFO  cart request ok path=/items ms=37
+2026-12-26T13:56:19 INFO  cart health ok
+2026-12-26T13:56:20 INFO  cart health ok
+2026-12-26T13:56:21 INFO  cart health ok
+2026-12-26T13:56:21 INFO  cart health ok
+2026-12-26T13:56:24 INFO  cart request ok path=/cart ms=93
+2026-12-26T13:56:25 INFO  cart cache hit key=5540
+2026-12-26T13:56:26 INFO  cart cache hit key=1041
+2026-12-26T13:56:29 INFO  cart request ok path=/items ms=116
+2026-12-26T13:56:35 INFO  cart health ok
+2026-12-26T13:56:36 INFO  cart cache hit key=8240
+2026-12-26T13:56:43 INFO  cart health ok
+2026-12-26T13:56:45 INFO  cart request ok path=/me ms=110
+2026-12-26T13:56:47 INFO  cart health ok
+2026-12-26T13:56:51 INFO  cart job done id=5089
+2026-12-26T13:56:52 INFO  cart health ok
+2026-12-26T13:56:54 INFO  cart request ok path=/items ms=172
+2026-12-26T13:56:56 INFO  cart request ok path=/me ms=106
+2026-12-26T13:56:57 INFO  cart cache hit key=2278
+2026-12-26T13:56:58 INFO  cart cache hit key=2873
+2026-12-26T13:57:05 INFO  cart request ok path=/orders ms=55
+2026-12-26T13:57:14 INFO  cart job done id=1991
+2026-12-26T13:57:15 INFO  cart request ok path=/items ms=82
+2026-12-26T13:57:16 INFO  cart job done id=4039
+2026-12-26T13:57:22 INFO  cart health ok
+2026-12-26T13:57:22 INFO  cart cache hit key=7387
+2026-12-26T13:57:25 INFO  cart job done id=3841
+2026-12-26T13:57:29 INFO  cart request ok path=/cart ms=97
+2026-12-26T13:57:33 INFO  cart request ok path=/orders ms=20
+2026-12-26T13:57:36 INFO  cart health ok
+2026-12-26T13:57:38 INFO  cart job done id=5358
+2026-12-26T13:57:47 INFO  cart health ok
+2026-12-26T13:57:49 INFO  cart job done id=8985
+2026-12-26T13:57:50 INFO  cart health ok
+2026-12-26T13:57:51 INFO  cart request ok path=/items ms=42
+2026-12-26T13:57:51 INFO  cart job done id=7842
+2026-12-26T13:57:53 INFO  cart health ok
+2026-12-26T13:57:55 INFO  cart cache hit key=1406
+2026-12-26T13:57:56 INFO  cart request ok path=/items ms=16
+2026-12-26T13:57:56 INFO  cart request ok path=/orders ms=111
+2026-12-26T13:57:58 INFO  cart request ok path=/items ms=161
+2026-12-26T13:57:59 INFO  cart request ok path=/cart ms=148
+2026-12-26T13:58:00 INFO  cart request ok path=/me ms=58
+2026-12-26T13:58:01 INFO  cart request ok path=/items ms=49
+2026-12-26T13:58:09 INFO  cart request ok path=/orders ms=155
+2026-12-26T13:58:12 INFO  cart request ok path=/cart ms=117
+2026-12-26T13:58:21 INFO  cart request ok path=/items ms=140
+2026-12-26T13:58:24 INFO  cart health ok
+2026-12-26T13:58:27 INFO  cart health ok
+2026-12-26T13:58:27 INFO  cart request ok path=/orders ms=118
+2026-12-26T13:58:28 INFO  cart health ok
+2026-12-26T13:58:28 INFO  cart request ok path=/orders ms=87
+2026-12-26T13:58:35 INFO  cart health ok
+2026-12-26T13:58:40 INFO  cart cache hit key=2679
+2026-12-26T13:58:40 INFO  cart cache hit key=8567
+2026-12-26T13:58:41 INFO  cart health ok
+2026-12-26T13:58:45 INFO  cart request ok path=/cart ms=179
+2026-12-26T13:58:46 INFO  cart cache hit key=8834
+2026-12-26T13:58:50 INFO  cart request ok path=/me ms=98
+2026-12-26T13:58:52 INFO  cart request ok path=/items ms=12
+2026-12-26T13:58:52 INFO  cart request ok path=/me ms=110
+2026-12-26T13:58:56 INFO  cart request ok path=/cart ms=148
+2026-12-26T13:58:57 INFO  cart health ok
+2026-12-26T13:58:57 INFO  cart cache hit key=3920
+2026-12-26T13:59:00 INFO  cart health ok
+2026-12-26T13:59:02 INFO  cart request ok path=/items ms=43
+2026-12-26T13:59:02 INFO  cart job done id=7454
+2026-12-26T13:59:04 INFO  cart health ok
+2026-12-26T13:59:05 INFO  cart health ok
+2026-12-26T13:59:07 INFO  cart job done id=4688
+2026-12-26T13:59:08 INFO  cart job done id=1527
+2026-12-26T13:59:10 INFO  cart job done id=1631
+2026-12-26T13:59:10 INFO  cart cache hit key=2759
+2026-12-26T13:59:11 INFO  cart job done id=4651
+2026-12-26T13:59:12 INFO  cart job done id=1120
+2026-12-26T13:59:20 INFO  cart job done id=7681
+2026-12-26T13:59:21 INFO  cart job done id=4160
+2026-12-26T13:59:22 INFO  cart health ok
+2026-12-26T13:59:26 INFO  cart health ok
+2026-12-26T13:59:29 INFO  cart cache hit key=1180
+2026-12-26T13:59:31 INFO  cart request ok path=/cart ms=100
+2026-12-26T13:59:33 INFO  cart cache hit key=5706
+2026-12-26T13:59:37 INFO  cart job done id=4931
+2026-12-26T13:59:40 INFO  cart cache hit key=8801
+2026-12-26T13:59:40 INFO  cart cache hit key=5395
+2026-12-26T13:59:45 INFO  cart cache hit key=8373
+2026-12-26T13:59:46 INFO  cart job done id=8942
+2026-12-26T13:59:48 INFO  cart request ok path=/items ms=176
+2026-12-26T13:59:49 INFO  cart job done id=4835
+2026-12-26T13:59:53 INFO  cart cache hit key=9269
+2026-12-26T13:59:53 INFO  cart request ok path=/items ms=94
+2026-12-26T13:59:53 INFO  cart request ok path=/items ms=25
+2026-12-26T13:59:55 INFO  cart request ok path=/items ms=104
+2026-12-26T13:59:58 INFO  cart request ok path=/cart ms=49
+2026-12-26T13:59:58 INFO  cart job done id=9217
+2026-12-26T13:59:58 INFO  cart cache hit key=8278
+2026-12-26T14:00:01 INFO  cart health ok
+2026-12-26T14:00:02 INFO  cart request ok path=/cart ms=79
+2026-12-26T14:00:04 INFO  cart cache hit key=7870
+2026-12-26T14:00:04 INFO  cart health ok
+2026-12-26T14:00:05 INFO  cart health ok
+2026-12-26T14:00:06 INFO  cart request ok path=/orders ms=165
+2026-12-26T14:00:08 INFO  cart request ok path=/cart ms=105
+2026-12-26T14:00:08 INFO  cart request ok path=/orders ms=139
+2026-12-26T14:00:12 INFO  cart request ok path=/cart ms=140
+2026-12-26T14:00:15 INFO  cart job done id=8603
+2026-12-26T14:00:16 INFO  cart cache hit key=4821
+2026-12-26T14:00:17 INFO  cart cache hit key=1373
+2026-12-26T14:00:18 INFO  cart health ok
+2026-12-26T14:00:21 INFO  cart request ok path=/me ms=175
+2026-12-26T14:00:24 INFO  cart job done id=4170
+2026-12-26T14:00:25 INFO  cart health ok
+2026-12-26T14:00:31 INFO  cart health ok
+2026-12-26T14:00:34 INFO  cart job done id=5676
+2026-12-26T14:00:34 INFO  cart cache hit key=1509
+2026-12-26T14:00:37 INFO  cart request ok path=/me ms=42
+2026-12-26T14:00:37 INFO  cart job done id=9214
+2026-12-26T14:00:37 INFO  cart job done id=3350
+2026-12-26T14:00:39 INFO  cart job done id=9815
+2026-12-26T14:00:39 INFO  cart request ok path=/orders ms=8
+2026-12-26T14:00:42 INFO  cart health ok
+2026-12-26T14:00:42 INFO  cart cache hit key=8521
+2026-12-26T14:00:43 INFO  cart health ok
+2026-12-26T14:00:43 INFO  cart request ok path=/cart ms=72
+2026-12-26T14:00:49 INFO  cart job done id=8030
+2026-12-26T14:00:54 INFO  cart cache hit key=1509
+2026-12-26T14:00:56 INFO  cart cache hit key=9084
+2026-12-26T14:00:58 INFO  cart request ok path=/me ms=62
+2026-12-26T14:01:02 INFO  cart request ok path=/cart ms=139
+2026-12-26T14:01:03 INFO  cart health ok
+2026-12-26T14:01:06 INFO  cart job done id=9046
+2026-12-26T14:01:07 INFO  cart cache hit key=1382
+2026-12-26T14:01:07 INFO  cart cache hit key=6567
+2026-12-26T14:01:09 INFO  cart health ok
+2026-12-26T14:01:11 INFO  cart health ok
+2026-12-26T14:01:17 INFO  cart health ok
+2026-12-26T14:01:25 INFO  cart health ok
+2026-12-26T14:01:26 INFO  cart request ok path=/orders ms=71
+2026-12-26T14:01:27 INFO  cart request ok path=/me ms=98
+2026-12-26T14:01:30 INFO  cart cache hit key=4215
+2026-12-26T14:01:30 INFO  cart request ok path=/items ms=121
+2026-12-26T14:01:34 INFO  cart request ok path=/me ms=25
+2026-12-26T14:01:37 INFO  cart cache hit key=2212
+2026-12-26T14:01:37 INFO  cart health ok
+2026-12-26T14:01:38 INFO  cart job done id=1488
+2026-12-26T14:01:41 INFO  cart cache hit key=3577
+2026-12-26T14:01:42 INFO  cart health ok
+2026-12-26T14:01:43 INFO  cart request ok path=/me ms=160
+2026-12-26T14:01:45 INFO  cart health ok
+2026-12-26T14:01:46 INFO  cart request ok path=/orders ms=122
+2026-12-26T14:01:46 INFO  cart job done id=2814
+2026-12-26T14:01:48 INFO  cart health ok
+2026-12-26T14:01:50 INFO  cart cache hit key=4891
+2026-12-26T14:01:50 INFO  cart health ok
+2026-12-26T14:01:52 INFO  cart health ok
+2026-12-26T14:01:58 INFO  cart cache hit key=2886
+2026-12-26T14:02:08 INFO  cart health ok
+2026-12-26T14:02:10 INFO  cart request ok path=/me ms=58
+2026-12-26T14:02:11 INFO  cart request ok path=/items ms=121
+2026-12-26T14:02:16 INFO  cart request ok path=/orders ms=135
+2026-12-26T14:02:16 INFO  cart health ok
+2026-12-26T14:02:22 INFO  cart request ok path=/items ms=105
+2026-12-26T14:02:23 INFO  cart request ok path=/cart ms=96
+2026-12-26T14:02:25 INFO  cart request ok path=/cart ms=83
+2026-12-26T14:02:27 INFO  cart cache hit key=6289
+2026-12-26T14:02:28 INFO  cart job done id=8741
+2026-12-26T14:02:29 INFO  cart request ok path=/orders ms=154
+2026-12-26T14:02:37 INFO  cart job done id=1109
+2026-12-26T14:02:38 INFO  cart job done id=8908
+2026-12-26T14:02:40 INFO  cart cache hit key=1863
+2026-12-26T14:02:47 INFO  cart request ok path=/cart ms=32
+2026-12-26T14:02:47 INFO  cart cache hit key=9929
+2026-12-26T14:02:48 INFO  cart job done id=3558
+2026-12-26T14:02:52 INFO  cart health ok
+2026-12-26T14:02:55 INFO  cart job done id=2436
+2026-12-26T14:02:55 INFO  cart health ok
+2026-12-26T14:02:55 INFO  cart job done id=5332
+2026-12-26T14:02:55 INFO  cart request ok path=/items ms=41
+2026-12-26T14:02:57 INFO  cart request ok path=/items ms=12
+2026-12-26T14:02:59 INFO  cart job done id=5423
+2026-12-26T14:03:03 INFO  cart request ok path=/items ms=117
+2026-12-26T14:03:07 INFO  cart request ok path=/items ms=60
+2026-12-26T14:03:09 INFO  cart request ok path=/cart ms=87
+2026-12-26T14:03:10 INFO  cart job done id=6489
+2026-12-26T14:03:12 INFO  cart request ok path=/me ms=143
+2026-12-26T14:03:12 INFO  cart request ok path=/orders ms=18
+2026-12-26T14:03:16 INFO  cart cache hit key=2547
+2026-12-26T14:03:18 INFO  cart cache hit key=8268
+2026-12-26T14:03:20 INFO  cart job done id=5308
+2026-12-26T14:03:20 INFO  cart health ok
+2026-12-26T14:03:23 INFO  cart cache hit key=7135
+2026-12-26T14:03:25 INFO  cart health ok
+2026-12-26T14:03:27 INFO  cart cache hit key=5024
+2026-12-26T14:03:33 INFO  cart health ok
+2026-12-26T14:03:34 INFO  cart health ok
+2026-12-26T14:03:34 INFO  cart health ok
+2026-12-26T14:03:35 INFO  cart request ok path=/orders ms=60
+2026-12-26T14:03:36 INFO  cart health ok
+2026-12-26T14:03:36 INFO  cart job done id=6509
+2026-12-26T14:03:39 INFO  cart cache hit key=1645
+2026-12-26T14:03:40 INFO  cart job done id=5533
+2026-12-26T14:03:41 INFO  cart cache hit key=4417
+2026-12-26T14:03:42 INFO  cart request ok path=/me ms=73
+2026-12-26T14:03:50 INFO  cart job done id=3894
+2026-12-26T14:03:56 INFO  cart health ok
+2026-12-26T14:04:00 INFO  cart job done id=7135
+2026-12-26T14:04:07 INFO  cart cache hit key=4823
+2026-12-26T14:04:09 INFO  cart request ok path=/items ms=175
+2026-12-26T14:04:10 INFO  cart health ok
+2026-12-26T14:04:11 INFO  cart request ok path=/items ms=140
+2026-12-26T14:04:14 INFO  cart request ok path=/orders ms=19
+2026-12-26T14:04:17 INFO  cart request ok path=/cart ms=157
+2026-12-26T14:04:18 INFO  cart request ok path=/orders ms=48
+2026-12-26T14:04:19 INFO  cart job done id=6828
+2026-12-26T14:04:22 INFO  cart job done id=1439
+2026-12-26T14:04:27 INFO  cart request ok path=/cart ms=174
+2026-12-26T14:04:28 INFO  cart health ok
+2026-12-26T14:04:29 INFO  cart request ok path=/me ms=178
+2026-12-26T14:04:31 INFO  cart request ok path=/items ms=143
+2026-12-26T14:04:32 INFO  cart health ok
+2026-12-26T14:04:37 INFO  cart cache hit key=6813
+2026-12-26T14:04:39 INFO  cart request ok path=/orders ms=30
+2026-12-26T14:04:39 INFO  cart request ok path=/me ms=94
+2026-12-26T14:04:43 INFO  cart job done id=9846
+2026-12-26T14:04:44 INFO  cart cache hit key=7732
+2026-12-26T14:04:46 INFO  cart job done id=7632
+2026-12-26T14:04:47 INFO  cart job done id=5627
+2026-12-26T14:04:48 INFO  cart cache hit key=6854
+2026-12-26T14:04:49 INFO  cart cache hit key=6619
+2026-12-26T14:04:55 INFO  cart request ok path=/cart ms=70
+2026-12-26T14:04:57 INFO  cart cache hit key=3076
+2026-12-26T14:04:58 INFO  cart health ok
+2026-12-26T14:05:00 INFO  cart health ok
+2026-12-26T14:05:09 INFO  cart request ok path=/me ms=13
+2026-12-26T14:05:11 INFO  cart request ok path=/items ms=36
+2026-12-26T14:05:11 INFO  cart job done id=6108
+2026-12-26T14:05:12 INFO  cart cache hit key=6908
+2026-12-26T14:05:21 INFO  cart job done id=5457
+2026-12-26T14:05:23 INFO  cart cache hit key=1104
+2026-12-26T14:05:29 INFO  cart health ok
+2026-12-26T14:05:33 INFO  cart job done id=5608
+2026-12-26T14:05:36 INFO  cart request ok path=/orders ms=6
+2026-12-26T14:05:38 INFO  cart cache hit key=7128
+2026-12-26T14:05:40 INFO  cart health ok
+2026-12-26T14:05:43 INFO  cart job done id=6438
+2026-12-26T14:05:46 INFO  cart health ok
+2026-12-26T14:05:46 INFO  cart health ok
+2026-12-26T14:05:48 INFO  cart request ok path=/items ms=27
+2026-12-26T14:05:49 INFO  cart job done id=6180
+2026-12-26T14:05:50 INFO  cart request ok path=/cart ms=180
+2026-12-26T14:05:52 INFO  cart request ok path=/me ms=151
+2026-12-26T14:05:54 INFO  cart cache hit key=8892
+2026-12-26T14:05:59 INFO  cart job done id=8434
+2026-12-26T14:06:01 INFO  cart cache hit key=5944
+2026-12-26T14:06:01 INFO  cart cache hit key=2279
+2026-12-26T14:06:05 INFO  cart cache hit key=4904
+2026-12-26T14:06:07 INFO  cart job done id=4804
+2026-12-26T14:06:09 INFO  cart request ok path=/cart ms=119
+2026-12-26T14:06:13 INFO  cart request ok path=/orders ms=42
+2026-12-26T14:06:14 INFO  cart request ok path=/cart ms=15
+2026-12-26T14:06:14 INFO  cart health ok
+2026-12-26T14:06:16 INFO  cart job done id=7324
+2026-12-26T14:06:19 INFO  cart request ok path=/orders ms=156
+2026-12-26T14:06:21 INFO  cart request ok path=/cart ms=66
+2026-12-26T14:06:25 INFO  cart request ok path=/items ms=64
+2026-12-26T14:06:30 INFO  cart job done id=9325
+2026-12-26T14:06:36 INFO  cart request ok path=/me ms=30
+2026-12-26T14:06:38 INFO  cart request ok path=/me ms=135
+2026-12-26T14:06:41 INFO  cart health ok
+2026-12-26T14:06:44 INFO  cart health ok
+2026-12-26T14:06:46 INFO  cart request ok path=/me ms=97
+2026-12-26T14:06:49 INFO  cart health ok
+2026-12-26T14:06:50 INFO  cart cache hit key=2633
+2026-12-26T14:06:54 INFO  cart cache hit key=6705
+2026-12-26T14:06:58 INFO  cart job done id=6376
+2026-12-26T14:07:00 INFO  cart health ok
+2026-12-26T14:07:00 INFO  cart request ok path=/orders ms=153
+2026-12-26T14:07:02 INFO  cart job done id=4886
+2026-12-26T14:07:03 INFO  cart request ok path=/me ms=93
+2026-12-26T14:07:04 INFO  cart request ok path=/items ms=170
+2026-12-26T14:07:12 INFO  cart request ok path=/cart ms=163
+2026-12-26T14:07:13 INFO  cart job done id=7871
+2026-12-26T14:07:14 INFO  cart cache hit key=5869
+2026-12-26T14:07:19 INFO  cart cache hit key=1898
+2026-12-26T14:07:20 INFO  cart request ok path=/cart ms=67
+2026-12-26T14:07:24 INFO  cart request ok path=/items ms=148
+2026-12-26T14:07:25 INFO  cart request ok path=/orders ms=96
+2026-12-26T14:07:28 INFO  cart health ok
+2026-12-26T14:07:30 INFO  cart request ok path=/orders ms=114
+2026-12-26T14:07:32 INFO  cart health ok
+2026-12-26T14:07:33 INFO  cart job done id=3542
+2026-12-26T14:07:35 INFO  cart request ok path=/cart ms=22
+2026-12-26T14:07:36 INFO  cart request ok path=/items ms=81
+2026-12-26T14:07:41 INFO  cart cache hit key=4032
+2026-12-26T14:07:43 INFO  cart request ok path=/me ms=10
+2026-12-26T14:07:47 INFO  cart request ok path=/cart ms=53
+2026-12-26T14:07:48 INFO  cart cache hit key=6559
+2026-12-26T14:07:52 INFO  cart health ok
+2026-12-26T14:07:53 INFO  cart health ok
+2026-12-26T14:07:59 INFO  cart request ok path=/me ms=89
+2026-12-26T14:08:00 INFO  cart request ok path=/items ms=110
+2026-12-26T14:08:00 INFO  cart health ok
+2026-12-26T14:08:01 INFO  cart request ok path=/items ms=14
+2026-12-26T14:08:02 INFO  cart job done id=2591
+2026-12-26T14:08:06 INFO  cart cache hit key=9860
+2026-12-26T14:08:12 INFO  cart job done id=3255
+2026-12-26T14:08:13 INFO  cart cache hit key=4736
+2026-12-26T14:08:16 INFO  cart request ok path=/me ms=170
+2026-12-26T14:08:20 INFO  cart health ok
+2026-12-26T14:08:23 INFO  cart health ok
+2026-12-26T14:08:25 INFO  cart job done id=1557
+2026-12-26T14:08:31 INFO  cart request ok path=/orders ms=122
+2026-12-26T14:08:33 INFO  cart health ok
+2026-12-26T14:08:34 INFO  cart cache hit key=1946
+2026-12-26T14:08:34 INFO  cart job done id=9738
+2026-12-26T14:08:37 INFO  cart request ok path=/cart ms=112
+2026-12-26T14:08:38 INFO  cart job done id=9132
+2026-12-26T14:08:38 INFO  cart job done id=5411
+2026-12-26T14:08:39 INFO  cart request ok path=/items ms=34
+2026-12-26T14:08:41 INFO  cart request ok path=/cart ms=157
+2026-12-26T14:08:43 INFO  cart job done id=6032
+2026-12-26T14:08:47 INFO  cart cache hit key=9060
+2026-12-26T14:08:57 INFO  cart health ok
+2026-12-26T14:08:58 INFO  cart job done id=2022
+2026-12-26T14:09:04 INFO  cart request ok path=/items ms=84
+2026-12-26T14:09:07 INFO  cart job done id=6154
+2026-12-26T14:09:12 INFO  cart job done id=3035
+2026-12-26T14:09:15 INFO  cart health ok
+2026-12-26T14:09:18 INFO  cart request ok path=/orders ms=169
+2026-12-26T14:09:18 INFO  cart job done id=9050
+2026-12-26T14:09:19 INFO  cart request ok path=/me ms=87
+2026-12-26T14:09:21 INFO  cart request ok path=/cart ms=153
+2026-12-26T14:09:22 INFO  cart request ok path=/orders ms=165
+2026-12-26T14:09:23 INFO  cart request ok path=/me ms=66
+2026-12-26T14:09:24 INFO  cart job done id=8564
+2026-12-26T14:09:26 INFO  cart job done id=8847
+2026-12-26T14:09:27 INFO  cart job done id=6008
+2026-12-26T14:09:32 INFO  cart cache hit key=6707
+2026-12-26T14:09:34 INFO  cart cache hit key=7331
+2026-12-26T14:09:38 INFO  cart request ok path=/me ms=108
+2026-12-26T14:09:41 INFO  cart health ok
+2026-12-26T14:09:42 INFO  cart health ok
+2026-12-26T14:09:43 INFO  cart request ok path=/cart ms=71
+2026-12-26T14:09:43 INFO  cart job done id=7026
+2026-12-26T14:09:48 INFO  cart cache hit key=9875
+2026-12-26T14:09:50 INFO  cart request ok path=/cart ms=101
+2026-12-26T14:09:53 INFO  cart job done id=4379
+2026-12-26T14:09:53 INFO  cart cache hit key=2461
+2026-12-26T14:09:55 INFO  cart job done id=3776
+2026-12-26T14:09:59 INFO  cart request ok path=/me ms=113
+2026-12-26T14:10:14 INFO  cart request ok path=/cart ms=55
+2026-12-26T14:10:17 INFO  cart request ok path=/cart ms=6
+2026-12-26T14:10:20 INFO  cart job done id=5123
+2026-12-26T14:10:21 INFO  cart request ok path=/me ms=83
+2026-12-26T14:10:22 INFO  cart request ok path=/items ms=21
+2026-12-26T14:10:22 INFO  cart cache hit key=4289
+2026-12-26T14:10:23 INFO  cart health ok
+2026-12-26T14:10:23 INFO  cart health ok
+2026-12-26T14:10:24 INFO  cart request ok path=/orders ms=68
+2026-12-26T14:10:25 INFO  cart health ok
+2026-12-26T14:10:27 INFO  cart request ok path=/cart ms=106
+2026-12-26T14:10:30 INFO  cart cache hit key=4141
+2026-12-26T14:10:31 INFO  cart request ok path=/orders ms=137
+2026-12-26T14:10:39 INFO  cart health ok
+2026-12-26T14:10:51 INFO  cart cache hit key=7149
+2026-12-26T14:10:51 INFO  cart cache hit key=3442
+2026-12-26T14:10:52 INFO  cart job done id=1521
+2026-12-26T14:10:54 INFO  cart cache hit key=4833
+2026-12-26T14:10:55 INFO  cart request ok path=/cart ms=145
+2026-12-26T14:10:59 INFO  cart request ok path=/me ms=172
+2026-12-26T14:11:03 INFO  cart job done id=2466
+2026-12-26T14:11:04 INFO  cart cache hit key=3790
+2026-12-26T14:11:11 INFO  cart job done id=2851
+2026-12-26T14:11:18 INFO  cart health ok
+2026-12-26T14:11:28 INFO  cart health ok
+2026-12-26T14:11:31 INFO  cart cache hit key=8055
+2026-12-26T14:11:35 INFO  cart health ok
+2026-12-26T14:11:36 INFO  cart cache hit key=7740
+2026-12-26T14:11:36 INFO  cart health ok
+2026-12-26T14:11:37 INFO  cart cache hit key=1422
+2026-12-26T14:11:38 INFO  cart cache hit key=8969
+2026-12-26T14:11:39 INFO  cart request ok path=/items ms=55
+2026-12-26T14:11:42 INFO  cart health ok
+2026-12-26T14:11:42 INFO  cart request ok path=/orders ms=44
+2026-12-26T14:11:45 INFO  cart job done id=8819
+2026-12-26T14:11:46 INFO  cart cache hit key=1778
+2026-12-26T14:11:48 INFO  cart cache hit key=8652
+2026-12-26T14:11:51 INFO  cart health ok
+2026-12-26T14:11:53 INFO  cart request ok path=/orders ms=92
+2026-12-26T14:11:57 INFO  cart request ok path=/me ms=143
+2026-12-26T14:12:00 INFO  cart job done id=7287
+2026-12-26T14:12:01 INFO  cart request ok path=/me ms=79
+2026-12-26T14:12:02 INFO  cart job done id=3234
+2026-12-26T14:12:03 INFO  cart cache hit key=8437
+2026-12-26T14:12:03 INFO  cart cache hit key=2410
+2026-12-26T14:12:04 INFO  cart cache hit key=2797
+2026-12-26T14:12:06 INFO  cart health ok
+2026-12-26T14:12:07 INFO  cart cache hit key=9359
+2026-12-26T14:12:08 INFO  cart request ok path=/orders ms=55
+2026-12-26T14:12:09 INFO  cart request ok path=/me ms=160
+2026-12-26T14:12:10 INFO  cart health ok
+2026-12-26T14:12:15 INFO  cart request ok path=/items ms=129
+2026-12-26T14:12:16 INFO  cart cache hit key=2385
+2026-12-26T14:12:23 INFO  cart cache hit key=6617
+2026-12-26T14:12:25 INFO  cart job done id=7783
+2026-12-26T14:12:26 INFO  cart job done id=7555
+2026-12-26T14:12:28 INFO  cart request ok path=/items ms=120
+2026-12-26T14:12:28 INFO  cart job done id=4564
+2026-12-26T14:12:40 INFO  cart cache hit key=4547
+2026-12-26T14:12:41 INFO  cart job done id=4367
+2026-12-26T14:12:42 INFO  cart request ok path=/cart ms=61
+2026-12-26T14:12:45 INFO  cart request ok path=/cart ms=101
+2026-12-26T14:12:51 INFO  cart job done id=3918
+2026-12-26T14:12:52 INFO  cart request ok path=/items ms=36
+2026-12-26T14:12:53 INFO  cart cache hit key=5305
+2026-12-26T14:12:58 INFO  cart health ok
+2026-12-26T14:12:59 INFO  cart cache hit key=4547
+2026-12-26T14:13:04 INFO  cart health ok
+2026-12-26T14:13:10 INFO  cart request ok path=/items ms=3
+2026-12-26T14:13:11 INFO  cart job done id=7866
+2026-12-26T14:13:27 INFO  cart request ok path=/cart ms=152
+2026-12-26T14:13:27 INFO  cart request ok path=/me ms=84
+2026-12-26T14:13:28 INFO  cart health ok
+2026-12-26T14:13:30 INFO  cart job done id=4681
+2026-12-26T14:13:34 INFO  cart job done id=8657
+2026-12-26T14:13:34 INFO  cart health ok
+2026-12-26T14:13:36 INFO  cart request ok path=/me ms=143
+2026-12-26T14:13:38 INFO  cart cache hit key=6754
+2026-12-26T14:13:40 INFO  cart cache hit key=5207
+2026-12-26T14:13:41 INFO  cart request ok path=/me ms=70
+2026-12-26T14:13:41 INFO  cart health ok
+2026-12-26T14:13:42 INFO  cart request ok path=/items ms=93
+2026-12-26T14:13:49 INFO  cart health ok
+2026-12-26T14:13:50 INFO  cart request ok path=/me ms=30
+2026-12-26T14:13:51 INFO  cart health ok
+2026-12-26T14:13:56 INFO  cart request ok path=/items ms=83
+2026-12-26T14:14:03 INFO  cart request ok path=/items ms=133
+2026-12-26T14:14:03 INFO  cart request ok path=/orders ms=64
+2026-12-26T14:14:04 INFO  cart cache hit key=4499
+2026-12-26T14:14:11 INFO  cart request ok path=/orders ms=92
+2026-12-26T14:14:12 INFO  cart cache hit key=1609
+2026-12-26T14:14:14 INFO  cart health ok
+2026-12-26T14:14:15 INFO  cart request ok path=/cart ms=74
+2026-12-26T14:14:16 INFO  cart request ok path=/cart ms=72
+2026-12-26T14:14:16 INFO  cart job done id=1143
+2026-12-26T14:14:16 INFO  cart request ok path=/items ms=15
+2026-12-26T14:14:18 INFO  cart request ok path=/orders ms=8
+2026-12-26T14:14:18 INFO  cart health ok
+2026-12-26T14:14:21 INFO  cart request ok path=/cart ms=16
+2026-12-26T14:14:21 INFO  cart cache hit key=8671
+2026-12-26T14:14:26 INFO  cart request ok path=/items ms=126
+2026-12-26T14:14:28 INFO  cart health ok
+2026-12-26T14:14:30 INFO  cart health ok
+2026-12-26T14:14:31 INFO  cart cache hit key=8920
+2026-12-26T14:14:34 INFO  cart request ok path=/items ms=141
+2026-12-26T14:14:36 INFO  cart request ok path=/items ms=48
+2026-12-26T14:14:39 INFO  cart request ok path=/orders ms=5
+2026-12-26T14:14:45 INFO  cart job done id=6211
+2026-12-26T14:14:46 INFO  cart request ok path=/orders ms=120
+2026-12-26T14:14:47 INFO  cart cache hit key=8817
+2026-12-26T14:14:49 INFO  cart health ok
+2026-12-26T14:14:55 INFO  cart health ok
+2026-12-26T14:15:08 INFO  cart request ok path=/me ms=77
+2026-12-26T14:15:11 INFO  cart health ok
+2026-12-26T14:15:16 INFO  cart request ok path=/items ms=68
+2026-12-26T14:15:17 INFO  cart health ok
+2026-12-26T14:15:23 INFO  cart health ok
+2026-12-26T14:15:29 INFO  cart request ok path=/me ms=16
+2026-12-26T14:15:37 INFO  cart cache hit key=7003
+2026-12-26T14:15:39 INFO  cart request ok path=/orders ms=10
+2026-12-26T14:15:39 INFO  cart cache hit key=8065
+2026-12-26T14:15:42 INFO  cart job done id=6117
+2026-12-26T14:15:52 INFO  cart request ok path=/items ms=165
+2026-12-26T14:15:55 INFO  cart health ok
+2026-12-26T14:15:57 INFO  cart request ok path=/cart ms=123
+2026-12-26T14:15:58 INFO  cart health ok
+2026-12-26T14:15:59 INFO  cart cache hit key=5961
+2026-12-26T14:16:02 INFO  cart cache hit key=6734
+2026-12-26T14:16:04 INFO  cart cache hit key=1030
+2026-12-26T14:16:04 INFO  cart job done id=8238
+2026-12-26T14:16:13 INFO  cart request ok path=/orders ms=48
+2026-12-26T14:16:14 INFO  cart request ok path=/orders ms=146
+2026-12-26T14:16:18 INFO  cart cache hit key=4641
+2026-12-26T14:16:26 INFO  cart job done id=3415
+2026-12-26T14:16:29 INFO  cart request ok path=/items ms=13
+2026-12-26T14:16:29 INFO  cart health ok
+2026-12-26T14:16:32 INFO  cart request ok path=/cart ms=161
+2026-12-26T14:16:35 INFO  cart request ok path=/orders ms=147
+2026-12-26T14:16:37 INFO  cart request ok path=/orders ms=22
+2026-12-26T14:16:39 INFO  cart request ok path=/orders ms=5
+2026-12-26T14:16:39 INFO  cart job done id=2923
+2026-12-26T14:16:42 INFO  cart cache hit key=8427
+2026-12-26T14:16:43 INFO  cart request ok path=/items ms=136
+2026-12-26T14:16:46 INFO  cart cache hit key=3085
+2026-12-26T14:16:46 INFO  cart health ok
+2026-12-26T14:16:46 INFO  cart job done id=6286
+2026-12-26T14:16:54 INFO  cart request ok path=/cart ms=134
+2026-12-26T14:16:54 INFO  cart request ok path=/orders ms=104
+2026-12-26T14:16:54 INFO  cart health ok
+2026-12-26T14:16:54 INFO  cart cache hit key=8749
+2026-12-26T14:16:58 INFO  cart request ok path=/orders ms=60
+2026-12-26T14:16:58 INFO  cart request ok path=/me ms=118
+2026-12-26T14:16:59 INFO  cart cache hit key=8501
+2026-12-26T14:17:01 INFO  cart request ok path=/me ms=66
+2026-12-26T14:17:05 INFO  cart cache hit key=7519
+2026-12-26T14:17:08 INFO  cart job done id=6011
+2026-12-26T14:17:10 INFO  cart cache hit key=8687
+2026-12-26T14:17:15 INFO  cart request ok path=/orders ms=115
+2026-12-26T14:17:18 INFO  cart request ok path=/me ms=176
+2026-12-26T14:17:20 INFO  cart cache hit key=6922
+2026-12-26T14:17:24 INFO  cart cache hit key=8966
+2026-12-26T14:17:34 INFO  cart health ok
+2026-12-26T14:17:34 INFO  cart request ok path=/items ms=155
+2026-12-26T14:17:36 INFO  cart request ok path=/cart ms=75
+2026-12-26T14:17:37 INFO  cart cache hit key=2025
+2026-12-26T14:17:38 INFO  cart request ok path=/me ms=56
+2026-12-26T14:17:42 INFO  cart job done id=3315
+2026-12-26T14:17:43 INFO  cart cache hit key=3196
+2026-12-26T14:17:44 INFO  cart job done id=6412
+2026-12-26T14:17:50 INFO  cart health ok
+2026-12-26T14:17:53 INFO  cart cache hit key=7938
+2026-12-26T14:17:59 INFO  cart request ok path=/cart ms=18
+2026-12-26T14:18:01 INFO  cart health ok
+2026-12-26T14:18:04 INFO  cart cache hit key=4087
+2026-12-26T14:18:05 INFO  cart health ok
+2026-12-26T14:18:08 INFO  cart request ok path=/orders ms=52
+2026-12-26T14:18:16 INFO  cart health ok
+2026-12-26T14:18:17 INFO  cart request ok path=/cart ms=77
+2026-12-26T14:18:19 INFO  cart request ok path=/orders ms=25
+2026-12-26T14:18:24 INFO  cart job done id=8811
+2026-12-26T14:18:28 INFO  cart health ok
+2026-12-26T14:18:36 INFO  cart job done id=8887
+2026-12-26T14:18:39 INFO  cart job done id=2791
+2026-12-26T14:18:41 INFO  cart job done id=6955
+2026-12-26T14:18:41 INFO  cart cache hit key=9625
+2026-12-26T14:18:43 INFO  cart job done id=7506
+2026-12-26T14:18:48 INFO  cart request ok path=/me ms=37
+2026-12-26T14:19:02 INFO  cart job done id=6408
+2026-12-26T14:19:05 INFO  cart request ok path=/cart ms=173
+2026-12-26T14:19:09 INFO  cart cache hit key=6671
+2026-12-26T14:19:11 INFO  cart cache hit key=3768
+2026-12-26T14:19:12 INFO  cart request ok path=/items ms=159
+2026-12-26T14:19:14 INFO  cart request ok path=/orders ms=118
+2026-12-26T14:19:15 INFO  cart request ok path=/items ms=145
+2026-12-26T14:19:17 INFO  cart health ok
+2026-12-26T14:19:17 INFO  cart cache hit key=2423
+2026-12-26T14:19:18 INFO  cart request ok path=/cart ms=94
+2026-12-26T14:19:20 INFO  cart request ok path=/items ms=68
+2026-12-26T14:19:26 INFO  cart health ok
+2026-12-26T14:19:28 INFO  cart cache hit key=2806
+2026-12-26T14:19:31 INFO  cart request ok path=/me ms=83
+2026-12-26T14:19:36 INFO  cart request ok path=/items ms=35
+2026-12-26T14:19:43 INFO  cart request ok path=/items ms=166
+2026-12-26T14:19:44 INFO  cart job done id=7670
+2026-12-26T14:19:47 INFO  cart request ok path=/orders ms=179
+2026-12-26T14:19:47 INFO  cart health ok
+2026-12-26T14:19:49 INFO  cart cache hit key=6879
+2026-12-26T14:19:50 INFO  cart request ok path=/me ms=142
+2026-12-26T14:19:52 INFO  cart cache hit key=4562
+2026-12-26T14:19:52 INFO  cart request ok path=/items ms=37
+2026-12-26T14:19:57 INFO  cart health ok
+2026-12-26T14:19:59 INFO  cart request ok path=/me ms=111
+2026-12-26T14:20:02 INFO  cart request ok path=/me ms=63
+2026-12-26T14:20:05 INFO  cart request ok path=/items ms=105
+2026-12-26T14:20:05 INFO  cart request ok path=/cart ms=31
+2026-12-26T14:20:07 INFO  cart request ok path=/me ms=86
+2026-12-26T14:20:10 INFO  cart cache hit key=1653
+2026-12-26T14:20:14 INFO  cart job done id=3012
+2026-12-26T14:20:16 INFO  cart health ok
+2026-12-26T14:20:16 INFO  cart job done id=4558
+2026-12-26T14:20:18 INFO  cart request ok path=/orders ms=163
+2026-12-26T14:20:18 INFO  cart request ok path=/cart ms=156
+2026-12-26T14:20:20 INFO  cart cache hit key=6886
+2026-12-26T14:20:25 INFO  cart health ok
+2026-12-26T14:20:28 INFO  cart job done id=8868
+2026-12-26T14:20:33 INFO  cart request ok path=/me ms=154
+2026-12-26T14:20:33 INFO  cart request ok path=/orders ms=35
+2026-12-26T14:20:37 INFO  cart health ok
+2026-12-26T14:20:38 INFO  cart health ok
+2026-12-26T14:20:39 INFO  cart cache hit key=5401
+2026-12-26T14:20:40 INFO  cart job done id=1098
+2026-12-26T14:20:40 INFO  cart job done id=2547
+2026-12-26T14:20:42 INFO  cart request ok path=/cart ms=143
+2026-12-26T14:20:46 INFO  cart job done id=1550
+2026-12-26T14:20:49 INFO  cart request ok path=/me ms=92
+2026-12-26T14:20:50 INFO  cart request ok path=/cart ms=140
+2026-12-26T14:20:52 INFO  cart request ok path=/items ms=106
+2026-12-26T14:20:55 INFO  cart job done id=7580
+2026-12-26T14:20:56 INFO  cart request ok path=/cart ms=19
+2026-12-26T14:20:59 INFO  cart health ok
+2026-12-26T14:21:07 INFO  cart job done id=7915
+2026-12-26T14:21:10 INFO  cart request ok path=/me ms=40
+2026-12-26T14:21:11 INFO  cart request ok path=/cart ms=106
+2026-12-26T14:21:15 INFO  cart request ok path=/me ms=46
+2026-12-26T14:21:19 INFO  cart request ok path=/me ms=83
+2026-12-26T14:21:22 INFO  cart job done id=9909
+2026-12-26T14:21:23 INFO  cart cache hit key=9307
+2026-12-26T14:21:26 INFO  cart request ok path=/me ms=50
+2026-12-26T14:21:42 INFO  cart health ok
+2026-12-26T14:21:42 INFO  cart request ok path=/orders ms=86
+2026-12-26T14:21:44 INFO  cart request ok path=/cart ms=51
+2026-12-26T14:21:45 INFO  cart cache hit key=9196
+2026-12-26T14:21:46 INFO  cart job done id=3138
+2026-12-26T14:21:46 INFO  cart request ok path=/items ms=102
+2026-12-26T14:21:47 INFO  cart request ok path=/orders ms=64
+2026-12-26T14:21:47 INFO  cart request ok path=/items ms=103
+2026-12-26T14:21:47 INFO  cart cache hit key=3670
+2026-12-26T14:21:49 INFO  cart request ok path=/items ms=129
+2026-12-26T14:21:49 INFO  cart request ok path=/me ms=99
+2026-12-26T14:21:53 INFO  cart cache hit key=1220
+2026-12-26T14:21:53 INFO  cart request ok path=/items ms=28
+2026-12-26T14:21:53 INFO  cart health ok
+2026-12-26T14:21:55 INFO  cart health ok
+2026-12-26T14:21:58 INFO  cart request ok path=/me ms=17
+2026-12-26T14:22:02 INFO  cart request ok path=/cart ms=41
+2026-12-26T14:22:07 INFO  cart request ok path=/me ms=148
+2026-12-26T14:22:15 INFO  cart request ok path=/cart ms=138
+2026-12-26T14:22:17 INFO  cart request ok path=/cart ms=82
+2026-12-26T14:22:23 INFO  cart cache hit key=8028
+2026-12-26T14:22:26 INFO  cart cache hit key=8100
+2026-12-26T14:22:30 INFO  cart request ok path=/items ms=76
+2026-12-26T14:22:31 INFO  cart health ok
+2026-12-26T14:22:33 INFO  cart request ok path=/items ms=83
+2026-12-26T14:22:35 INFO  cart request ok path=/cart ms=102
+2026-12-26T14:22:38 INFO  cart health ok
+2026-12-26T14:22:46 INFO  cart health ok
+2026-12-26T14:22:49 INFO  cart request ok path=/items ms=94
+2026-12-26T14:22:49 INFO  cart request ok path=/orders ms=124
+2026-12-26T14:22:50 INFO  cart request ok path=/cart ms=33
+2026-12-26T14:22:51 INFO  cart request ok path=/me ms=152
+2026-12-26T14:22:57 INFO  cart request ok path=/cart ms=7
+2026-12-26T14:22:58 INFO  cart request ok path=/orders ms=54
+2026-12-26T14:22:58 INFO  cart request ok path=/me ms=11
+2026-12-26T14:23:01 INFO  cart request ok path=/items ms=162
+2026-12-26T14:23:02 INFO  cart request ok path=/orders ms=93
+2026-12-26T14:23:03 INFO  cart request ok path=/orders ms=47
+2026-12-26T14:23:07 INFO  cart cache hit key=9463
+2026-12-26T14:23:08 INFO  cart request ok path=/items ms=65
+2026-12-26T14:23:09 INFO  cart cache hit key=9304
+2026-12-26T14:23:09 INFO  cart request ok path=/orders ms=80
+2026-12-26T14:23:15 INFO  cart health ok
+2026-12-26T14:23:17 INFO  cart health ok
+2026-12-26T14:23:17 INFO  cart request ok path=/orders ms=156
+2026-12-26T14:23:22 INFO  cart health ok
+2026-12-26T14:23:22 INFO  cart request ok path=/orders ms=164
+2026-12-26T14:23:22 INFO  cart request ok path=/cart ms=35
+2026-12-26T14:23:23 INFO  cart request ok path=/items ms=63
+2026-12-26T14:23:26 INFO  cart cache hit key=8723
+2026-12-26T14:23:27 INFO  cart request ok path=/cart ms=59
+2026-12-26T14:23:34 INFO  cart request ok path=/me ms=70
+2026-12-26T14:23:35 INFO  cart request ok path=/orders ms=63
+2026-12-26T14:23:39 INFO  cart request ok path=/orders ms=151
+2026-12-26T14:23:39 INFO  cart job done id=5624
+2026-12-26T14:23:40 INFO  cart job done id=8100
+2026-12-26T14:23:40 INFO  cart health ok
+2026-12-26T14:23:41 INFO  cart health ok
+2026-12-26T14:23:42 INFO  cart request ok path=/cart ms=10
+2026-12-26T14:23:47 INFO  cart job done id=5721
+2026-12-26T14:23:50 INFO  cart request ok path=/orders ms=55
+2026-12-26T14:23:55 INFO  cart request ok path=/cart ms=5
+2026-12-26T14:23:56 INFO  cart job done id=2696
+2026-12-26T14:23:57 INFO  cart job done id=3811
+2026-12-26T14:24:03 INFO  cart health ok
+2026-12-26T14:24:03 INFO  cart job done id=5068
+2026-12-26T14:24:05 INFO  cart health ok
+2026-12-26T14:24:07 INFO  cart request ok path=/items ms=27
+2026-12-26T14:24:07 INFO  cart job done id=8144
+2026-12-26T14:24:09 INFO  cart cache hit key=4183
+2026-12-26T14:24:10 INFO  cart request ok path=/me ms=78
+2026-12-26T14:24:12 INFO  cart job done id=5594
+2026-12-26T14:24:13 INFO  cart request ok path=/orders ms=82
+2026-12-26T14:24:16 INFO  cart health ok
+2026-12-26T14:24:17 INFO  cart cache hit key=9249
+2026-12-26T14:24:23 INFO  cart request ok path=/orders ms=52
+2026-12-26T14:24:23 INFO  cart job done id=1378
+2026-12-26T14:24:24 INFO  cart cache hit key=7138
+2026-12-26T14:24:27 INFO  cart cache hit key=3247
+2026-12-26T14:24:27 INFO  cart request ok path=/cart ms=22
+2026-12-26T14:24:30 INFO  cart cache hit key=1204
+2026-12-26T14:24:33 INFO  cart request ok path=/cart ms=175
+2026-12-26T14:24:34 INFO  cart request ok path=/items ms=57
+2026-12-26T14:24:34 INFO  cart request ok path=/items ms=64
+2026-12-26T14:24:35 INFO  cart request ok path=/orders ms=70
+2026-12-26T14:24:36 INFO  cart health ok
+2026-12-26T14:24:37 INFO  cart request ok path=/orders ms=119
+2026-12-26T14:24:45 INFO  cart health ok
+2026-12-26T14:24:46 INFO  cart request ok path=/items ms=63
+2026-12-26T14:24:47 INFO  cart request ok path=/items ms=75
+2026-12-26T14:24:50 INFO  cart request ok path=/orders ms=37
+2026-12-26T14:24:55 INFO  cart request ok path=/cart ms=156
+2026-12-26T14:24:56 INFO  cart job done id=1221
+2026-12-26T14:25:01 INFO  cart request ok path=/cart ms=48
+2026-12-26T14:25:03 INFO  cart request ok path=/orders ms=109
+2026-12-26T14:25:05 INFO  cart request ok path=/cart ms=93
+2026-12-26T14:25:05 INFO  cart health ok
+2026-12-26T14:25:06 INFO  cart job done id=3885
+2026-12-26T14:25:07 INFO  cart health ok
+2026-12-26T14:25:07 INFO  cart health ok
+2026-12-26T14:25:11 INFO  cart request ok path=/me ms=26
+2026-12-26T14:25:14 INFO  cart request ok path=/orders ms=118
+2026-12-26T14:25:15 INFO  cart job done id=4466
+2026-12-26T14:25:16 INFO  cart cache hit key=8354
+2026-12-26T14:25:17 INFO  cart cache hit key=8886
+2026-12-26T14:25:18 INFO  cart request ok path=/items ms=160
+2026-12-26T14:25:21 INFO  cart health ok
+2026-12-26T14:25:23 INFO  cart job done id=8925
+2026-12-26T14:25:31 INFO  cart request ok path=/cart ms=86
+2026-12-26T14:25:32 INFO  cart job done id=5557
+2026-12-26T14:25:46 INFO  cart cache hit key=8510
+2026-12-26T14:25:49 INFO  cart request ok path=/me ms=177
+2026-12-26T14:25:50 INFO  cart request ok path=/orders ms=132
+2026-12-26T14:25:51 INFO  cart request ok path=/cart ms=124
+2026-12-26T14:25:51 INFO  cart cache hit key=3799
+2026-12-26T14:25:58 INFO  cart cache hit key=9450
+2026-12-26T14:26:08 INFO  cart health ok
+2026-12-26T14:26:08 INFO  cart health ok
+2026-12-26T14:26:08 INFO  cart health ok
+2026-12-26T14:26:12 INFO  cart request ok path=/orders ms=98
+2026-12-26T14:26:13 INFO  cart health ok
+2026-12-26T14:26:20 INFO  cart health ok
+2026-12-26T14:26:21 INFO  cart job done id=6102
+2026-12-26T14:26:24 INFO  cart health ok
+2026-12-26T14:26:27 INFO  cart request ok path=/items ms=93
+2026-12-26T14:26:31 INFO  cart job done id=4272
+2026-12-26T14:26:33 INFO  cart health ok
+2026-12-26T14:26:36 INFO  cart health ok
+2026-12-26T14:26:37 INFO  cart health ok
+2026-12-26T14:26:38 INFO  cart cache hit key=4838
+2026-12-26T14:26:45 INFO  cart job done id=5033
+2026-12-26T14:26:46 INFO  cart cache hit key=4096
+2026-12-26T14:26:50 INFO  cart request ok path=/cart ms=139
+2026-12-26T14:26:53 INFO  cart request ok path=/me ms=132
+2026-12-26T14:26:54 INFO  cart job done id=8980
+2026-12-26T14:27:00 INFO  cart cache hit key=1308
+2026-12-26T14:27:03 INFO  cart request ok path=/items ms=166
+2026-12-26T14:27:03 INFO  cart health ok
+2026-12-26T14:27:04 INFO  cart job done id=3759
+2026-12-26T14:27:05 INFO  cart request ok path=/orders ms=60
+2026-12-26T14:27:14 INFO  cart health ok
+2026-12-26T14:27:15 INFO  cart health ok
+2026-12-26T14:27:15 INFO  cart request ok path=/items ms=106
+2026-12-26T14:27:18 INFO  cart request ok path=/cart ms=34
+2026-12-26T14:27:20 INFO  cart health ok
+2026-12-26T14:27:24 INFO  cart cache hit key=9493
+2026-12-26T14:27:25 INFO  cart job done id=4457
+2026-12-26T14:27:32 INFO  cart request ok path=/cart ms=51
+2026-12-26T14:27:34 INFO  cart request ok path=/orders ms=54
+2026-12-26T14:27:35 INFO  cart cache hit key=7604
+2026-12-26T14:27:37 INFO  cart request ok path=/cart ms=161
+2026-12-26T14:27:40 INFO  cart job done id=3049
+2026-12-26T14:27:48 INFO  cart cache hit key=3120
+2026-12-26T14:27:48 INFO  cart cache hit key=5333
+2026-12-26T14:27:49 INFO  cart job done id=4174
+2026-12-26T14:27:51 INFO  cart request ok path=/cart ms=49
+2026-12-26T14:27:52 INFO  cart health ok
+2026-12-26T14:27:52 INFO  cart request ok path=/me ms=153
+2026-12-26T14:27:53 INFO  cart job done id=5500
+2026-12-26T14:28:00 INFO  cart request ok path=/me ms=43
+2026-12-26T14:28:03 INFO  cart job done id=5610
+2026-12-26T14:28:04 INFO  cart request ok path=/cart ms=163
+2026-12-26T14:28:04 INFO  cart job done id=3592
+2026-12-26T14:28:05 INFO  cart request ok path=/cart ms=165
+2026-12-26T14:28:12 INFO  cart request ok path=/orders ms=18
+2026-12-26T14:28:13 INFO  cart health ok
+2026-12-26T14:28:13 INFO  cart job done id=7633
+2026-12-26T14:28:17 INFO  cart request ok path=/orders ms=124
+2026-12-26T14:28:22 INFO  cart request ok path=/me ms=143
+2026-12-26T14:28:27 INFO  cart job done id=8859
+2026-12-26T14:28:31 INFO  cart request ok path=/cart ms=175
+2026-12-26T14:28:32 INFO  cart job done id=6508
+2026-12-26T14:28:33 INFO  cart cache hit key=5550
+2026-12-26T14:28:36 INFO  cart health ok
+2026-12-26T14:28:39 INFO  cart cache hit key=2779
+2026-12-26T14:28:42 INFO  cart job done id=9207
+2026-12-26T14:28:44 INFO  cart request ok path=/orders ms=73
+2026-12-26T14:28:46 INFO  cart cache hit key=5353
+2026-12-26T14:28:46 INFO  cart request ok path=/cart ms=147
+2026-12-26T14:28:47 INFO  cart cache hit key=3667
+2026-12-26T14:28:51 INFO  cart job done id=9428
+2026-12-26T14:28:54 INFO  cart cache hit key=4138
+2026-12-26T14:28:54 INFO  cart job done id=9820
+2026-12-26T14:28:54 INFO  cart request ok path=/items ms=40
+2026-12-26T14:29:13 INFO  cart job done id=3123
+2026-12-26T14:29:14 INFO  cart cache hit key=2274
+2026-12-26T14:29:17 INFO  cart cache hit key=1109
+2026-12-26T14:29:22 INFO  cart request ok path=/me ms=139
+2026-12-26T14:29:25 INFO  cart cache hit key=1475
+2026-12-26T14:29:30 INFO  cart request ok path=/cart ms=162
+2026-12-26T14:29:31 INFO  cart request ok path=/me ms=56
+2026-12-26T14:29:37 INFO  cart health ok
+2026-12-26T14:29:43 INFO  cart request ok path=/me ms=18
+2026-12-26T14:29:46 INFO  cart health ok
+2026-12-26T14:29:47 INFO  cart request ok path=/me ms=84
+2026-12-26T14:29:52 INFO  cart request ok path=/cart ms=99
+2026-12-26T14:29:53 INFO  cart health ok
+2026-12-26T14:29:54 INFO  cart request ok path=/items ms=50
+2026-12-26T14:29:59 INFO  cart request ok path=/orders ms=64
+2026-12-26T14:30:00 INFO  cart request ok path=/items ms=108
+2026-12-26T14:30:00 INFO  cart request ok path=/items ms=110
+2026-12-26T14:30:01 INFO  cart request ok path=/cart ms=84
+2026-12-26T14:30:04 INFO  cart request ok path=/orders ms=7
+2026-12-26T14:30:04 INFO  cart job done id=6307
+2026-12-26T14:30:05 INFO  cart health ok
+2026-12-26T14:30:07 INFO  cart cache hit key=9205
+2026-12-26T14:30:07 INFO  cart request ok path=/items ms=11
+2026-12-26T14:30:09 INFO  cart health ok
+2026-12-26T14:30:10 INFO  cart request ok path=/items ms=27
+2026-12-26T14:30:10 INFO  cart health ok
+2026-12-26T14:30:14 INFO  cart cache hit key=7761
+2026-12-26T14:30:21 INFO  cart job done id=6440
+2026-12-26T14:30:24 INFO  cart request ok path=/me ms=87
+2026-12-26T14:30:32 INFO  cart request ok path=/cart ms=140
+2026-12-26T14:30:38 INFO  cart request ok path=/cart ms=121
+2026-12-26T14:30:43 INFO  cart request ok path=/cart ms=53
+2026-12-26T14:30:44 INFO  cart cache hit key=8757
+2026-12-26T14:30:47 INFO  cart request ok path=/cart ms=144
+2026-12-26T14:30:50 INFO  cart request ok path=/cart ms=162
+2026-12-26T14:30:59 INFO  cart cache hit key=6702
+2026-12-26T14:31:00 INFO  cart request ok path=/cart ms=94
+2026-12-26T14:31:01 INFO  cart request ok path=/me ms=137
+2026-12-26T14:31:04 INFO  cart health ok
+2026-12-26T14:31:07 INFO  cart request ok path=/orders ms=70
+2026-12-26T14:31:10 INFO  cart request ok path=/orders ms=171
+2026-12-26T14:31:14 INFO  cart cache hit key=6596
+2026-12-26T14:31:22 INFO  cart request ok path=/cart ms=37
+2026-12-26T14:31:24 INFO  cart job done id=7715
+2026-12-26T14:31:25 INFO  cart request ok path=/cart ms=19
+2026-12-26T14:31:27 INFO  cart request ok path=/me ms=79
+2026-12-26T14:31:28 INFO  cart health ok
+2026-12-26T14:31:36 INFO  cart job done id=6418
+2026-12-26T14:31:42 INFO  cart request ok path=/items ms=26
+2026-12-26T14:31:42 INFO  cart request ok path=/orders ms=9
+2026-12-26T14:31:45 INFO  cart health ok
+2026-12-26T14:31:46 INFO  cart health ok
+2026-12-26T14:31:47 INFO  cart job done id=1053
+2026-12-26T14:31:48 INFO  cart cache hit key=8222
+2026-12-26T14:31:48 INFO  cart cache hit key=3230
+2026-12-26T14:31:50 INFO  cart request ok path=/me ms=55
+2026-12-26T14:31:50 INFO  cart request ok path=/items ms=65
+2026-12-26T14:31:51 INFO  cart request ok path=/items ms=134
+2026-12-26T14:31:58 INFO  cart request ok path=/orders ms=31
+2026-12-26T14:32:02 INFO  cart job done id=3922
+2026-12-26T14:32:03 INFO  cart request ok path=/orders ms=73
+2026-12-26T14:32:07 INFO  cart job done id=9312
+2026-12-26T14:32:07 INFO  cart cache hit key=2614
+2026-12-26T14:32:17 INFO  cart health ok
+2026-12-26T14:32:25 INFO  cart request ok path=/orders ms=114
+2026-12-26T14:32:25 INFO  cart request ok path=/items ms=107
+2026-12-26T14:32:27 INFO  cart job done id=1275
+2026-12-26T14:32:29 INFO  cart job done id=8064
+2026-12-26T14:32:32 INFO  cart request ok path=/me ms=71
+2026-12-26T14:32:38 INFO  cart job done id=4128
+2026-12-26T14:32:40 INFO  cart job done id=2813
+2026-12-26T14:32:42 INFO  cart job done id=4512
+2026-12-26T14:32:48 INFO  cart request ok path=/orders ms=125
+2026-12-26T14:32:49 INFO  cart health ok
+2026-12-26T14:32:50 INFO  cart job done id=3490
+2026-12-26T14:32:51 INFO  cart health ok
+2026-12-26T14:32:51 INFO  cart health ok
+2026-12-26T14:32:52 INFO  cart request ok path=/me ms=103
+2026-12-26T14:32:56 INFO  cart request ok path=/items ms=169
+2026-12-26T14:32:59 INFO  cart request ok path=/orders ms=34
+2026-12-26T14:32:59 INFO  cart job done id=7867
+2026-12-26T14:33:00 INFO  cart request ok path=/orders ms=12
+2026-12-26T14:33:00 INFO  cart health ok
+2026-12-26T14:33:05 INFO  cart request ok path=/me ms=180
+2026-12-26T14:33:06 INFO  cart job done id=9955
+2026-12-26T14:33:07 INFO  cart job done id=5267
+2026-12-26T14:33:09 INFO  cart health ok
+2026-12-26T14:33:16 INFO  cart request ok path=/me ms=12
+2026-12-26T14:33:19 INFO  cart job done id=3725
+2026-12-26T14:33:20 INFO  cart health ok
+2026-12-26T14:33:22 INFO  cart job done id=4298
+2026-12-26T14:33:22 INFO  cart health ok
+2026-12-26T14:33:23 INFO  cart request ok path=/orders ms=25
+2026-12-26T14:33:23 INFO  cart cache hit key=7439
+2026-12-26T14:33:33 INFO  cart health ok
+2026-12-26T14:33:41 INFO  cart request ok path=/orders ms=16
+2026-12-26T14:33:43 INFO  cart request ok path=/me ms=98
+2026-12-26T14:33:43 INFO  cart health ok
+2026-12-26T14:33:44 INFO  cart request ok path=/cart ms=50
+2026-12-26T14:33:52 INFO  cart job done id=9330
+2026-12-26T14:33:53 INFO  cart job done id=2108
+2026-12-26T14:34:01 INFO  cart health ok
+2026-12-26T14:34:03 INFO  cart request ok path=/me ms=119
+2026-12-26T14:34:11 INFO  cart health ok
+2026-12-26T14:34:23 INFO  cart request ok path=/orders ms=155
+2026-12-26T14:34:25 INFO  cart request ok path=/orders ms=123
+2026-12-26T14:34:27 INFO  cart request ok path=/items ms=7
+2026-12-26T14:34:33 INFO  cart request ok path=/cart ms=38
+2026-12-26T14:34:35 INFO  cart request ok path=/orders ms=13
+2026-12-26T14:34:36 INFO  cart request ok path=/items ms=59
+2026-12-26T14:34:37 INFO  cart health ok
+2026-12-26T14:34:37 INFO  cart job done id=4466
+2026-12-26T14:34:39 INFO  cart request ok path=/me ms=156
+2026-12-26T14:34:40 INFO  cart health ok
+2026-12-26T14:34:51 INFO  cart cache hit key=6950
+2026-12-26T14:34:55 INFO  cart cache hit key=5111
+2026-12-26T14:35:04 INFO  cart cache hit key=1187
+2026-12-26T14:35:15 INFO  cart job done id=6774
+2026-12-26T14:35:18 INFO  cart request ok path=/orders ms=96
+2026-12-26T14:35:18 INFO  cart request ok path=/cart ms=102
+2026-12-26T14:35:22 INFO  cart request ok path=/orders ms=159
+2026-12-26T14:35:24 INFO  cart request ok path=/me ms=23
+2026-12-26T14:35:26 INFO  cart request ok path=/orders ms=118
+2026-12-26T14:35:28 INFO  cart request ok path=/orders ms=137
+2026-12-26T14:35:28 INFO  cart job done id=5161
+2026-12-26T14:35:29 INFO  cart request ok path=/orders ms=178
+2026-12-26T14:35:29 INFO  cart health ok
+2026-12-26T14:35:30 INFO  cart health ok
+2026-12-26T14:35:32 INFO  cart request ok path=/orders ms=58
+2026-12-26T14:35:33 INFO  cart request ok path=/cart ms=178
+2026-12-26T14:35:33 INFO  cart health ok
+2026-12-26T14:35:37 INFO  cart cache hit key=4236
+2026-12-26T14:35:38 INFO  cart cache hit key=1755
+2026-12-26T14:35:39 INFO  cart health ok
+2026-12-26T14:35:43 INFO  cart job done id=7415
+2026-12-26T14:35:50 INFO  cart cache hit key=7658
+2026-12-26T14:35:51 INFO  cart job done id=1182
+2026-12-26T14:35:52 INFO  cart cache hit key=5890
+2026-12-26T14:35:54 INFO  cart cache hit key=6163
+2026-12-26T14:35:54 INFO  cart request ok path=/cart ms=123
+2026-12-26T14:35:55 INFO  cart health ok
+2026-12-26T14:35:58 INFO  cart health ok
+2026-12-26T14:36:03 INFO  cart request ok path=/me ms=22
+2026-12-26T14:36:05 INFO  cart health ok
+2026-12-26T14:36:06 INFO  cart cache hit key=2171
+2026-12-26T14:36:12 INFO  cart request ok path=/items ms=141
+2026-12-26T14:36:12 INFO  cart request ok path=/me ms=48
+2026-12-26T14:36:17 INFO  cart request ok path=/me ms=21
+2026-12-26T14:36:19 INFO  cart job done id=9798
+2026-12-26T14:36:23 INFO  cart request ok path=/items ms=106
+2026-12-26T14:36:25 INFO  cart job done id=8478
+2026-12-26T14:36:27 INFO  cart cache hit key=2881
+2026-12-26T14:36:28 INFO  cart request ok path=/me ms=55
+2026-12-26T14:36:30 INFO  cart health ok
+2026-12-26T14:36:31 INFO  cart job done id=3212
+2026-12-26T14:36:31 INFO  cart health ok
+2026-12-26T14:36:36 INFO  cart health ok
+2026-12-26T14:36:39 INFO  cart cache hit key=2869
+2026-12-26T14:36:39 INFO  cart job done id=7249
+2026-12-26T14:36:39 INFO  cart cache hit key=7274
+2026-12-26T14:36:42 INFO  cart request ok path=/cart ms=71
+2026-12-26T14:36:44 INFO  cart request ok path=/orders ms=77
+2026-12-26T14:36:44 INFO  cart request ok path=/items ms=57
+2026-12-26T14:36:49 INFO  cart job done id=7271
+2026-12-26T14:36:51 INFO  cart job done id=7507
+2026-12-26T14:36:55 INFO  cart request ok path=/items ms=28
+2026-12-26T14:36:58 INFO  cart health ok
+2026-12-26T14:36:59 INFO  cart request ok path=/cart ms=148
+2026-12-26T14:37:05 INFO  cart cache hit key=1475
+2026-12-26T14:37:12 INFO  cart request ok path=/orders ms=104
+2026-12-26T14:37:14 INFO  cart request ok path=/me ms=110
+2026-12-26T14:37:18 INFO  cart request ok path=/cart ms=9
+2026-12-26T14:37:21 INFO  cart request ok path=/orders ms=110
+2026-12-26T14:37:22 INFO  cart health ok
+2026-12-26T14:37:22 INFO  cart job done id=7540
+2026-12-26T14:37:28 INFO  cart job done id=6776
+2026-12-26T14:37:29 INFO  cart cache hit key=2453
+2026-12-26T14:37:29 INFO  cart job done id=1152
+2026-12-26T14:37:31 INFO  cart request ok path=/cart ms=162
+2026-12-26T14:37:31 INFO  cart request ok path=/me ms=40
+2026-12-26T14:37:39 INFO  cart request ok path=/items ms=116
+2026-12-26T14:37:42 INFO  cart cache hit key=9280
+2026-12-26T14:37:44 INFO  cart health ok
+2026-12-26T14:37:50 INFO  cart health ok
+2026-12-26T14:37:52 INFO  cart cache hit key=4250
+2026-12-26T14:37:52 INFO  cart request ok path=/items ms=26
+2026-12-26T14:38:01 INFO  cart request ok path=/items ms=45
+2026-12-26T14:38:08 INFO  cart cache hit key=1652
+2026-12-26T14:38:09 INFO  cart job done id=1297
+2026-12-26T14:38:11 INFO  cart request ok path=/orders ms=84
+2026-12-26T14:38:12 INFO  cart request ok path=/orders ms=176
+2026-12-26T14:38:13 INFO  cart job done id=4280
+2026-12-26T14:38:16 INFO  cart job done id=4321
+2026-12-26T14:38:17 INFO  cart cache hit key=7270
+2026-12-26T14:38:18 INFO  cart request ok path=/items ms=129
+2026-12-26T14:38:18 INFO  cart request ok path=/orders ms=3
+2026-12-26T14:38:22 INFO  cart request ok path=/orders ms=150
+2026-12-26T14:38:28 INFO  cart cache hit key=1295
+2026-12-26T14:38:31 INFO  cart cache hit key=2130
+2026-12-26T14:38:38 INFO  cart request ok path=/cart ms=163
+2026-12-26T14:38:38 INFO  cart health ok
+2026-12-26T14:38:40 INFO  cart request ok path=/items ms=52
+2026-12-26T14:38:40 INFO  cart cache hit key=1885
+2026-12-26T14:38:41 INFO  cart health ok
+2026-12-26T14:38:41 INFO  cart cache hit key=9808
+2026-12-26T14:38:42 INFO  cart request ok path=/items ms=61
+2026-12-26T14:38:44 INFO  cart request ok path=/cart ms=156
+2026-12-26T14:38:46 INFO  cart cache hit key=1379
+2026-12-26T14:38:47 INFO  cart request ok path=/cart ms=12
+2026-12-26T14:38:49 INFO  cart health ok
+2026-12-26T14:38:51 INFO  cart request ok path=/orders ms=16
+2026-12-26T14:38:54 INFO  cart health ok
+2026-12-26T14:39:05 INFO  cart request ok path=/me ms=105
+2026-12-26T14:39:12 INFO  cart request ok path=/items ms=60
+2026-12-26T14:39:14 INFO  cart job done id=5012
+2026-12-26T14:39:16 INFO  cart cache hit key=7043
+2026-12-26T14:39:17 INFO  cart cache hit key=6972
+2026-12-26T14:39:21 INFO  cart health ok
+2026-12-26T14:39:25 INFO  cart job done id=4857
+2026-12-26T14:39:27 INFO  cart health ok
+2026-12-26T14:39:29 INFO  cart request ok path=/cart ms=162
+2026-12-26T14:39:29 INFO  cart job done id=3958
+2026-12-26T14:39:32 INFO  cart job done id=2877
+2026-12-26T14:39:34 INFO  cart cache hit key=3110
+2026-12-26T14:39:34 INFO  cart request ok path=/orders ms=108
+2026-12-26T14:39:39 INFO  cart request ok path=/cart ms=92
+2026-12-26T14:39:41 INFO  cart job done id=4371
+2026-12-26T14:39:43 INFO  cart request ok path=/cart ms=93
+2026-12-26T14:39:47 INFO  cart request ok path=/orders ms=179
+2026-12-26T14:39:48 INFO  cart cache hit key=8883
+2026-12-26T14:39:49 INFO  cart cache hit key=2967
+2026-12-26T14:39:49 INFO  cart request ok path=/orders ms=180
+2026-12-26T14:39:51 INFO  cart cache hit key=7120
+2026-12-26T14:39:54 INFO  cart request ok path=/me ms=45
+2026-12-26T14:39:55 INFO  cart job done id=9764
+2026-12-26T14:39:59 INFO  cart request ok path=/items ms=74
+2026-12-26T14:40:01 INFO  cart health ok
+2026-12-26T14:40:10 INFO  cart request ok path=/items ms=87
+2026-12-26T14:40:11 INFO  cart health ok
+2026-12-26T14:40:11 INFO  cart job done id=5152
+2026-12-26T14:40:16 INFO  cart cache hit key=8666
+2026-12-26T14:40:16 INFO  cart job done id=3779
+2026-12-26T14:40:17 INFO  cart cache hit key=9051
+2026-12-26T14:40:23 INFO  cart cache hit key=6600
+2026-12-26T14:40:26 INFO  cart job done id=8457
+2026-12-26T14:40:27 INFO  cart health ok
+2026-12-26T14:40:28 INFO  cart health ok
+2026-12-26T14:40:29 INFO  cart request ok path=/items ms=176
+2026-12-26T14:40:31 INFO  cart request ok path=/cart ms=62
+2026-12-26T14:40:33 INFO  cart request ok path=/cart ms=121
+2026-12-26T14:40:36 INFO  cart request ok path=/cart ms=137
+2026-12-26T14:40:37 INFO  cart health ok
+2026-12-26T14:40:41 INFO  cart request ok path=/items ms=153
+2026-12-26T14:40:42 INFO  cart request ok path=/cart ms=76
+2026-12-26T14:40:44 INFO  cart cache hit key=4504
+2026-12-26T14:40:50 INFO  cart health ok
+2026-12-26T14:40:59 INFO  cart request ok path=/cart ms=96
+2026-12-26T14:41:01 INFO  cart request ok path=/me ms=75
+2026-12-26T14:41:04 INFO  cart request ok path=/items ms=88
+2026-12-26T14:41:08 INFO  cart request ok path=/me ms=47
+2026-12-26T14:41:11 INFO  cart health ok
+2026-12-26T14:41:13 INFO  cart request ok path=/items ms=102
+2026-12-26T14:41:13 INFO  cart job done id=9252
+2026-12-26T14:41:14 INFO  cart request ok path=/cart ms=150
+2026-12-26T14:41:17 INFO  cart job done id=4736
+2026-12-26T14:41:19 INFO  cart request ok path=/cart ms=29
+2026-12-26T14:41:23 INFO  cart job done id=9433
+2026-12-26T14:41:26 INFO  cart cache hit key=7294
+2026-12-26T14:41:31 INFO  cart request ok path=/orders ms=105
+2026-12-26T14:41:31 INFO  cart job done id=4121
+2026-12-26T14:41:34 INFO  cart request ok path=/orders ms=35
+2026-12-26T14:41:35 INFO  cart cache hit key=2566
+2026-12-26T14:41:36 INFO  cart request ok path=/orders ms=134
+2026-12-26T14:41:37 INFO  cart request ok path=/items ms=91
+2026-12-26T14:41:37 INFO  cart request ok path=/items ms=36
+2026-12-26T14:41:43 INFO  cart health ok
+2026-12-26T14:41:44 INFO  cart request ok path=/orders ms=112
+2026-12-26T14:41:47 INFO  cart cache hit key=1680
+2026-12-26T14:41:47 INFO  cart request ok path=/items ms=52
+2026-12-26T14:41:50 INFO  cart job done id=8615
+2026-12-26T14:41:53 INFO  cart request ok path=/items ms=143
+2026-12-26T14:41:54 INFO  cart request ok path=/me ms=64
+2026-12-26T14:41:57 INFO  cart job done id=9031
+2026-12-26T14:41:58 INFO  cart cache hit key=3511
+2026-12-26T14:41:59 INFO  cart request ok path=/orders ms=12
+2026-12-26T14:41:59 INFO  cart cache hit key=6995
+2026-12-26T14:42:01 INFO  cart request ok path=/orders ms=36
+2026-12-26T14:42:03 INFO  cart request ok path=/items ms=59
+2026-12-26T14:42:03 INFO  cart job done id=3731
+2026-12-26T14:42:05 INFO  cart health ok
+2026-12-26T14:42:05 INFO  cart request ok path=/orders ms=97
+2026-12-26T14:42:06 INFO  cart job done id=4081
+2026-12-26T14:42:10 INFO  cart cache hit key=4906
+2026-12-26T14:42:13 INFO  cart cache hit key=9875
+2026-12-26T14:42:17 INFO  cart health ok
+2026-12-26T14:42:18 INFO  cart cache hit key=7904
+2026-12-26T14:42:20 INFO  cart request ok path=/me ms=162
+2026-12-26T14:42:29 INFO  cart cache hit key=6780
+2026-12-26T14:42:29 INFO  cart request ok path=/orders ms=171
+2026-12-26T14:42:32 INFO  cart health ok
+2026-12-26T14:42:36 INFO  cart request ok path=/items ms=55
+2026-12-26T14:42:36 INFO  cart health ok
+2026-12-26T14:42:37 INFO  cart cache hit key=8281
+2026-12-26T14:42:42 INFO  cart cache hit key=9207
+2026-12-26T14:42:47 INFO  cart request ok path=/me ms=95
+2026-12-26T14:42:52 INFO  cart cache hit key=3151
+2026-12-26T14:42:53 INFO  cart health ok
+2026-12-26T14:42:55 INFO  cart health ok
+2026-12-26T14:42:55 INFO  cart cache hit key=1301
+2026-12-26T14:42:55 INFO  cart health ok
+2026-12-26T14:42:57 INFO  cart request ok path=/me ms=172
+2026-12-26T14:42:59 INFO  cart job done id=4266
+2026-12-26T14:43:02 INFO  cart job done id=7802
+2026-12-26T14:43:03 INFO  cart request ok path=/items ms=168
+2026-12-26T14:43:06 INFO  cart health ok
+2026-12-26T14:43:07 INFO  cart health ok
+2026-12-26T14:43:09 INFO  cart request ok path=/orders ms=80
+2026-12-26T14:43:09 INFO  cart health ok
+2026-12-26T14:43:14 INFO  cart job done id=3014
+2026-12-26T14:43:17 INFO  cart health ok
+2026-12-26T14:43:20 INFO  cart request ok path=/orders ms=93
+2026-12-26T14:43:21 INFO  cart request ok path=/cart ms=80
+2026-12-26T14:43:22 INFO  cart job done id=5219
+2026-12-26T14:43:23 INFO  cart health ok
+2026-12-26T14:43:26 INFO  cart cache hit key=6325
+2026-12-26T14:43:27 INFO  cart request ok path=/orders ms=117
+2026-12-26T14:43:29 INFO  cart request ok path=/cart ms=104
+2026-12-26T14:43:32 INFO  cart health ok
+2026-12-26T14:43:32 INFO  cart request ok path=/me ms=6
+2026-12-26T14:43:33 INFO  cart job done id=7840
+2026-12-26T14:43:35 INFO  cart request ok path=/orders ms=88
+2026-12-26T14:43:35 INFO  cart request ok path=/cart ms=103
+2026-12-26T14:43:38 INFO  cart job done id=1095
+2026-12-26T14:43:39 INFO  cart cache hit key=6801
+2026-12-26T14:43:42 INFO  cart request ok path=/me ms=60
+2026-12-26T14:43:42 INFO  cart request ok path=/items ms=21
+2026-12-26T14:43:44 INFO  cart job done id=5638
+2026-12-26T14:43:45 INFO  cart request ok path=/cart ms=16
+2026-12-26T14:43:46 INFO  cart health ok
+2026-12-26T14:43:48 INFO  cart job done id=6205
+2026-12-26T14:43:50 INFO  cart request ok path=/cart ms=150
+2026-12-26T14:43:52 INFO  cart request ok path=/items ms=82
+2026-12-26T14:43:52 INFO  cart health ok
+2026-12-26T14:43:57 INFO  cart health ok
+2026-12-26T14:43:59 INFO  cart request ok path=/orders ms=36
+2026-12-26T14:43:59 INFO  cart request ok path=/me ms=128
+2026-12-26T14:43:59 INFO  cart cache hit key=2776
+2026-12-26T14:44:01 INFO  cart request ok path=/items ms=46
+2026-12-26T14:44:02 INFO  cart cache hit key=9077
+2026-12-26T14:44:03 INFO  cart job done id=6368
+2026-12-26T14:44:06 INFO  cart request ok path=/me ms=138
+2026-12-26T14:44:07 INFO  cart health ok
+2026-12-26T14:44:07 INFO  cart health ok
+2026-12-26T14:44:10 INFO  cart job done id=7588
+2026-12-26T14:44:12 INFO  cart request ok path=/cart ms=18
+2026-12-26T14:44:16 INFO  cart job done id=8480
+2026-12-26T14:44:16 INFO  cart health ok
+2026-12-26T14:44:16 INFO  cart request ok path=/me ms=32
+2026-12-26T14:44:18 INFO  cart cache hit key=3148
+2026-12-26T14:44:18 INFO  cart health ok
+2026-12-26T14:44:24 INFO  cart request ok path=/items ms=7
+2026-12-26T14:44:27 INFO  cart request ok path=/cart ms=90
+2026-12-26T14:44:27 INFO  cart job done id=5593
+2026-12-26T14:44:31 INFO  cart job done id=1249
+2026-12-26T14:44:31 INFO  cart request ok path=/me ms=143
+2026-12-26T14:44:33 INFO  cart request ok path=/me ms=94
+2026-12-26T14:44:35 INFO  cart request ok path=/items ms=161
+2026-12-26T14:44:35 INFO  cart cache hit key=5925
+2026-12-26T14:44:39 INFO  cart health ok
+2026-12-26T14:44:41 INFO  cart health ok
+2026-12-26T14:44:42 INFO  cart request ok path=/me ms=151
+2026-12-26T14:44:45 INFO  cart request ok path=/me ms=92
+2026-12-26T14:44:46 INFO  cart request ok path=/items ms=41
+2026-12-26T14:44:49 INFO  cart cache hit key=8432
+2026-12-26T14:44:53 INFO  cart job done id=3048
+2026-12-26T14:44:59 INFO  cart health ok
+2026-12-26T14:45:00 INFO  cart cache hit key=7606
+2026-12-26T14:45:02 INFO  cart health ok
+2026-12-26T14:45:11 INFO  cart job done id=5450
+2026-12-26T14:45:13 INFO  cart request ok path=/orders ms=91
+2026-12-26T14:45:13 INFO  cart health ok
+2026-12-26T14:45:13 INFO  cart health ok
+2026-12-26T14:45:17 INFO  cart job done id=1622
+2026-12-26T14:45:18 INFO  cart job done id=2663
+2026-12-26T14:45:21 INFO  cart job done id=2269
+2026-12-26T14:45:21 INFO  cart health ok
+2026-12-26T14:45:28 INFO  cart request ok path=/me ms=119
+2026-12-26T14:45:31 INFO  cart health ok
+2026-12-26T14:45:32 INFO  cart job done id=4009
+2026-12-26T14:45:32 INFO  cart job done id=1564
+2026-12-26T14:45:34 INFO  cart job done id=2882
+2026-12-26T14:45:34 INFO  cart cache hit key=4899
+2026-12-26T14:45:38 INFO  cart request ok path=/cart ms=77
+2026-12-26T14:45:39 INFO  cart job done id=1086
+2026-12-26T14:45:44 INFO  cart health ok
+2026-12-26T14:45:44 INFO  cart job done id=7099
+2026-12-26T14:45:45 INFO  cart cache hit key=7464
+2026-12-26T14:45:45 INFO  cart health ok
+2026-12-26T14:45:51 INFO  cart cache hit key=5122
+2026-12-26T14:45:57 INFO  cart health ok
+2026-12-26T14:45:58 INFO  cart job done id=8628
+2026-12-26T14:45:59 INFO  cart cache hit key=1139
+2026-12-26T14:46:04 INFO  cart job done id=1171
+2026-12-26T14:46:14 INFO  cart health ok
+2026-12-26T14:46:18 INFO  cart health ok
+2026-12-26T14:46:20 INFO  cart request ok path=/orders ms=137
+2026-12-26T14:46:21 INFO  cart health ok
+2026-12-26T14:46:26 INFO  cart request ok path=/cart ms=141
+2026-12-26T14:46:29 INFO  cart job done id=8688
+2026-12-26T14:46:34 INFO  cart request ok path=/orders ms=160
+2026-12-26T14:46:36 INFO  cart health ok
+2026-12-26T14:46:37 INFO  cart health ok
+2026-12-26T14:46:38 INFO  cart request ok path=/orders ms=99
+2026-12-26T14:46:42 INFO  cart request ok path=/items ms=14
+2026-12-26T14:46:43 INFO  cart job done id=2473
+2026-12-26T14:46:45 INFO  cart health ok
+2026-12-26T14:46:54 INFO  cart health ok
+2026-12-26T14:46:56 INFO  cart request ok path=/cart ms=107
+2026-12-26T14:46:58 INFO  cart cache hit key=6730
+2026-12-26T14:46:58 INFO  cart cache hit key=4932
+2026-12-26T14:47:01 INFO  cart health ok
+2026-12-26T14:47:04 INFO  cart request ok path=/cart ms=64
+2026-12-26T14:47:11 INFO  cart health ok
+2026-12-26T14:47:12 INFO  cart request ok path=/orders ms=20
+2026-12-26T14:47:12 INFO  cart job done id=7914
+2026-12-26T14:47:14 INFO  cart request ok path=/me ms=148
+2026-12-26T14:47:15 INFO  cart health ok
+2026-12-26T14:47:17 INFO  cart cache hit key=1850
+2026-12-26T14:47:17 INFO  cart health ok
+2026-12-26T14:47:19 INFO  cart job done id=2223
+2026-12-26T14:47:20 INFO  cart request ok path=/cart ms=15
+2026-12-26T14:47:21 INFO  cart cache hit key=7111
+2026-12-26T14:47:21 INFO  cart job done id=6388
+2026-12-26T14:47:29 INFO  cart health ok
+2026-12-26T14:47:30 INFO  cart request ok path=/cart ms=173
+2026-12-26T14:47:32 INFO  cart request ok path=/me ms=94
+2026-12-26T14:47:34 INFO  cart cache hit key=1173
+2026-12-26T14:47:34 INFO  cart cache hit key=5854
+2026-12-26T14:47:35 INFO  cart job done id=6070
+2026-12-26T14:47:35 INFO  cart request ok path=/orders ms=115
+2026-12-26T14:47:37 INFO  cart job done id=8758
+2026-12-26T14:47:43 INFO  cart cache hit key=9539
+2026-12-26T14:47:47 INFO  cart cache hit key=5125
+2026-12-26T14:47:51 INFO  cart cache hit key=8653
+2026-12-26T14:47:53 INFO  cart job done id=6704
+2026-12-26T14:47:54 INFO  cart job done id=8910
+2026-12-26T14:47:57 INFO  cart cache hit key=3615
+2026-12-26T14:47:58 INFO  cart cache hit key=8664
+2026-12-26T14:47:59 INFO  cart job done id=2144
+2026-12-26T14:48:00 INFO  cart cache hit key=7431
+2026-12-26T14:48:04 INFO  cart job done id=6505
+2026-12-26T14:48:06 INFO  cart health ok
+2026-12-26T14:48:07 INFO  cart request ok path=/orders ms=131
+2026-12-26T14:48:09 INFO  cart health ok
+2026-12-26T14:48:10 INFO  cart request ok path=/cart ms=61
+2026-12-26T14:48:12 INFO  cart request ok path=/orders ms=130
+2026-12-26T14:48:15 INFO  cart request ok path=/me ms=97
+2026-12-26T14:48:20 INFO  cart health ok
+2026-12-26T14:48:21 INFO  cart health ok
+2026-12-26T14:48:21 INFO  cart request ok path=/items ms=148
+2026-12-26T14:48:23 INFO  cart job done id=7289
+2026-12-26T14:48:24 INFO  cart health ok
+2026-12-26T14:48:26 INFO  cart job done id=3943
+2026-12-26T14:48:30 INFO  cart health ok
+2026-12-26T14:48:32 INFO  cart request ok path=/orders ms=97
+2026-12-26T14:48:36 INFO  cart cache hit key=4323
+2026-12-26T14:48:40 INFO  cart request ok path=/me ms=169
+2026-12-26T14:48:41 INFO  cart job done id=1826
+2026-12-26T14:48:45 INFO  cart cache hit key=2832
+2026-12-26T14:48:48 INFO  cart request ok path=/me ms=118
+2026-12-26T14:48:50 INFO  cart health ok
+2026-12-26T14:48:54 INFO  cart cache hit key=4640
+2026-12-26T14:48:55 INFO  cart job done id=7801
+2026-12-26T14:48:58 INFO  cart health ok
+2026-12-26T14:49:02 INFO  cart cache hit key=1710
+2026-12-26T14:49:05 INFO  cart request ok path=/cart ms=167
+2026-12-26T14:49:08 INFO  cart request ok path=/me ms=168
+2026-12-26T14:49:08 INFO  cart job done id=2850
+2026-12-26T14:49:10 INFO  cart health ok
+2026-12-26T14:49:11 INFO  cart request ok path=/orders ms=175
+2026-12-26T14:49:14 INFO  cart job done id=7567
+2026-12-26T14:49:15 INFO  cart job done id=2779
+2026-12-26T14:49:17 INFO  cart request ok path=/items ms=18
+2026-12-26T14:49:19 INFO  cart job done id=5346
+2026-12-26T14:49:23 INFO  cart job done id=7525
+2026-12-26T14:49:23 INFO  cart health ok
+2026-12-26T14:49:25 INFO  cart request ok path=/items ms=89
+2026-12-26T14:49:26 INFO  cart request ok path=/items ms=60
+2026-12-26T14:49:29 INFO  cart cache hit key=3868
+2026-12-26T14:49:37 INFO  cart health ok
+2026-12-26T14:49:40 INFO  cart health ok
+2026-12-26T14:49:43 INFO  cart health ok
+2026-12-26T14:49:44 INFO  cart health ok
+2026-12-26T14:49:46 INFO  cart request ok path=/orders ms=149
+2026-12-26T14:49:50 INFO  cart cache hit key=3210
+2026-12-26T14:49:55 INFO  cart health ok
+2026-12-26T14:49:56 INFO  cart request ok path=/me ms=19
+2026-12-26T14:50:01 INFO  cart cache hit key=3075
+2026-12-26T14:50:02 INFO  cart cache hit key=7235
+2026-12-26T14:50:07 INFO  cart cache hit key=9594
+2026-12-26T14:50:07 INFO  cart health ok
+2026-12-26T14:50:08 INFO  cart cache hit key=2107
+2026-12-26T14:50:09 INFO  cart cache hit key=6547
+2026-12-26T14:50:10 INFO  cart cache hit key=8889
+2026-12-26T14:50:14 INFO  cart cache hit key=1178
+2026-12-26T14:50:14 INFO  cart cache hit key=3940
+2026-12-26T14:50:25 INFO  cart request ok path=/items ms=92
+2026-12-26T14:50:28 INFO  cart request ok path=/cart ms=75
+2026-12-26T14:50:29 INFO  cart cache hit key=9812
+2026-12-26T14:50:29 INFO  cart health ok
+2026-12-26T14:50:32 INFO  cart request ok path=/cart ms=95
+2026-12-26T14:50:46 INFO  cart request ok path=/orders ms=16
+2026-12-26T14:50:53 INFO  cart cache hit key=1064
+2026-12-26T14:50:55 INFO  cart job done id=3908
+2026-12-26T14:50:55 INFO  cart cache hit key=5618
+2026-12-26T14:51:02 INFO  cart request ok path=/items ms=118
+2026-12-26T14:51:04 INFO  cart job done id=4697
+2026-12-26T14:51:09 INFO  cart request ok path=/items ms=164
+2026-12-26T14:51:09 INFO  cart request ok path=/items ms=16
+2026-12-26T14:51:11 INFO  cart cache hit key=1617
+2026-12-26T14:51:17 INFO  cart cache hit key=1153
+2026-12-26T14:51:18 INFO  cart health ok
+2026-12-26T14:51:25 INFO  cart health ok
+2026-12-26T14:51:33 INFO  cart cache hit key=1191
+2026-12-26T14:51:34 INFO  cart request ok path=/orders ms=174
+2026-12-26T14:51:37 INFO  cart request ok path=/cart ms=31
+2026-12-26T14:51:41 INFO  cart request ok path=/cart ms=160
+2026-12-26T14:51:43 INFO  cart health ok
+2026-12-26T14:51:43 INFO  cart request ok path=/cart ms=47
+2026-12-26T14:51:43 INFO  cart cache hit key=1022
+2026-12-26T14:51:45 INFO  cart cache hit key=7474
+2026-12-26T14:51:47 INFO  cart request ok path=/orders ms=122
+2026-12-26T14:51:51 INFO  cart request ok path=/me ms=14
+2026-12-26T14:51:51 INFO  cart health ok
+2026-12-26T14:51:55 INFO  cart job done id=9409
+2026-12-26T14:51:58 INFO  cart job done id=8657
+2026-12-26T14:52:03 INFO  cart request ok path=/me ms=128
+2026-12-26T14:52:03 INFO  cart request ok path=/items ms=21
+2026-12-26T14:52:04 INFO  cart health ok
+2026-12-26T14:52:05 INFO  cart request ok path=/items ms=130
+2026-12-26T14:52:07 INFO  cart job done id=1325
+2026-12-26T14:52:18 INFO  cart request ok path=/orders ms=174
+2026-12-26T14:52:20 INFO  cart job done id=8803
+2026-12-26T14:52:23 INFO  cart job done id=6392
+2026-12-26T14:52:26 INFO  cart request ok path=/cart ms=72
+2026-12-26T14:52:27 INFO  cart cache hit key=1829
+2026-12-26T14:52:29 INFO  cart health ok
+2026-12-26T14:52:33 INFO  cart request ok path=/me ms=28
+2026-12-26T14:52:34 INFO  cart cache hit key=4339
+2026-12-26T14:52:34 INFO  cart request ok path=/me ms=159
+2026-12-26T14:52:36 INFO  cart job done id=6190
+2026-12-26T14:52:38 INFO  cart cache hit key=8172
+2026-12-26T14:52:44 INFO  cart request ok path=/orders ms=157
+2026-12-26T14:52:46 INFO  cart request ok path=/items ms=119
+2026-12-26T14:52:52 INFO  cart request ok path=/orders ms=125
+2026-12-26T14:52:52 INFO  cart cache hit key=6694
+2026-12-26T14:52:54 INFO  cart request ok path=/cart ms=132
+2026-12-26T14:52:56 INFO  cart request ok path=/items ms=71
+2026-12-26T14:52:57 INFO  cart request ok path=/orders ms=170
+2026-12-26T14:53:02 INFO  cart request ok path=/me ms=122
+2026-12-26T14:53:02 INFO  cart health ok
+2026-12-26T14:53:05 INFO  cart request ok path=/orders ms=139
+2026-12-26T14:53:05 INFO  cart request ok path=/items ms=16
+2026-12-26T14:53:06 INFO  cart request ok path=/me ms=133
+2026-12-26T14:53:11 INFO  cart job done id=5069
+2026-12-26T14:53:16 INFO  cart request ok path=/orders ms=137
+2026-12-26T14:53:19 INFO  cart cache hit key=5091
+2026-12-26T14:53:19 INFO  cart cache hit key=8208
+2026-12-26T14:53:20 INFO  cart job done id=9295
+2026-12-26T14:53:21 INFO  cart job done id=3641
+2026-12-26T14:53:25 INFO  cart request ok path=/orders ms=62
+2026-12-26T14:53:26 INFO  cart request ok path=/cart ms=164
+2026-12-26T14:53:35 INFO  cart request ok path=/orders ms=167
+2026-12-26T14:53:36 INFO  cart cache hit key=1704
+2026-12-26T14:53:38 INFO  cart cache hit key=7565
+2026-12-26T14:53:40 INFO  cart cache hit key=3607
+2026-12-26T14:53:42 INFO  cart cache hit key=3612
+2026-12-26T14:53:48 INFO  cart health ok
+2026-12-26T14:53:48 INFO  cart request ok path=/items ms=35
+2026-12-26T14:53:53 INFO  cart cache hit key=1378
+2026-12-26T14:53:55 INFO  cart request ok path=/cart ms=76
+2026-12-26T14:53:57 INFO  cart cache hit key=1069
+2026-12-26T14:53:58 INFO  cart request ok path=/items ms=109
+2026-12-26T14:53:58 INFO  cart cache hit key=8263
+2026-12-26T14:53:59 INFO  cart health ok
+2026-12-26T14:54:00 INFO  cart job done id=1745
+2026-12-26T14:54:02 INFO  cart request ok path=/orders ms=166
+2026-12-26T14:54:05 INFO  cart job done id=4777
+2026-12-26T14:54:07 INFO  cart job done id=9817
+2026-12-26T14:54:11 INFO  cart cache hit key=3174
+2026-12-26T14:54:13 INFO  cart request ok path=/items ms=166
+2026-12-26T14:54:18 INFO  cart cache hit key=7912
+2026-12-26T14:54:23 INFO  cart health ok
+2026-12-26T14:54:28 INFO  cart health ok
+2026-12-26T14:54:30 INFO  cart request ok path=/orders ms=20
+2026-12-26T14:54:33 INFO  cart request ok path=/items ms=119
+2026-12-26T14:54:35 INFO  cart job done id=1682
+2026-12-26T14:54:41 INFO  cart request ok path=/items ms=36
+2026-12-26T14:54:45 INFO  cart cache hit key=8799
+2026-12-26T14:54:47 INFO  cart cache hit key=8052
+2026-12-26T14:54:51 INFO  cart request ok path=/me ms=141
+2026-12-26T14:54:53 INFO  cart job done id=3580
+2026-12-26T14:54:56 INFO  cart request ok path=/me ms=138
+2026-12-26T14:54:57 INFO  cart request ok path=/orders ms=140
+2026-12-26T14:55:01 INFO  cart request ok path=/cart ms=167
+2026-12-26T14:55:08 INFO  cart request ok path=/me ms=81
+2026-12-26T14:55:09 INFO  cart job done id=4820
+2026-12-26T14:55:12 INFO  cart request ok path=/me ms=134
+2026-12-26T14:55:15 INFO  cart request ok path=/cart ms=87
+2026-12-26T14:55:16 INFO  cart cache hit key=1332
+2026-12-26T14:55:29 INFO  cart request ok path=/orders ms=52
+2026-12-26T14:55:30 INFO  cart request ok path=/items ms=65
+2026-12-26T14:55:33 INFO  cart request ok path=/orders ms=21
+2026-12-26T14:55:34 INFO  cart cache hit key=3953
+2026-12-26T14:55:36 INFO  cart job done id=7737
+2026-12-26T14:55:36 INFO  cart job done id=7119
+2026-12-26T14:55:36 INFO  cart health ok
+2026-12-26T14:55:36 INFO  cart cache hit key=4438
+2026-12-26T14:55:43 INFO  cart cache hit key=5470
+2026-12-26T14:55:43 INFO  cart job done id=9067
+2026-12-26T14:55:45 INFO  cart request ok path=/orders ms=25
+2026-12-26T14:55:45 INFO  cart health ok
+2026-12-26T14:55:48 INFO  cart request ok path=/me ms=180
+2026-12-26T14:55:48 INFO  cart health ok
+2026-12-26T14:55:50 INFO  cart request ok path=/cart ms=135
+2026-12-26T14:55:51 INFO  cart job done id=1412
+2026-12-26T14:55:51 INFO  cart request ok path=/orders ms=86
+2026-12-26T14:55:52 INFO  cart health ok
+2026-12-26T14:55:55 INFO  cart request ok path=/cart ms=144
+2026-12-26T14:55:56 INFO  cart request ok path=/cart ms=59
+2026-12-26T14:55:59 INFO  cart cache hit key=1846
+2026-12-26T14:56:01 INFO  cart cache hit key=1608
+2026-12-26T14:56:04 INFO  cart request ok path=/me ms=78
+2026-12-26T14:56:08 INFO  cart request ok path=/cart ms=18
+2026-12-26T14:56:13 INFO  cart cache hit key=9216
+2026-12-26T14:56:27 INFO  cart cache hit key=7333
+2026-12-26T14:56:27 INFO  cart request ok path=/items ms=89
+2026-12-26T14:56:36 INFO  cart request ok path=/items ms=65
+2026-12-26T14:56:40 INFO  cart request ok path=/items ms=68
+2026-12-26T14:56:40 INFO  cart request ok path=/items ms=136
+2026-12-26T14:56:55 INFO  cart job done id=6874
+2026-12-26T14:56:58 INFO  cart health ok
+2026-12-26T14:56:58 INFO  cart request ok path=/orders ms=46
+2026-12-26T14:56:59 INFO  cart cache hit key=8453
+2026-12-26T14:57:01 INFO  cart cache hit key=1138
+2026-12-26T14:57:06 INFO  cart cache hit key=7199
+2026-12-26T14:57:07 INFO  cart job done id=5463
+2026-12-26T14:57:10 INFO  cart health ok
+2026-12-26T14:57:10 INFO  cart job done id=3228
+2026-12-26T14:57:17 INFO  cart cache hit key=9501
+2026-12-26T14:57:19 INFO  cart cache hit key=3684
+2026-12-26T14:57:20 INFO  cart request ok path=/orders ms=174
+2026-12-26T14:57:21 INFO  cart request ok path=/items ms=65
+2026-12-26T14:57:23 INFO  cart health ok
+2026-12-26T14:57:23 INFO  cart job done id=7194
+2026-12-26T14:57:24 INFO  cart cache hit key=3053
+2026-12-26T14:57:28 INFO  cart cache hit key=4416
+2026-12-26T14:57:29 INFO  cart job done id=3904
+2026-12-26T14:57:31 INFO  cart job done id=5386
+2026-12-26T14:57:33 INFO  cart health ok
+2026-12-26T14:57:41 INFO  cart job done id=3557
+2026-12-26T14:57:42 INFO  cart health ok
+2026-12-26T14:57:45 INFO  cart cache hit key=4376
+2026-12-26T14:57:47 INFO  cart health ok
+2026-12-26T14:57:55 INFO  cart job done id=2114
+2026-12-26T14:57:57 INFO  cart request ok path=/items ms=60
+2026-12-26T14:57:57 INFO  cart request ok path=/orders ms=7
+2026-12-26T14:57:58 INFO  cart job done id=4042
+2026-12-26T14:58:02 INFO  cart job done id=6599
+2026-12-26T14:58:04 INFO  cart cache hit key=1527
+2026-12-26T14:58:04 INFO  cart request ok path=/me ms=10
+2026-12-26T14:58:05 INFO  cart cache hit key=2861
+2026-12-26T14:58:10 INFO  cart request ok path=/orders ms=47
+2026-12-26T14:58:13 INFO  cart request ok path=/orders ms=24
+2026-12-26T14:58:15 INFO  cart request ok path=/items ms=34
+2026-12-26T14:58:16 INFO  cart health ok
+2026-12-26T14:58:16 INFO  cart request ok path=/me ms=122
+2026-12-26T14:58:20 INFO  cart job done id=1148
+2026-12-26T14:58:22 INFO  cart health ok
+2026-12-26T14:58:25 INFO  cart cache hit key=1662
+2026-12-26T14:58:29 INFO  cart request ok path=/me ms=132
+2026-12-26T14:58:30 INFO  cart cache hit key=2510
+2026-12-26T14:58:33 INFO  cart health ok
+2026-12-26T14:58:37 INFO  cart request ok path=/me ms=125
+2026-12-26T14:58:37 INFO  cart cache hit key=4045
+2026-12-26T14:58:38 INFO  cart cache hit key=5579
+2026-12-26T14:58:39 INFO  cart job done id=8851
+2026-12-26T14:58:40 INFO  cart request ok path=/cart ms=169
+2026-12-26T14:58:40 INFO  cart request ok path=/items ms=129
+2026-12-26T14:58:41 INFO  cart job done id=2143
+2026-12-26T14:58:42 INFO  cart health ok
+2026-12-26T14:58:45 INFO  cart request ok path=/orders ms=162
+2026-12-26T14:58:49 INFO  cart request ok path=/items ms=125
+2026-12-26T14:58:51 INFO  cart job done id=1689
+2026-12-26T14:58:54 INFO  cart job done id=5979
+2026-12-26T14:58:55 INFO  cart request ok path=/orders ms=142
+2026-12-26T14:59:00 INFO  cart health ok
+2026-12-26T14:59:02 INFO  cart health ok
+2026-12-26T14:59:02 INFO  cart job done id=9618
+2026-12-26T14:59:09 INFO  cart request ok path=/items ms=41
+2026-12-26T14:59:11 INFO  cart health ok
+2026-12-26T14:59:12 INFO  cart cache hit key=9942
+2026-12-26T14:59:12 INFO  cart job done id=5780
+2026-12-26T14:59:14 INFO  cart health ok
+2026-12-26T14:59:15 INFO  cart request ok path=/me ms=35
+2026-12-26T14:59:16 INFO  cart request ok path=/orders ms=70
+2026-12-26T14:59:16 INFO  cart request ok path=/cart ms=103
+2026-12-26T14:59:17 INFO  cart cache hit key=1214
+2026-12-26T14:59:17 INFO  cart health ok
+2026-12-26T14:59:18 INFO  cart request ok path=/orders ms=149
+2026-12-26T14:59:20 INFO  cart request ok path=/cart ms=162
+2026-12-26T14:59:21 INFO  cart cache hit key=8248
+2026-12-26T14:59:28 INFO  cart health ok
+2026-12-26T14:59:38 INFO  cart health ok
+2026-12-26T14:59:41 INFO  cart cache hit key=3924
+2026-12-26T14:59:42 INFO  cart request ok path=/me ms=30
+2026-12-26T14:59:48 INFO  cart cache hit key=4408
+2026-12-26T14:59:49 INFO  cart request ok path=/me ms=31
+2026-12-26T14:59:59 INFO  cart job done id=7353

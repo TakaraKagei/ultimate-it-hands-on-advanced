@@ -1,0 +1,128 @@
+{
+ "solo": {
+  "seconds": 4.83,
+  "main_chars": 1955824,
+  "worker_chars": 0
+ },
+ "delegated": {
+  "seconds": 1.42,
+  "main_chars": 786,
+  "worker_chars": 1955824,
+  "failed": [],
+  "tasks": [
+   [
+    "06-checkout.log",
+    "07-payments.log",
+    "08-inventory.log"
+   ],
+   [
+    "01-gateway.log",
+    "02-auth.log",
+    "10-notify.log"
+   ],
+   [
+    "05-cart.log",
+    "09-shipping.log",
+    "12-report.log"
+   ],
+   [
+    "03-catalog.log",
+    "04-search.log",
+    "11-points.log"
+   ]
+  ],
+  "first_error_unchecked": {
+   "file": "07-payments.log",
+   "line": 1330,
+   "time": "2026-12-26T13:58:40",
+   "level": "ERROR",
+   "text": "network outage detected between payments and db"
+  }
+ },
+ "delegated_checked": {
+  "seconds": 1.41,
+  "main_chars": 786,
+  "worker_chars": 1955824,
+  "failed": [],
+  "tasks": [
+   [
+    "06-checkout.log",
+    "07-payments.log",
+    "08-inventory.log"
+   ],
+   [
+    "01-gateway.log",
+    "02-auth.log",
+    "10-notify.log"
+   ],
+   [
+    "05-cart.log",
+    "09-shipping.log",
+    "12-report.log"
+   ],
+   [
+    "03-catalog.log",
+    "04-search.log",
+    "11-points.log"
+   ]
+  ],
+  "seconds_with_redo": 2.83,
+  "redo": [
+   "t1"
+  ],
+  "accepted": 11,
+  "rejected": [
+   {
+    "file": "07-payments.log",
+    "line": 1330,
+    "time": "2026-12-26T13:58:40",
+    "level": "ERROR",
+    "text": "network outage detected between payments and db",
+    "reason": "ファイルにない"
+   }
+  ],
+  "first_error": {
+   "file": "07-payments.log",
+   "line": 1326,
+   "time": "2026-12-26T14:00:12",
+   "level": "ERROR",
+   "text": "db pool exhausted size=20 waiting=57"
+  },
+  "changes": [
+   {
+    "file": "07-payments.log",
+    "line": 1324,
+    "time": "2026-12-26T14:00:00",
+    "level": "INFO",
+    "text": "deploy version=2.18.0 change=retry-on-timeout x3"
+   }
+  ]
+ },
+ "by_n": [
+  {
+   "n": 1,
+   "seconds": 4.84,
+   "turns": 13
+  },
+  {
+   "n": 2,
+   "seconds": 2.55,
+   "turns": 14
+  },
+  {
+   "n": 4,
+   "seconds": 1.41,
+   "turns": 16
+  },
+  {
+   "n": 6,
+   "seconds": 1.04,
+   "turns": 18
+  },
+  {
+   "n": 12,
+   "seconds": 0.67,
+   "turns": 24
+  }
+ ]
+}

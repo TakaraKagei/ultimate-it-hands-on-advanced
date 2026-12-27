@@ -20,6 +20,7 @@
 | `A01-AIDEV-002` | [Claude Codeを観察する（Hooksで道具の呼び出しを記録する）](02-observe.md) | 必須 | 150分 |
 | `A01-AIDEV-003` | [MCPサーバーを作る（社内の在庫をAIに見せる）](03-mcp.md) | 必須 | 150分 |
 | `A01-AIDEV-004` | [ガードレールを設計する（AIが本番のDBを消しかけた）](04-guard.md) | 必須 | 150分 |
+| `A01-AIDEV-005` | [Subagentで分ける（大きな調べものを速く、確かに）](05-subagent.md) | 必須 | 150分 |
 
 ```mermaid
 flowchart LR

@@ -1,0 +1,2460 @@
+2026-12-26T13:00:01 INFO  inventory request ok path=/items ms=166
+2026-12-26T13:00:14 INFO  inventory cache hit key=2980
+2026-12-26T13:00:15 INFO  inventory health ok
+2026-12-26T13:00:23 INFO  inventory health ok
+2026-12-26T13:00:24 INFO  inventory request ok path=/me ms=43
+2026-12-26T13:00:25 INFO  inventory request ok path=/cart ms=3
+2026-12-26T13:00:26 INFO  inventory request ok path=/me ms=12
+2026-12-26T13:00:27 INFO  inventory request ok path=/cart ms=48
+2026-12-26T13:00:30 INFO  inventory health ok
+2026-12-26T13:00:31 INFO  inventory cache hit key=8981
+2026-12-26T13:00:31 INFO  inventory request ok path=/cart ms=166
+2026-12-26T13:00:33 INFO  inventory request ok path=/cart ms=45
+2026-12-26T13:00:37 INFO  inventory request ok path=/cart ms=149
+2026-12-26T13:00:38 INFO  inventory job done id=4117
+2026-12-26T13:00:42 INFO  inventory request ok path=/items ms=94
+2026-12-26T13:00:47 INFO  inventory request ok path=/me ms=44
+2026-12-26T13:00:47 INFO  inventory job done id=7974
+2026-12-26T13:00:48 INFO  inventory request ok path=/cart ms=9
+2026-12-26T13:00:49 INFO  inventory job done id=4494
+2026-12-26T13:00:50 INFO  inventory health ok
+2026-12-26T13:00:53 INFO  inventory cache hit key=9467
+2026-12-26T13:00:59 INFO  inventory job done id=5352
+2026-12-26T13:01:05 INFO  inventory cache hit key=9168
+2026-12-26T13:01:06 INFO  inventory request ok path=/items ms=164
+2026-12-26T13:01:07 INFO  inventory request ok path=/cart ms=94
+2026-12-26T13:01:16 INFO  inventory request ok path=/me ms=121
+2026-12-26T13:01:27 INFO  inventory request ok path=/items ms=150
+2026-12-26T13:01:34 INFO  inventory health ok
+2026-12-26T13:01:35 INFO  inventory request ok path=/me ms=19
+2026-12-26T13:01:37 INFO  inventory health ok
+2026-12-26T13:01:39 INFO  inventory job done id=3285
+2026-12-26T13:01:40 INFO  inventory request ok path=/orders ms=145
+2026-12-26T13:01:40 INFO  inventory health ok
+2026-12-26T13:01:41 INFO  inventory job done id=7756
+2026-12-26T13:01:48 INFO  inventory request ok path=/orders ms=19
+2026-12-26T13:01:48 INFO  inventory health ok
+2026-12-26T13:01:51 INFO  inventory health ok
+2026-12-26T13:01:52 INFO  inventory job done id=6251
+2026-12-26T13:01:55 INFO  inventory request ok path=/cart ms=165
+2026-12-26T13:01:55 INFO  inventory cache hit key=5131
+2026-12-26T13:01:57 INFO  inventory health ok
+2026-12-26T13:01:58 INFO  inventory request ok path=/orders ms=139
+2026-12-26T13:01:58 INFO  inventory health ok
+2026-12-26T13:01:58 INFO  inventory request ok path=/orders ms=156
+2026-12-26T13:02:03 INFO  inventory cache hit key=8182
+2026-12-26T13:02:03 INFO  inventory job done id=6023
+2026-12-26T13:02:04 INFO  inventory request ok path=/me ms=123
+2026-12-26T13:02:05 INFO  inventory health ok
+2026-12-26T13:02:05 INFO  inventory request ok path=/orders ms=9
+2026-12-26T13:02:07 INFO  inventory job done id=1592
+2026-12-26T13:02:13 INFO  inventory request ok path=/cart ms=130
+2026-12-26T13:02:16 INFO  inventory job done id=5627
+2026-12-26T13:02:19 INFO  inventory request ok path=/cart ms=87
+2026-12-26T13:02:20 INFO  inventory request ok path=/orders ms=139
+2026-12-26T13:02:20 INFO  inventory health ok
+2026-12-26T13:02:25 INFO  inventory request ok path=/me ms=106
+2026-12-26T13:02:26 INFO  inventory job done id=6188
+2026-12-26T13:02:37 INFO  inventory health ok
+2026-12-26T13:02:37 INFO  inventory job done id=1194
+2026-12-26T13:02:38 INFO  inventory cache hit key=7877
+2026-12-26T13:02:39 INFO  inventory health ok
+2026-12-26T13:02:43 INFO  inventory health ok
+2026-12-26T13:02:45 INFO  inventory request ok path=/items ms=147
+2026-12-26T13:02:55 INFO  inventory cache hit key=4961
+2026-12-26T13:02:57 INFO  inventory health ok
+2026-12-26T13:03:14 INFO  inventory request ok path=/orders ms=153
+2026-12-26T13:03:15 INFO  inventory request ok path=/orders ms=14
+2026-12-26T13:03:20 INFO  inventory request ok path=/cart ms=158
+2026-12-26T13:03:20 INFO  inventory health ok
+2026-12-26T13:03:21 INFO  inventory cache hit key=3576
+2026-12-26T13:03:23 INFO  inventory request ok path=/items ms=76
+2026-12-26T13:03:25 INFO  inventory health ok
+2026-12-26T13:03:26 INFO  inventory request ok path=/items ms=162
+2026-12-26T13:03:26 INFO  inventory cache hit key=6992
+2026-12-26T13:03:29 INFO  inventory job done id=2125
+2026-12-26T13:03:40 INFO  inventory cache hit key=4337
+2026-12-26T13:03:42 INFO  inventory health ok
+2026-12-26T13:03:45 INFO  inventory request ok path=/me ms=12
+2026-12-26T13:03:45 INFO  inventory job done id=5393
+2026-12-26T13:03:45 INFO  inventory health ok
+2026-12-26T13:03:46 INFO  inventory health ok
+2026-12-26T13:03:51 INFO  inventory cache hit key=5947
+2026-12-26T13:03:51 INFO  inventory health ok
+2026-12-26T13:03:52 INFO  inventory request ok path=/orders ms=163
+2026-12-26T13:03:53 INFO  inventory job done id=2984
+2026-12-26T13:03:55 INFO  inventory request ok path=/me ms=92
+2026-12-26T13:03:58 INFO  inventory health ok
+2026-12-26T13:03:58 INFO  inventory job done id=2783
+2026-12-26T13:04:00 INFO  inventory request ok path=/orders ms=42
+2026-12-26T13:04:04 INFO  inventory job done id=9782
+2026-12-26T13:04:06 INFO  inventory request ok path=/items ms=68
+2026-12-26T13:04:07 INFO  inventory job done id=3904
+2026-12-26T13:04:11 INFO  inventory request ok path=/cart ms=9
+2026-12-26T13:04:18 INFO  inventory request ok path=/orders ms=3
+2026-12-26T13:04:22 INFO  inventory request ok path=/orders ms=52
+2026-12-26T13:04:23 INFO  inventory job done id=7358
+2026-12-26T13:04:26 INFO  inventory job done id=5450
+2026-12-26T13:04:29 INFO  inventory job done id=6668
+2026-12-26T13:04:30 INFO  inventory request ok path=/cart ms=85
+2026-12-26T13:04:33 INFO  inventory request ok path=/items ms=29
+2026-12-26T13:04:37 INFO  inventory cache hit key=2431
+2026-12-26T13:04:39 INFO  inventory request ok path=/me ms=131
+2026-12-26T13:04:39 INFO  inventory health ok
+2026-12-26T13:04:39 INFO  inventory job done id=5857
+2026-12-26T13:04:52 INFO  inventory request ok path=/me ms=109
+2026-12-26T13:04:52 INFO  inventory job done id=6248
+2026-12-26T13:04:53 INFO  inventory cache hit key=6844
+2026-12-26T13:05:00 INFO  inventory request ok path=/orders ms=57
+2026-12-26T13:05:10 INFO  inventory cache hit key=6076
+2026-12-26T13:05:12 INFO  inventory request ok path=/me ms=43
+2026-12-26T13:05:13 INFO  inventory request ok path=/items ms=155
+2026-12-26T13:05:14 INFO  inventory job done id=1103
+2026-12-26T13:05:16 INFO  inventory request ok path=/me ms=21
+2026-12-26T13:05:20 INFO  inventory request ok path=/items ms=125
+2026-12-26T13:05:21 INFO  inventory health ok
+2026-12-26T13:05:22 INFO  inventory cache hit key=3787
+2026-12-26T13:05:22 INFO  inventory cache hit key=3178
+2026-12-26T13:05:23 INFO  inventory job done id=5695
+2026-12-26T13:05:27 INFO  inventory cache hit key=8267
+2026-12-26T13:05:29 INFO  inventory request ok path=/cart ms=131
+2026-12-26T13:05:30 INFO  inventory cache hit key=8207
+2026-12-26T13:05:30 INFO  inventory request ok path=/orders ms=127
+2026-12-26T13:05:32 INFO  inventory cache hit key=9935
+2026-12-26T13:05:34 INFO  inventory request ok path=/me ms=138
+2026-12-26T13:05:35 INFO  inventory job done id=9559
+2026-12-26T13:05:35 INFO  inventory cache hit key=5572
+2026-12-26T13:05:36 INFO  inventory request ok path=/cart ms=164
+2026-12-26T13:05:37 INFO  inventory cache hit key=3379
+2026-12-26T13:05:38 INFO  inventory request ok path=/orders ms=150
+2026-12-26T13:05:38 INFO  inventory cache hit key=8542
+2026-12-26T13:05:40 INFO  inventory job done id=3700
+2026-12-26T13:05:40 INFO  inventory request ok path=/cart ms=13
+2026-12-26T13:05:41 INFO  inventory request ok path=/orders ms=40
+2026-12-26T13:05:42 INFO  inventory request ok path=/cart ms=112
+2026-12-26T13:05:49 INFO  inventory job done id=8880
+2026-12-26T13:05:54 INFO  inventory request ok path=/me ms=139
+2026-12-26T13:05:55 INFO  inventory job done id=1913
+2026-12-26T13:05:58 INFO  inventory health ok
+2026-12-26T13:06:09 INFO  inventory request ok path=/items ms=122
+2026-12-26T13:06:11 INFO  inventory job done id=7657
+2026-12-26T13:06:23 INFO  inventory cache hit key=2222
+2026-12-26T13:06:23 INFO  inventory job done id=5544
+2026-12-26T13:06:23 INFO  inventory request ok path=/cart ms=157
+2026-12-26T13:06:24 INFO  inventory request ok path=/items ms=17
+2026-12-26T13:06:26 INFO  inventory request ok path=/items ms=72
+2026-12-26T13:06:28 INFO  inventory job done id=6077
+2026-12-26T13:06:29 INFO  inventory health ok
+2026-12-26T13:06:29 INFO  inventory request ok path=/cart ms=144
+2026-12-26T13:06:33 INFO  inventory health ok
+2026-12-26T13:06:34 INFO  inventory health ok
+2026-12-26T13:06:34 INFO  inventory request ok path=/orders ms=81
+2026-12-26T13:06:38 INFO  inventory request ok path=/me ms=82
+2026-12-26T13:06:38 INFO  inventory request ok path=/me ms=170
+2026-12-26T13:06:42 INFO  inventory cache hit key=9806
+2026-12-26T13:06:45 INFO  inventory health ok
+2026-12-26T13:06:47 INFO  inventory health ok
+2026-12-26T13:06:51 INFO  inventory request ok path=/items ms=56
+2026-12-26T13:06:52 INFO  inventory job done id=7387
+2026-12-26T13:06:56 INFO  inventory request ok path=/cart ms=91
+2026-12-26T13:06:58 INFO  inventory request ok path=/me ms=169
+2026-12-26T13:06:58 INFO  inventory health ok
+2026-12-26T13:07:02 INFO  inventory job done id=5683
+2026-12-26T13:07:09 INFO  inventory health ok
+2026-12-26T13:07:15 INFO  inventory request ok path=/cart ms=90
+2026-12-26T13:07:17 INFO  inventory request ok path=/items ms=147
+2026-12-26T13:07:18 INFO  inventory health ok
+2026-12-26T13:07:19 INFO  inventory request ok path=/orders ms=155
+2026-12-26T13:07:30 INFO  inventory health ok
+2026-12-26T13:07:31 INFO  inventory job done id=8817
+2026-12-26T13:07:36 INFO  inventory cache hit key=7080
+2026-12-26T13:07:36 INFO  inventory health ok
+2026-12-26T13:07:39 INFO  inventory cache hit key=6808
+2026-12-26T13:07:41 INFO  inventory job done id=2088
+2026-12-26T13:07:41 INFO  inventory job done id=8687
+2026-12-26T13:07:46 INFO  inventory job done id=3557
+2026-12-26T13:07:47 INFO  inventory request ok path=/me ms=167
+2026-12-26T13:07:50 INFO  inventory request ok path=/items ms=118
+2026-12-26T13:08:00 INFO  inventory request ok path=/orders ms=142
+2026-12-26T13:08:01 INFO  inventory job done id=5867
+2026-12-26T13:08:05 INFO  inventory cache hit key=2859
+2026-12-26T13:08:05 INFO  inventory request ok path=/items ms=51
+2026-12-26T13:08:12 INFO  inventory health ok
+2026-12-26T13:08:15 INFO  inventory cache hit key=3192
+2026-12-26T13:08:18 INFO  inventory job done id=5431
+2026-12-26T13:08:19 INFO  inventory request ok path=/cart ms=67
+2026-12-26T13:08:20 INFO  inventory request ok path=/items ms=172
+2026-12-26T13:08:22 INFO  inventory request ok path=/me ms=158
+2026-12-26T13:08:26 INFO  inventory request ok path=/me ms=51
+2026-12-26T13:08:27 INFO  inventory health ok
+2026-12-26T13:08:40 INFO  inventory request ok path=/orders ms=164
+2026-12-26T13:08:43 INFO  inventory request ok path=/me ms=10
+2026-12-26T13:08:44 INFO  inventory request ok path=/orders ms=56
+2026-12-26T13:08:46 INFO  inventory request ok path=/cart ms=132
+2026-12-26T13:08:48 INFO  inventory job done id=4967
+2026-12-26T13:08:52 INFO  inventory request ok path=/cart ms=60
+2026-12-26T13:08:55 INFO  inventory request ok path=/cart ms=133
+2026-12-26T13:08:55 INFO  inventory request ok path=/orders ms=48
+2026-12-26T13:08:57 INFO  inventory health ok
+2026-12-26T13:08:58 INFO  inventory job done id=1346
+2026-12-26T13:08:58 INFO  inventory health ok
+2026-12-26T13:08:59 INFO  inventory request ok path=/me ms=151
+2026-12-26T13:09:00 INFO  inventory cache hit key=8891
+2026-12-26T13:09:05 INFO  inventory cache hit key=5221
+2026-12-26T13:09:07 INFO  inventory health ok
+2026-12-26T13:09:09 INFO  inventory request ok path=/me ms=12
+2026-12-26T13:09:14 INFO  inventory cache hit key=9290
+2026-12-26T13:09:17 INFO  inventory health ok
+2026-12-26T13:09:19 INFO  inventory request ok path=/me ms=48
+2026-12-26T13:09:19 INFO  inventory health ok
+2026-12-26T13:09:21 INFO  inventory job done id=3742
+2026-12-26T13:09:23 INFO  inventory request ok path=/me ms=172
+2026-12-26T13:09:23 INFO  inventory health ok
+2026-12-26T13:09:24 INFO  inventory request ok path=/orders ms=101
+2026-12-26T13:09:28 INFO  inventory request ok path=/me ms=175
+2026-12-26T13:09:30 INFO  inventory request ok path=/orders ms=19
+2026-12-26T13:09:33 INFO  inventory health ok
+2026-12-26T13:09:33 INFO  inventory request ok path=/cart ms=39
+2026-12-26T13:09:33 INFO  inventory job done id=2927
+2026-12-26T13:09:35 INFO  inventory cache hit key=9930
+2026-12-26T13:09:36 INFO  inventory job done id=8027
+2026-12-26T13:09:37 INFO  inventory request ok path=/orders ms=171
+2026-12-26T13:09:42 INFO  inventory job done id=2150
+2026-12-26T13:09:45 INFO  inventory cache hit key=9554
+2026-12-26T13:09:47 INFO  inventory cache hit key=4879
+2026-12-26T13:09:48 INFO  inventory request ok path=/items ms=48
+2026-12-26T13:09:48 INFO  inventory request ok path=/items ms=147
+2026-12-26T13:09:48 INFO  inventory request ok path=/items ms=29
+2026-12-26T13:09:54 INFO  inventory health ok
+2026-12-26T13:09:59 INFO  inventory request ok path=/orders ms=142
+2026-12-26T13:10:04 INFO  inventory health ok
+2026-12-26T13:10:04 INFO  inventory job done id=7569
+2026-12-26T13:10:12 INFO  inventory cache hit key=1191
+2026-12-26T13:10:13 INFO  inventory request ok path=/items ms=48
+2026-12-26T13:10:24 INFO  inventory request ok path=/items ms=115
+2026-12-26T13:10:26 INFO  inventory job done id=5321
+2026-12-26T13:10:28 INFO  inventory cache hit key=7736
+2026-12-26T13:10:31 INFO  inventory job done id=9965
+2026-12-26T13:10:40 INFO  inventory request ok path=/cart ms=21
+2026-12-26T13:10:42 INFO  inventory request ok path=/items ms=79
+2026-12-26T13:10:43 INFO  inventory request ok path=/me ms=57
+2026-12-26T13:10:47 INFO  inventory request ok path=/orders ms=6
+2026-12-26T13:10:47 INFO  inventory cache hit key=6372
+2026-12-26T13:10:48 INFO  inventory request ok path=/orders ms=3
+2026-12-26T13:10:48 INFO  inventory cache hit key=5782
+2026-12-26T13:10:55 INFO  inventory job done id=3885
+2026-12-26T13:10:55 INFO  inventory request ok path=/items ms=162
+2026-12-26T13:10:58 INFO  inventory cache hit key=7226
+2026-12-26T13:10:58 INFO  inventory request ok path=/cart ms=29
+2026-12-26T13:10:58 INFO  inventory job done id=7319
+2026-12-26T13:11:04 INFO  inventory health ok
+2026-12-26T13:11:06 INFO  inventory request ok path=/items ms=35
+2026-12-26T13:11:08 INFO  inventory job done id=1103
+2026-12-26T13:11:08 INFO  inventory health ok
+2026-12-26T13:11:08 INFO  inventory request ok path=/me ms=175
+2026-12-26T13:11:12 INFO  inventory job done id=2031
+2026-12-26T13:11:16 INFO  inventory request ok path=/items ms=158
+2026-12-26T13:11:16 INFO  inventory cache hit key=9805
+2026-12-26T13:11:17 INFO  inventory request ok path=/items ms=5
+2026-12-26T13:11:25 INFO  inventory request ok path=/orders ms=172
+2026-12-26T13:11:35 INFO  inventory cache hit key=8812
+2026-12-26T13:11:38 INFO  inventory cache hit key=7139
+2026-12-26T13:11:41 INFO  inventory cache hit key=8441
+2026-12-26T13:11:41 INFO  inventory request ok path=/cart ms=14
+2026-12-26T13:11:41 INFO  inventory job done id=6920
+2026-12-26T13:11:43 INFO  inventory job done id=5407
+2026-12-26T13:11:52 INFO  inventory cache hit key=7072
+2026-12-26T13:11:56 INFO  inventory cache hit key=4110
+2026-12-26T13:12:00 INFO  inventory request ok path=/orders ms=110
+2026-12-26T13:12:02 INFO  inventory health ok
+2026-12-26T13:12:02 INFO  inventory request ok path=/me ms=64
+2026-12-26T13:12:02 INFO  inventory job done id=4470
+2026-12-26T13:12:09 INFO  inventory job done id=4205
+2026-12-26T13:12:12 INFO  inventory job done id=9247
+2026-12-26T13:12:12 INFO  inventory cache hit key=8239
+2026-12-26T13:12:13 INFO  inventory health ok
+2026-12-26T13:12:15 INFO  inventory cache hit key=8146
+2026-12-26T13:12:18 INFO  inventory job done id=7554
+2026-12-26T13:12:19 INFO  inventory request ok path=/me ms=87
+2026-12-26T13:12:24 INFO  inventory job done id=7388
+2026-12-26T13:12:30 INFO  inventory cache hit key=6770
+2026-12-26T13:12:31 INFO  inventory job done id=9408
+2026-12-26T13:12:31 INFO  inventory cache hit key=1022
+2026-12-26T13:12:32 INFO  inventory job done id=7240
+2026-12-26T13:12:36 INFO  inventory request ok path=/cart ms=88
+2026-12-26T13:12:39 INFO  inventory request ok path=/items ms=43
+2026-12-26T13:12:42 INFO  inventory cache hit key=5530
+2026-12-26T13:12:42 INFO  inventory health ok
+2026-12-26T13:12:42 INFO  inventory request ok path=/cart ms=125
+2026-12-26T13:12:43 INFO  inventory cache hit key=4018
+2026-12-26T13:12:43 INFO  inventory request ok path=/me ms=12
+2026-12-26T13:12:52 INFO  inventory health ok
+2026-12-26T13:12:54 INFO  inventory job done id=6774
+2026-12-26T13:12:58 INFO  inventory health ok
+2026-12-26T13:13:08 INFO  inventory request ok path=/me ms=40
+2026-12-26T13:13:09 INFO  inventory health ok
+2026-12-26T13:13:10 INFO  inventory request ok path=/orders ms=154
+2026-12-26T13:13:11 INFO  inventory request ok path=/me ms=82
+2026-12-26T13:13:16 INFO  inventory cache hit key=5967
+2026-12-26T13:13:21 INFO  inventory request ok path=/cart ms=139
+2026-12-26T13:13:22 INFO  inventory health ok
+2026-12-26T13:13:30 INFO  inventory request ok path=/me ms=41
+2026-12-26T13:13:32 INFO  inventory request ok path=/me ms=36
+2026-12-26T13:13:37 INFO  inventory request ok path=/cart ms=23
+2026-12-26T13:13:38 INFO  inventory request ok path=/items ms=97
+2026-12-26T13:13:39 INFO  inventory job done id=5767
+2026-12-26T13:13:43 INFO  inventory request ok path=/items ms=80
+2026-12-26T13:13:50 INFO  inventory health ok
+2026-12-26T13:13:53 INFO  inventory request ok path=/me ms=26
+2026-12-26T13:13:55 INFO  inventory health ok
+2026-12-26T13:13:55 INFO  inventory job done id=8929
+2026-12-26T13:13:55 INFO  inventory request ok path=/cart ms=42
+2026-12-26T13:13:56 INFO  inventory job done id=5897
+2026-12-26T13:13:59 INFO  inventory job done id=1702
+2026-12-26T13:14:03 INFO  inventory health ok
+2026-12-26T13:14:05 INFO  inventory health ok
+2026-12-26T13:14:12 INFO  inventory request ok path=/orders ms=111
+2026-12-26T13:14:13 INFO  inventory cache hit key=5305
+2026-12-26T13:14:14 INFO  inventory job done id=4194
+2026-12-26T13:14:14 INFO  inventory request ok path=/cart ms=40
+2026-12-26T13:14:14 INFO  inventory job done id=7148
+2026-12-26T13:14:24 INFO  inventory health ok
+2026-12-26T13:14:25 INFO  inventory cache hit key=8285
+2026-12-26T13:14:26 INFO  inventory health ok
+2026-12-26T13:14:29 INFO  inventory job done id=9400
+2026-12-26T13:14:30 INFO  inventory cache hit key=3323
+2026-12-26T13:14:32 INFO  inventory request ok path=/me ms=118
+2026-12-26T13:14:35 INFO  inventory cache hit key=3419
+2026-12-26T13:14:37 INFO  inventory health ok
+2026-12-26T13:14:38 INFO  inventory cache hit key=6027
+2026-12-26T13:14:38 INFO  inventory request ok path=/cart ms=167
+2026-12-26T13:14:39 INFO  inventory request ok path=/cart ms=163
+2026-12-26T13:14:40 INFO  inventory request ok path=/me ms=45
+2026-12-26T13:14:41 INFO  inventory request ok path=/cart ms=110
+2026-12-26T13:14:48 INFO  inventory cache hit key=6999
+2026-12-26T13:14:53 INFO  inventory health ok
+2026-12-26T13:14:57 INFO  inventory health ok
+2026-12-26T13:14:59 INFO  inventory cache hit key=1761
+2026-12-26T13:15:00 INFO  inventory job done id=1425
+2026-12-26T13:15:07 INFO  inventory job done id=4492
+2026-12-26T13:15:07 INFO  inventory request ok path=/cart ms=3
+2026-12-26T13:15:07 INFO  inventory job done id=9055
+2026-12-26T13:15:08 INFO  inventory health ok
+2026-12-26T13:15:09 INFO  inventory request ok path=/me ms=84
+2026-12-26T13:15:17 INFO  inventory request ok path=/cart ms=106
+2026-12-26T13:15:17 INFO  inventory request ok path=/cart ms=79
+2026-12-26T13:15:20 INFO  inventory cache hit key=3638
+2026-12-26T13:15:30 INFO  inventory health ok
+2026-12-26T13:15:33 INFO  inventory job done id=3750
+2026-12-26T13:15:34 INFO  inventory health ok
+2026-12-26T13:15:36 INFO  inventory request ok path=/items ms=95
+2026-12-26T13:15:42 INFO  inventory request ok path=/cart ms=127
+2026-12-26T13:15:42 INFO  inventory request ok path=/orders ms=39
+2026-12-26T13:15:42 INFO  inventory cache hit key=6855
+2026-12-26T13:15:44 INFO  inventory health ok
+2026-12-26T13:15:48 INFO  inventory request ok path=/cart ms=6
+2026-12-26T13:15:56 INFO  inventory cache hit key=7366
+2026-12-26T13:16:00 INFO  inventory cache hit key=2337
+2026-12-26T13:16:04 INFO  inventory job done id=2240
+2026-12-26T13:16:06 INFO  inventory request ok path=/orders ms=98
+2026-12-26T13:16:22 INFO  inventory cache hit key=6939
+2026-12-26T13:16:23 INFO  inventory request ok path=/cart ms=79
+2026-12-26T13:16:27 INFO  inventory cache hit key=9237
+2026-12-26T13:16:28 INFO  inventory job done id=1067
+2026-12-26T13:16:28 INFO  inventory health ok
+2026-12-26T13:16:29 INFO  inventory job done id=5482
+2026-12-26T13:16:36 INFO  inventory health ok
+2026-12-26T13:16:36 INFO  inventory request ok path=/me ms=44
+2026-12-26T13:16:40 INFO  inventory request ok path=/orders ms=67
+2026-12-26T13:16:41 INFO  inventory job done id=8358
+2026-12-26T13:16:51 INFO  inventory request ok path=/cart ms=108
+2026-12-26T13:16:55 INFO  inventory cache hit key=6929
+2026-12-26T13:17:02 INFO  inventory request ok path=/orders ms=102
+2026-12-26T13:17:05 INFO  inventory health ok
+2026-12-26T13:17:05 INFO  inventory health ok
+2026-12-26T13:17:07 INFO  inventory health ok
+2026-12-26T13:17:24 INFO  inventory cache hit key=9175
+2026-12-26T13:17:29 INFO  inventory request ok path=/items ms=133
+2026-12-26T13:17:37 INFO  inventory health ok
+2026-12-26T13:17:38 INFO  inventory job done id=9249
+2026-12-26T13:17:39 INFO  inventory request ok path=/orders ms=12
+2026-12-26T13:17:39 INFO  inventory request ok path=/me ms=110
+2026-12-26T13:17:42 INFO  inventory request ok path=/cart ms=26
+2026-12-26T13:17:44 INFO  inventory request ok path=/orders ms=40
+2026-12-26T13:17:45 INFO  inventory job done id=1118
+2026-12-26T13:17:45 INFO  inventory cache hit key=3734
+2026-12-26T13:17:58 INFO  inventory cache hit key=9345
+2026-12-26T13:18:00 INFO  inventory cache hit key=9346
+2026-12-26T13:18:07 INFO  inventory job done id=5817
+2026-12-26T13:18:08 INFO  inventory request ok path=/me ms=164
+2026-12-26T13:18:10 INFO  inventory cache hit key=6558
+2026-12-26T13:18:11 INFO  inventory request ok path=/cart ms=20
+2026-12-26T13:18:13 INFO  inventory request ok path=/cart ms=25
+2026-12-26T13:18:13 INFO  inventory job done id=5210
+2026-12-26T13:18:18 INFO  inventory cache hit key=4764
+2026-12-26T13:18:21 INFO  inventory health ok
+2026-12-26T13:18:21 INFO  inventory request ok path=/me ms=12
+2026-12-26T13:18:35 INFO  inventory cache hit key=2757
+2026-12-26T13:18:38 INFO  inventory cache hit key=9255
+2026-12-26T13:18:43 INFO  inventory request ok path=/items ms=18
+2026-12-26T13:18:47 INFO  inventory health ok
+2026-12-26T13:18:58 INFO  inventory request ok path=/orders ms=160
+2026-12-26T13:18:59 INFO  inventory request ok path=/orders ms=71
+2026-12-26T13:19:00 INFO  inventory request ok path=/orders ms=96
+2026-12-26T13:19:01 INFO  inventory health ok
+2026-12-26T13:19:01 INFO  inventory cache hit key=7662
+2026-12-26T13:19:01 INFO  inventory request ok path=/me ms=39
+2026-12-26T13:19:02 INFO  inventory request ok path=/cart ms=38
+2026-12-26T13:19:06 INFO  inventory job done id=8679
+2026-12-26T13:19:08 INFO  inventory request ok path=/me ms=112
+2026-12-26T13:19:11 INFO  inventory cache hit key=8360
+2026-12-26T13:19:12 INFO  inventory request ok path=/orders ms=157
+2026-12-26T13:19:12 INFO  inventory request ok path=/me ms=3
+2026-12-26T13:19:13 INFO  inventory job done id=1329
+2026-12-26T13:19:14 INFO  inventory request ok path=/cart ms=80
+2026-12-26T13:19:28 INFO  inventory cache hit key=6114
+2026-12-26T13:19:29 INFO  inventory job done id=2919
+2026-12-26T13:19:29 INFO  inventory cache hit key=3555
+2026-12-26T13:19:29 INFO  inventory cache hit key=4320
+2026-12-26T13:19:30 INFO  inventory request ok path=/items ms=122
+2026-12-26T13:19:31 INFO  inventory request ok path=/cart ms=96
+2026-12-26T13:19:34 INFO  inventory request ok path=/cart ms=127
+2026-12-26T13:19:34 INFO  inventory request ok path=/cart ms=17
+2026-12-26T13:19:35 INFO  inventory request ok path=/me ms=68
+2026-12-26T13:19:38 INFO  inventory health ok
+2026-12-26T13:19:40 INFO  inventory cache hit key=3962
+2026-12-26T13:19:42 INFO  inventory job done id=5642
+2026-12-26T13:19:43 INFO  inventory request ok path=/me ms=137
+2026-12-26T13:19:48 INFO  inventory cache hit key=1985
+2026-12-26T13:19:50 INFO  inventory job done id=6229
+2026-12-26T13:19:52 INFO  inventory request ok path=/orders ms=155
+2026-12-26T13:19:53 INFO  inventory job done id=9938
+2026-12-26T13:19:53 INFO  inventory request ok path=/cart ms=53
+2026-12-26T13:19:54 INFO  inventory request ok path=/me ms=111
+2026-12-26T13:20:01 INFO  inventory request ok path=/orders ms=100
+2026-12-26T13:20:02 INFO  inventory job done id=9226
+2026-12-26T13:20:04 INFO  inventory health ok
+2026-12-26T13:20:04 INFO  inventory health ok
+2026-12-26T13:20:08 INFO  inventory job done id=1578
+2026-12-26T13:20:09 INFO  inventory health ok
+2026-12-26T13:20:13 INFO  inventory health ok
+2026-12-26T13:20:21 INFO  inventory health ok
+2026-12-26T13:20:21 INFO  inventory request ok path=/items ms=151
+2026-12-26T13:20:23 INFO  inventory cache hit key=5325
+2026-12-26T13:20:26 INFO  inventory job done id=4040
+2026-12-26T13:20:26 INFO  inventory job done id=5858
+2026-12-26T13:20:30 INFO  inventory request ok path=/orders ms=31
+2026-12-26T13:20:32 INFO  inventory job done id=2856
+2026-12-26T13:20:35 INFO  inventory cache hit key=1965
+2026-12-26T13:20:37 INFO  inventory health ok
+2026-12-26T13:20:41 INFO  inventory health ok
+2026-12-26T13:20:46 INFO  inventory job done id=1664
+2026-12-26T13:20:49 INFO  inventory request ok path=/orders ms=159
+2026-12-26T13:20:51 INFO  inventory health ok
+2026-12-26T13:20:58 INFO  inventory job done id=5508
+2026-12-26T13:21:06 INFO  inventory request ok path=/me ms=17
+2026-12-26T13:21:06 INFO  inventory request ok path=/items ms=176
+2026-12-26T13:21:09 INFO  inventory cache hit key=6780
+2026-12-26T13:21:23 INFO  inventory cache hit key=8399
+2026-12-26T13:21:35 INFO  inventory request ok path=/orders ms=138
+2026-12-26T13:21:41 INFO  inventory cache hit key=7724
+2026-12-26T13:21:42 INFO  inventory request ok path=/items ms=72
+2026-12-26T13:21:47 INFO  inventory job done id=8399
+2026-12-26T13:21:51 INFO  inventory cache hit key=1503
+2026-12-26T13:21:51 INFO  inventory job done id=3048
+2026-12-26T13:21:52 INFO  inventory health ok
+2026-12-26T13:21:52 INFO  inventory job done id=9686
+2026-12-26T13:21:57 INFO  inventory job done id=2822
+2026-12-26T13:21:57 INFO  inventory request ok path=/items ms=46
+2026-12-26T13:22:06 INFO  inventory job done id=5517
+2026-12-26T13:22:10 INFO  inventory job done id=2247
+2026-12-26T13:22:10 INFO  inventory job done id=1239
+2026-12-26T13:22:11 INFO  inventory request ok path=/items ms=123
+2026-12-26T13:22:14 INFO  inventory health ok
+2026-12-26T13:22:17 INFO  inventory health ok
+2026-12-26T13:22:20 INFO  inventory cache hit key=8001
+2026-12-26T13:22:22 INFO  inventory health ok
+2026-12-26T13:22:24 INFO  inventory request ok path=/orders ms=16
+2026-12-26T13:22:25 INFO  inventory job done id=4328
+2026-12-26T13:22:26 INFO  inventory request ok path=/items ms=135
+2026-12-26T13:22:39 INFO  inventory cache hit key=4248
+2026-12-26T13:22:41 INFO  inventory health ok
+2026-12-26T13:22:43 INFO  inventory cache hit key=9863
+2026-12-26T13:22:43 INFO  inventory request ok path=/orders ms=116
+2026-12-26T13:22:48 INFO  inventory cache hit key=2865
+2026-12-26T13:22:53 INFO  inventory request ok path=/orders ms=120
+2026-12-26T13:22:56 INFO  inventory request ok path=/cart ms=132
+2026-12-26T13:22:56 INFO  inventory cache hit key=4151
+2026-12-26T13:23:00 INFO  inventory job done id=9602
+2026-12-26T13:23:02 INFO  inventory job done id=3563
+2026-12-26T13:23:04 INFO  inventory request ok path=/me ms=131
+2026-12-26T13:23:10 INFO  inventory request ok path=/cart ms=163
+2026-12-26T13:23:11 INFO  inventory health ok
+2026-12-26T13:23:12 INFO  inventory cache hit key=7154
+2026-12-26T13:23:21 INFO  inventory request ok path=/items ms=99
+2026-12-26T13:23:24 INFO  inventory cache hit key=7597
+2026-12-26T13:23:25 INFO  inventory health ok
+2026-12-26T13:23:27 INFO  inventory job done id=5249
+2026-12-26T13:23:28 INFO  inventory cache hit key=1021
+2026-12-26T13:23:29 INFO  inventory job done id=3196
+2026-12-26T13:23:30 INFO  inventory health ok
+2026-12-26T13:23:35 INFO  inventory health ok
+2026-12-26T13:23:44 INFO  inventory cache hit key=4335
+2026-12-26T13:23:44 INFO  inventory request ok path=/cart ms=162
+2026-12-26T13:23:47 INFO  inventory request ok path=/orders ms=57
+2026-12-26T13:23:51 INFO  inventory health ok
+2026-12-26T13:23:53 INFO  inventory cache hit key=2324
+2026-12-26T13:23:57 INFO  inventory health ok
+2026-12-26T13:24:03 INFO  inventory job done id=1142
+2026-12-26T13:24:03 INFO  inventory health ok
+2026-12-26T13:24:06 INFO  inventory job done id=9856
+2026-12-26T13:24:08 INFO  inventory health ok
+2026-12-26T13:24:11 INFO  inventory cache hit key=3189
+2026-12-26T13:24:12 INFO  inventory cache hit key=4516
+2026-12-26T13:24:18 INFO  inventory job done id=6727
+2026-12-26T13:24:21 INFO  inventory cache hit key=3781
+2026-12-26T13:24:30 INFO  inventory health ok
+2026-12-26T13:24:31 INFO  inventory request ok path=/items ms=30
+2026-12-26T13:24:33 INFO  inventory cache hit key=4758
+2026-12-26T13:24:36 INFO  inventory request ok path=/cart ms=31
+2026-12-26T13:24:37 INFO  inventory health ok
+2026-12-26T13:24:38 INFO  inventory job done id=9228
+2026-12-26T13:24:41 INFO  inventory health ok
+2026-12-26T13:24:42 INFO  inventory request ok path=/orders ms=108
+2026-12-26T13:24:46 INFO  inventory cache hit key=9991
+2026-12-26T13:24:51 INFO  inventory health ok
+2026-12-26T13:24:53 INFO  inventory health ok
+2026-12-26T13:24:59 INFO  inventory request ok path=/orders ms=140
+2026-12-26T13:24:59 INFO  inventory health ok
+2026-12-26T13:25:02 INFO  inventory job done id=7837
+2026-12-26T13:25:05 INFO  inventory cache hit key=1717
+2026-12-26T13:25:09 INFO  inventory health ok
+2026-12-26T13:25:10 INFO  inventory request ok path=/orders ms=121
+2026-12-26T13:25:13 INFO  inventory health ok
+2026-12-26T13:25:15 INFO  inventory job done id=1987
+2026-12-26T13:25:19 INFO  inventory cache hit key=6935
+2026-12-26T13:25:31 INFO  inventory request ok path=/items ms=9
+2026-12-26T13:25:33 INFO  inventory request ok path=/me ms=113
+2026-12-26T13:25:34 INFO  inventory job done id=9929
+2026-12-26T13:25:38 INFO  inventory health ok
+2026-12-26T13:25:39 INFO  inventory health ok
+2026-12-26T13:25:41 INFO  inventory cache hit key=8535
+2026-12-26T13:25:42 INFO  inventory health ok
+2026-12-26T13:25:45 INFO  inventory health ok
+2026-12-26T13:25:47 INFO  inventory request ok path=/cart ms=23
+2026-12-26T13:25:55 INFO  inventory cache hit key=7490
+2026-12-26T13:25:58 INFO  inventory request ok path=/orders ms=17
+2026-12-26T13:25:58 INFO  inventory health ok
+2026-12-26T13:25:59 INFO  inventory health ok
+2026-12-26T13:26:06 INFO  inventory job done id=3065
+2026-12-26T13:26:10 INFO  inventory health ok
+2026-12-26T13:26:13 INFO  inventory job done id=4477
+2026-12-26T13:26:14 INFO  inventory request ok path=/items ms=111
+2026-12-26T13:26:17 INFO  inventory request ok path=/orders ms=109
+2026-12-26T13:26:28 INFO  inventory health ok
+2026-12-26T13:26:32 INFO  inventory job done id=8406
+2026-12-26T13:26:34 INFO  inventory cache hit key=2202
+2026-12-26T13:26:34 INFO  inventory request ok path=/cart ms=100
+2026-12-26T13:26:34 INFO  inventory cache hit key=4309
+2026-12-26T13:26:40 INFO  inventory job done id=3701
+2026-12-26T13:26:45 INFO  inventory health ok
+2026-12-26T13:26:45 INFO  inventory job done id=4515
+2026-12-26T13:26:53 INFO  inventory cache hit key=9063
+2026-12-26T13:26:57 INFO  inventory request ok path=/items ms=70
+2026-12-26T13:26:58 INFO  inventory health ok
+2026-12-26T13:27:03 INFO  inventory health ok
+2026-12-26T13:27:06 INFO  inventory request ok path=/me ms=57
+2026-12-26T13:27:06 INFO  inventory health ok
+2026-12-26T13:27:09 INFO  inventory health ok
+2026-12-26T13:27:11 INFO  inventory job done id=2505
+2026-12-26T13:27:11 INFO  inventory request ok path=/me ms=159
+2026-12-26T13:27:12 INFO  inventory health ok
+2026-12-26T13:27:14 INFO  inventory cache hit key=4905
+2026-12-26T13:27:14 INFO  inventory cache hit key=8581
+2026-12-26T13:27:16 INFO  inventory request ok path=/me ms=76
+2026-12-26T13:27:17 INFO  inventory cache hit key=2688
+2026-12-26T13:27:18 INFO  inventory request ok path=/items ms=156
+2026-12-26T13:27:19 INFO  inventory cache hit key=6061
+2026-12-26T13:27:20 INFO  inventory request ok path=/cart ms=95
+2026-12-26T13:27:20 INFO  inventory cache hit key=2837
+2026-12-26T13:27:21 INFO  inventory health ok
+2026-12-26T13:27:21 INFO  inventory cache hit key=4190
+2026-12-26T13:27:28 INFO  inventory cache hit key=9909
+2026-12-26T13:27:38 INFO  inventory request ok path=/cart ms=26
+2026-12-26T13:27:38 INFO  inventory request ok path=/orders ms=79
+2026-12-26T13:27:41 INFO  inventory cache hit key=3838
+2026-12-26T13:27:42 INFO  inventory job done id=5128
+2026-12-26T13:27:49 INFO  inventory request ok path=/items ms=131
+2026-12-26T13:27:53 INFO  inventory cache hit key=1615
+2026-12-26T13:27:54 INFO  inventory cache hit key=2451
+2026-12-26T13:27:58 INFO  inventory health ok
+2026-12-26T13:28:02 INFO  inventory job done id=1014
+2026-12-26T13:28:10 INFO  inventory request ok path=/me ms=46
+2026-12-26T13:28:10 INFO  inventory cache hit key=6636
+2026-12-26T13:28:12 INFO  inventory request ok path=/me ms=114
+2026-12-26T13:28:13 INFO  inventory job done id=4033
+2026-12-26T13:28:15 INFO  inventory job done id=1767
+2026-12-26T13:28:15 INFO  inventory cache hit key=6288
+2026-12-26T13:28:24 INFO  inventory request ok path=/orders ms=63
+2026-12-26T13:28:30 INFO  inventory request ok path=/items ms=180
+2026-12-26T13:28:31 INFO  inventory request ok path=/me ms=145
+2026-12-26T13:28:32 INFO  inventory health ok
+2026-12-26T13:28:32 INFO  inventory request ok path=/cart ms=41
+2026-12-26T13:28:32 INFO  inventory request ok path=/cart ms=77
+2026-12-26T13:28:33 INFO  inventory request ok path=/cart ms=144
+2026-12-26T13:28:38 INFO  inventory request ok path=/orders ms=135
+2026-12-26T13:28:39 INFO  inventory cache hit key=3798
+2026-12-26T13:28:39 INFO  inventory cache hit key=5499
+2026-12-26T13:28:47 INFO  inventory health ok
+2026-12-26T13:28:48 INFO  inventory cache hit key=8083
+2026-12-26T13:28:50 INFO  inventory cache hit key=8159
+2026-12-26T13:28:51 INFO  inventory health ok
+2026-12-26T13:28:53 INFO  inventory job done id=9537
+2026-12-26T13:28:58 INFO  inventory cache hit key=4685
+2026-12-26T13:28:58 INFO  inventory cache hit key=1096
+2026-12-26T13:29:00 INFO  inventory health ok
+2026-12-26T13:29:03 INFO  inventory request ok path=/items ms=151
+2026-12-26T13:29:06 INFO  inventory job done id=6022
+2026-12-26T13:29:07 INFO  inventory health ok
+2026-12-26T13:29:10 INFO  inventory job done id=4661
+2026-12-26T13:29:10 INFO  inventory job done id=9156
+2026-12-26T13:29:11 INFO  inventory health ok
+2026-12-26T13:29:15 INFO  inventory job done id=7114
+2026-12-26T13:29:24 INFO  inventory cache hit key=9095
+2026-12-26T13:29:25 INFO  inventory request ok path=/orders ms=87
+2026-12-26T13:29:40 INFO  inventory health ok
+2026-12-26T13:29:40 INFO  inventory health ok
+2026-12-26T13:29:42 INFO  inventory health ok
+2026-12-26T13:29:44 INFO  inventory request ok path=/items ms=146
+2026-12-26T13:29:45 INFO  inventory request ok path=/me ms=149
+2026-12-26T13:29:45 INFO  inventory request ok path=/orders ms=35
+2026-12-26T13:29:46 INFO  inventory cache hit key=7683
+2026-12-26T13:29:47 INFO  inventory request ok path=/orders ms=143
+2026-12-26T13:29:50 INFO  inventory cache hit key=6365
+2026-12-26T13:29:52 INFO  inventory request ok path=/cart ms=81
+2026-12-26T13:30:00 INFO  inventory request ok path=/items ms=24
+2026-12-26T13:30:01 INFO  inventory health ok
+2026-12-26T13:30:03 INFO  inventory job done id=8252
+2026-12-26T13:30:07 INFO  inventory cache hit key=2281
+2026-12-26T13:30:13 INFO  inventory request ok path=/cart ms=155
+2026-12-26T13:30:14 INFO  inventory request ok path=/items ms=117
+2026-12-26T13:30:15 INFO  inventory cache hit key=5430
+2026-12-26T13:30:17 INFO  inventory request ok path=/items ms=32
+2026-12-26T13:30:18 INFO  inventory request ok path=/orders ms=57
+2026-12-26T13:30:24 INFO  inventory request ok path=/items ms=104
+2026-12-26T13:30:31 INFO  inventory request ok path=/items ms=61
+2026-12-26T13:30:31 INFO  inventory job done id=9022
+2026-12-26T13:30:35 INFO  inventory job done id=2094
+2026-12-26T13:30:38 INFO  inventory request ok path=/orders ms=102
+2026-12-26T13:30:51 INFO  inventory cache hit key=5512
+2026-12-26T13:30:51 INFO  inventory request ok path=/me ms=127
+2026-12-26T13:30:53 INFO  inventory cache hit key=8613
+2026-12-26T13:30:55 INFO  inventory job done id=6578
+2026-12-26T13:30:59 INFO  inventory request ok path=/cart ms=101
+2026-12-26T13:31:02 INFO  inventory cache hit key=1395
+2026-12-26T13:31:07 INFO  inventory request ok path=/cart ms=178
+2026-12-26T13:31:08 INFO  inventory health ok
+2026-12-26T13:31:10 INFO  inventory job done id=1132
+2026-12-26T13:31:12 INFO  inventory request ok path=/orders ms=135
+2026-12-26T13:31:14 INFO  inventory job done id=5318
+2026-12-26T13:31:18 INFO  inventory request ok path=/me ms=79
+2026-12-26T13:31:27 INFO  inventory request ok path=/items ms=13
+2026-12-26T13:31:29 INFO  inventory health ok
+2026-12-26T13:31:31 INFO  inventory cache hit key=8214
+2026-12-26T13:31:33 INFO  inventory request ok path=/items ms=28
+2026-12-26T13:31:43 INFO  inventory cache hit key=7147
+2026-12-26T13:31:44 INFO  inventory cache hit key=2851
+2026-12-26T13:31:45 INFO  inventory cache hit key=6163
+2026-12-26T13:31:52 INFO  inventory job done id=3435
+2026-12-26T13:31:57 INFO  inventory cache hit key=7356
+2026-12-26T13:31:58 INFO  inventory request ok path=/orders ms=15
+2026-12-26T13:32:03 INFO  inventory request ok path=/orders ms=97
+2026-12-26T13:32:06 INFO  inventory request ok path=/orders ms=6
+2026-12-26T13:32:07 INFO  inventory cache hit key=2864
+2026-12-26T13:32:11 INFO  inventory request ok path=/me ms=82
+2026-12-26T13:32:12 INFO  inventory request ok path=/cart ms=150
+2026-12-26T13:32:24 INFO  inventory request ok path=/orders ms=108
+2026-12-26T13:32:26 INFO  inventory request ok path=/items ms=80
+2026-12-26T13:32:26 INFO  inventory health ok
+2026-12-26T13:32:32 INFO  inventory health ok
+2026-12-26T13:32:39 INFO  inventory job done id=1650
+2026-12-26T13:32:39 INFO  inventory health ok
+2026-12-26T13:32:42 INFO  inventory health ok
+2026-12-26T13:32:45 INFO  inventory request ok path=/items ms=153
+2026-12-26T13:32:47 INFO  inventory cache hit key=7756
+2026-12-26T13:32:48 INFO  inventory cache hit key=6075
+2026-12-26T13:32:48 INFO  inventory cache hit key=7863
+2026-12-26T13:32:53 INFO  inventory request ok path=/items ms=65
+2026-12-26T13:32:54 INFO  inventory request ok path=/me ms=36
+2026-12-26T13:32:56 INFO  inventory request ok path=/me ms=174
+2026-12-26T13:32:58 INFO  inventory health ok
+2026-12-26T13:33:01 INFO  inventory job done id=8212
+2026-12-26T13:33:03 INFO  inventory health ok
+2026-12-26T13:33:04 INFO  inventory request ok path=/items ms=139
+2026-12-26T13:33:05 INFO  inventory health ok
+2026-12-26T13:33:07 INFO  inventory cache hit key=6564
+2026-12-26T13:33:08 INFO  inventory health ok
+2026-12-26T13:33:17 INFO  inventory job done id=9845
+2026-12-26T13:33:25 INFO  inventory request ok path=/cart ms=169
+2026-12-26T13:33:29 INFO  inventory job done id=6482
+2026-12-26T13:33:31 INFO  inventory request ok path=/orders ms=33
+2026-12-26T13:33:33 INFO  inventory request ok path=/cart ms=51
+2026-12-26T13:33:35 INFO  inventory job done id=3847
+2026-12-26T13:33:38 INFO  inventory request ok path=/items ms=145
+2026-12-26T13:33:39 INFO  inventory request ok path=/orders ms=27
+2026-12-26T13:33:43 INFO  inventory request ok path=/cart ms=53
+2026-12-26T13:33:44 INFO  inventory request ok path=/items ms=123
+2026-12-26T13:33:52 INFO  inventory request ok path=/orders ms=112
+2026-12-26T13:33:52 INFO  inventory request ok path=/cart ms=99
+2026-12-26T13:33:53 INFO  inventory request ok path=/me ms=55
+2026-12-26T13:33:55 INFO  inventory job done id=6093
+2026-12-26T13:33:55 INFO  inventory job done id=2490
+2026-12-26T13:33:57 INFO  inventory job done id=7858
+2026-12-26T13:34:08 INFO  inventory request ok path=/me ms=147
+2026-12-26T13:34:09 INFO  inventory health ok
+2026-12-26T13:34:15 INFO  inventory cache hit key=8008
+2026-12-26T13:34:15 INFO  inventory job done id=9624
+2026-12-26T13:34:16 INFO  inventory cache hit key=5875
+2026-12-26T13:34:22 INFO  inventory job done id=5375
+2026-12-26T13:34:25 INFO  inventory job done id=1518
+2026-12-26T13:34:25 INFO  inventory request ok path=/items ms=154
+2026-12-26T13:34:25 INFO  inventory request ok path=/cart ms=23
+2026-12-26T13:34:28 INFO  inventory job done id=2752
+2026-12-26T13:34:30 INFO  inventory request ok path=/items ms=107
+2026-12-26T13:34:32 INFO  inventory job done id=2892
+2026-12-26T13:34:35 INFO  inventory cache hit key=6799
+2026-12-26T13:34:36 INFO  inventory request ok path=/orders ms=107
+2026-12-26T13:34:37 INFO  inventory health ok
+2026-12-26T13:34:41 INFO  inventory job done id=3220
+2026-12-26T13:34:46 INFO  inventory job done id=3688
+2026-12-26T13:34:51 INFO  inventory job done id=4760
+2026-12-26T13:34:51 INFO  inventory request ok path=/me ms=82
+2026-12-26T13:34:53 INFO  inventory request ok path=/cart ms=159
+2026-12-26T13:34:56 INFO  inventory request ok path=/cart ms=84
+2026-12-26T13:35:01 INFO  inventory request ok path=/me ms=50
+2026-12-26T13:35:04 INFO  inventory request ok path=/orders ms=63
+2026-12-26T13:35:05 INFO  inventory health ok
+2026-12-26T13:35:06 INFO  inventory job done id=6635
+2026-12-26T13:35:14 INFO  inventory cache hit key=8949
+2026-12-26T13:35:15 INFO  inventory job done id=7211
+2026-12-26T13:35:19 INFO  inventory health ok
+2026-12-26T13:35:25 INFO  inventory request ok path=/cart ms=175
+2026-12-26T13:35:25 INFO  inventory cache hit key=2982
+2026-12-26T13:35:26 INFO  inventory cache hit key=7457
+2026-12-26T13:35:26 INFO  inventory request ok path=/items ms=28
+2026-12-26T13:35:29 INFO  inventory request ok path=/me ms=59
+2026-12-26T13:35:30 INFO  inventory request ok path=/orders ms=132
+2026-12-26T13:35:36 INFO  inventory health ok
+2026-12-26T13:35:37 INFO  inventory job done id=4162
+2026-12-26T13:35:39 INFO  inventory request ok path=/orders ms=65
+2026-12-26T13:35:40 INFO  inventory request ok path=/me ms=112
+2026-12-26T13:35:42 INFO  inventory health ok
+2026-12-26T13:35:50 INFO  inventory cache hit key=2221
+2026-12-26T13:35:53 INFO  inventory request ok path=/me ms=145
+2026-12-26T13:35:54 INFO  inventory job done id=1532
+2026-12-26T13:35:57 INFO  inventory request ok path=/cart ms=22
+2026-12-26T13:36:00 INFO  inventory health ok
+2026-12-26T13:36:06 INFO  inventory cache hit key=7895
+2026-12-26T13:36:06 INFO  inventory request ok path=/cart ms=117
+2026-12-26T13:36:08 INFO  inventory job done id=9784
+2026-12-26T13:36:09 INFO  inventory request ok path=/cart ms=179
+2026-12-26T13:36:13 INFO  inventory request ok path=/cart ms=9
+2026-12-26T13:36:13 INFO  inventory request ok path=/orders ms=158
+2026-12-26T13:36:16 INFO  inventory job done id=5123
+2026-12-26T13:36:25 INFO  inventory request ok path=/orders ms=39
+2026-12-26T13:36:34 INFO  inventory request ok path=/items ms=11
+2026-12-26T13:36:36 INFO  inventory request ok path=/cart ms=64
+2026-12-26T13:36:36 INFO  inventory request ok path=/items ms=166
+2026-12-26T13:36:38 INFO  inventory cache hit key=9886
+2026-12-26T13:36:38 INFO  inventory request ok path=/me ms=5
+2026-12-26T13:36:39 INFO  inventory health ok
+2026-12-26T13:36:40 INFO  inventory cache hit key=9235
+2026-12-26T13:36:48 INFO  inventory request ok path=/items ms=44
+2026-12-26T13:36:49 INFO  inventory cache hit key=3833
+2026-12-26T13:36:58 INFO  inventory job done id=2768
+2026-12-26T13:36:58 INFO  inventory health ok
+2026-12-26T13:37:01 INFO  inventory cache hit key=1314
+2026-12-26T13:37:04 INFO  inventory request ok path=/items ms=166
+2026-12-26T13:37:16 INFO  inventory cache hit key=3934
+2026-12-26T13:37:18 INFO  inventory health ok
+2026-12-26T13:37:24 INFO  inventory request ok path=/orders ms=28
+2026-12-26T13:37:24 INFO  inventory request ok path=/orders ms=53
+2026-12-26T13:37:25 INFO  inventory request ok path=/me ms=140
+2026-12-26T13:37:25 INFO  inventory cache hit key=9183
+2026-12-26T13:37:26 INFO  inventory job done id=6913
+2026-12-26T13:37:28 INFO  inventory job done id=4802
+2026-12-26T13:37:28 INFO  inventory cache hit key=5323
+2026-12-26T13:37:40 INFO  inventory job done id=6454
+2026-12-26T13:37:40 INFO  inventory request ok path=/orders ms=104
+2026-12-26T13:37:43 INFO  inventory health ok
+2026-12-26T13:37:47 INFO  inventory health ok
+2026-12-26T13:37:50 INFO  inventory request ok path=/cart ms=63
+2026-12-26T13:37:56 INFO  inventory request ok path=/me ms=50
+2026-12-26T13:37:58 INFO  inventory request ok path=/orders ms=57
+2026-12-26T13:38:03 INFO  inventory cache hit key=7039
+2026-12-26T13:38:06 INFO  inventory request ok path=/orders ms=155
+2026-12-26T13:38:12 INFO  inventory request ok path=/me ms=15
+2026-12-26T13:38:16 INFO  inventory request ok path=/me ms=157
+2026-12-26T13:38:19 INFO  inventory job done id=7357
+2026-12-26T13:38:24 INFO  inventory job done id=8641
+2026-12-26T13:38:29 INFO  inventory request ok path=/items ms=149
+2026-12-26T13:38:30 INFO  inventory job done id=4417
+2026-12-26T13:38:31 INFO  inventory cache hit key=7632
+2026-12-26T13:38:31 INFO  inventory request ok path=/items ms=24
+2026-12-26T13:38:34 INFO  inventory request ok path=/me ms=93
+2026-12-26T13:38:35 INFO  inventory request ok path=/items ms=82
+2026-12-26T13:38:37 INFO  inventory health ok
+2026-12-26T13:38:41 INFO  inventory request ok path=/cart ms=64
+2026-12-26T13:38:42 INFO  inventory health ok
+2026-12-26T13:38:44 INFO  inventory request ok path=/me ms=55
+2026-12-26T13:38:50 INFO  inventory health ok
+2026-12-26T13:38:51 INFO  inventory health ok
+2026-12-26T13:38:52 INFO  inventory cache hit key=6818
+2026-12-26T13:38:55 INFO  inventory job done id=6959
+2026-12-26T13:38:58 INFO  inventory request ok path=/items ms=85
+2026-12-26T13:39:05 INFO  inventory request ok path=/orders ms=170
+2026-12-26T13:39:05 INFO  inventory job done id=8948
+2026-12-26T13:39:09 INFO  inventory request ok path=/items ms=166
+2026-12-26T13:39:12 INFO  inventory request ok path=/orders ms=77
+2026-12-26T13:39:18 INFO  inventory cache hit key=9101
+2026-12-26T13:39:24 INFO  inventory cache hit key=9253
+2026-12-26T13:39:31 INFO  inventory request ok path=/orders ms=134
+2026-12-26T13:39:32 INFO  inventory request ok path=/cart ms=166
+2026-12-26T13:39:35 INFO  inventory request ok path=/orders ms=20
+2026-12-26T13:39:40 INFO  inventory request ok path=/cart ms=92
+2026-12-26T13:39:41 INFO  inventory health ok
+2026-12-26T13:39:45 INFO  inventory job done id=3744
+2026-12-26T13:39:48 INFO  inventory health ok
+2026-12-26T13:39:53 INFO  inventory job done id=5326
+2026-12-26T13:40:01 INFO  inventory cache hit key=5043
+2026-12-26T13:40:02 INFO  inventory request ok path=/me ms=74
+2026-12-26T13:40:05 INFO  inventory job done id=8819
+2026-12-26T13:40:08 INFO  inventory request ok path=/orders ms=133
+2026-12-26T13:40:09 INFO  inventory health ok
+2026-12-26T13:40:18 INFO  inventory cache hit key=9891
+2026-12-26T13:40:20 INFO  inventory health ok
+2026-12-26T13:40:21 INFO  inventory job done id=3970
+2026-12-26T13:40:22 INFO  inventory cache hit key=4341
+2026-12-26T13:40:27 INFO  inventory request ok path=/orders ms=35
+2026-12-26T13:40:40 INFO  inventory request ok path=/orders ms=176
+2026-12-26T13:40:42 INFO  inventory health ok
+2026-12-26T13:40:42 INFO  inventory job done id=2083
+2026-12-26T13:40:43 INFO  inventory cache hit key=9805
+2026-12-26T13:40:43 INFO  inventory cache hit key=1797
+2026-12-26T13:40:48 INFO  inventory cache hit key=3162
+2026-12-26T13:41:05 INFO  inventory request ok path=/items ms=176
+2026-12-26T13:41:06 INFO  inventory health ok
+2026-12-26T13:41:15 INFO  inventory request ok path=/me ms=65
+2026-12-26T13:41:15 INFO  inventory job done id=8887
+2026-12-26T13:41:17 INFO  inventory job done id=8755
+2026-12-26T13:41:27 INFO  inventory health ok
+2026-12-26T13:41:37 INFO  inventory job done id=1045
+2026-12-26T13:41:39 INFO  inventory cache hit key=2607
+2026-12-26T13:41:41 INFO  inventory health ok
+2026-12-26T13:41:43 INFO  inventory cache hit key=6758
+2026-12-26T13:41:46 INFO  inventory health ok
+2026-12-26T13:41:46 INFO  inventory cache hit key=8963
+2026-12-26T13:41:46 INFO  inventory request ok path=/items ms=46
+2026-12-26T13:41:49 INFO  inventory cache hit key=9721
+2026-12-26T13:41:53 INFO  inventory cache hit key=1069
+2026-12-26T13:41:56 INFO  inventory cache hit key=7962
+2026-12-26T13:42:03 INFO  inventory request ok path=/items ms=178
+2026-12-26T13:42:14 INFO  inventory job done id=4866
+2026-12-26T13:42:14 INFO  inventory health ok
+2026-12-26T13:42:17 INFO  inventory job done id=8502
+2026-12-26T13:42:21 INFO  inventory cache hit key=8411
+2026-12-26T13:42:23 INFO  inventory health ok
+2026-12-26T13:42:23 INFO  inventory request ok path=/cart ms=31
+2026-12-26T13:42:31 INFO  inventory cache hit key=2624
+2026-12-26T13:42:33 INFO  inventory job done id=4197
+2026-12-26T13:42:34 INFO  inventory request ok path=/items ms=173
+2026-12-26T13:42:34 INFO  inventory health ok
+2026-12-26T13:42:47 INFO  inventory request ok path=/cart ms=87
+2026-12-26T13:42:50 INFO  inventory request ok path=/items ms=163
+2026-12-26T13:42:54 INFO  inventory request ok path=/items ms=143
+2026-12-26T13:42:54 INFO  inventory request ok path=/cart ms=93
+2026-12-26T13:42:57 INFO  inventory request ok path=/items ms=102
+2026-12-26T13:42:59 INFO  inventory job done id=5485
+2026-12-26T13:43:00 INFO  inventory cache hit key=2318
+2026-12-26T13:43:04 INFO  inventory cache hit key=5135
+2026-12-26T13:43:06 INFO  inventory cache hit key=7408
+2026-12-26T13:43:08 INFO  inventory job done id=6859
+2026-12-26T13:43:10 INFO  inventory cache hit key=2961
+2026-12-26T13:43:10 INFO  inventory request ok path=/cart ms=86
+2026-12-26T13:43:16 INFO  inventory job done id=3471
+2026-12-26T13:43:19 INFO  inventory request ok path=/items ms=142
+2026-12-26T13:43:22 INFO  inventory cache hit key=2321
+2026-12-26T13:43:24 INFO  inventory cache hit key=3435
+2026-12-26T13:43:25 INFO  inventory request ok path=/orders ms=130
+2026-12-26T13:43:26 INFO  inventory request ok path=/cart ms=35
+2026-12-26T13:43:37 INFO  inventory job done id=6753
+2026-12-26T13:43:39 INFO  inventory cache hit key=9357
+2026-12-26T13:43:42 INFO  inventory request ok path=/items ms=98
+2026-12-26T13:43:48 INFO  inventory request ok path=/cart ms=48
+2026-12-26T13:43:49 INFO  inventory cache hit key=8674
+2026-12-26T13:43:50 INFO  inventory health ok
+2026-12-26T13:43:52 INFO  inventory job done id=1337
+2026-12-26T13:44:00 INFO  inventory request ok path=/items ms=63
+2026-12-26T13:44:00 INFO  inventory job done id=8718
+2026-12-26T13:44:05 INFO  inventory cache hit key=1068
+2026-12-26T13:44:07 INFO  inventory health ok
+2026-12-26T13:44:07 INFO  inventory request ok path=/items ms=131
+2026-12-26T13:44:08 INFO  inventory health ok
+2026-12-26T13:44:14 INFO  inventory health ok
+2026-12-26T13:44:21 INFO  inventory request ok path=/me ms=179
+2026-12-26T13:44:25 INFO  inventory request ok path=/cart ms=24
+2026-12-26T13:44:38 INFO  inventory request ok path=/items ms=64
+2026-12-26T13:44:40 INFO  inventory health ok
+2026-12-26T13:44:40 INFO  inventory health ok
+2026-12-26T13:44:41 INFO  inventory health ok
+2026-12-26T13:44:42 INFO  inventory job done id=5178
+2026-12-26T13:44:45 INFO  inventory cache hit key=2291
+2026-12-26T13:44:50 INFO  inventory cache hit key=6767
+2026-12-26T13:44:52 INFO  inventory cache hit key=7780
+2026-12-26T13:44:53 INFO  inventory request ok path=/items ms=144
+2026-12-26T13:44:53 INFO  inventory job done id=1890
+2026-12-26T13:44:56 INFO  inventory request ok path=/cart ms=25
+2026-12-26T13:44:57 INFO  inventory request ok path=/me ms=171
+2026-12-26T13:44:58 INFO  inventory cache hit key=7115
+2026-12-26T13:45:06 INFO  inventory request ok path=/items ms=126
+2026-12-26T13:45:10 INFO  inventory job done id=1027
+2026-12-26T13:45:12 INFO  inventory health ok
+2026-12-26T13:45:12 INFO  inventory request ok path=/items ms=160
+2026-12-26T13:45:15 INFO  inventory cache hit key=2900
+2026-12-26T13:45:24 INFO  inventory job done id=8113
+2026-12-26T13:45:25 INFO  inventory cache hit key=3185
+2026-12-26T13:45:28 INFO  inventory job done id=2098
+2026-12-26T13:45:35 INFO  inventory request ok path=/cart ms=28
+2026-12-26T13:45:41 INFO  inventory cache hit key=3822
+2026-12-26T13:45:42 INFO  inventory request ok path=/items ms=10
+2026-12-26T13:45:44 INFO  inventory cache hit key=2100
+2026-12-26T13:45:55 INFO  inventory request ok path=/items ms=110
+2026-12-26T13:45:55 INFO  inventory cache hit key=7428
+2026-12-26T13:45:59 INFO  inventory request ok path=/orders ms=133
+2026-12-26T13:46:01 INFO  inventory request ok path=/me ms=12
+2026-12-26T13:46:08 INFO  inventory request ok path=/orders ms=136
+2026-12-26T13:46:10 INFO  inventory request ok path=/items ms=154
+2026-12-26T13:46:17 INFO  inventory request ok path=/items ms=31
+2026-12-26T13:46:21 INFO  inventory request ok path=/me ms=53
+2026-12-26T13:46:35 INFO  inventory job done id=6785
+2026-12-26T13:46:36 INFO  inventory cache hit key=9245
+2026-12-26T13:46:36 INFO  inventory request ok path=/orders ms=71
+2026-12-26T13:46:37 INFO  inventory job done id=3715
+2026-12-26T13:46:41 INFO  inventory health ok
+2026-12-26T13:46:43 INFO  inventory request ok path=/items ms=68
+2026-12-26T13:46:52 INFO  inventory cache hit key=4565
+2026-12-26T13:46:53 INFO  inventory cache hit key=2699
+2026-12-26T13:46:53 INFO  inventory health ok
+2026-12-26T13:47:00 INFO  inventory request ok path=/orders ms=104
+2026-12-26T13:47:02 INFO  inventory request ok path=/cart ms=154
+2026-12-26T13:47:03 INFO  inventory job done id=9414
+2026-12-26T13:47:03 INFO  inventory health ok
+2026-12-26T13:47:08 INFO  inventory health ok
+2026-12-26T13:47:08 INFO  inventory request ok path=/cart ms=95
+2026-12-26T13:47:09 INFO  inventory request ok path=/cart ms=108
+2026-12-26T13:47:12 INFO  inventory job done id=3792
+2026-12-26T13:47:15 INFO  inventory cache hit key=1580
+2026-12-26T13:47:16 INFO  inventory request ok path=/cart ms=45
+2026-12-26T13:47:17 INFO  inventory request ok path=/orders ms=103
+2026-12-26T13:47:18 INFO  inventory job done id=5154
+2026-12-26T13:47:23 INFO  inventory request ok path=/me ms=48
+2026-12-26T13:47:24 INFO  inventory job done id=4079
+2026-12-26T13:47:27 INFO  inventory request ok path=/items ms=21
+2026-12-26T13:47:30 INFO  inventory job done id=2583
+2026-12-26T13:47:31 INFO  inventory job done id=2738
+2026-12-26T13:47:32 INFO  inventory request ok path=/orders ms=145
+2026-12-26T13:47:35 INFO  inventory request ok path=/orders ms=62
+2026-12-26T13:47:42 INFO  inventory cache hit key=8415
+2026-12-26T13:47:44 INFO  inventory request ok path=/me ms=113
+2026-12-26T13:47:45 INFO  inventory health ok
+2026-12-26T13:47:48 INFO  inventory health ok
+2026-12-26T13:47:56 INFO  inventory job done id=8059
+2026-12-26T13:48:06 INFO  inventory request ok path=/me ms=124
+2026-12-26T13:48:09 INFO  inventory health ok
+2026-12-26T13:48:09 INFO  inventory job done id=5041
+2026-12-26T13:48:18 INFO  inventory health ok
+2026-12-26T13:48:19 INFO  inventory job done id=8892
+2026-12-26T13:48:19 INFO  inventory request ok path=/cart ms=173
+2026-12-26T13:48:23 INFO  inventory health ok
+2026-12-26T13:48:26 INFO  inventory job done id=4556
+2026-12-26T13:48:38 INFO  inventory health ok
+2026-12-26T13:48:39 INFO  inventory cache hit key=1206
+2026-12-26T13:48:39 INFO  inventory request ok path=/orders ms=49
+2026-12-26T13:48:43 INFO  inventory cache hit key=9293
+2026-12-26T13:48:44 INFO  inventory request ok path=/me ms=56
+2026-12-26T13:48:46 INFO  inventory cache hit key=6969
+2026-12-26T13:48:47 INFO  inventory job done id=7914
+2026-12-26T13:48:54 INFO  inventory job done id=4125
+2026-12-26T13:48:56 INFO  inventory job done id=4281
+2026-12-26T13:48:59 INFO  inventory cache hit key=2950
+2026-12-26T13:49:01 INFO  inventory request ok path=/me ms=130
+2026-12-26T13:49:05 INFO  inventory cache hit key=1732
+2026-12-26T13:49:07 INFO  inventory health ok
+2026-12-26T13:49:09 INFO  inventory request ok path=/cart ms=46
+2026-12-26T13:49:18 INFO  inventory health ok
+2026-12-26T13:49:19 INFO  inventory request ok path=/me ms=130
+2026-12-26T13:49:19 INFO  inventory job done id=3076
+2026-12-26T13:49:19 INFO  inventory cache hit key=7963
+2026-12-26T13:49:19 INFO  inventory health ok
+2026-12-26T13:49:21 INFO  inventory cache hit key=2373
+2026-12-26T13:49:29 INFO  inventory cache hit key=4042
+2026-12-26T13:49:31 INFO  inventory cache hit key=8571
+2026-12-26T13:49:32 INFO  inventory request ok path=/cart ms=102
+2026-12-26T13:49:36 INFO  inventory health ok
+2026-12-26T13:49:37 INFO  inventory request ok path=/me ms=46
+2026-12-26T13:49:37 INFO  inventory job done id=4788
+2026-12-26T13:49:38 INFO  inventory job done id=3675
+2026-12-26T13:49:39 INFO  inventory job done id=2670
+2026-12-26T13:49:43 INFO  inventory job done id=4479
+2026-12-26T13:49:52 INFO  inventory request ok path=/items ms=22
+2026-12-26T13:50:00 INFO  inventory cache hit key=2455
+2026-12-26T13:50:03 INFO  inventory cache hit key=8282
+2026-12-26T13:50:05 INFO  inventory cache hit key=3455
+2026-12-26T13:50:07 INFO  inventory cache hit key=4696
+2026-12-26T13:50:08 INFO  inventory request ok path=/me ms=84
+2026-12-26T13:50:08 INFO  inventory health ok
+2026-12-26T13:50:15 INFO  inventory job done id=4110
+2026-12-26T13:50:23 INFO  inventory request ok path=/cart ms=5
+2026-12-26T13:50:24 INFO  inventory health ok
+2026-12-26T13:50:26 INFO  inventory request ok path=/orders ms=97
+2026-12-26T13:50:26 INFO  inventory request ok path=/me ms=120
+2026-12-26T13:50:31 INFO  inventory cache hit key=2582
+2026-12-26T13:50:32 INFO  inventory job done id=9629
+2026-12-26T13:50:38 INFO  inventory cache hit key=3102
+2026-12-26T13:50:41 INFO  inventory job done id=2685
+2026-12-26T13:50:45 INFO  inventory request ok path=/items ms=151
+2026-12-26T13:50:46 INFO  inventory request ok path=/cart ms=73
+2026-12-26T13:50:46 INFO  inventory request ok path=/cart ms=95
+2026-12-26T13:50:47 INFO  inventory request ok path=/items ms=180
+2026-12-26T13:50:47 INFO  inventory job done id=1759
+2026-12-26T13:50:47 INFO  inventory cache hit key=2803
+2026-12-26T13:50:49 INFO  inventory health ok
+2026-12-26T13:50:52 INFO  inventory health ok
+2026-12-26T13:50:52 INFO  inventory request ok path=/me ms=91
+2026-12-26T13:51:08 INFO  inventory request ok path=/cart ms=9
+2026-12-26T13:51:10 INFO  inventory job done id=7162
+2026-12-26T13:51:11 INFO  inventory request ok path=/orders ms=161
+2026-12-26T13:51:14 INFO  inventory job done id=4584
+2026-12-26T13:51:17 INFO  inventory cache hit key=7769
+2026-12-26T13:51:17 INFO  inventory cache hit key=1080
+2026-12-26T13:51:19 INFO  inventory request ok path=/cart ms=109
+2026-12-26T13:51:24 INFO  inventory request ok path=/items ms=158
+2026-12-26T13:51:26 INFO  inventory request ok path=/orders ms=147
+2026-12-26T13:51:26 INFO  inventory job done id=9421
+2026-12-26T13:51:31 INFO  inventory job done id=3600
+2026-12-26T13:51:35 INFO  inventory request ok path=/me ms=99
+2026-12-26T13:51:35 INFO  inventory health ok
+2026-12-26T13:51:39 INFO  inventory job done id=9759
+2026-12-26T13:51:43 INFO  inventory cache hit key=1814
+2026-12-26T13:51:44 INFO  inventory request ok path=/cart ms=22
+2026-12-26T13:51:47 INFO  inventory job done id=4980
+2026-12-26T13:51:49 INFO  inventory health ok
+2026-12-26T13:51:53 INFO  inventory cache hit key=3003
+2026-12-26T13:51:55 INFO  inventory health ok
+2026-12-26T13:51:57 INFO  inventory job done id=8576
+2026-12-26T13:51:58 INFO  inventory job done id=8815
+2026-12-26T13:52:07 INFO  inventory job done id=4951
+2026-12-26T13:52:07 INFO  inventory request ok path=/items ms=64
+2026-12-26T13:52:09 INFO  inventory request ok path=/me ms=3
+2026-12-26T13:52:11 INFO  inventory request ok path=/items ms=156
+2026-12-26T13:52:16 INFO  inventory request ok path=/orders ms=68
+2026-12-26T13:52:16 INFO  inventory cache hit key=5862
+2026-12-26T13:52:20 INFO  inventory request ok path=/items ms=65
+2026-12-26T13:52:22 INFO  inventory request ok path=/orders ms=73
+2026-12-26T13:52:23 INFO  inventory request ok path=/cart ms=81
+2026-12-26T13:52:35 INFO  inventory request ok path=/items ms=160
+2026-12-26T13:52:37 INFO  inventory job done id=4438
+2026-12-26T13:52:40 INFO  inventory request ok path=/items ms=119
+2026-12-26T13:52:40 INFO  inventory request ok path=/orders ms=33
+2026-12-26T13:52:40 INFO  inventory request ok path=/me ms=35
+2026-12-26T13:52:46 INFO  inventory request ok path=/orders ms=86
+2026-12-26T13:52:52 INFO  inventory request ok path=/me ms=173
+2026-12-26T13:53:12 INFO  inventory job done id=5850
+2026-12-26T13:53:13 INFO  inventory cache hit key=3967
+2026-12-26T13:53:14 INFO  inventory request ok path=/items ms=133
+2026-12-26T13:53:19 INFO  inventory cache hit key=1492
+2026-12-26T13:53:21 INFO  inventory request ok path=/me ms=8
+2026-12-26T13:53:23 INFO  inventory health ok
+2026-12-26T13:53:24 INFO  inventory job done id=6628
+2026-12-26T13:53:25 INFO  inventory health ok
+2026-12-26T13:53:28 INFO  inventory health ok
+2026-12-26T13:53:31 INFO  inventory request ok path=/items ms=144
+2026-12-26T13:53:39 INFO  inventory cache hit key=5509
+2026-12-26T13:53:45 INFO  inventory request ok path=/cart ms=134
+2026-12-26T13:53:50 INFO  inventory job done id=9440
+2026-12-26T13:53:53 INFO  inventory request ok path=/items ms=27
+2026-12-26T13:54:04 INFO  inventory request ok path=/orders ms=108
+2026-12-26T13:54:04 INFO  inventory cache hit key=4620
+2026-12-26T13:54:05 INFO  inventory health ok
+2026-12-26T13:54:21 INFO  inventory job done id=5687
+2026-12-26T13:54:23 INFO  inventory cache hit key=3000
+2026-12-26T13:54:23 INFO  inventory health ok
+2026-12-26T13:54:29 INFO  inventory request ok path=/items ms=98
+2026-12-26T13:54:30 INFO  inventory request ok path=/cart ms=37
+2026-12-26T13:54:32 INFO  inventory request ok path=/me ms=93
+2026-12-26T13:54:35 INFO  inventory health ok
+2026-12-26T13:54:40 INFO  inventory job done id=5580
+2026-12-26T13:54:42 INFO  inventory health ok
+2026-12-26T13:54:43 INFO  inventory request ok path=/orders ms=70
+2026-12-26T13:54:51 INFO  inventory cache hit key=4606
+2026-12-26T13:54:53 INFO  inventory job done id=9862
+2026-12-26T13:54:57 INFO  inventory job done id=8392
+2026-12-26T13:55:01 INFO  inventory health ok
+2026-12-26T13:55:02 INFO  inventory cache hit key=4177
+2026-12-26T13:55:11 INFO  inventory request ok path=/cart ms=128
+2026-12-26T13:55:12 INFO  inventory request ok path=/cart ms=46
+2026-12-26T13:55:17 INFO  inventory cache hit key=2314
+2026-12-26T13:55:17 INFO  inventory health ok
+2026-12-26T13:55:21 INFO  inventory cache hit key=8722
+2026-12-26T13:55:34 INFO  inventory job done id=6445
+2026-12-26T13:55:34 INFO  inventory health ok
+2026-12-26T13:55:36 INFO  inventory request ok path=/items ms=106
+2026-12-26T13:55:37 INFO  inventory request ok path=/me ms=64
+2026-12-26T13:55:40 INFO  inventory request ok path=/items ms=7
+2026-12-26T13:55:43 INFO  inventory request ok path=/me ms=121
+2026-12-26T13:55:44 INFO  inventory cache hit key=8381
+2026-12-26T13:55:44 INFO  inventory request ok path=/me ms=117
+2026-12-26T13:56:02 INFO  inventory request ok path=/orders ms=50
+2026-12-26T13:56:03 INFO  inventory request ok path=/items ms=149
+2026-12-26T13:56:10 INFO  inventory job done id=2694
+2026-12-26T13:56:10 INFO  inventory request ok path=/cart ms=152
+2026-12-26T13:56:14 INFO  inventory job done id=9431
+2026-12-26T13:56:15 INFO  inventory health ok
+2026-12-26T13:56:17 INFO  inventory cache hit key=3985
+2026-12-26T13:56:17 INFO  inventory health ok
+2026-12-26T13:56:20 INFO  inventory request ok path=/orders ms=54
+2026-12-26T13:56:37 INFO  inventory request ok path=/me ms=166
+2026-12-26T13:56:38 INFO  inventory job done id=7291
+2026-12-26T13:56:39 INFO  inventory request ok path=/cart ms=58
+2026-12-26T13:56:39 INFO  inventory health ok
+2026-12-26T13:56:40 INFO  inventory request ok path=/me ms=61
+2026-12-26T13:56:43 INFO  inventory request ok path=/orders ms=128
+2026-12-26T13:56:50 INFO  inventory health ok
+2026-12-26T13:56:54 INFO  inventory request ok path=/me ms=110
+2026-12-26T13:56:58 INFO  inventory request ok path=/items ms=55
+2026-12-26T13:57:09 INFO  inventory request ok path=/me ms=119
+2026-12-26T13:57:14 INFO  inventory request ok path=/items ms=60
+2026-12-26T13:57:16 INFO  inventory request ok path=/cart ms=68
+2026-12-26T13:57:17 INFO  inventory job done id=5647
+2026-12-26T13:57:17 INFO  inventory request ok path=/items ms=170
+2026-12-26T13:57:18 INFO  inventory request ok path=/me ms=100
+2026-12-26T13:57:19 INFO  inventory request ok path=/orders ms=116
+2026-12-26T13:57:22 INFO  inventory job done id=5288
+2026-12-26T13:57:26 INFO  inventory health ok
+2026-12-26T13:57:27 INFO  inventory job done id=2228
+2026-12-26T13:57:50 INFO  inventory job done id=6812
+2026-12-26T13:57:55 INFO  inventory health ok
+2026-12-26T13:57:57 INFO  inventory health ok
+2026-12-26T13:58:04 INFO  inventory cache hit key=9732
+2026-12-26T13:58:07 INFO  inventory request ok path=/orders ms=45
+2026-12-26T13:58:09 INFO  inventory request ok path=/cart ms=32
+2026-12-26T13:58:10 INFO  inventory cache hit key=2191
+2026-12-26T13:58:12 INFO  inventory cache hit key=5782
+2026-12-26T13:58:14 INFO  inventory health ok
+2026-12-26T13:58:15 INFO  inventory request ok path=/items ms=174
+2026-12-26T13:58:27 INFO  inventory health ok
+2026-12-26T13:58:29 INFO  inventory health ok
+2026-12-26T13:58:29 INFO  inventory request ok path=/me ms=50
+2026-12-26T13:58:31 INFO  inventory cache hit key=1462
+2026-12-26T13:58:32 INFO  inventory cache hit key=6982
+2026-12-26T13:58:33 INFO  inventory request ok path=/me ms=76
+2026-12-26T13:58:33 INFO  inventory cache hit key=3237
+2026-12-26T13:58:36 INFO  inventory request ok path=/items ms=177
+2026-12-26T13:58:37 INFO  inventory health ok
+2026-12-26T13:58:38 INFO  inventory request ok path=/orders ms=78
+2026-12-26T13:58:43 INFO  inventory request ok path=/items ms=112
+2026-12-26T13:58:48 INFO  inventory job done id=3387
+2026-12-26T13:58:48 INFO  inventory job done id=5355
+2026-12-26T13:58:50 INFO  inventory job done id=2288
+2026-12-26T13:58:53 INFO  inventory request ok path=/items ms=20
+2026-12-26T13:59:00 INFO  inventory request ok path=/me ms=70
+2026-12-26T13:59:02 INFO  inventory health ok
+2026-12-26T13:59:03 INFO  inventory request ok path=/cart ms=65
+2026-12-26T13:59:03 INFO  inventory health ok
+2026-12-26T13:59:04 INFO  inventory request ok path=/me ms=47
+2026-12-26T13:59:04 INFO  inventory health ok
+2026-12-26T13:59:08 INFO  inventory job done id=7385
+2026-12-26T13:59:16 INFO  inventory job done id=8523
+2026-12-26T13:59:16 INFO  inventory health ok
+2026-12-26T13:59:19 INFO  inventory health ok
+2026-12-26T13:59:24 INFO  inventory job done id=1030
+2026-12-26T13:59:26 INFO  inventory request ok path=/orders ms=95
+2026-12-26T13:59:27 INFO  inventory request ok path=/cart ms=80
+2026-12-26T13:59:28 INFO  inventory health ok
+2026-12-26T13:59:28 INFO  inventory job done id=3414
+2026-12-26T13:59:29 INFO  inventory health ok
+2026-12-26T13:59:30 INFO  inventory health ok
+2026-12-26T13:59:31 INFO  inventory cache hit key=8267
+2026-12-26T13:59:33 INFO  inventory request ok path=/items ms=94
+2026-12-26T13:59:39 INFO  inventory health ok
+2026-12-26T13:59:39 INFO  inventory job done id=6280
+2026-12-26T13:59:41 INFO  inventory request ok path=/orders ms=4
+2026-12-26T13:59:42 INFO  inventory job done id=9484
+2026-12-26T13:59:43 INFO  inventory health ok
+2026-12-26T13:59:46 INFO  inventory health ok
+2026-12-26T13:59:46 INFO  inventory health ok
+2026-12-26T13:59:52 INFO  inventory request ok path=/me ms=109
+2026-12-26T13:59:57 INFO  inventory health ok
+2026-12-26T13:59:59 INFO  inventory request ok path=/me ms=172
+2026-12-26T14:00:01 INFO  inventory request ok path=/me ms=118
+2026-12-26T14:00:05 INFO  inventory request ok path=/me ms=61
+2026-12-26T14:00:06 INFO  inventory request ok path=/items ms=20
+2026-12-26T14:00:07 INFO  inventory cache hit key=7627
+2026-12-26T14:00:11 INFO  inventory job done id=9820
+2026-12-26T14:00:12 INFO  inventory job done id=6847
+2026-12-26T14:00:15 INFO  inventory request ok path=/orders ms=155
+2026-12-26T14:00:16 INFO  inventory job done id=5120
+2026-12-26T14:00:20 INFO  inventory health ok
+2026-12-26T14:00:21 INFO  inventory cache hit key=4372
+2026-12-26T14:00:21 INFO  inventory request ok path=/items ms=60
+2026-12-26T14:00:21 INFO  inventory job done id=8761
+2026-12-26T14:00:25 INFO  inventory request ok path=/cart ms=70
+2026-12-26T14:00:25 INFO  inventory health ok
+2026-12-26T14:00:26 INFO  inventory request ok path=/items ms=8
+2026-12-26T14:00:35 INFO  inventory request ok path=/items ms=93
+2026-12-26T14:00:37 INFO  inventory request ok path=/orders ms=161
+2026-12-26T14:00:41 INFO  inventory cache hit key=5479
+2026-12-26T14:00:41 INFO  inventory request ok path=/orders ms=147
+2026-12-26T14:00:43 INFO  inventory request ok path=/me ms=105
+2026-12-26T14:00:44 INFO  inventory cache hit key=8749
+2026-12-26T14:00:50 INFO  inventory request ok path=/items ms=153
+2026-12-26T14:00:51 INFO  inventory health ok
+2026-12-26T14:00:57 INFO  inventory job done id=6418
+2026-12-26T14:00:57 INFO  inventory request ok path=/cart ms=77
+2026-12-26T14:00:57 INFO  inventory request ok path=/me ms=110
+2026-12-26T14:01:02 INFO  inventory request ok path=/me ms=150
+2026-12-26T14:01:04 INFO  inventory cache hit key=7289
+2026-12-26T14:01:08 INFO  inventory cache hit key=9170
+2026-12-26T14:01:10 INFO  inventory cache hit key=4699
+2026-12-26T14:01:11 INFO  inventory request ok path=/me ms=12
+2026-12-26T14:01:14 INFO  inventory health ok
+2026-12-26T14:01:16 INFO  inventory cache hit key=4994
+2026-12-26T14:01:18 INFO  inventory job done id=9418
+2026-12-26T14:01:19 INFO  inventory request ok path=/me ms=4
+2026-12-26T14:01:27 INFO  inventory cache hit key=5528
+2026-12-26T14:01:29 INFO  inventory job done id=5720
+2026-12-26T14:01:30 INFO  inventory job done id=5481
+2026-12-26T14:01:36 INFO  inventory request ok path=/orders ms=67
+2026-12-26T14:01:37 INFO  inventory request ok path=/items ms=142
+2026-12-26T14:01:46 INFO  inventory request ok path=/orders ms=134
+2026-12-26T14:01:48 INFO  inventory cache hit key=1452
+2026-12-26T14:01:53 INFO  inventory request ok path=/me ms=147
+2026-12-26T14:01:53 INFO  inventory request ok path=/items ms=82
+2026-12-26T14:01:59 INFO  inventory request ok path=/cart ms=106
+2026-12-26T14:01:59 INFO  inventory job done id=2136
+2026-12-26T14:02:07 INFO  inventory job done id=6070
+2026-12-26T14:02:07 INFO  inventory request ok path=/orders ms=113
+2026-12-26T14:02:09 INFO  inventory request ok path=/orders ms=31
+2026-12-26T14:02:10 INFO  inventory request ok path=/cart ms=137
+2026-12-26T14:02:10 INFO  inventory request ok path=/cart ms=88
+2026-12-26T14:02:17 INFO  inventory health ok
+2026-12-26T14:02:17 INFO  inventory cache hit key=6359
+2026-12-26T14:02:18 INFO  inventory request ok path=/items ms=21
+2026-12-26T14:02:22 INFO  inventory job done id=7721
+2026-12-26T14:02:23 INFO  inventory request ok path=/items ms=129
+2026-12-26T14:02:23 INFO  inventory request ok path=/orders ms=146
+2026-12-26T14:02:26 INFO  inventory health ok
+2026-12-26T14:02:26 INFO  inventory request ok path=/items ms=46
+2026-12-26T14:02:30 INFO  inventory job done id=4197
+2026-12-26T14:02:30 INFO  inventory health ok
+2026-12-26T14:02:34 INFO  inventory cache hit key=8647
+2026-12-26T14:02:43 INFO  inventory health ok
+2026-12-26T14:02:45 INFO  inventory cache hit key=8475
+2026-12-26T14:02:46 INFO  inventory request ok path=/me ms=11
+2026-12-26T14:02:46 INFO  inventory health ok
+2026-12-26T14:02:46 INFO  inventory request ok path=/cart ms=154
+2026-12-26T14:02:50 INFO  inventory health ok
+2026-12-26T14:02:52 INFO  inventory job done id=6119
+2026-12-26T14:02:54 INFO  inventory request ok path=/orders ms=26
+2026-12-26T14:02:57 INFO  inventory job done id=1091
+2026-12-26T14:02:57 INFO  inventory health ok
+2026-12-26T14:02:58 INFO  inventory request ok path=/orders ms=177
+2026-12-26T14:02:59 INFO  inventory health ok
+2026-12-26T14:03:00 INFO  inventory job done id=4883
+2026-12-26T14:03:02 INFO  inventory job done id=8604
+2026-12-26T14:03:05 INFO  inventory job done id=1814
+2026-12-26T14:03:10 INFO  inventory request ok path=/cart ms=146
+2026-12-26T14:03:12 INFO  inventory health ok
+2026-12-26T14:03:14 INFO  inventory request ok path=/items ms=72
+2026-12-26T14:03:17 INFO  inventory request ok path=/me ms=107
+2026-12-26T14:03:29 INFO  inventory health ok
+2026-12-26T14:03:30 INFO  inventory job done id=2857
+2026-12-26T14:03:32 INFO  inventory request ok path=/orders ms=92
+2026-12-26T14:03:35 INFO  inventory job done id=5339
+2026-12-26T14:03:36 INFO  inventory request ok path=/orders ms=83
+2026-12-26T14:03:36 INFO  inventory health ok
+2026-12-26T14:03:37 INFO  inventory health ok
+2026-12-26T14:03:40 INFO  inventory health ok
+2026-12-26T14:03:41 INFO  inventory cache hit key=9499
+2026-12-26T14:03:45 INFO  inventory request ok path=/cart ms=122
+2026-12-26T14:03:50 INFO  inventory job done id=2232
+2026-12-26T14:03:51 INFO  inventory job done id=2219
+2026-12-26T14:03:51 INFO  inventory job done id=1001
+2026-12-26T14:03:57 INFO  inventory health ok
+2026-12-26T14:04:01 INFO  inventory request ok path=/items ms=49
+2026-12-26T14:04:03 INFO  inventory request ok path=/orders ms=34
+2026-12-26T14:04:04 INFO  inventory job done id=9947
+2026-12-26T14:04:04 INFO  inventory request ok path=/orders ms=129
+2026-12-26T14:04:04 INFO  inventory health ok
+2026-12-26T14:04:13 INFO  inventory cache hit key=9005
+2026-12-26T14:04:14 INFO  inventory request ok path=/me ms=155
+2026-12-26T14:04:19 INFO  inventory cache hit key=9214
+2026-12-26T14:04:20 INFO  inventory request ok path=/items ms=119
+2026-12-26T14:04:20 INFO  inventory request ok path=/cart ms=152
+2026-12-26T14:04:20 INFO  inventory health ok
+2026-12-26T14:04:24 INFO  inventory health ok
+2026-12-26T14:04:24 INFO  inventory job done id=2936
+2026-12-26T14:04:28 INFO  inventory job done id=5709
+2026-12-26T14:04:32 INFO  inventory job done id=4535
+2026-12-26T14:04:34 INFO  inventory job done id=9063
+2026-12-26T14:04:39 INFO  inventory request ok path=/cart ms=69
+2026-12-26T14:04:40 INFO  inventory job done id=3912
+2026-12-26T14:04:41 INFO  inventory cache hit key=3865
+2026-12-26T14:04:42 INFO  inventory cache hit key=4827
+2026-12-26T14:04:44 INFO  inventory job done id=6425
+2026-12-26T14:04:45 INFO  inventory request ok path=/cart ms=64
+2026-12-26T14:04:46 INFO  inventory request ok path=/orders ms=79
+2026-12-26T14:04:46 INFO  inventory job done id=4220
+2026-12-26T14:04:46 INFO  inventory cache hit key=1195
+2026-12-26T14:04:53 INFO  inventory health ok
+2026-12-26T14:04:53 INFO  inventory cache hit key=8450
+2026-12-26T14:04:56 INFO  inventory request ok path=/items ms=31
+2026-12-26T14:04:59 INFO  inventory health ok
+2026-12-26T14:05:02 INFO  inventory cache hit key=9863
+2026-12-26T14:05:06 INFO  inventory request ok path=/cart ms=8
+2026-12-26T14:05:10 INFO  inventory job done id=7426
+2026-12-26T14:05:10 INFO  inventory request ok path=/cart ms=72
+2026-12-26T14:05:15 INFO  inventory cache hit key=2569
+2026-12-26T14:05:20 INFO  inventory cache hit key=5645
+2026-12-26T14:05:20 INFO  inventory job done id=3597
+2026-12-26T14:05:34 INFO  inventory cache hit key=4535
+2026-12-26T14:05:38 INFO  inventory request ok path=/items ms=35
+2026-12-26T14:05:42 INFO  inventory request ok path=/cart ms=50
+2026-12-26T14:05:44 INFO  inventory request ok path=/orders ms=85
+2026-12-26T14:05:47 INFO  inventory cache hit key=8092
+2026-12-26T14:05:49 INFO  inventory health ok
+2026-12-26T14:06:00 INFO  inventory cache hit key=3293
+2026-12-26T14:06:01 INFO  inventory job done id=1776
+2026-12-26T14:06:03 INFO  inventory job done id=3713
+2026-12-26T14:06:03 INFO  inventory request ok path=/cart ms=147
+2026-12-26T14:06:11 INFO  inventory health ok
+2026-12-26T14:06:12 INFO  inventory request ok path=/cart ms=72
+2026-12-26T14:06:17 INFO  inventory request ok path=/me ms=39
+2026-12-26T14:06:17 INFO  inventory request ok path=/cart ms=89
+2026-12-26T14:06:23 INFO  inventory request ok path=/cart ms=111
+2026-12-26T14:06:23 INFO  inventory cache hit key=2014
+2026-12-26T14:06:24 INFO  inventory request ok path=/cart ms=44
+2026-12-26T14:06:25 INFO  inventory job done id=1499
+2026-12-26T14:06:25 INFO  inventory job done id=5369
+2026-12-26T14:06:26 INFO  inventory job done id=8999
+2026-12-26T14:06:26 INFO  inventory cache hit key=5331
+2026-12-26T14:06:30 INFO  inventory request ok path=/items ms=115
+2026-12-26T14:06:31 INFO  inventory cache hit key=7510
+2026-12-26T14:06:34 INFO  inventory job done id=4855
+2026-12-26T14:06:37 INFO  inventory request ok path=/items ms=85
+2026-12-26T14:06:40 INFO  inventory request ok path=/cart ms=167
+2026-12-26T14:06:43 INFO  inventory request ok path=/items ms=175
+2026-12-26T14:06:43 INFO  inventory cache hit key=8885
+2026-12-26T14:06:44 INFO  inventory request ok path=/items ms=130
+2026-12-26T14:06:44 INFO  inventory job done id=7131
+2026-12-26T14:06:45 INFO  inventory cache hit key=5079
+2026-12-26T14:06:45 INFO  inventory job done id=8887
+2026-12-26T14:06:46 INFO  inventory cache hit key=2364
+2026-12-26T14:06:47 INFO  inventory request ok path=/orders ms=38
+2026-12-26T14:06:51 INFO  inventory health ok
+2026-12-26T14:06:52 INFO  inventory health ok
+2026-12-26T14:06:54 INFO  inventory request ok path=/cart ms=78
+2026-12-26T14:06:58 INFO  inventory job done id=4178
+2026-12-26T14:06:58 INFO  inventory job done id=6083
+2026-12-26T14:07:02 INFO  inventory cache hit key=4835
+2026-12-26T14:07:05 INFO  inventory job done id=7815
+2026-12-26T14:07:10 INFO  inventory request ok path=/orders ms=77
+2026-12-26T14:07:12 INFO  inventory request ok path=/items ms=63
+2026-12-26T14:07:12 INFO  inventory request ok path=/items ms=109
+2026-12-26T14:07:18 INFO  inventory request ok path=/items ms=21
+2026-12-26T14:07:20 INFO  inventory job done id=2099
+2026-12-26T14:07:20 INFO  inventory health ok
+2026-12-26T14:07:22 INFO  inventory health ok
+2026-12-26T14:07:24 INFO  inventory request ok path=/orders ms=55
+2026-12-26T14:07:26 INFO  inventory request ok path=/items ms=65
+2026-12-26T14:07:27 INFO  inventory health ok
+2026-12-26T14:07:36 INFO  inventory job done id=9391
+2026-12-26T14:07:36 INFO  inventory request ok path=/me ms=165
+2026-12-26T14:07:37 INFO  inventory health ok
+2026-12-26T14:07:41 INFO  inventory request ok path=/items ms=111
+2026-12-26T14:07:57 INFO  inventory cache hit key=8088
+2026-12-26T14:08:03 INFO  inventory cache hit key=5671
+2026-12-26T14:08:06 INFO  inventory job done id=2327
+2026-12-26T14:08:10 INFO  inventory request ok path=/cart ms=102
+2026-12-26T14:08:11 INFO  inventory cache hit key=3845
+2026-12-26T14:08:17 INFO  inventory request ok path=/orders ms=99
+2026-12-26T14:08:18 INFO  inventory cache hit key=3082
+2026-12-26T14:08:18 INFO  inventory job done id=9799
+2026-12-26T14:08:22 INFO  inventory request ok path=/orders ms=35
+2026-12-26T14:08:23 INFO  inventory request ok path=/cart ms=89
+2026-12-26T14:08:23 INFO  inventory cache hit key=3222
+2026-12-26T14:08:32 INFO  inventory health ok
+2026-12-26T14:08:32 INFO  inventory health ok
+2026-12-26T14:08:33 INFO  inventory request ok path=/cart ms=127
+2026-12-26T14:08:34 INFO  inventory request ok path=/cart ms=171
+2026-12-26T14:08:34 INFO  inventory job done id=2681
+2026-12-26T14:08:35 INFO  inventory request ok path=/cart ms=106
+2026-12-26T14:08:38 INFO  inventory cache hit key=7113
+2026-12-26T14:08:38 INFO  inventory request ok path=/me ms=68
+2026-12-26T14:08:39 INFO  inventory request ok path=/me ms=157
+2026-12-26T14:08:42 INFO  inventory cache hit key=1137
+2026-12-26T14:08:43 INFO  inventory request ok path=/orders ms=115
+2026-12-26T14:08:45 INFO  inventory request ok path=/orders ms=115
+2026-12-26T14:08:47 INFO  inventory request ok path=/me ms=174
+2026-12-26T14:08:47 INFO  inventory job done id=7353
+2026-12-26T14:08:49 INFO  inventory job done id=4294
+2026-12-26T14:08:51 INFO  inventory request ok path=/orders ms=125
+2026-12-26T14:08:52 INFO  inventory request ok path=/cart ms=174
+2026-12-26T14:08:53 INFO  inventory request ok path=/cart ms=81
+2026-12-26T14:08:56 INFO  inventory cache hit key=3255
+2026-12-26T14:08:57 INFO  inventory health ok
+2026-12-26T14:08:57 INFO  inventory request ok path=/cart ms=14
+2026-12-26T14:09:01 INFO  inventory job done id=3317
+2026-12-26T14:09:02 INFO  inventory job done id=9586
+2026-12-26T14:09:04 INFO  inventory cache hit key=1064
+2026-12-26T14:09:06 INFO  inventory job done id=8992
+2026-12-26T14:09:13 INFO  inventory job done id=8754
+2026-12-26T14:09:14 INFO  inventory request ok path=/me ms=32
+2026-12-26T14:09:17 INFO  inventory health ok
+2026-12-26T14:09:19 INFO  inventory health ok
+2026-12-26T14:09:22 INFO  inventory cache hit key=6627
+2026-12-26T14:09:28 INFO  inventory request ok path=/orders ms=73
+2026-12-26T14:09:30 INFO  inventory request ok path=/cart ms=47
+2026-12-26T14:09:30 INFO  inventory cache hit key=3362
+2026-12-26T14:09:33 INFO  inventory cache hit key=1130
+2026-12-26T14:09:34 INFO  inventory cache hit key=7304
+2026-12-26T14:09:41 INFO  inventory request ok path=/cart ms=161
+2026-12-26T14:09:44 INFO  inventory health ok
+2026-12-26T14:09:47 INFO  inventory cache hit key=4959
+2026-12-26T14:09:58 INFO  inventory request ok path=/items ms=115
+2026-12-26T14:10:08 INFO  inventory request ok path=/orders ms=47
+2026-12-26T14:10:08 INFO  inventory cache hit key=3252
+2026-12-26T14:10:08 INFO  inventory cache hit key=7506
+2026-12-26T14:10:12 INFO  inventory request ok path=/orders ms=179
+2026-12-26T14:10:14 INFO  inventory request ok path=/orders ms=169
+2026-12-26T14:10:15 INFO  inventory job done id=2743
+2026-12-26T14:10:20 INFO  inventory request ok path=/orders ms=170
+2026-12-26T14:10:21 INFO  inventory job done id=7444
+2026-12-26T14:10:22 INFO  inventory health ok
+2026-12-26T14:10:22 INFO  inventory health ok
+2026-12-26T14:10:27 INFO  inventory request ok path=/orders ms=180
+2026-12-26T14:10:29 INFO  inventory health ok
+2026-12-26T14:10:35 INFO  inventory request ok path=/items ms=47
+2026-12-26T14:10:38 INFO  inventory health ok
+2026-12-26T14:10:45 INFO  inventory request ok path=/orders ms=168
+2026-12-26T14:10:45 INFO  inventory cache hit key=9007
+2026-12-26T14:10:45 INFO  inventory job done id=7473
+2026-12-26T14:10:45 INFO  inventory request ok path=/orders ms=145
+2026-12-26T14:10:47 INFO  inventory request ok path=/items ms=105
+2026-12-26T14:10:47 INFO  inventory job done id=2581
+2026-12-26T14:10:47 INFO  inventory health ok
+2026-12-26T14:10:51 INFO  inventory request ok path=/items ms=113
+2026-12-26T14:10:54 INFO  inventory job done id=6633
+2026-12-26T14:10:58 INFO  inventory cache hit key=9463
+2026-12-26T14:10:59 INFO  inventory job done id=3129
+2026-12-26T14:11:00 INFO  inventory health ok
+2026-12-26T14:11:02 INFO  inventory request ok path=/orders ms=177
+2026-12-26T14:11:05 INFO  inventory health ok
+2026-12-26T14:11:10 INFO  inventory cache hit key=5689
+2026-12-26T14:11:11 INFO  inventory cache hit key=5532
+2026-12-26T14:11:11 INFO  inventory job done id=2738
+2026-12-26T14:11:14 INFO  inventory job done id=4695
+2026-12-26T14:11:17 INFO  inventory request ok path=/orders ms=155
+2026-12-26T14:11:17 INFO  inventory request ok path=/me ms=67
+2026-12-26T14:11:18 INFO  inventory request ok path=/items ms=146
+2026-12-26T14:11:20 INFO  inventory request ok path=/orders ms=171
+2026-12-26T14:11:21 INFO  inventory request ok path=/items ms=171
+2026-12-26T14:11:26 INFO  inventory request ok path=/me ms=116
+2026-12-26T14:11:30 INFO  inventory request ok path=/me ms=108
+2026-12-26T14:11:31 INFO  inventory request ok path=/cart ms=138
+2026-12-26T14:11:41 INFO  inventory health ok
+2026-12-26T14:11:46 INFO  inventory health ok
+2026-12-26T14:11:50 INFO  inventory health ok
+2026-12-26T14:11:58 INFO  inventory request ok path=/me ms=141
+2026-12-26T14:12:00 INFO  inventory job done id=6165
+2026-12-26T14:12:15 INFO  inventory job done id=1739
+2026-12-26T14:12:17 INFO  inventory cache hit key=9842
+2026-12-26T14:12:18 INFO  inventory health ok
+2026-12-26T14:12:20 INFO  inventory job done id=3918
+2026-12-26T14:12:23 INFO  inventory request ok path=/cart ms=117
+2026-12-26T14:12:26 INFO  inventory job done id=5627
+2026-12-26T14:12:30 INFO  inventory job done id=5607
+2026-12-26T14:12:33 INFO  inventory cache hit key=5998
+2026-12-26T14:12:36 INFO  inventory health ok
+2026-12-26T14:12:36 INFO  inventory cache hit key=7825
+2026-12-26T14:12:40 INFO  inventory request ok path=/items ms=115
+2026-12-26T14:12:51 INFO  inventory request ok path=/items ms=69
+2026-12-26T14:12:52 INFO  inventory job done id=6954
+2026-12-26T14:12:54 INFO  inventory request ok path=/orders ms=173
+2026-12-26T14:12:54 INFO  inventory health ok
+2026-12-26T14:13:00 INFO  inventory cache hit key=5179
+2026-12-26T14:13:02 INFO  inventory job done id=7893
+2026-12-26T14:13:03 INFO  inventory job done id=5556
+2026-12-26T14:13:05 INFO  inventory cache hit key=7957
+2026-12-26T14:13:18 INFO  inventory cache hit key=2636
+2026-12-26T14:13:18 INFO  inventory request ok path=/items ms=5
+2026-12-26T14:13:31 INFO  inventory job done id=7324
+2026-12-26T14:13:35 INFO  inventory job done id=7486
+2026-12-26T14:13:38 INFO  inventory cache hit key=7379
+2026-12-26T14:13:42 INFO  inventory cache hit key=3269
+2026-12-26T14:13:49 INFO  inventory request ok path=/orders ms=50
+2026-12-26T14:13:54 INFO  inventory cache hit key=5005
+2026-12-26T14:13:57 INFO  inventory request ok path=/me ms=83
+2026-12-26T14:14:03 INFO  inventory cache hit key=3719
+2026-12-26T14:14:04 INFO  inventory health ok
+2026-12-26T14:14:06 INFO  inventory cache hit key=3613
+2026-12-26T14:14:06 INFO  inventory health ok
+2026-12-26T14:14:11 INFO  inventory health ok
+2026-12-26T14:14:13 INFO  inventory health ok
+2026-12-26T14:14:14 INFO  inventory health ok
+2026-12-26T14:14:15 INFO  inventory job done id=9384
+2026-12-26T14:14:18 INFO  inventory job done id=9718
+2026-12-26T14:14:18 INFO  inventory health ok
+2026-12-26T14:14:18 INFO  inventory request ok path=/me ms=112
+2026-12-26T14:14:19 INFO  inventory job done id=7066
+2026-12-26T14:14:23 INFO  inventory job done id=6424
+2026-12-26T14:14:23 INFO  inventory health ok
+2026-12-26T14:14:27 INFO  inventory request ok path=/me ms=103
+2026-12-26T14:14:31 INFO  inventory cache hit key=9519
+2026-12-26T14:14:31 INFO  inventory health ok
+2026-12-26T14:14:33 INFO  inventory request ok path=/me ms=161
+2026-12-26T14:14:34 INFO  inventory cache hit key=7366
+2026-12-26T14:14:35 INFO  inventory request ok path=/items ms=104
+2026-12-26T14:14:39 INFO  inventory request ok path=/me ms=100
+2026-12-26T14:14:44 INFO  inventory cache hit key=7420
+2026-12-26T14:14:44 INFO  inventory health ok
+2026-12-26T14:14:44 INFO  inventory health ok
+2026-12-26T14:14:47 INFO  inventory request ok path=/orders ms=153
+2026-12-26T14:14:55 INFO  inventory request ok path=/cart ms=142
+2026-12-26T14:14:56 INFO  inventory request ok path=/cart ms=141
+2026-12-26T14:15:01 INFO  inventory cache hit key=6943
+2026-12-26T14:15:03 INFO  inventory health ok
+2026-12-26T14:15:03 INFO  inventory health ok
+2026-12-26T14:15:04 INFO  inventory cache hit key=5093
+2026-12-26T14:15:04 INFO  inventory request ok path=/orders ms=106
+2026-12-26T14:15:06 INFO  inventory cache hit key=1161
+2026-12-26T14:15:07 INFO  inventory cache hit key=2281
+2026-12-26T14:15:10 INFO  inventory request ok path=/orders ms=13
+2026-12-26T14:15:11 INFO  inventory job done id=1749
+2026-12-26T14:15:12 INFO  inventory cache hit key=4958
+2026-12-26T14:15:13 INFO  inventory request ok path=/orders ms=147
+2026-12-26T14:15:14 INFO  inventory cache hit key=9691
+2026-12-26T14:15:17 INFO  inventory health ok
+2026-12-26T14:15:19 INFO  inventory request ok path=/cart ms=13
+2026-12-26T14:15:22 INFO  inventory request ok path=/items ms=107
+2026-12-26T14:15:27 INFO  inventory health ok
+2026-12-26T14:15:28 INFO  inventory health ok
+2026-12-26T14:15:28 INFO  inventory request ok path=/items ms=26
+2026-12-26T14:15:31 INFO  inventory health ok
+2026-12-26T14:15:41 INFO  inventory job done id=4756
+2026-12-26T14:15:43 INFO  inventory request ok path=/orders ms=130
+2026-12-26T14:15:44 INFO  inventory health ok
+2026-12-26T14:15:44 INFO  inventory cache hit key=8114
+2026-12-26T14:15:49 INFO  inventory cache hit key=3633
+2026-12-26T14:15:50 INFO  inventory request ok path=/cart ms=145
+2026-12-26T14:15:51 INFO  inventory cache hit key=1766
+2026-12-26T14:15:52 INFO  inventory request ok path=/orders ms=139
+2026-12-26T14:15:54 INFO  inventory request ok path=/me ms=177
+2026-12-26T14:15:54 INFO  inventory request ok path=/orders ms=42
+2026-12-26T14:15:55 INFO  inventory health ok
+2026-12-26T14:15:55 INFO  inventory request ok path=/cart ms=34
+2026-12-26T14:15:57 INFO  inventory request ok path=/cart ms=39
+2026-12-26T14:15:58 INFO  inventory health ok
+2026-12-26T14:16:06 INFO  inventory job done id=4888
+2026-12-26T14:16:09 INFO  inventory request ok path=/cart ms=164
+2026-12-26T14:16:10 INFO  inventory health ok
+2026-12-26T14:16:11 INFO  inventory job done id=8935
+2026-12-26T14:16:11 INFO  inventory job done id=5402
+2026-12-26T14:16:14 INFO  inventory cache hit key=7841
+2026-12-26T14:16:16 INFO  inventory request ok path=/orders ms=25
+2026-12-26T14:16:17 INFO  inventory health ok
+2026-12-26T14:16:21 INFO  inventory job done id=1780
+2026-12-26T14:16:22 INFO  inventory request ok path=/items ms=120
+2026-12-26T14:16:24 INFO  inventory request ok path=/me ms=116
+2026-12-26T14:16:27 INFO  inventory cache hit key=6938
+2026-12-26T14:16:28 INFO  inventory request ok path=/items ms=137
+2026-12-26T14:16:30 INFO  inventory cache hit key=4744
+2026-12-26T14:16:30 INFO  inventory request ok path=/items ms=110
+2026-12-26T14:16:30 INFO  inventory request ok path=/orders ms=56
+2026-12-26T14:16:33 INFO  inventory cache hit key=2649
+2026-12-26T14:16:34 INFO  inventory health ok
+2026-12-26T14:16:35 INFO  inventory request ok path=/cart ms=115
+2026-12-26T14:16:37 INFO  inventory job done id=2819
+2026-12-26T14:16:38 INFO  inventory cache hit key=3822
+2026-12-26T14:16:38 INFO  inventory job done id=5987
+2026-12-26T14:16:42 INFO  inventory job done id=3303
+2026-12-26T14:16:44 INFO  inventory cache hit key=4967
+2026-12-26T14:16:48 INFO  inventory request ok path=/items ms=48
+2026-12-26T14:16:56 INFO  inventory request ok path=/me ms=24
+2026-12-26T14:16:58 INFO  inventory request ok path=/items ms=129
+2026-12-26T14:17:03 INFO  inventory cache hit key=2026
+2026-12-26T14:17:04 INFO  inventory request ok path=/me ms=179
+2026-12-26T14:17:05 INFO  inventory request ok path=/me ms=169
+2026-12-26T14:17:07 INFO  inventory health ok
+2026-12-26T14:17:11 INFO  inventory job done id=4196
+2026-12-26T14:17:12 INFO  inventory request ok path=/items ms=116
+2026-12-26T14:17:13 INFO  inventory request ok path=/cart ms=45
+2026-12-26T14:17:14 INFO  inventory request ok path=/me ms=51
+2026-12-26T14:17:16 INFO  inventory cache hit key=3128
+2026-12-26T14:17:20 INFO  inventory health ok
+2026-12-26T14:17:24 INFO  inventory health ok
+2026-12-26T14:17:29 INFO  inventory health ok
+2026-12-26T14:17:34 INFO  inventory health ok
+2026-12-26T14:17:37 INFO  inventory cache hit key=4814
+2026-12-26T14:17:42 INFO  inventory health ok
+2026-12-26T14:17:44 INFO  inventory request ok path=/orders ms=149
+2026-12-26T14:17:45 INFO  inventory job done id=3343
+2026-12-26T14:17:47 INFO  inventory health ok
+2026-12-26T14:17:47 INFO  inventory cache hit key=3482
+2026-12-26T14:17:48 INFO  inventory job done id=7345
+2026-12-26T14:17:52 INFO  inventory job done id=3689
+2026-12-26T14:17:52 INFO  inventory request ok path=/items ms=128
+2026-12-26T14:17:52 INFO  inventory job done id=3125
+2026-12-26T14:17:54 INFO  inventory request ok path=/orders ms=134
+2026-12-26T14:17:57 INFO  inventory request ok path=/cart ms=20
+2026-12-26T14:18:00 INFO  inventory job done id=1055
+2026-12-26T14:18:01 INFO  inventory cache hit key=6756
+2026-12-26T14:18:06 INFO  inventory request ok path=/items ms=81
+2026-12-26T14:18:10 INFO  inventory cache hit key=3819
+2026-12-26T14:18:17 INFO  inventory request ok path=/orders ms=67
+2026-12-26T14:18:18 INFO  inventory cache hit key=3908
+2026-12-26T14:18:20 INFO  inventory health ok
+2026-12-26T14:18:32 INFO  inventory request ok path=/orders ms=71
+2026-12-26T14:18:33 INFO  inventory health ok
+2026-12-26T14:18:36 INFO  inventory cache hit key=9917
+2026-12-26T14:18:37 INFO  inventory job done id=3384
+2026-12-26T14:18:42 INFO  inventory request ok path=/me ms=4
+2026-12-26T14:18:43 INFO  inventory health ok
+2026-12-26T14:18:43 INFO  inventory job done id=3707
+2026-12-26T14:18:46 INFO  inventory cache hit key=3819
+2026-12-26T14:18:47 INFO  inventory cache hit key=3505
+2026-12-26T14:18:49 INFO  inventory health ok
+2026-12-26T14:18:55 INFO  inventory health ok
+2026-12-26T14:19:01 INFO  inventory request ok path=/cart ms=176
+2026-12-26T14:19:04 INFO  inventory health ok
+2026-12-26T14:19:05 INFO  inventory health ok
+2026-12-26T14:19:10 INFO  inventory health ok
+2026-12-26T14:19:13 INFO  inventory request ok path=/me ms=84
+2026-12-26T14:19:17 INFO  inventory health ok
+2026-12-26T14:19:20 INFO  inventory request ok path=/cart ms=9
+2026-12-26T14:19:23 INFO  inventory job done id=5040
+2026-12-26T14:19:26 INFO  inventory request ok path=/cart ms=80
+2026-12-26T14:19:28 INFO  inventory health ok
+2026-12-26T14:19:31 INFO  inventory request ok path=/me ms=66
+2026-12-26T14:19:35 INFO  inventory cache hit key=8702
+2026-12-26T14:19:40 INFO  inventory job done id=7574
+2026-12-26T14:19:40 INFO  inventory request ok path=/items ms=71
+2026-12-26T14:19:47 INFO  inventory request ok path=/me ms=157
+2026-12-26T14:19:48 INFO  inventory cache hit key=7685
+2026-12-26T14:19:50 INFO  inventory job done id=5059
+2026-12-26T14:19:51 INFO  inventory health ok
+2026-12-26T14:19:57 INFO  inventory request ok path=/items ms=90
+2026-12-26T14:20:00 INFO  inventory cache hit key=3425
+2026-12-26T14:20:02 INFO  inventory cache hit key=6380
+2026-12-26T14:20:02 INFO  inventory job done id=7349
+2026-12-26T14:20:03 INFO  inventory cache hit key=5227
+2026-12-26T14:20:04 INFO  inventory health ok
+2026-12-26T14:20:08 INFO  inventory request ok path=/items ms=170
+2026-12-26T14:20:13 INFO  inventory request ok path=/items ms=17
+2026-12-26T14:20:22 INFO  inventory health ok
+2026-12-26T14:20:23 INFO  inventory request ok path=/orders ms=137
+2026-12-26T14:20:30 INFO  inventory request ok path=/items ms=3
+2026-12-26T14:20:35 INFO  inventory health ok
+2026-12-26T14:20:41 INFO  inventory cache hit key=4361
+2026-12-26T14:20:46 INFO  inventory request ok path=/orders ms=169
+2026-12-26T14:20:51 INFO  inventory request ok path=/orders ms=165
+2026-12-26T14:20:52 INFO  inventory request ok path=/orders ms=27
+2026-12-26T14:20:58 INFO  inventory request ok path=/items ms=94
+2026-12-26T14:21:00 INFO  inventory health ok
+2026-12-26T14:21:00 INFO  inventory health ok
+2026-12-26T14:21:04 INFO  inventory cache hit key=4530
+2026-12-26T14:21:07 INFO  inventory request ok path=/cart ms=165
+2026-12-26T14:21:10 INFO  inventory job done id=8578
+2026-12-26T14:21:12 INFO  inventory request ok path=/items ms=54
+2026-12-26T14:21:21 INFO  inventory request ok path=/orders ms=25
+2026-12-26T14:21:26 INFO  inventory request ok path=/orders ms=115
+2026-12-26T14:21:28 INFO  inventory job done id=5716
+2026-12-26T14:21:28 INFO  inventory cache hit key=1319
+2026-12-26T14:21:31 INFO  inventory job done id=4045
+2026-12-26T14:21:33 INFO  inventory job done id=3036
+2026-12-26T14:21:35 INFO  inventory request ok path=/items ms=155
+2026-12-26T14:21:35 INFO  inventory cache hit key=9643
+2026-12-26T14:21:35 INFO  inventory request ok path=/cart ms=52
+2026-12-26T14:21:38 INFO  inventory request ok path=/items ms=117
+2026-12-26T14:21:40 INFO  inventory job done id=3638
+2026-12-26T14:21:43 INFO  inventory cache hit key=5079
+2026-12-26T14:21:45 INFO  inventory cache hit key=8420
+2026-12-26T14:21:46 INFO  inventory cache hit key=5890
+2026-12-26T14:21:52 INFO  inventory request ok path=/items ms=104
+2026-12-26T14:21:55 INFO  inventory request ok path=/items ms=65
+2026-12-26T14:21:56 INFO  inventory request ok path=/orders ms=26
+2026-12-26T14:22:01 INFO  inventory request ok path=/cart ms=84
+2026-12-26T14:22:06 INFO  inventory health ok
+2026-12-26T14:22:06 INFO  inventory job done id=9801
+2026-12-26T14:22:06 INFO  inventory cache hit key=5923
+2026-12-26T14:22:10 INFO  inventory cache hit key=3639
+2026-12-26T14:22:10 INFO  inventory request ok path=/orders ms=106
+2026-12-26T14:22:12 INFO  inventory health ok
+2026-12-26T14:22:13 INFO  inventory health ok
+2026-12-26T14:22:15 INFO  inventory request ok path=/cart ms=52
+2026-12-26T14:22:22 INFO  inventory health ok
+2026-12-26T14:22:35 INFO  inventory health ok
+2026-12-26T14:22:36 INFO  inventory cache hit key=1271
+2026-12-26T14:22:37 INFO  inventory request ok path=/orders ms=15
+2026-12-26T14:22:38 INFO  inventory job done id=5679
+2026-12-26T14:22:43 INFO  inventory request ok path=/cart ms=87
+2026-12-26T14:22:43 INFO  inventory job done id=4428
+2026-12-26T14:22:43 INFO  inventory health ok
+2026-12-26T14:22:56 INFO  inventory health ok
+2026-12-26T14:23:03 INFO  inventory health ok
+2026-12-26T14:23:08 INFO  inventory cache hit key=2048
+2026-12-26T14:23:09 INFO  inventory health ok
+2026-12-26T14:23:12 INFO  inventory cache hit key=7818
+2026-12-26T14:23:13 INFO  inventory cache hit key=1140
+2026-12-26T14:23:25 INFO  inventory health ok
+2026-12-26T14:23:28 INFO  inventory job done id=7370
+2026-12-26T14:23:29 INFO  inventory cache hit key=3983
+2026-12-26T14:23:35 INFO  inventory job done id=5972
+2026-12-26T14:23:36 INFO  inventory cache hit key=4247
+2026-12-26T14:23:40 INFO  inventory cache hit key=2607
+2026-12-26T14:23:40 INFO  inventory job done id=4058
+2026-12-26T14:23:54 INFO  inventory job done id=2803
+2026-12-26T14:23:56 INFO  inventory cache hit key=1513
+2026-12-26T14:23:58 INFO  inventory health ok
+2026-12-26T14:23:59 INFO  inventory cache hit key=3668
+2026-12-26T14:24:01 INFO  inventory request ok path=/items ms=71
+2026-12-26T14:24:05 INFO  inventory health ok
+2026-12-26T14:24:09 INFO  inventory cache hit key=9114
+2026-12-26T14:24:12 INFO  inventory request ok path=/cart ms=126
+2026-12-26T14:24:13 INFO  inventory request ok path=/orders ms=87
+2026-12-26T14:24:13 INFO  inventory request ok path=/cart ms=54
+2026-12-26T14:24:14 INFO  inventory request ok path=/cart ms=157
+2026-12-26T14:24:25 INFO  inventory health ok
+2026-12-26T14:24:26 INFO  inventory job done id=1245
+2026-12-26T14:24:27 INFO  inventory request ok path=/orders ms=128
+2026-12-26T14:24:32 INFO  inventory job done id=8127
+2026-12-26T14:25:01 INFO  inventory request ok path=/items ms=89
+2026-12-26T14:25:03 INFO  inventory health ok
+2026-12-26T14:25:13 INFO  inventory job done id=6199
+2026-12-26T14:25:15 INFO  inventory job done id=4638
+2026-12-26T14:25:17 INFO  inventory job done id=4903
+2026-12-26T14:25:18 INFO  inventory request ok path=/me ms=130
+2026-12-26T14:25:21 INFO  inventory job done id=5306
+2026-12-26T14:25:22 INFO  inventory health ok
+2026-12-26T14:25:23 INFO  inventory job done id=9253
+2026-12-26T14:25:26 INFO  inventory health ok
+2026-12-26T14:25:28 INFO  inventory request ok path=/cart ms=111
+2026-12-26T14:25:29 INFO  inventory health ok
+2026-12-26T14:25:31 INFO  inventory job done id=9294
+2026-12-26T14:25:31 INFO  inventory request ok path=/cart ms=140
+2026-12-26T14:25:36 INFO  inventory health ok
+2026-12-26T14:25:41 INFO  inventory cache hit key=2659
+2026-12-26T14:25:42 INFO  inventory health ok
+2026-12-26T14:25:44 INFO  inventory request ok path=/me ms=58
+2026-12-26T14:25:45 INFO  inventory job done id=3600
+2026-12-26T14:25:46 INFO  inventory cache hit key=3260
+2026-12-26T14:25:53 INFO  inventory cache hit key=4182
+2026-12-26T14:25:54 INFO  inventory job done id=7850
+2026-12-26T14:25:54 INFO  inventory request ok path=/items ms=63
+2026-12-26T14:25:56 INFO  inventory cache hit key=4760
+2026-12-26T14:26:01 INFO  inventory request ok path=/cart ms=38
+2026-12-26T14:26:07 INFO  inventory request ok path=/cart ms=117
+2026-12-26T14:26:19 INFO  inventory job done id=8676
+2026-12-26T14:26:21 INFO  inventory request ok path=/orders ms=161
+2026-12-26T14:26:23 INFO  inventory request ok path=/me ms=133
+2026-12-26T14:26:23 INFO  inventory request ok path=/orders ms=94
+2026-12-26T14:26:24 INFO  inventory cache hit key=3420
+2026-12-26T14:26:25 INFO  inventory request ok path=/items ms=105
+2026-12-26T14:26:30 INFO  inventory request ok path=/items ms=65
+2026-12-26T14:26:36 INFO  inventory health ok
+2026-12-26T14:26:37 INFO  inventory health ok
+2026-12-26T14:26:39 INFO  inventory request ok path=/items ms=132
+2026-12-26T14:26:40 INFO  inventory health ok
+2026-12-26T14:26:42 INFO  inventory job done id=3970
+2026-12-26T14:26:51 INFO  inventory health ok
+2026-12-26T14:26:54 INFO  inventory job done id=9090
+2026-12-26T14:26:55 INFO  inventory health ok
+2026-12-26T14:26:56 INFO  inventory request ok path=/me ms=69
+2026-12-26T14:26:58 INFO  inventory request ok path=/orders ms=114
+2026-12-26T14:27:00 INFO  inventory cache hit key=9642
+2026-12-26T14:27:01 INFO  inventory health ok
+2026-12-26T14:27:04 INFO  inventory request ok path=/me ms=122
+2026-12-26T14:27:09 INFO  inventory cache hit key=1353
+2026-12-26T14:27:11 INFO  inventory request ok path=/orders ms=26
+2026-12-26T14:27:12 INFO  inventory health ok
+2026-12-26T14:27:12 INFO  inventory health ok
+2026-12-26T14:27:13 INFO  inventory request ok path=/me ms=25
+2026-12-26T14:27:14 INFO  inventory job done id=4994
+2026-12-26T14:27:14 INFO  inventory cache hit key=2680
+2026-12-26T14:27:15 INFO  inventory cache hit key=8425
+2026-12-26T14:27:19 INFO  inventory cache hit key=8962
+2026-12-26T14:27:23 INFO  inventory request ok path=/cart ms=24
+2026-12-26T14:27:27 INFO  inventory request ok path=/items ms=53
+2026-12-26T14:27:31 INFO  inventory job done id=7289
+2026-12-26T14:27:32 INFO  inventory job done id=4626
+2026-12-26T14:27:33 INFO  inventory cache hit key=1565
+2026-12-26T14:27:35 INFO  inventory job done id=6478
+2026-12-26T14:27:36 INFO  inventory request ok path=/me ms=35
+2026-12-26T14:27:40 INFO  inventory cache hit key=4124
+2026-12-26T14:27:41 INFO  inventory request ok path=/items ms=81
+2026-12-26T14:27:45 INFO  inventory health ok
+2026-12-26T14:27:54 INFO  inventory health ok
+2026-12-26T14:27:54 INFO  inventory health ok
+2026-12-26T14:27:57 INFO  inventory job done id=4874
+2026-12-26T14:28:00 INFO  inventory cache hit key=4109
+2026-12-26T14:28:03 INFO  inventory request ok path=/orders ms=82
+2026-12-26T14:28:05 INFO  inventory job done id=6955
+2026-12-26T14:28:08 INFO  inventory cache hit key=1207
+2026-12-26T14:28:08 INFO  inventory cache hit key=6854
+2026-12-26T14:28:13 INFO  inventory health ok
+2026-12-26T14:28:17 INFO  inventory job done id=3220
+2026-12-26T14:28:20 INFO  inventory job done id=7973
+2026-12-26T14:28:24 INFO  inventory health ok
+2026-12-26T14:28:25 INFO  inventory health ok
+2026-12-26T14:28:26 INFO  inventory health ok
+2026-12-26T14:28:30 INFO  inventory job done id=5490
+2026-12-26T14:28:32 INFO  inventory cache hit key=2308
+2026-12-26T14:28:32 INFO  inventory cache hit key=1414
+2026-12-26T14:28:34 INFO  inventory request ok path=/cart ms=150
+2026-12-26T14:28:43 INFO  inventory request ok path=/orders ms=6
+2026-12-26T14:28:47 INFO  inventory request ok path=/orders ms=103
+2026-12-26T14:28:49 INFO  inventory job done id=5174
+2026-12-26T14:28:53 INFO  inventory request ok path=/cart ms=132
+2026-12-26T14:28:53 INFO  inventory cache hit key=5909
+2026-12-26T14:29:02 INFO  inventory job done id=9849
+2026-12-26T14:29:02 INFO  inventory request ok path=/items ms=170
+2026-12-26T14:29:03 INFO  inventory request ok path=/me ms=34
+2026-12-26T14:29:06 INFO  inventory job done id=8393
+2026-12-26T14:29:11 INFO  inventory request ok path=/items ms=50
+2026-12-26T14:29:13 INFO  inventory health ok
+2026-12-26T14:29:21 INFO  inventory request ok path=/orders ms=149
+2026-12-26T14:29:21 INFO  inventory health ok
+2026-12-26T14:29:23 INFO  inventory request ok path=/me ms=180
+2026-12-26T14:29:25 INFO  inventory health ok
+2026-12-26T14:29:25 INFO  inventory health ok
+2026-12-26T14:29:30 INFO  inventory job done id=8714
+2026-12-26T14:29:45 INFO  inventory health ok
+2026-12-26T14:29:47 INFO  inventory health ok
+2026-12-26T14:29:50 INFO  inventory request ok path=/items ms=5
+2026-12-26T14:29:59 INFO  inventory cache hit key=4706
+2026-12-26T14:30:00 INFO  inventory cache hit key=8845
+2026-12-26T14:30:00 INFO  inventory cache hit key=1246
+2026-12-26T14:30:05 INFO  inventory health ok
+2026-12-26T14:30:10 INFO  inventory request ok path=/items ms=145
+2026-12-26T14:30:11 INFO  inventory health ok
+2026-12-26T14:30:15 INFO  inventory job done id=7238
+2026-12-26T14:30:16 INFO  inventory request ok path=/orders ms=71
+2026-12-26T14:30:17 INFO  inventory cache hit key=1419
+2026-12-26T14:30:17 INFO  inventory health ok
+2026-12-26T14:30:18 INFO  inventory health ok
+2026-12-26T14:30:20 INFO  inventory cache hit key=4530
+2026-12-26T14:30:22 INFO  inventory request ok path=/me ms=51
+2026-12-26T14:30:28 INFO  inventory cache hit key=7088
+2026-12-26T14:30:28 INFO  inventory job done id=1425
+2026-12-26T14:30:30 INFO  inventory request ok path=/orders ms=24
+2026-12-26T14:30:35 INFO  inventory request ok path=/cart ms=105
+2026-12-26T14:30:40 INFO  inventory cache hit key=7392
+2026-12-26T14:30:41 INFO  inventory cache hit key=2598
+2026-12-26T14:30:43 INFO  inventory request ok path=/cart ms=127
+2026-12-26T14:30:43 INFO  inventory health ok
+2026-12-26T14:30:44 INFO  inventory request ok path=/cart ms=70
+2026-12-26T14:30:45 INFO  inventory job done id=5817
+2026-12-26T14:30:46 INFO  inventory job done id=1065
+2026-12-26T14:30:46 INFO  inventory request ok path=/cart ms=117
+2026-12-26T14:30:51 INFO  inventory cache hit key=2151
+2026-12-26T14:30:57 INFO  inventory health ok
+2026-12-26T14:30:58 INFO  inventory job done id=7916
+2026-12-26T14:31:01 INFO  inventory request ok path=/orders ms=176
+2026-12-26T14:31:03 INFO  inventory request ok path=/orders ms=28
+2026-12-26T14:31:03 INFO  inventory health ok
+2026-12-26T14:31:03 INFO  inventory job done id=9101
+2026-12-26T14:31:04 INFO  inventory cache hit key=4630
+2026-12-26T14:31:17 INFO  inventory request ok path=/items ms=8
+2026-12-26T14:31:19 INFO  inventory request ok path=/cart ms=106
+2026-12-26T14:31:20 INFO  inventory health ok
+2026-12-26T14:31:22 INFO  inventory request ok path=/orders ms=4
+2026-12-26T14:31:22 INFO  inventory request ok path=/items ms=98
+2026-12-26T14:31:31 INFO  inventory cache hit key=8045
+2026-12-26T14:31:33 INFO  inventory job done id=9392
+2026-12-26T14:31:34 INFO  inventory request ok path=/orders ms=152
+2026-12-26T14:31:43 INFO  inventory request ok path=/items ms=17
+2026-12-26T14:31:45 INFO  inventory cache hit key=7619
+2026-12-26T14:31:47 INFO  inventory request ok path=/me ms=33
+2026-12-26T14:31:51 INFO  inventory job done id=7187
+2026-12-26T14:31:52 INFO  inventory health ok
+2026-12-26T14:31:54 INFO  inventory request ok path=/cart ms=115
+2026-12-26T14:31:55 INFO  inventory health ok
+2026-12-26T14:31:55 INFO  inventory cache hit key=9727
+2026-12-26T14:31:58 INFO  inventory health ok
+2026-12-26T14:32:02 INFO  inventory cache hit key=1619
+2026-12-26T14:32:02 INFO  inventory cache hit key=3290
+2026-12-26T14:32:06 INFO  inventory job done id=4290
+2026-12-26T14:32:07 INFO  inventory job done id=9547
+2026-12-26T14:32:14 INFO  inventory cache hit key=1376
+2026-12-26T14:32:17 INFO  inventory request ok path=/orders ms=22
+2026-12-26T14:32:18 INFO  inventory request ok path=/orders ms=15
+2026-12-26T14:32:20 INFO  inventory health ok
+2026-12-26T14:32:22 INFO  inventory cache hit key=2844
+2026-12-26T14:32:22 INFO  inventory request ok path=/items ms=97
+2026-12-26T14:32:26 INFO  inventory health ok
+2026-12-26T14:32:28 INFO  inventory request ok path=/orders ms=128
+2026-12-26T14:32:30 INFO  inventory job done id=5502
+2026-12-26T14:32:31 INFO  inventory job done id=2152
+2026-12-26T14:32:32 INFO  inventory cache hit key=4394
+2026-12-26T14:32:33 INFO  inventory health ok
+2026-12-26T14:32:43 INFO  inventory job done id=7565
+2026-12-26T14:32:44 INFO  inventory request ok path=/items ms=41
+2026-12-26T14:32:47 INFO  inventory job done id=1208
+2026-12-26T14:33:05 INFO  inventory job done id=4837
+2026-12-26T14:33:06 INFO  inventory cache hit key=5345
+2026-12-26T14:33:11 INFO  inventory health ok
+2026-12-26T14:33:13 INFO  inventory job done id=6828
+2026-12-26T14:33:13 INFO  inventory request ok path=/orders ms=91
+2026-12-26T14:33:15 INFO  inventory request ok path=/orders ms=104
+2026-12-26T14:33:16 INFO  inventory job done id=8804
+2026-12-26T14:33:18 INFO  inventory cache hit key=5123
+2026-12-26T14:33:19 INFO  inventory request ok path=/cart ms=60
+2026-12-26T14:33:27 INFO  inventory job done id=8724
+2026-12-26T14:33:28 INFO  inventory request ok path=/items ms=68
+2026-12-26T14:33:29 INFO  inventory cache hit key=4848
+2026-12-26T14:33:33 INFO  inventory cache hit key=9521
+2026-12-26T14:33:40 INFO  inventory health ok
+2026-12-26T14:33:41 INFO  inventory health ok
+2026-12-26T14:33:43 INFO  inventory request ok path=/orders ms=13
+2026-12-26T14:33:50 INFO  inventory request ok path=/cart ms=15
+2026-12-26T14:33:53 INFO  inventory request ok path=/orders ms=118
+2026-12-26T14:33:57 INFO  inventory job done id=3876
+2026-12-26T14:34:00 INFO  inventory health ok
+2026-12-26T14:34:12 INFO  inventory cache hit key=6657
+2026-12-26T14:34:22 INFO  inventory job done id=9208
+2026-12-26T14:34:23 INFO  inventory request ok path=/me ms=165
+2026-12-26T14:34:24 INFO  inventory cache hit key=3146
+2026-12-26T14:34:28 INFO  inventory health ok
+2026-12-26T14:34:30 INFO  inventory health ok
+2026-12-26T14:34:36 INFO  inventory request ok path=/me ms=150
+2026-12-26T14:34:37 INFO  inventory request ok path=/items ms=50
+2026-12-26T14:34:38 INFO  inventory cache hit key=5449
+2026-12-26T14:34:44 INFO  inventory health ok
+2026-12-26T14:34:44 INFO  inventory request ok path=/me ms=36
+2026-12-26T14:34:45 INFO  inventory cache hit key=2747
+2026-12-26T14:34:46 INFO  inventory health ok
+2026-12-26T14:34:50 INFO  inventory request ok path=/items ms=10
+2026-12-26T14:34:53 INFO  inventory job done id=5329
+2026-12-26T14:34:59 INFO  inventory health ok
+2026-12-26T14:35:04 INFO  inventory cache hit key=9904
+2026-12-26T14:35:05 INFO  inventory request ok path=/cart ms=91
+2026-12-26T14:35:06 INFO  inventory cache hit key=7441
+2026-12-26T14:35:07 INFO  inventory health ok
+2026-12-26T14:35:26 INFO  inventory cache hit key=4369
+2026-12-26T14:35:31 INFO  inventory request ok path=/orders ms=22
+2026-12-26T14:35:35 INFO  inventory health ok
+2026-12-26T14:35:39 INFO  inventory request ok path=/me ms=164
+2026-12-26T14:35:40 INFO  inventory cache hit key=6262
+2026-12-26T14:35:43 INFO  inventory request ok path=/me ms=3
+2026-12-26T14:35:43 INFO  inventory request ok path=/cart ms=130
+2026-12-26T14:35:44 INFO  inventory job done id=3942
+2026-12-26T14:35:48 INFO  inventory job done id=2097
+2026-12-26T14:35:56 INFO  inventory job done id=4959
+2026-12-26T14:35:56 INFO  inventory request ok path=/orders ms=112
+2026-12-26T14:36:05 INFO  inventory job done id=2732
+2026-12-26T14:36:10 INFO  inventory health ok
+2026-12-26T14:36:10 INFO  inventory request ok path=/items ms=3
+2026-12-26T14:36:13 INFO  inventory job done id=8643
+2026-12-26T14:36:14 INFO  inventory job done id=9876
+2026-12-26T14:36:21 INFO  inventory request ok path=/cart ms=67
+2026-12-26T14:36:22 INFO  inventory request ok path=/items ms=123
+2026-12-26T14:36:26 INFO  inventory cache hit key=4616
+2026-12-26T14:36:31 INFO  inventory cache hit key=2994
+2026-12-26T14:36:36 INFO  inventory request ok path=/items ms=64
+2026-12-26T14:36:41 INFO  inventory health ok
+2026-12-26T14:36:42 INFO  inventory cache hit key=2582
+2026-12-26T14:36:45 INFO  inventory job done id=5351
+2026-12-26T14:36:45 INFO  inventory job done id=9269
+2026-12-26T14:36:50 INFO  inventory cache hit key=3787
+2026-12-26T14:36:53 INFO  inventory request ok path=/items ms=8
+2026-12-26T14:36:59 INFO  inventory job done id=2750
+2026-12-26T14:37:00 INFO  inventory job done id=8002
+2026-12-26T14:37:01 INFO  inventory request ok path=/me ms=49
+2026-12-26T14:37:01 INFO  inventory cache hit key=7243
+2026-12-26T14:37:01 INFO  inventory cache hit key=4651
+2026-12-26T14:37:01 INFO  inventory request ok path=/me ms=119
+2026-12-26T14:37:03 INFO  inventory health ok
+2026-12-26T14:37:05 INFO  inventory request ok path=/me ms=118
+2026-12-26T14:37:06 INFO  inventory request ok path=/orders ms=143
+2026-12-26T14:37:09 INFO  inventory cache hit key=2670
+2026-12-26T14:37:09 INFO  inventory job done id=6623
+2026-12-26T14:37:10 INFO  inventory health ok
+2026-12-26T14:37:13 INFO  inventory health ok
+2026-12-26T14:37:17 INFO  inventory cache hit key=2902
+2026-12-26T14:37:17 INFO  inventory job done id=2956
+2026-12-26T14:37:20 INFO  inventory job done id=1694
+2026-12-26T14:37:20 INFO  inventory health ok
+2026-12-26T14:37:21 INFO  inventory job done id=5745
+2026-12-26T14:37:25 INFO  inventory request ok path=/orders ms=94
+2026-12-26T14:37:26 INFO  inventory request ok path=/me ms=78
+2026-12-26T14:37:26 INFO  inventory request ok path=/items ms=172
+2026-12-26T14:37:27 INFO  inventory cache hit key=9162
+2026-12-26T14:37:37 INFO  inventory request ok path=/items ms=24
+2026-12-26T14:37:39 INFO  inventory cache hit key=8015
+2026-12-26T14:37:49 INFO  inventory request ok path=/orders ms=91
+2026-12-26T14:37:49 INFO  inventory request ok path=/me ms=41
+2026-12-26T14:37:59 INFO  inventory request ok path=/items ms=116
+2026-12-26T14:37:59 INFO  inventory cache hit key=6036
+2026-12-26T14:38:01 INFO  inventory request ok path=/cart ms=96
+2026-12-26T14:38:04 INFO  inventory health ok
+2026-12-26T14:38:04 INFO  inventory request ok path=/cart ms=149
+2026-12-26T14:38:06 INFO  inventory job done id=3269
+2026-12-26T14:38:07 INFO  inventory request ok path=/orders ms=168
+2026-12-26T14:38:07 INFO  inventory request ok path=/cart ms=108
+2026-12-26T14:38:11 INFO  inventory job done id=9979
+2026-12-26T14:38:11 INFO  inventory cache hit key=8692
+2026-12-26T14:38:13 INFO  inventory request ok path=/cart ms=155
+2026-12-26T14:38:15 INFO  inventory job done id=9232
+2026-12-26T14:38:18 INFO  inventory request ok path=/me ms=68
+2026-12-26T14:38:22 INFO  inventory job done id=5333
+2026-12-26T14:38:26 INFO  inventory health ok
+2026-12-26T14:38:30 INFO  inventory request ok path=/orders ms=147
+2026-12-26T14:38:35 INFO  inventory cache hit key=6858
+2026-12-26T14:38:37 INFO  inventory request ok path=/items ms=40
+2026-12-26T14:38:44 INFO  inventory job done id=2076
+2026-12-26T14:38:46 INFO  inventory cache hit key=8232
+2026-12-26T14:38:52 INFO  inventory cache hit key=4362
+2026-12-26T14:38:52 INFO  inventory request ok path=/items ms=115
+2026-12-26T14:39:03 INFO  inventory request ok path=/me ms=45
+2026-12-26T14:39:04 INFO  inventory job done id=9775
+2026-12-26T14:39:04 INFO  inventory request ok path=/me ms=151
+2026-12-26T14:39:12 INFO  inventory health ok
+2026-12-26T14:39:14 INFO  inventory job done id=8763
+2026-12-26T14:39:26 INFO  inventory job done id=6911
+2026-12-26T14:39:27 INFO  inventory request ok path=/me ms=29
+2026-12-26T14:39:29 INFO  inventory request ok path=/cart ms=34
+2026-12-26T14:39:31 INFO  inventory job done id=4395
+2026-12-26T14:39:35 INFO  inventory request ok path=/me ms=147
+2026-12-26T14:39:45 INFO  inventory cache hit key=6636
+2026-12-26T14:39:51 INFO  inventory request ok path=/cart ms=24
+2026-12-26T14:39:52 INFO  inventory job done id=9893
+2026-12-26T14:39:57 INFO  inventory job done id=9101
+2026-12-26T14:39:58 INFO  inventory health ok
+2026-12-26T14:39:59 INFO  inventory health ok
+2026-12-26T14:40:01 INFO  inventory request ok path=/orders ms=10
+2026-12-26T14:40:06 INFO  inventory request ok path=/items ms=88
+2026-12-26T14:40:08 INFO  inventory cache hit key=7076
+2026-12-26T14:40:08 INFO  inventory cache hit key=5871
+2026-12-26T14:40:11 INFO  inventory cache hit key=5855
+2026-12-26T14:40:16 INFO  inventory request ok path=/orders ms=126
+2026-12-26T14:40:16 INFO  inventory request ok path=/items ms=95
+2026-12-26T14:40:17 INFO  inventory cache hit key=2686
+2026-12-26T14:40:21 INFO  inventory request ok path=/me ms=141
+2026-12-26T14:40:22 INFO  inventory job done id=8733
+2026-12-26T14:40:23 INFO  inventory cache hit key=7756
+2026-12-26T14:40:25 INFO  inventory job done id=2204
+2026-12-26T14:40:28 INFO  inventory job done id=8553
+2026-12-26T14:40:30 INFO  inventory health ok
+2026-12-26T14:40:32 INFO  inventory request ok path=/me ms=165
+2026-12-26T14:40:34 INFO  inventory cache hit key=4720
+2026-12-26T14:40:34 INFO  inventory request ok path=/cart ms=133
+2026-12-26T14:40:43 INFO  inventory health ok
+2026-12-26T14:40:45 INFO  inventory job done id=4946
+2026-12-26T14:40:47 INFO  inventory job done id=2098
+2026-12-26T14:40:48 INFO  inventory health ok
+2026-12-26T14:40:49 INFO  inventory request ok path=/orders ms=140
+2026-12-26T14:40:50 INFO  inventory health ok
+2026-12-26T14:40:52 INFO  inventory health ok
+2026-12-26T14:40:52 INFO  inventory job done id=9159
+2026-12-26T14:40:58 INFO  inventory request ok path=/orders ms=112
+2026-12-26T14:41:03 INFO  inventory request ok path=/cart ms=11
+2026-12-26T14:41:10 INFO  inventory health ok
+2026-12-26T14:41:14 INFO  inventory request ok path=/items ms=179
+2026-12-26T14:41:16 INFO  inventory health ok
+2026-12-26T14:41:22 INFO  inventory cache hit key=8418
+2026-12-26T14:41:23 INFO  inventory job done id=8460
+2026-12-26T14:41:23 INFO  inventory request ok path=/orders ms=52
+2026-12-26T14:41:25 INFO  inventory health ok
+2026-12-26T14:41:37 INFO  inventory health ok
+2026-12-26T14:41:43 INFO  inventory request ok path=/items ms=102
+2026-12-26T14:41:45 INFO  inventory health ok
+2026-12-26T14:41:55 INFO  inventory request ok path=/orders ms=63
+2026-12-26T14:41:57 INFO  inventory health ok
+2026-12-26T14:42:01 INFO  inventory health ok
+2026-12-26T14:42:03 INFO  inventory request ok path=/orders ms=77
+2026-12-26T14:42:04 INFO  inventory job done id=5925
+2026-12-26T14:42:08 INFO  inventory health ok
+2026-12-26T14:42:09 INFO  inventory cache hit key=9952
+2026-12-26T14:42:16 INFO  inventory request ok path=/orders ms=64
+2026-12-26T14:42:20 INFO  inventory request ok path=/orders ms=84
+2026-12-26T14:42:27 INFO  inventory request ok path=/cart ms=30
+2026-12-26T14:42:28 INFO  inventory health ok
+2026-12-26T14:42:38 INFO  inventory health ok
+2026-12-26T14:42:39 INFO  inventory job done id=2987
+2026-12-26T14:42:42 INFO  inventory health ok
+2026-12-26T14:42:42 INFO  inventory request ok path=/items ms=29
+2026-12-26T14:42:42 INFO  inventory request ok path=/items ms=172
+2026-12-26T14:42:44 INFO  inventory request ok path=/me ms=22
+2026-12-26T14:42:47 INFO  inventory request ok path=/me ms=180
+2026-12-26T14:42:48 INFO  inventory health ok
+2026-12-26T14:42:50 INFO  inventory job done id=7523
+2026-12-26T14:42:51 INFO  inventory job done id=8304
+2026-12-26T14:42:52 INFO  inventory request ok path=/items ms=75
+2026-12-26T14:42:53 INFO  inventory request ok path=/items ms=64
+2026-12-26T14:42:58 INFO  inventory cache hit key=6401
+2026-12-26T14:42:58 INFO  inventory job done id=2135
+2026-12-26T14:42:58 INFO  inventory health ok
+2026-12-26T14:42:58 INFO  inventory request ok path=/items ms=110
+2026-12-26T14:42:59 INFO  inventory request ok path=/items ms=108
+2026-12-26T14:43:04 INFO  inventory health ok
+2026-12-26T14:43:05 INFO  inventory job done id=4709
+2026-12-26T14:43:11 INFO  inventory cache hit key=4866
+2026-12-26T14:43:12 INFO  inventory job done id=8136
+2026-12-26T14:43:17 INFO  inventory cache hit key=3272
+2026-12-26T14:43:17 INFO  inventory request ok path=/cart ms=167
+2026-12-26T14:43:26 INFO  inventory cache hit key=7578
+2026-12-26T14:43:26 INFO  inventory job done id=8038
+2026-12-26T14:43:29 INFO  inventory request ok path=/items ms=67
+2026-12-26T14:43:42 INFO  inventory job done id=5214
+2026-12-26T14:43:45 INFO  inventory request ok path=/cart ms=134
+2026-12-26T14:43:46 INFO  inventory job done id=8238
+2026-12-26T14:43:49 INFO  inventory request ok path=/me ms=160
+2026-12-26T14:43:51 INFO  inventory job done id=8783
+2026-12-26T14:43:51 INFO  inventory request ok path=/me ms=68
+2026-12-26T14:43:53 INFO  inventory cache hit key=5537
+2026-12-26T14:43:58 INFO  inventory job done id=8639
+2026-12-26T14:44:00 INFO  inventory cache hit key=1005
+2026-12-26T14:44:04 INFO  inventory job done id=2692
+2026-12-26T14:44:06 INFO  inventory health ok
+2026-12-26T14:44:07 INFO  inventory request ok path=/me ms=83
+2026-12-26T14:44:08 INFO  inventory cache hit key=3584
+2026-12-26T14:44:14 INFO  inventory request ok path=/items ms=53
+2026-12-26T14:44:17 INFO  inventory request ok path=/items ms=16
+2026-12-26T14:44:26 INFO  inventory request ok path=/orders ms=175
+2026-12-26T14:44:27 INFO  inventory health ok
+2026-12-26T14:44:29 INFO  inventory health ok
+2026-12-26T14:44:34 INFO  inventory request ok path=/cart ms=51
+2026-12-26T14:44:41 INFO  inventory request ok path=/orders ms=176
+2026-12-26T14:44:44 INFO  inventory health ok
+2026-12-26T14:44:45 INFO  inventory health ok
+2026-12-26T14:44:46 INFO  inventory request ok path=/me ms=49
+2026-12-26T14:44:48 INFO  inventory health ok
+2026-12-26T14:44:50 INFO  inventory health ok
+2026-12-26T14:44:55 INFO  inventory request ok path=/items ms=85
+2026-12-26T14:44:56 INFO  inventory request ok path=/cart ms=153
+2026-12-26T14:44:59 INFO  inventory request ok path=/cart ms=158
+2026-12-26T14:44:59 INFO  inventory health ok
+2026-12-26T14:45:01 INFO  inventory request ok path=/cart ms=57
+2026-12-26T14:45:03 INFO  inventory request ok path=/items ms=103
+2026-12-26T14:45:04 INFO  inventory request ok path=/orders ms=126
+2026-12-26T14:45:09 INFO  inventory request ok path=/cart ms=17
+2026-12-26T14:45:11 INFO  inventory health ok
+2026-12-26T14:45:14 INFO  inventory cache hit key=9878
+2026-12-26T14:45:14 INFO  inventory health ok
+2026-12-26T14:45:16 INFO  inventory job done id=1445
+2026-12-26T14:45:17 INFO  inventory request ok path=/cart ms=57
+2026-12-26T14:45:18 INFO  inventory job done id=8610
+2026-12-26T14:45:26 INFO  inventory cache hit key=7840
+2026-12-26T14:45:30 INFO  inventory health ok
+2026-12-26T14:45:32 INFO  inventory job done id=6231
+2026-12-26T14:45:33 INFO  inventory request ok path=/items ms=22
+2026-12-26T14:45:35 INFO  inventory health ok
+2026-12-26T14:45:40 INFO  inventory request ok path=/orders ms=153
+2026-12-26T14:45:46 INFO  inventory health ok
+2026-12-26T14:45:49 INFO  inventory cache hit key=1053
+2026-12-26T14:45:49 INFO  inventory cache hit key=7067
+2026-12-26T14:45:54 INFO  inventory request ok path=/orders ms=135
+2026-12-26T14:46:02 INFO  inventory cache hit key=4647
+2026-12-26T14:46:05 INFO  inventory request ok path=/items ms=87
+2026-12-26T14:46:07 INFO  inventory health ok
+2026-12-26T14:46:07 INFO  inventory health ok
+2026-12-26T14:46:07 INFO  inventory request ok path=/me ms=21
+2026-12-26T14:46:09 INFO  inventory job done id=3935
+2026-12-26T14:46:12 INFO  inventory cache hit key=7614
+2026-12-26T14:46:19 INFO  inventory request ok path=/items ms=137
+2026-12-26T14:46:20 INFO  inventory cache hit key=2782
+2026-12-26T14:46:22 INFO  inventory cache hit key=8767
+2026-12-26T14:46:24 INFO  inventory request ok path=/cart ms=140
+2026-12-26T14:46:27 INFO  inventory request ok path=/me ms=9
+2026-12-26T14:46:28 INFO  inventory request ok path=/items ms=106
+2026-12-26T14:46:31 INFO  inventory request ok path=/me ms=22
+2026-12-26T14:46:39 INFO  inventory request ok path=/cart ms=175
+2026-12-26T14:46:49 INFO  inventory health ok
+2026-12-26T14:46:50 INFO  inventory request ok path=/items ms=39
+2026-12-26T14:46:53 INFO  inventory request ok path=/orders ms=92
+2026-12-26T14:47:00 INFO  inventory job done id=3949
+2026-12-26T14:47:01 INFO  inventory request ok path=/items ms=158
+2026-12-26T14:47:01 INFO  inventory cache hit key=6844
+2026-12-26T14:47:02 INFO  inventory health ok
+2026-12-26T14:47:04 INFO  inventory job done id=8948
+2026-12-26T14:47:05 INFO  inventory cache hit key=6803
+2026-12-26T14:47:08 INFO  inventory cache hit key=8630
+2026-12-26T14:47:18 INFO  inventory cache hit key=7871
+2026-12-26T14:47:18 INFO  inventory health ok
+2026-12-26T14:47:20 INFO  inventory cache hit key=4001
+2026-12-26T14:47:20 INFO  inventory cache hit key=1075
+2026-12-26T14:47:44 INFO  inventory request ok path=/items ms=87
+2026-12-26T14:47:44 INFO  inventory job done id=3051
+2026-12-26T14:47:52 INFO  inventory health ok
+2026-12-26T14:47:59 INFO  inventory health ok
+2026-12-26T14:48:02 INFO  inventory health ok
+2026-12-26T14:48:04 INFO  inventory cache hit key=5921
+2026-12-26T14:48:05 INFO  inventory request ok path=/cart ms=136
+2026-12-26T14:48:07 INFO  inventory request ok path=/orders ms=103
+2026-12-26T14:48:09 INFO  inventory request ok path=/orders ms=171
+2026-12-26T14:48:09 INFO  inventory job done id=4221
+2026-12-26T14:48:10 INFO  inventory job done id=4886
+2026-12-26T14:48:10 INFO  inventory cache hit key=4030
+2026-12-26T14:48:18 INFO  inventory health ok
+2026-12-26T14:48:20 INFO  inventory job done id=7841
+2026-12-26T14:48:21 INFO  inventory cache hit key=7866
+2026-12-26T14:48:24 INFO  inventory job done id=6481
+2026-12-26T14:48:27 INFO  inventory cache hit key=9412
+2026-12-26T14:48:31 INFO  inventory request ok path=/me ms=44
+2026-12-26T14:48:32 INFO  inventory health ok
+2026-12-26T14:48:33 INFO  inventory request ok path=/cart ms=11
+2026-12-26T14:48:35 INFO  inventory request ok path=/items ms=21
+2026-12-26T14:48:35 INFO  inventory request ok path=/orders ms=63
+2026-12-26T14:48:36 INFO  inventory health ok
+2026-12-26T14:48:38 INFO  inventory cache hit key=2742
+2026-12-26T14:48:40 INFO  inventory request ok path=/orders ms=63
+2026-12-26T14:48:41 INFO  inventory request ok path=/cart ms=5
+2026-12-26T14:48:43 INFO  inventory request ok path=/orders ms=156
+2026-12-26T14:48:49 INFO  inventory request ok path=/orders ms=135
+2026-12-26T14:48:57 INFO  inventory request ok path=/cart ms=16
+2026-12-26T14:48:58 INFO  inventory request ok path=/me ms=174
+2026-12-26T14:49:07 INFO  inventory request ok path=/items ms=91
+2026-12-26T14:49:16 INFO  inventory health ok
+2026-12-26T14:49:19 INFO  inventory job done id=8309
+2026-12-26T14:49:19 INFO  inventory cache hit key=7572
+2026-12-26T14:49:21 INFO  inventory cache hit key=4036
+2026-12-26T14:49:23 INFO  inventory health ok
+2026-12-26T14:49:27 INFO  inventory request ok path=/me ms=47
+2026-12-26T14:49:28 INFO  inventory request ok path=/cart ms=3
+2026-12-26T14:49:36 INFO  inventory request ok path=/orders ms=106
+2026-12-26T14:49:47 INFO  inventory cache hit key=3781
+2026-12-26T14:50:01 INFO  inventory cache hit key=6730
+2026-12-26T14:50:05 INFO  inventory health ok
+2026-12-26T14:50:05 INFO  inventory request ok path=/me ms=106
+2026-12-26T14:50:08 INFO  inventory request ok path=/items ms=28
+2026-12-26T14:50:09 INFO  inventory health ok
+2026-12-26T14:50:10 INFO  inventory request ok path=/me ms=39
+2026-12-26T14:50:12 INFO  inventory health ok
+2026-12-26T14:50:15 INFO  inventory health ok
+2026-12-26T14:50:18 INFO  inventory request ok path=/items ms=81
+2026-12-26T14:50:22 INFO  inventory job done id=7647
+2026-12-26T14:50:22 INFO  inventory request ok path=/items ms=113
+2026-12-26T14:50:23 INFO  inventory request ok path=/items ms=80
+2026-12-26T14:50:27 INFO  inventory request ok path=/orders ms=103
+2026-12-26T14:50:28 INFO  inventory health ok
+2026-12-26T14:50:32 INFO  inventory cache hit key=5446
+2026-12-26T14:50:36 INFO  inventory cache hit key=4165
+2026-12-26T14:50:38 INFO  inventory job done id=1136
+2026-12-26T14:50:43 INFO  inventory health ok
+2026-12-26T14:50:47 INFO  inventory request ok path=/me ms=20
+2026-12-26T14:50:48 INFO  inventory cache hit key=5863
+2026-12-26T14:50:50 INFO  inventory request ok path=/me ms=129
+2026-12-26T14:50:52 INFO  inventory request ok path=/me ms=138
+2026-12-26T14:50:53 INFO  inventory request ok path=/me ms=58
+2026-12-26T14:50:53 INFO  inventory request ok path=/me ms=168
+2026-12-26T14:50:57 INFO  inventory request ok path=/items ms=143
+2026-12-26T14:50:58 INFO  inventory cache hit key=1000
+2026-12-26T14:51:02 INFO  inventory job done id=5601
+2026-12-26T14:51:09 INFO  inventory request ok path=/orders ms=72
+2026-12-26T14:51:13 INFO  inventory job done id=5310
+2026-12-26T14:51:17 INFO  inventory job done id=5290
+2026-12-26T14:51:18 INFO  inventory request ok path=/cart ms=23
+2026-12-26T14:51:27 INFO  inventory job done id=3454
+2026-12-26T14:51:33 INFO  inventory job done id=9930
+2026-12-26T14:51:33 INFO  inventory cache hit key=2789
+2026-12-26T14:51:34 INFO  inventory request ok path=/orders ms=162
+2026-12-26T14:51:45 INFO  inventory request ok path=/cart ms=133
+2026-12-26T14:51:52 INFO  inventory cache hit key=4750
+2026-12-26T14:51:58 INFO  inventory job done id=4718
+2026-12-26T14:52:03 INFO  inventory job done id=4884
+2026-12-26T14:52:03 INFO  inventory request ok path=/cart ms=51
+2026-12-26T14:52:04 INFO  inventory job done id=8878
+2026-12-26T14:52:06 INFO  inventory cache hit key=5366
+2026-12-26T14:52:10 INFO  inventory health ok
+2026-12-26T14:52:10 INFO  inventory cache hit key=9889
+2026-12-26T14:52:13 INFO  inventory health ok
+2026-12-26T14:52:20 INFO  inventory job done id=5843
+2026-12-26T14:52:26 INFO  inventory job done id=2117
+2026-12-26T14:52:31 INFO  inventory cache hit key=5975
+2026-12-26T14:52:32 INFO  inventory request ok path=/cart ms=141
+2026-12-26T14:52:38 INFO  inventory request ok path=/me ms=31
+2026-12-26T14:52:40 INFO  inventory request ok path=/cart ms=112
+2026-12-26T14:52:43 INFO  inventory request ok path=/me ms=136
+2026-12-26T14:52:50 INFO  inventory cache hit key=9379
+2026-12-26T14:52:51 INFO  inventory health ok
+2026-12-26T14:52:55 INFO  inventory request ok path=/cart ms=121
+2026-12-26T14:52:58 INFO  inventory request ok path=/orders ms=15
+2026-12-26T14:52:59 INFO  inventory request ok path=/me ms=135
+2026-12-26T14:52:59 INFO  inventory request ok path=/items ms=65
+2026-12-26T14:53:04 INFO  inventory request ok path=/cart ms=19
+2026-12-26T14:53:08 INFO  inventory cache hit key=7626
+2026-12-26T14:53:11 INFO  inventory cache hit key=5682
+2026-12-26T14:53:19 INFO  inventory job done id=8511
+2026-12-26T14:53:20 INFO  inventory request ok path=/items ms=64
+2026-12-26T14:53:21 INFO  inventory request ok path=/cart ms=166
+2026-12-26T14:53:21 INFO  inventory request ok path=/items ms=130
+2026-12-26T14:53:24 INFO  inventory request ok path=/cart ms=88
+2026-12-26T14:53:29 INFO  inventory health ok
+2026-12-26T14:53:30 INFO  inventory health ok
+2026-12-26T14:53:32 INFO  inventory health ok
+2026-12-26T14:53:34 INFO  inventory cache hit key=3373
+2026-12-26T14:53:35 INFO  inventory health ok
+2026-12-26T14:53:37 INFO  inventory request ok path=/items ms=23
+2026-12-26T14:53:38 INFO  inventory cache hit key=2145
+2026-12-26T14:53:41 INFO  inventory health ok
+2026-12-26T14:53:43 INFO  inventory request ok path=/cart ms=92
+2026-12-26T14:53:50 INFO  inventory request ok path=/items ms=163
+2026-12-26T14:53:53 INFO  inventory job done id=2934
+2026-12-26T14:53:53 INFO  inventory request ok path=/orders ms=121
+2026-12-26T14:53:53 INFO  inventory cache hit key=9491
+2026-12-26T14:53:54 INFO  inventory cache hit key=9452
+2026-12-26T14:53:55 INFO  inventory request ok path=/items ms=131
+2026-12-26T14:54:00 INFO  inventory request ok path=/orders ms=171
+2026-12-26T14:54:06 INFO  inventory request ok path=/me ms=166
+2026-12-26T14:54:07 INFO  inventory job done id=7251
+2026-12-26T14:54:08 INFO  inventory request ok path=/me ms=140
+2026-12-26T14:54:14 INFO  inventory request ok path=/cart ms=51
+2026-12-26T14:54:16 INFO  inventory health ok
+2026-12-26T14:54:18 INFO  inventory health ok
+2026-12-26T14:54:21 INFO  inventory cache hit key=8666
+2026-12-26T14:54:36 INFO  inventory request ok path=/me ms=74
+2026-12-26T14:54:46 INFO  inventory request ok path=/cart ms=164
+2026-12-26T14:54:46 INFO  inventory health ok
+2026-12-26T14:54:48 INFO  inventory request ok path=/me ms=134
+2026-12-26T14:54:50 INFO  inventory request ok path=/cart ms=122
+2026-12-26T14:54:53 INFO  inventory request ok path=/items ms=87
+2026-12-26T14:54:56 INFO  inventory job done id=6376
+2026-12-26T14:54:59 INFO  inventory request ok path=/items ms=53
+2026-12-26T14:54:59 INFO  inventory health ok
+2026-12-26T14:55:02 INFO  inventory health ok
+2026-12-26T14:55:07 INFO  inventory cache hit key=1742
+2026-12-26T14:55:08 INFO  inventory cache hit key=5346
+2026-12-26T14:55:09 INFO  inventory request ok path=/orders ms=117
+2026-12-26T14:55:16 INFO  inventory job done id=7901
+2026-12-26T14:55:16 INFO  inventory job done id=6340
+2026-12-26T14:55:19 INFO  inventory cache hit key=5541
+2026-12-26T14:55:24 INFO  inventory request ok path=/items ms=24
+2026-12-26T14:55:26 INFO  inventory job done id=7240
+2026-12-26T14:55:33 INFO  inventory health ok
+2026-12-26T14:55:33 INFO  inventory cache hit key=2136
+2026-12-26T14:55:34 INFO  inventory job done id=8912
+2026-12-26T14:55:39 INFO  inventory job done id=4161
+2026-12-26T14:55:41 INFO  inventory cache hit key=5025
+2026-12-26T14:55:45 INFO  inventory request ok path=/cart ms=164
+2026-12-26T14:55:46 INFO  inventory request ok path=/items ms=85
+2026-12-26T14:55:49 INFO  inventory request ok path=/cart ms=83
+2026-12-26T14:55:50 INFO  inventory request ok path=/cart ms=4
+2026-12-26T14:55:51 INFO  inventory request ok path=/items ms=81
+2026-12-26T14:55:53 INFO  inventory request ok path=/orders ms=52
+2026-12-26T14:56:04 INFO  inventory health ok
+2026-12-26T14:56:05 INFO  inventory request ok path=/items ms=27
+2026-12-26T14:56:06 INFO  inventory job done id=8536
+2026-12-26T14:56:06 INFO  inventory cache hit key=1173
+2026-12-26T14:56:09 INFO  inventory health ok
+2026-12-26T14:56:10 INFO  inventory cache hit key=1985
+2026-12-26T14:56:12 INFO  inventory job done id=5033
+2026-12-26T14:56:14 INFO  inventory health ok
+2026-12-26T14:56:19 INFO  inventory health ok
+2026-12-26T14:56:19 INFO  inventory request ok path=/orders ms=173
+2026-12-26T14:56:20 INFO  inventory cache hit key=2458
+2026-12-26T14:56:21 INFO  inventory request ok path=/items ms=160
+2026-12-26T14:56:23 INFO  inventory health ok
+2026-12-26T14:56:23 INFO  inventory request ok path=/items ms=66
+2026-12-26T14:56:29 INFO  inventory request ok path=/me ms=167
+2026-12-26T14:56:29 INFO  inventory health ok
+2026-12-26T14:56:38 INFO  inventory request ok path=/orders ms=36
+2026-12-26T14:56:44 INFO  inventory cache hit key=7277
+2026-12-26T14:56:46 INFO  inventory health ok
+2026-12-26T14:56:46 INFO  inventory health ok
+2026-12-26T14:56:47 INFO  inventory job done id=6838
+2026-12-26T14:56:48 INFO  inventory cache hit key=6396
+2026-12-26T14:56:48 INFO  inventory request ok path=/orders ms=110
+2026-12-26T14:56:52 INFO  inventory cache hit key=5147
+2026-12-26T14:56:53 INFO  inventory cache hit key=2877
+2026-12-26T14:56:56 INFO  inventory request ok path=/me ms=180
+2026-12-26T14:56:57 INFO  inventory request ok path=/me ms=156
+2026-12-26T14:56:57 INFO  inventory job done id=1927
+2026-12-26T14:57:02 INFO  inventory cache hit key=5099
+2026-12-26T14:57:03 INFO  inventory cache hit key=7232
+2026-12-26T14:57:05 INFO  inventory job done id=9782
+2026-12-26T14:57:13 INFO  inventory request ok path=/orders ms=36
+2026-12-26T14:57:14 INFO  inventory health ok
+2026-12-26T14:57:14 INFO  inventory request ok path=/items ms=132
+2026-12-26T14:57:15 INFO  inventory request ok path=/me ms=131
+2026-12-26T14:57:16 INFO  inventory health ok
+2026-12-26T14:57:16 INFO  inventory request ok path=/me ms=100
+2026-12-26T14:57:19 INFO  inventory request ok path=/cart ms=175
+2026-12-26T14:57:19 INFO  inventory health ok
+2026-12-26T14:57:19 INFO  inventory cache hit key=8086
+2026-12-26T14:57:24 INFO  inventory cache hit key=6673
+2026-12-26T14:57:31 INFO  inventory request ok path=/orders ms=67
+2026-12-26T14:57:32 INFO  inventory request ok path=/items ms=62
+2026-12-26T14:57:33 INFO  inventory request ok path=/me ms=67
+2026-12-26T14:57:35 INFO  inventory cache hit key=1095
+2026-12-26T14:57:40 INFO  inventory health ok
+2026-12-26T14:57:41 INFO  inventory cache hit key=8551
+2026-12-26T14:57:41 INFO  inventory cache hit key=3725
+2026-12-26T14:57:41 INFO  inventory health ok
+2026-12-26T14:57:42 INFO  inventory job done id=4586
+2026-12-26T14:57:43 INFO  inventory request ok path=/orders ms=135
+2026-12-26T14:57:45 INFO  inventory request ok path=/cart ms=14
+2026-12-26T14:57:52 INFO  inventory health ok
+2026-12-26T14:57:55 INFO  inventory cache hit key=8124
+2026-12-26T14:57:56 INFO  inventory job done id=7926
+2026-12-26T14:57:57 INFO  inventory request ok path=/cart ms=140
+2026-12-26T14:58:02 INFO  inventory request ok path=/me ms=115
+2026-12-26T14:58:09 INFO  inventory request ok path=/items ms=117
+2026-12-26T14:58:12 INFO  inventory health ok
+2026-12-26T14:58:12 INFO  inventory request ok path=/orders ms=125
+2026-12-26T14:58:13 INFO  inventory job done id=1866
+2026-12-26T14:58:17 INFO  inventory request ok path=/me ms=161
+2026-12-26T14:58:21 INFO  inventory cache hit key=9535
+2026-12-26T14:58:25 INFO  inventory cache hit key=6562
+2026-12-26T14:58:29 INFO  inventory job done id=3344
+2026-12-26T14:58:30 INFO  inventory cache hit key=7506
+2026-12-26T14:58:41 INFO  inventory health ok
+2026-12-26T14:58:43 INFO  inventory request ok path=/cart ms=41
+2026-12-26T14:58:43 INFO  inventory cache hit key=5520
+2026-12-26T14:58:43 INFO  inventory job done id=9531
+2026-12-26T14:58:45 INFO  inventory request ok path=/items ms=120
+2026-12-26T14:58:47 INFO  inventory health ok
+2026-12-26T14:58:48 INFO  inventory health ok
+2026-12-26T14:58:49 INFO  inventory request ok path=/items ms=176
+2026-12-26T14:58:53 INFO  inventory health ok
+2026-12-26T14:58:54 INFO  inventory request ok path=/me ms=120
+2026-12-26T14:58:55 INFO  inventory health ok
+2026-12-26T14:58:56 INFO  inventory health ok
+2026-12-26T14:58:58 INFO  inventory cache hit key=5787
+2026-12-26T14:59:04 INFO  inventory request ok path=/me ms=29
+2026-12-26T14:59:04 INFO  inventory job done id=8999
+2026-12-26T14:59:06 INFO  inventory request ok path=/cart ms=170
+2026-12-26T14:59:07 INFO  inventory request ok path=/orders ms=132
+2026-12-26T14:59:07 INFO  inventory request ok path=/items ms=106
+2026-12-26T14:59:10 INFO  inventory request ok path=/orders ms=39
+2026-12-26T14:59:15 INFO  inventory job done id=8476
+2026-12-26T14:59:28 INFO  inventory health ok
+2026-12-26T14:59:29 INFO  inventory request ok path=/me ms=65
+2026-12-26T14:59:32 INFO  inventory cache hit key=6278
+2026-12-26T14:59:34 INFO  inventory request ok path=/orders ms=141
+2026-12-26T14:59:35 INFO  inventory health ok
+2026-12-26T14:59:37 INFO  inventory job done id=1795
+2026-12-26T14:59:38 INFO  inventory health ok
+2026-12-26T14:59:38 INFO  inventory request ok path=/me ms=164
+2026-12-26T14:59:39 INFO  inventory job done id=4982
+2026-12-26T14:59:46 INFO  inventory job done id=9376
+2026-12-26T14:59:46 INFO  inventory request ok path=/orders ms=101
+2026-12-26T14:59:49 INFO  inventory request ok path=/orders ms=140
+2026-12-26T14:59:49 INFO  inventory request ok path=/items ms=6
+2026-12-26T14:59:50 INFO  inventory cache hit key=7861
+2026-12-26T14:59:50 INFO  inventory request ok path=/me ms=165
+2026-12-26T14:59:54 INFO  inventory request ok path=/items ms=25
+2026-12-26T14:59:54 INFO  inventory job done id=6097
+2026-12-26T14:59:56 INFO  inventory job done id=3932
+2026-12-26T14:59:56 INFO  inventory request ok path=/orders ms=91
+2026-12-26T14:59:57 INFO  inventory request ok path=/orders ms=102
+2026-12-26T14:59:57 INFO  inventory request ok path=/me ms=138

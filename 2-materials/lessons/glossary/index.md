@@ -727,3 +727,8 @@
 | <span class="term-star">★</span>ガードレール | AI が危ない操作をしかけたときに止める仕組み。種類の違う守りを重ねる | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |
 | ☆`permissionDecision` | PreToolUse の Hooks が返す決まり（allow・deny・ask など） | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |
 | ☆フェイルオープン・フェイルクローズ | 守りが壊れたときに、通すか止めるか | [ガードレールを設計する（AIが本番のDBを消しかけた）](../advanced/15-aidev/04-guard.md) |
+| <span class="term-star">★</span>Subagent | 自分のコンテキストで横道の仕事をし、要約だけを返す、別の AI の係 | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
+| <span class="term-star">★</span>コンテキストの分離 | 読んだものを係の側に置き、メインの会話に積もらせないこと | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
+| <span class="term-star">★</span>照合（クロスチェック） | 係の主張を、元の資料や別の係で確かめること | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
+| ☆ファンアウト・ファンイン | 仕事を広げて並べ、結果を 1 つに集めること | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
+| ☆`description` | Subagent をいつ使うかを、Claude に教える短い説明 | [Subagentで分ける（大きな調べものを速く、確かに）](../advanced/15-aidev/05-subagent.md) |
