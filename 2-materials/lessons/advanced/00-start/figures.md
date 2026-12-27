@@ -1761,3 +1761,31 @@ Flat illustration, wordless picture. A cafe menu board being assembled from inte
 ```text
 Flat illustration, wordless picture. A small cafe counter seen from the side. On the left, a person with closed eyes and headphones reaches the counter guided only by sound waves coming from clearly shaped buttons, while one decorative painted button on the wall gives off no sound at all. On the right, a friendly robot tester waits patiently with a stopwatch until a door finishes opening before pressing a large round button, while a second robot behind it presses too early and bumps into the still closing door. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
 ```
+
+### aidev-hero
+
+![ガラス張りの作業場で、ロボットの助手が引き出しから道具を1つずつ取る。周りでは、人が記録を取り、虫めがねで見て、柵を整えている](../15-aidev/img/hero.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 15-aidev |
+| 表している場面 | ガラス張りの作業場で、ロボットの助手が引き出しから道具を1つずつ取る。周りでは、人が記録を取り、虫めがねで見て、柵を整えている |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A glass-walled workshop seen from outside. Inside, a friendly robot assistant works at a desk with a row of labeled-free tool drawers, picking one tool at a time, while small engineers stand around the glass watching every move, one holding a clipboard, one holding a magnifying glass, one adjusting a safety railing around the desk. Soft warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```
+
+### aidev-agent
+
+![厨房の受け渡し口で、料理長が頼みのカードを書いて渡し、助手が道具を使って結果を返す。料理長の横には、古いカードと結果が積み重なっていく](../15-aidev/img/agent.webp)
+
+| 項目 | 内容 |
+|---|---|
+| 使っている章 | 15-aidev |
+| 表している場面 | 厨房の受け渡し口で、料理長が頼みのカードを書いて渡し、助手が道具を使って結果を返す。料理長の横には、古いカードと結果が積み重なっていく |
+| 作った日 | 2026-12-27 |
+
+```text
+Flat illustration, wordless picture. A cafe kitchen pass-through window. On one side, a thoughtful head chef who never touches the stove writes short request cards and slides them through the window. On the other side, a kitchen helper takes each card, uses the matching tool such as a ladle, a scale or a thermometer, and slides back a small tray with the result. A growing stack of old cards and trays piles up beside the chef. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+```

@@ -1,0 +1,234 @@
+{
+ "messages": [
+  {
+   "role": "user",
+   "content": "お店のテストが落ちています。原因を調べて直してください。"
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "まずテストを動かして、落ちている場所を確かめます。"
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_001",
+     "name": "run_tests",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_001",
+     "content": "FFFメニュー 000 の値段を確かめました：110 円\n.メニュー 001 の値段を確かめました：111 円\n.メニュー 002 の値段を確かめました：112 円\n.メニュー 003 の値段を確かめました：113 円\n.メニュー 004 の値段を確かめました：114 円\n.メニュー 005 の値段を確かめました：115 円\n.メニュー 006 の値段を確かめました：116 円\n.メニュー 007 の値段を確かめました：117 円\n.メニュー 008 の値段を確かめました：118 円\n.メニュー 009 の値段を確かめました：119 円\n.メニュー 010 の値段を確かめました：121 円\n.メニュー 011 の値段を確かめました：122 円\n.メニュー 012 の値段を確かめました：123 円\n.メニュー 013 の値段を確かめました：124 円\n.メニュー 014 の値段を確かめました：125 円\n.メニュー 015 の値段を確かめました：126 円\n.メニュー 016 の値段を確かめました：127 円\n.メニュー 017 の値段を確かめました：128 円\n.メニュー 018 の値段を確かめました：129 円\n.メニュー 019 の値段を確かめました：130 円\n.メニュー 020 の値段を確かめました：132 円\n.メニュー 021 の値段を確かめました：133 円\n.メニュー 022 の値段を確かめました：134 円\n.メニュー 023 の値段を確かめました：135 円\n.メニュー 024 の値段を確かめました：136 円\n.メニュー 025 の値段を確かめました：137 円\n.メニュー 026 の値段を確かめました：138 円\n.メニュー 027 の値段を確かめました：139 円\n.メニュー 028 の値段を確かめました：140 円\n.メニュー 029 の値段を確かめました：141 円\n.メニュー 030 の値段を確かめました：143 円\n.メニュー 031 の値段を確かめました：144 円\n.メニュー 032 の値段を確かめました：145 円\n.メニュー 033 の値段を確かめました：146 円\n.メニュー 034 の値段を確かめました：147 円\n.メニュー 035 の値段を確かめました：148 円\n.メニュー 036 の値段を確かめました：149 円\n…（20805 文字を省略）…\n_price.py::test_many_menus[282]\nPASSED test_price.py::test_many_menus[283]\nPASSED test_price.py::test_many_menus[284]\nPASSED test_price.py::test_many_menus[285]\nPASSED test_price.py::test_many_menus[286]\nPASSED test_price.py::test_many_menus[287]\nPASSED test_price.py::test_many_menus[288]\nPASSED test_price.py::test_many_menus[289]\nPASSED test_price.py::test_many_menus[290]\nPASSED test_price.py::test_many_menus[291]\nPASSED test_price.py::test_many_menus[292]\nPASSED test_price.py::test_many_menus[293]\nPASSED test_price.py::test_many_menus[294]\nPASSED test_price.py::test_many_menus[295]\nPASSED test_price.py::test_many_menus[296]\nPASSED test_price.py::test_many_menus[297]\nPASSED test_price.py::test_many_menus[298]\nPASSED test_price.py::test_many_menus[299]\nFAILED test_price.py::test_with_tax[420-462-453] - assert 462 == 453\nFAILED test_price.py::test_with_tax[480-528-518] - assert 528 == 518\nFAILED test_price.py::test_with_tax[550-605-594] - assert 605 == 594\n3 failed, 300 passed in 0.06s\n"
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "値段の計算のファイルを読みます。"
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_002",
+     "name": "read_file",
+     "input": {
+      "path": "src/price.py"
+     }
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_002",
+     "content": "FileNotFoundError: src/price.py はありません。list_files で場所を確かめてください",
+     "is_error": true
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "その場所にはないようです。ファイルの一覧を見ます。"
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_003",
+     "name": "list_files",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_003",
+     "content": "price.py\ntest_price.py"
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "計算とテストを、同時に読みます。"
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_004",
+     "name": "read_file",
+     "input": {
+      "path": "price.py"
+     }
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_005",
+     "name": "read_file",
+     "input": {
+      "path": "test_price.py"
+     }
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_004",
+     "content": "\"\"\"こもれび珈琲の値段の計算。\"\"\"\n\nRATE_EAT_IN = 10    # 店内で食べる：10%\nRATE_TAKEOUT = 8    # 持ち帰り：8%（軽減税率）\n\n\ndef with_tax(yen: int, takeout: bool = False) -> int:\n    \"\"\"税こみの値段（1 円未満は切り捨て）。\"\"\"\n    rate = RATE_EAT_IN\n    return yen + yen * rate // 100\n"
+    },
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_005",
+     "content": "import pytest\n\nfrom price import with_tax\n\n\n@pytest.mark.parametrize(\"yen, eat_in, takeout\", [(420, 462, 453), (480, 528, 518), (550, 605, 594)])\ndef test_with_tax(yen, eat_in, takeout):\n    assert with_tax(yen) == eat_in\n    assert with_tax(yen, takeout=True) == takeout\n\n\n@pytest.mark.parametrize(\"n\", range(300))\ndef test_many_menus(n):\n    print(f\"メニュー {n:03d} の値段を確かめました：{with_tax(100 + n)} 円\")\n    assert with_tax(100 + n) >= 100 + n\n"
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "持ち帰りのときに 8% を使うように直します。"
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_006",
+     "name": "edit_file",
+     "input": {
+      "path": "price.py",
+      "old": "    rate = RATE_EAT_IN\n",
+      "new": "    rate = RATE_TAKEOUT if takeout else RATE_EAT_IN\n"
+     }
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_006",
+     "content": "price.py を直しました"
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "もう一度テストを動かします。"
+    },
+    {
+     "type": "tool_use",
+     "id": "toolu_mock_007",
+     "name": "run_tests",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_mock_007",
+     "content": "...メニュー 000 の値段を確かめました：110 円\n.メニュー 001 の値段を確かめました：111 円\n.メニュー 002 の値段を確かめました：112 円\n.メニュー 003 の値段を確かめました：113 円\n.メニュー 004 の値段を確かめました：114 円\n.メニュー 005 の値段を確かめました：115 円\n.メニュー 006 の値段を確かめました：116 円\n.メニュー 007 の値段を確かめました：117 円\n.メニュー 008 の値段を確かめました：118 円\n.メニュー 009 の値段を確かめました：119 円\n.メニュー 010 の値段を確かめました：121 円\n.メニュー 011 の値段を確かめました：122 円\n.メニュー 012 の値段を確かめました：123 円\n.メニュー 013 の値段を確かめました：124 円\n.メニュー 014 の値段を確かめました：125 円\n.メニュー 015 の値段を確かめました：126 円\n.メニュー 016 の値段を確かめました：127 円\n.メニュー 017 の値段を確かめました：128 円\n.メニュー 018 の値段を確かめました：129 円\n.メニュー 019 の値段を確かめました：130 円\n.メニュー 020 の値段を確かめました：132 円\n.メニュー 021 の値段を確かめました：133 円\n.メニュー 022 の値段を確かめました：134 円\n.メニュー 023 の値段を確かめました：135 円\n.メニュー 024 の値段を確かめました：136 円\n.メニュー 025 の値段を確かめました：137 円\n.メニュー 026 の値段を確かめました：138 円\n.メニュー 027 の値段を確かめました：139 円\n.メニュー 028 の値段を確かめました：140 円\n.メニュー 029 の値段を確かめました：141 円\n.メニュー 030 の値段を確かめました：143 円\n.メニュー 031 の値段を確かめました：144 円\n.メニュー 032 の値段を確かめました：145 円\n.メニュー 033 の値段を確かめました：146 円\n.メニュー 034 の値段を確かめました：147 円\n.メニュー 035 の値段を確かめました：148 円\n.メニュー 036 の値段を確かめました：149 円\n…（19223 文字を省略）…\nst_price.py::test_many_menus[277]\nPASSED test_price.py::test_many_menus[278]\nPASSED test_price.py::test_many_menus[279]\nPASSED test_price.py::test_many_menus[280]\nPASSED test_price.py::test_many_menus[281]\nPASSED test_price.py::test_many_menus[282]\nPASSED test_price.py::test_many_menus[283]\nPASSED test_price.py::test_many_menus[284]\nPASSED test_price.py::test_many_menus[285]\nPASSED test_price.py::test_many_menus[286]\nPASSED test_price.py::test_many_menus[287]\nPASSED test_price.py::test_many_menus[288]\nPASSED test_price.py::test_many_menus[289]\nPASSED test_price.py::test_many_menus[290]\nPASSED test_price.py::test_many_menus[291]\nPASSED test_price.py::test_many_menus[292]\nPASSED test_price.py::test_many_menus[293]\nPASSED test_price.py::test_many_menus[294]\nPASSED test_price.py::test_many_menus[295]\nPASSED test_price.py::test_many_menus[296]\nPASSED test_price.py::test_many_menus[297]\nPASSED test_price.py::test_many_menus[298]\nPASSED test_price.py::test_many_menus[299]\n303 passed in 0.05s\n"
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "直しました。持ち帰りのときに 8% を使っていなかったのが原因です。テストはすべて通りました。"
+    }
+   ]
+  }
+ ],
+ "turns": 7,
+ "requests": [
+  927,
+  3279,
+  3647,
+  3946,
+  5123,
+  5528,
+  7871
+ ],
+ "tool_calls": [
+  [
+   "run_tests",
+   false
+  ],
+  [
+   "read_file",
+   true
+  ],
+  [
+   "list_files",
+   false
+  ],
+  [
+   "read_file",
+   false
+  ],
+  [
+   "read_file",
+   false
+  ],
+  [
+   "edit_file",
+   false
+  ],
+  [
+   "run_tests",
+   false
+  ]
+ ],
+ "stop": "end_turn",
+ "usage": {
+  "input_chars": 30321,
+  "output_chars": 1117
+ }
+}

@@ -170,6 +170,10 @@ nav = [
       "advanced/14-aiml/12-diffusion.md",
       "advanced/14-aiml/13-lora.md",
     ] },
+    { "15 AI開発" = [
+      "advanced/15-aidev/index.md",
+      "advanced/15-aidev/01-agent.md",
+    ] },
   ] },
   { "用語辞典" = "glossary/index.md" },
 ]
