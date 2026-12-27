@@ -78,6 +78,64 @@ def l001():
     f.save(OUT / "design-promises.svg", "打ち合わせの約束9つのうち、AIが書いたAPIの案は2つしか書き表していなかった。直した仕様は9つすべてを書き表している")
 
 
+# ---------------------------------------------------------------- 002 注文の基盤
+def l002():
+    d = json.loads((ANS / "A01-CAP-002/experiment/race.json").read_text(encoding="utf-8"))
+
+    # 1. 読んでから書く と 条件付きで引く
+    f = Fig(1000, 400, "在庫を読んでから書くと、間に割りこまれる。条件付きの UPDATE なら、DB が 1 つずつ確かめる")
+    f.text(250, 70, "AI の最初の案：読む → 確かめる → 書く", size=13, weight="bold")
+    rows = [("A：残りを読む", "1"), ("B：残りを読む", "1"), ("A：1 - 1 = 0 を書く", "0"), ("B：1 - 1 = 0 を書く", "0")]
+    for i, (t, q) in enumerate(rows):
+        y = 90 + i * 52
+        col = C.TEAL_L if t.startswith("A") else C.MUSTARD_L
+        f.box(40, y, 300, 40, t, fill=col, stroke=C.GRAY_D, size=12)
+        f.text(370, y + 25, f"在庫 {q}", size=12, anchor="start")
+    f.note(40, 305, 420, 60, "2 人とも買えた。在庫は 0 のまま。\n最後の 1 袋を 2 回売った（失われた更新）", size=12)
+    f.text(750, 70, "直した案：条件付きで引く", size=13, weight="bold")
+    f.box(540, 90, 420, 60, "UPDATE stock SET qty = qty - 1\nWHERE sku = ? AND qty >= 1", fill=C.WHITE, stroke=C.TEAL, size=12)
+    f.box(540, 170, 200, 44, "A：1 行変わった → 注文", fill=C.TEAL_L, stroke=C.TEAL, size=12)
+    f.box(760, 170, 200, 44, "B：0 行 → 売り切れ（409）", fill=C.CORAL_L, stroke=C.CORAL, size=12)
+    f.note(540, 240, 420, 125, "同じトランザクションで、注文・Idempotency-Key・\nイベント（outbox）も書く。\n全部書けるか、全部書かないか", size=12)
+    f.save(OUT / "orders-race.svg", "読んでから書く案では、AとBが同じ残り1を読み、2人とも買えてしまう。条件付きのUPDATEなら、Bは0行になり売り切れを返す")
+
+    # 2. 結果
+    plt = mpl_setup()
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(10, 3.6))
+    labels = ["AI の最初の案", "自分の store"]
+    sold = [d["naive"]["race"]["sold"], d["mine"]["race"]["sold"]]
+    ax.bar(labels, sold, color=[C.CORAL, C.TEAL])
+    ax.axhline(50, color=C.GRAY_D, ls="--", lw=1)
+    ax.text(1.45, 54, "在庫 50", ha="right", color=C.GRAY_D, fontsize=10)
+    for i, v in enumerate(sold):
+        ax.text(i, v + 4, f"{v} 袋", ha="center", fontsize=11)
+    ax.set_ylim(0, 230)
+    ax.set_title("最後の 50 袋に 200 人：売れた数", loc="left", fontsize=10.5)
+    orders = [d["naive"]["retry"]["orders"], d["mine"]["retry"]["orders"]]
+    ax2.bar(labels, orders, color=[C.CORAL, C.TEAL])
+    ax2.axhline(100, color=C.GRAY_D, ls="--", lw=1)
+    ax2.text(1.45, 106, "100 人", ha="right", color=C.GRAY_D, fontsize=10)
+    for i, v in enumerate(orders):
+        ax2.text(i, v + 6, f"{v} 件", ha="center", fontsize=11)
+    ax2.set_ylim(0, 350)
+    ax2.set_title("100 人が 3 回ずつ送り直す：できた注文", loc="left", fontsize=10.5)
+    fig.tight_layout()
+    mpl_save(fig, OUT / "orders-result.svg")
+
+    # 3. outbox
+    f = Fig(1000, 330, "outbox：イベントを、注文と同じトランザクションで DB に書き、あとで別の係が送る")
+    f.box(40, 80, 400, 170, "", fill=C.WHITE, stroke=C.TEAL)
+    f.text(240, 102, "1 つのトランザクション（BEGIN IMMEDIATE 〜 COMMIT）", size=12, weight="bold", color=C.TEAL)
+    for i, t in enumerate(["stock を条件付きで引く", "orders に注文を書く", "idem にキーを書く", "outbox にイベントを書く"]):
+        f.box(70 + (i % 2) * 180, 120 + (i // 2) * 60, 160, 44, t, fill=C.TEAL_L, stroke=C.TEAL, size=11.5)
+    f.box(520, 120, 180, 60, "送る係\n（あとの章）", fill=C.MUSTARD_L, stroke=C.MUSTARD, size=12)
+    f.box(780, 120, 180, 60, "ポイント・\nレジとの連携", fill=C.WHITE, stroke=C.GRAY_D, size=12)
+    f.arrow(440, 150, 518, 150, color=C.GRAY_D, label="送っていないものを読む", label_size=10)
+    f.arrow(700, 150, 778, 150, color=C.GRAY_D, label="送る・印を付ける", label_size=10)
+    f.note(40, 270, 920, 40, "注文を書いたあとでイベントを送ると、間で落ちたときイベントが消える。outbox なら、落ちても DB に残っていて送り直せる", size=11.5)
+    f.save(OUT / "orders-outbox.svg", "在庫を引く、注文を書く、キーを書く、イベントを書くを1つのトランザクションで行い、送る係があとでoutboxのイベントを送る")
+
+
 if __name__ == "__main__":
     names = sys.argv[1:] or [k[1:] for k in dir() if k.startswith("l0")]
     for n in names:

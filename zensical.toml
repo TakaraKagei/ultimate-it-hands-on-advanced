@@ -196,6 +196,7 @@ nav = [
     { "17 総合プロジェクト" = [
       "advanced/17-cap/index.md",
       "advanced/17-cap/01-design.md",
+      "advanced/17-cap/02-orders.md",
     ] },
   ] },
   { "用語辞典" = "glossary/index.md" },

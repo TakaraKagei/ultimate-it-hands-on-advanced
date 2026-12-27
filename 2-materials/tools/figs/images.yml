@@ -1013,3 +1013,10 @@
   prompt: Flat illustration, wordless picture. A cafe team gathers around a large wall calendar with one day circled by a big hand-drawn heart shape. On the table in front of them are a stack of coffee bags, a calculator, a small hourglass, and a large sheet of paper showing a simple diagram of three boxes connected by arrows to a smartphone. One person points at the diagram, another counts on a calculator, and a third holds a simple promise card with a checkmark drawn on it. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
   model: gemini-2.5-flash-image
   created: '2026-12-27'
+- id: cap-orders
+  file: 2-materials/lessons/advanced/17-cap/img/orders.webp
+  aspect: '16:9'
+  alt: 多くの人が一斉に手を伸ばし、棚には最後の3袋がある。店の人は柵の内側で1枚ずつ券を渡し、横のポストには券の写しが入っている
+  prompt: Flat illustration, wordless picture. Many hands reach at once toward a single small shelf holding the last few coffee bags. In front of the shelf stands a calm cafe clerk with a single narrow gate, letting exactly one hand through at a time, and handing each buyer a small paper ticket stub torn from a numbered-looking roll without visible numbers. Beside the clerk is a mailbox where a copy of each ticket is dropped at the same moment. One customer holds up two identical ticket stubs looking puzzled, and the clerk gently shows they are the same single ticket. Warm muted colors, clean simple composition, plain blocks of color. Absolutely no signs, no letters, no words, no numbers anywhere in the image.
+  model: gemini-2.5-flash-image
+  created: '2026-12-27'
