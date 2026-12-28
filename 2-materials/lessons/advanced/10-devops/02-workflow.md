@@ -131,7 +131,7 @@ GitHub の文書では、paths やブランチの条件でワークフローが�
 | `instances(wf)` | `{ジョブ名: [組み合わせ]}` |
 | `schedule(wf, seconds)` | ランナーは何台でもあるとして、各ジョブの終わる秒・全体の秒・いちばん長い道 |
 | `billed_usd(runs, prices)` | `[(ランナー, 秒)]` を、1 分の値段で足す |
-| `glob_re(pattern)`・`included(patterns, path)`・`runs(wf, event, branch, changed)` | paths の書き方（`<strong>/<code>・</code></strong>`・`*`・`?`・`!`）と、そのワークフローが動くか |
+| `glob_re(pattern)`・`included(patterns, path)`・`runs(wf, event, branch, changed)` | paths の書き方（`**/`・`**`・`*`・`?`・`!`）と、そのワークフローが動くか |
 <!-- /design -->
 
 ```bash
