@@ -170,6 +170,10 @@ python check.py A01-GIT-001-H2
 
 ## 測ってみよう
 
+```bash title="一般形"
+mktemp -d                 # 一時フォルダを作って、その場所を表示する
+```
+
 ```bash
 cd ~/ultimate-it-hands-on-advanced/1-workspace
 python 05-git/01-internals/tools/compare_with_git.py
@@ -180,6 +184,11 @@ python 05-git/01-internals/tools/show_object.py "$T" "$(git -C "$T" rev-parse 'H
 ```
 
 毎日のデータを10日コミットする実験は、次の手順で自分でも試せます（一時フォルダで）。
+
+```bash title="一般形"
+git count-objects -v      # オブジェクトの数と大きさを表示する
+git gc [-q]               # ばらばらのオブジェクトを、パックにまとめる
+```
 
 ```bash
 cd "$(mktemp -d)" && git init -q

@@ -124,6 +124,10 @@ WITH は、問い合わせに名前を付け、次の問い合わせから表の
 
 **作るファイル：** `07-db/03-window/reports.sql`（作業フォルダ`1-workspace`の中）
 
+```bash title="一般形"
+sqlite3 データベースのファイル ".schema"   # 表の作りを表示する（"SQL" を書けば、それを実行する）
+```
+
 ```bash
 cd ~/ultimate-it-hands-on-advanced/1-workspace
 python 07-db/03-window/tools/sample_db.py

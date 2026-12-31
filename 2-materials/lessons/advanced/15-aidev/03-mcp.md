@@ -146,6 +146,10 @@ python check.py A01-AIDEV-003-H1
 | その他 | 知らないメソッドは `-32601`。どの結果にも `_meta` の `serverInfo`。`serve()` は 1 行ずつ処理し、標準出力には応答だけを書く |
 <!-- /design -->
 
+```bash title="一般形"
+uv run --with パッケージ==版 コマンド   # そのパッケージを入れた一時的な環境で、コマンドを動かす
+```
+
 ```bash
 python check.py A01-AIDEV-003-H2
 uv run --with mcp==2.4.1 python 15-aidev/03-mcp/tools/probe.py
@@ -154,6 +158,11 @@ uv run --with mcp==2.4.1 python 15-aidev/03-mcp/tools/probe.py
 `probe.py` は、公式の SDK のクライアントを使います。`uv` が、その場で mcp 2.4.1 を用意します。
 
 ## 自分の Claude Code につないでみよう
+
+```bash title="一般形"
+claude mcp add 名前 -- サーバーを起動するコマンド   # Claude Code に、MCP サーバーを登録する
+claude mcp remove 名前                             # 登録を外す
+```
 
 ```bash
 claude mcp add komorebi-stock -- python3 "$PWD/15-aidev/03-mcp/mcp_server.py"

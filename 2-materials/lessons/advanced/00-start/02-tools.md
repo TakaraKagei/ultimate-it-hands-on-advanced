@@ -108,6 +108,15 @@ flowchart TD
 
 **Dev Container**（開発用コンテナ）は、「開発するための環境」をコンテナとして決める仕組みです。リポジトリの`.devcontainer/devcontainer.json`に、使うイメージ・追加の道具・最初に実行するコマンドを書きます。VS Codeの拡張機能「Dev Containers」でフォルダを開くと、その設定どおりのコンテナが作られ、VS Codeがその中で動きます。
 
+```json title="一般形"
+{
+  "name": "名前",
+  "image": "もとにするイメージ",
+  "features": { "部品の場所": { 設定 } },
+  "postCreateCommand": "作ったあとに1回だけ実行するコマンド"
+}
+```
+
 ```json
 {
   "name": "Ultimate IT Hands-on 上級編",

@@ -169,6 +169,10 @@ python check.py A01-GIT-004-H2
 
 ## 測ってみよう
 
+```bash title="一般形"
+git cat-file commit コミット   # コミットのオブジェクトの中身を、そのまま表示する
+```
+
 ```bash
 cd ~/ultimate-it-hands-on-advanced/1-workspace
 python 05-git/04-release/tools/try_pushes.py

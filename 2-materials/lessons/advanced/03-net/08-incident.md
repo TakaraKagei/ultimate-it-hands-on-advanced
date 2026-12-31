@@ -182,6 +182,10 @@ python check.py A01-NET-008-H2
 
 コンテナの中に、本店・ルーター・3つの店のネットワークを作り、障害を再現します。ネットワーク名前空間を作るので、`--privileged` を付けて動かします（コンテナを閉じれば全部消えます）。
 
+```bash title="一般形"
+ip netns exec 名前空間 コマンド   # ネットワーク名前空間の中で、コマンドを動かす
+```
+
 ```bash
 docker run --rm -it --privileged -v "$PWD:/work" uitho-lab     # 1-workspace で
 cd /work/03-net/08-incident && mkdir -p out

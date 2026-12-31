@@ -106,6 +106,10 @@ Linux の資料（syscalls(2)）では、システムコールは、アプリケ
 
 `strace` は、プログラムが出したシステムコールを、1つずつ記録する道具です。
 
+```bash title="一般形"
+strace [-f] [-T] -o 記録のファイル コマンド   # コマンドが出したシステムコールを記録する（-f は子プロセスも、-T はかかった時間も）
+```
+
 ```bash
 strace -f -T -o trace.txt python3 -c 'open("/etc/hostname").read()'
 grep hostname trace.txt

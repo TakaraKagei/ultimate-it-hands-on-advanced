@@ -89,6 +89,10 @@ sources:
 
 `tcpdump` は、ネットワークのパケットを記録する道具です。tcpdump のマニュアルによると、`-w ファイル` は、パケットを表示せず、そのままファイルへ書きます。`-s 数` は、パケットの先頭から何バイトを記録するかを決めます。`-i` は、記録するネットワークの口（インターフェース）です。
 
+```bash title="一般形"
+tcpdump -i 口の名前 -w ファイル -s バイト数 '条件'   # 条件に合うパケットを、ファイルに記録する
+```
+
 ```bash
 tcpdump -i lo -w out/capture.pcap -s 200 'tcp port 8080'
 ```
@@ -184,6 +188,10 @@ python check.py A01-NET-001-H2
 ## 測ってみよう
 
 コンテナの中で、下りのパケットだけを落として記録します。`capture.sh` は、`tc` の netem で、片道10ミリ秒の遅延と下りの損失を入れます。netem は、tc-netem(8) の資料によると、遅延・損失・重複などをパケットに加える仕組みです。
+
+```bash title="一般形"
+sh スクリプトのファイル [引数]   # シェルのスクリプトを動かす
+```
 
 ```bash
 docker run --rm -it --cap-add NET_ADMIN -v "$PWD:/work" uitho-lab     # 1-workspace で

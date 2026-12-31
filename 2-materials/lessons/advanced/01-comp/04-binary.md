@@ -89,6 +89,10 @@ sources:
 
 ターミナルでも、16進数で中を見られます。
 
+```bash title="一般形"
+xxd ファイル            # ファイルの中身を、16進数と文字で表示する
+```
+
 ```bash
 cd ~/ultimate-it-hands-on-advanced/1-workspace/01-comp/04-binary
 xxd data/register.bin | head -3

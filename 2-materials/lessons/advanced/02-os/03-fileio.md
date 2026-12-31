@@ -251,6 +251,10 @@ Python で、JSON のファイルを、途中で落ちても壊れないよう�
 
 山田さんの報告：「`with` 文で開いているので、ファイルはちゃんと閉じられ、保存は安全です」
 
+```bash title="一般形"
+timeout [-s シグナル] 秒 コマンド   # その秒数がたったら、コマンドを止める（-s KILL は、いきなり止める）
+```
+
 ```bash
 mkdir -p data && rm -f data/orders.json
 python3 review/save_orders.py data/orders.json 3000          # まず3000件を入れる

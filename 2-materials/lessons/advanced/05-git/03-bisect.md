@@ -160,6 +160,10 @@ python check.py A01-GIT-003-H2
 
 ## 測ってみよう
 
+```bash title="一般形"
+git checkout [-q] タグかコミット   # 作業フォルダを、その時点の中身にする
+```
+
 ```bash
 cd ~/ultimate-it-hands-on-advanced/1-workspace/05-git/03-bisect/out/history
 git checkout -q v1.0 && python ../../tools/bench.py

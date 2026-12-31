@@ -92,6 +92,15 @@ Open Policy Agent（OPA）の文書では、OPA は「何を許すかを決め�
 
 このレッスンでは、Rego の代わりに、ルールを YAML のデータとして書き、自分でエンジンを作ります。
 
+```yaml title="一般形"
+- id: ルールの名前
+  kind: 調べるものの種類          # workflow など
+  level: 強さ                     # soft・hard など
+  select: 調べる場所              # 点でつないだ道筋（* は「どれでも」）
+  where: [{条件の名前: 値}]       # その中で、調べるもの（なくてもよい）
+  assert: [{条件の名前: 値}]      # 成り立つべきこと
+```
+
 ```yaml
 - id: wf-pin-sha
   kind: workflow
